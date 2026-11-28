@@ -1,5 +1,99 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:14228869393160837488",
+    "url": "https://fhm.nl/machines/porsche-brengt-een-legendarische-raceauto-uit-de-jaren-90-opnieuw-tot-leven",
+    "source": "FHM",
+    "published": "2026-11-28T19:04:26Z",
+    "headline": "Porsche crea un 911 GT3 exclusivo inspirado en el histórico 911 GT1",
+    "excerpt": "La firma alemana presenta un ejemplar único sobre la base del 911 GT3 cargado de guiños estéticos y técnicos hacia el legendario prototipo de competición de los años noventa.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Las creaciones únicas y ediciones especiales sobre la base del 911 GT3 refuerzan el atractivo coleccionable de la gama, lo que suele mantener firmes los precios de segunda mano de estas versiones.",
+    "links": [
+      "sm_911",
+      "precios_ocasion"
+    ],
+    "week": "2026-W48"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15709825865857152593",
+    "url": "https://elektromobilni.pl/elektryczny-macan-przyciaga-klientow-porsche/",
+    "source": "elektromobilni.pl",
+    "published": "2026-11-28T17:11:35Z",
+    "headline": "El Macan eléctrico lidera la captación de compradores y anticipa el Cayenne Electric",
+    "excerpt": "El despliegue comercial del Macan eléctrico continúa sumando clientes a la marca y consolida la estrategia previa a la llegada del futuro Cayenne Electric.",
+    "category": "Análisis",
+    "models": [
+      "macan",
+      "taycan",
+      "cayenne"
+    ],
+    "impact": "La respuesta comercial al Macan eléctrico ofrece pistas claras sobre el ritmo de depreciación que cabe esperar en la gama SUV a batería frente a las alternativas tradicionales.",
+    "links": [
+      "sm_macan",
+      "comparador",
+      "precios_ocasion"
+    ],
+    "week": "2026-W48"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7342446953041606806",
+    "url": "https://www.sportauto.fr/nouveautes-high-tech/porsche-la-camera-embarquee-passe-vitesse-superieure-470851.html",
+    "source": "Sport Auto",
+    "published": "2026-11-28T16:57:15Z",
+    "headline": "Porsche renueva su dashcam oficial con mayor integración para el habitáculo",
+    "excerpt": "La segunda generación de la Porsche Dashcam mejora su diseño para brindar grabación y seguridad a bordo sin alterar la estética interior del vehículo.",
+    "category": "Guías",
+    "models": [
+      "marca"
+    ],
+    "impact": "Instalar un accesorio oficial de grabación garantiza compatibilidad con la red eléctrica del vehículo y evita posibles problemas de cobertura con la garantía Porsche Approved.",
+    "links": [
+      "garantia_approved",
+      "coste_real"
+    ],
+    "week": "2026-W48"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15429096353502430803",
+    "url": "https://www.thesupercarblog.com/porsche-wants-to-make-handbrake-turns-easier-in-its-evs-with-a-new-patent/",
+    "source": "thesupercarblog.com",
+    "published": "2026-11-28T16:39:09Z",
+    "headline": "Porsche patenta un sistema para facilitar maniobras de derrape en modelos eléctricos",
+    "excerpt": "Una patente registrada por la marca busca reproducir el efecto del freno de mano tradicional mediante gestión electrónica en modelos como el Taycan o el Cayenne Electric.",
+    "category": "Análisis",
+    "models": [
+      "taycan",
+      "cayenne"
+    ],
+    "impact": "Aunque se trate de una solicitud técnica, refleja el esfuerzo de Porsche por preservar sensaciones dinámicas y agilidad en deportivos pesados, un punto clave si dudas entre combustión o eléctrico.",
+    "links": [
+      "sm_taycan",
+      "sm_cayenne"
+    ],
+    "week": "2026-W48"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6116404064781827503",
+    "url": "https://www.caranddriver.com/es/pruebas-coches/a74522478/porsche-718-boxster-ev-2028-prototipo-test/",
+    "source": "caranddriver.com",
+    "published": "2026-11-28T15:36:24Z",
+    "headline": "Primeras sensaciones en pista con el prototipo del Porsche 718 Boxster eléctrico",
+    "excerpt": "Las pruebas dinámicas del futuro 718 Boxster eléctrico en circuito comienzan a desvelar cómo Porsche traslada su tacto deportivo a la nueva plataforma de baterías.",
+    "category": "Modelos",
+    "models": [
+      "718"
+    ],
+    "impact": "Si tienes en mente comprar un 718, el avance del modelo eléctrico será determinante tanto para decidir si esperar a la nueva tecnología como para vigilar la cotización de los Boxster de combustión en el mercado usado.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion"
+    ],
+    "week": "2026-W48"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:16822360698597872109",
     "url": "https://www.elcarrocolombiano.com/autos-del-mundo/porsche-911-turbo-s-recibe-el-sello-de-brabus-con-mas-potencia-y-fibra-de-carbono/",
     "source": "elcarrocolombiano.com",

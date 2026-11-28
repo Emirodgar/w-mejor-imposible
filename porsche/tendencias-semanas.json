@@ -249,29 +249,29 @@
     "updated": "2026-11-22"
   },
   "2026-W48": {
-    "summary": "Los planes de electrificación de Porsche ganan definición con los primeros detalles técnicos del 718 Boxster eléctrico previsto para 2027 y las cifras de recarga del futuro Cayenne Turbo Coupé de 800 voltios. En el mercado del 911, la generación 996 se consolida como el escalón de acceso más asequible en ocasión con precauciones mecánicas clave, mientras imágenes espía anticipan una variante Turbo Cabriolet sin alerón fijo de corte Touring. El panorama se completa con proyectos exclusivos del programa Sonderwunsch y nuevas soluciones de equipamiento original como dashcams integradas.",
+    "summary": "La transición eléctrica de Porsche define el ritmo de la semana con los primeros datos técnicos del futuro 718 Boxster para 2027 y las cifras de rendimiento del Cayenne Electric, que anticipa potencias de cuatro dígitos mientras el Macan eléctrico consolida ventas. En el universo del 911 conviven proyectos únicos de la división Sonderwunsch inspirados en el GT1 con fotos espía de una posible variante Touring para el Turbo Cabriolet. Para quienes miran al mercado de ocasión, el 911 de la generación 996 vuelve al foco como la opción más accesible de la saga, siempre condicionada a la revisión técnica de su propulsor.",
     "highlights": [
       {
         "url": "https://www.carwow.es/porsche/718-boxster/noticias/8705/porsche-718-boxster-electrico-e-core-e-shift-presentacion-2027",
-        "shortTitle": "Futuro 718 Boxster eléctrico",
-        "note": "El biplaza previsto para 2027 contará con arquitectura de batería central E-Core, cambio virtual de siete relaciones y acelerará de 0 a 100 km/h en menos de tres segundos."
+        "shortTitle": "Detalles del 718 eléctrico",
+        "note": "El futuro biplaza descapotable llegará en 2027 con batería E-Core de 800 voltios, marchas virtuales y un 0 a 100 km/h en menos de tres segundos."
       },
       {
         "url": "https://www.chosun.com/english/industry-en/2026/11/24/MVYLCKR63VFVPKGO4FBKKT2OQY/",
-        "shortTitle": "Cayenne Turbo Coupé eléctrico",
-        "note": "Promete 1.156 CV de potencia y una recarga del 10 al 80 por ciento de su batería en 16 minutos gracias a su red de 800 voltios."
+        "shortTitle": "Cayenne Eléctrico de 1.156 CV",
+        "note": "La variante Turbo Coupé anuncia cifras extremas de aceleración y tiempos de recarga del 10% al 80% en solo 16 minutos."
       },
       {
-        "url": "https://www.motor16.com/las-ultimas-noticias/porsche-911-996-precio/",
-        "shortTitle": "Guía de compra 911 996",
-        "note": "Permanece como la vía más accesible a la gama 911 con precios desde unos 23.000 dólares, aunque requiere prestar atención al rodamiento IMS en los motores M96."
+        "url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html",
+        "shortTitle": "Homenaje Sonderwunsch al GT1",
+        "note": "La división de personalización presenta un 911 GT3 de ejemplar único desarrollado a medida con guiños al vencedor de Le Mans."
       },
       {
         "url": "https://www.auto-motor-und-sport.de/neuheiten/911-turbo-touring-erwischt-porsche-macht-das-turbo-cabrio-ohne-spoiler/",
-        "shortTitle": "Posible 911 Turbo Touring",
-        "note": "Avistado en pruebas un prototipo descapotable con mecánica y anchura de vías del Turbo pero prescindiendo del tradicional alerón fijo trasero."
+        "shortTitle": "911 Turbo Cabriolet Touring",
+        "note": "Un prototipo cazado en pruebas sugiere una versión descapotable de altas prestaciones que prescinde del alerón trasero fijo."
       }
     ],
-    "updated": "2026-11-27"
+    "updated": "2026-11-28"
   }
 }
