@@ -1,5 +1,77 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:11039750781076615952",
+    "url": "https://www.merca2.es/2026/11/29/porsche-estrena-una-serie-por-los-30-anos-del-boxster-y-adelanta-su-version-electrica-2536896/",
+    "source": "Merca2.es",
+    "published": "2026-11-29T20:05:11Z",
+    "headline": "Porsche conmemora 30 años del Boxster y anticipa su futuro eléctrico",
+    "excerpt": "La marca celebra las tres décadas de vida del descapotable con contenidos conmemorativos y muestra un primer adelanto visual de su próxima generación eléctrica.",
+    "category": "Modelos",
+    "models": [
+      "718"
+    ],
+    "impact": "El paso a la propulsión 100% eléctrica incidirá en la cotización de los 718 Boxster de combustión en el mercado de ocasión y marcará qué esperar de la futura gama deportiva.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion"
+    ],
+    "week": "2026-W48"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9451462662157417920",
+    "url": "https://torquecafe.com/legendary-porsche-racer-receives-modern-911-gt3-tribute/",
+    "source": "torquecafe.com",
+    "published": "2026-11-29T19:24:45Z",
+    "headline": "Porsche Sonderwunsch crea un 911 GT3 único en homenaje al 911 GT1",
+    "excerpt": "La división de pedidos especiales de Porsche ha fabricado un 911 GT3 exclusivo decorado a mano con los colores clásicos de Mobil 1.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Refleja el peso creciente de la división Sonderwunsch en las compras de alto nivel y el fuerte atractivo que mantienen las decoraciones históricas de competición en el mercado exclusivo.",
+    "links": [
+      "sm_911",
+      "precios_ocasion"
+    ],
+    "week": "2026-W48"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14886268436736709262",
+    "url": "https://noticias.autocosmos.com.mx/2026/11/29/porsche-presenta-su-nueva-dashcam-gen-2-para-toda-su-gama-de-modelos",
+    "source": "Noticias",
+    "published": "2026-11-29T18:37:30Z",
+    "headline": "Porsche presenta la Dashcam Gen 2 para toda su gama de modelos",
+    "excerpt": "La compañía renueva su oferta de accesorios con una cámara de a bordo de segunda generación con función de grabación automática durante los trayectos.",
+    "category": "Lanzamientos",
+    "models": [
+      "marca"
+    ],
+    "impact": "Permite a los propietarios equipar un sistema de grabación oficial con integración garantizada, sin recurrir a instalaciones externas que puedan generar conflictos eléctricos o de garantía.",
+    "links": [
+      "garantia_approved",
+      "coste_real"
+    ],
+    "week": "2026-W48"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17437981121082259224",
+    "url": "https://www.turbo.pt/3647027196/porsche-carrera-gt-de-michael-schumacher-vai-a-leilao/",
+    "source": "Turbo",
+    "published": "2026-11-29T16:12:24Z",
+    "headline": "El Porsche Carrera GT de Michael Schumacher saldrá a subasta",
+    "excerpt": "Una unidad de 2004 que perteneció al piloto alemán saldrá a puja pública a principios de 2027 con historial documentado.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Servirá para evaluar el apetito y las cotizaciones récord en el mercado de superdeportivos clásicos de Porsche cuando se combinan rareza y un historial de propietarios de primer nivel.",
+    "links": [
+      "precios_ocasion",
+      "vender"
+    ],
+    "week": "2026-W48"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:14228869393160837488",
     "url": "https://fhm.nl/machines/porsche-brengt-een-legendarische-raceauto-uit-de-jaren-90-opnieuw-tot-leven",
     "source": "FHM",
