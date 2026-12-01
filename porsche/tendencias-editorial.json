@@ -1,5 +1,59 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:4301962983876651874",
+    "url": "https://autojosh.com/porsche-has-patented-the-future-steering-wheel-in-sport-mode-the-rim-transforms/",
+    "source": "autojosh.com",
+    "published": "2026-12-01T19:09:32Z",
+    "headline": "Porsche patenta un volante que cambia de grosor al activar el modo Sport",
+    "excerpt": "La firma de Stuttgart ha registrado la patente de un aro de volante capaz de modificar su forma y aumentar su grosor físicamente cuando el conductor selecciona el modo deportivo.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Anticipa la ergonomía que podría llegar a los futuros habitáculos de la marca, aunque al tratarse de una patente no hay certeza de cuándo ni en qué modelo de serie debutará.",
+    "links": [
+      "comparador",
+      "opiniones"
+    ],
+    "week": "2026-W49"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9516583439478157088",
+    "url": "https://www.topspeed.com/lexus-lc-has-83-more-horsepower-than-a-base-porsche-911/",
+    "source": "Top Speed",
+    "published": "2026-12-01T18:11:37Z",
+    "headline": "El Porsche 911 de acceso frente al dilema de los Gran Turismo más potentes",
+    "excerpt": "La comparación entre el 911 base y alternativas Gran Turismo de precio similar plantea el clásico debate entre la agilidad deportiva pura de Porsche y el confort o potencia bruta de rivales de gran cilindrada.",
+    "category": "Análisis",
+    "models": [
+      "911"
+    ],
+    "impact": "Ayuda a definir prioridades de compra: el 911 suele conservar mejor su valor en el mercado de ocasión frente a otros Gran Turismo, que suelen sufrir una depreciación inicial más acusada.",
+    "links": [
+      "comparativas",
+      "precios_ocasion",
+      "sm_911"
+    ],
+    "week": "2026-W49"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13019726903494054600",
+    "url": "https://www.pressdigital.es/articulo/economia/2026-12-01/6116948-porsche-lanza-fondo-capital-riesgo-150-millones-euros-dedicado-tecnologia-avanza",
+    "source": "pressdigital.es",
+    "published": "2026-12-01T16:41:55Z",
+    "headline": "Porsche independiza su capital riesgo con un fondo de 150 millones de euros",
+    "excerpt": "Porsche Ventures ha cerrado la primera fase de un fondo internacional dotado con 150 millones de euros para invertir en startups centradas en tecnología avanzada, pasando a operar de manera independiente.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Muestra la estrategia corporativa de Porsche para incorporar avances digitales y tecnológicos de empresas emergentes sin asumir directamente toda la carga de desarrollo en su estructura central.",
+    "links": [
+      "coste_real"
+    ],
+    "week": "2026-W49"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:11039750781076615952",
     "url": "https://www.merca2.es/2026/11/29/porsche-estrena-una-serie-por-los-30-anos-del-boxster-y-adelanta-su-version-electrica-2536896/",
     "source": "Merca2.es",

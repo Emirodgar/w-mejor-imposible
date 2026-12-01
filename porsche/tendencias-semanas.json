@@ -273,5 +273,26 @@
       }
     ],
     "updated": "2026-11-28"
+  },
+  "2026-W49": {
+    "summary": "Esta semana Porsche combina innovación técnica e inversión de futuro tras registrar una patente para un volante que modifica físicamente su grosor en modo Sport y dotar a Porsche Ventures de 150 millones de euros independientes para startups tecnológicas. Al mismo tiempo, el análisis del 911 base frente a alternativas Gran Turismo de precio equivalente subraya el valor de la agilidad deportiva frente al mero confort o la potencia bruta. Para quien evalúa comprar o ya posee un Porsche, estas novedades ratifican el compromiso del fabricante por preservar las sensaciones puras al volante mientras amplía su ecosistema tecnológico.",
+    "highlights": [
+      {
+        "url": "https://autojosh.com/porsche-has-patented-the-future-steering-wheel-in-sport-mode-the-rim-transforms/",
+        "shortTitle": "Volante de grosor variable",
+        "note": "La marca patenta un aro que altera su volumen físico al engranar el modo Sport para mejorar el agarre."
+      },
+      {
+        "url": "https://www.topspeed.com/lexus-lc-has-83-more-horsepower-than-a-base-porsche-911/",
+        "shortTitle": "911 de acceso vs GT",
+        "note": "El modelo de entrada se enfrenta a rivales de gran cilindrada priorizando la agilidad pura sobre la potencia en recta."
+      },
+      {
+        "url": "https://www.pressdigital.es/articulo/economia/2026-12-01/6116948-porsche-lanza-fondo-capital-riesgo-150-millones-euros-dedicado-tecnologia-avanza",
+        "shortTitle": "Independencia para Porsche Ventures",
+        "note": "La división de capital riesgo operará de forma autónoma con un primer fondo internacional de 150 millones de euros."
+      }
+    ],
+    "updated": "2026-12-01"
   }
 }
