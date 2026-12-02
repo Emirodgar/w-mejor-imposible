@@ -1,5 +1,6 @@
 {
   "id": "restaurantes/elkano",
+  "web_oficial": "https://www.restauranteelkano.com/",
   "categoria": "restaurantes",
   "nombre": "Elkano",
   "lugar": "Getaria · Gipuzkoa",
@@ -26,10 +27,10 @@
     "lat": 43.28809,
     "lon": -2.1921
   },
-  "geo_fuente": "Michelin guía 2026: Elkano, Getaria (coordenadas ya verificadas en data/portal/michelin/guia-2026.json)",
+  "geo_fuente": "Michelin guía 2027: Elkano, Getaria (coordenadas ya verificadas en data/portal/michelin/guia-2027.json)",
   "contexto": [
     {
-      "es": "Elkano está en la calle Herrerieta 2, en Getaria (Gipuzkoa). La Guía Michelin 2026 le da una estrella y lo describe como un restaurante de pescados y mariscos a la parrilla, «un clásico» ligado a Aitor Arregi y al Elkano original de su padre."
+      "es": "Elkano está en la calle Herrerieta 2, en Getaria (Gipuzkoa). La Guía Michelin 2027 le da una estrella y lo describe como un restaurante de pescados y mariscos a la parrilla, «un clásico» ligado a Aitor Arregi y al Elkano original de su padre."
     },
     {
       "es": "Michelin destaca el control del fuego, la selección de producto y el servicio de sala, y cita el rodaballo como plato mítico. Las reservas se gestionan directamente con el restaurante. Dispone de aire acondicionado y carta de vinos."

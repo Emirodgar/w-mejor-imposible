@@ -528,11 +528,10 @@ def reconstruir():
 
 
 def escribir_llms():
-    """llms.txt incluye las fichas de evento, con su resumen, para que los asistentes de IA las encuentren."""
+    """llms.txt, llms-full.txt y feed.xml incluyen las fichas de evento y las guías, para que los asistentes de IA las encuentren."""
     sys.path.insert(0, str(ROOT / "scripts"))
     import llms_y_feed
-    with open(ROOT / "llms.txt", "w", encoding="utf-8", newline="\n") as f:
-        f.write(llms_y_feed.llms(True))
+    llms_y_feed.escribir_todo(True)
 
 
 # ---------------------------------------------------------------- enriquecimiento de la ficha (pensado para que lo citen los asistentes de IA)

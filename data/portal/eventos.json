@@ -702,13 +702,13 @@
       "confianza": "alta",
       "nota": "Michelin la anunció para el 24 de noviembre y la pospuso al 1 de diciembre por el calendario electoral (fecha confirmada en la web de Michelin; la presentadora se cita solo en prensa). Huesca no tiene guía propia en el portal.",
       "publicar": true,
-      "resumen": "La Gala de la Guía Michelin España 2027 es la ceremonia en la que Michelin presenta la selección de la edición. Se celebra el 1 de diciembre de 2026 en el Auditorio Carlos Saura del Palacio de Congresos de Huesca.",
+      "resumen": "La Gala de la Guía Michelin España 2027 se celebró el 1 de diciembre de 2026 en el Auditorio Carlos Saura del Palacio de Congresos de Huesca, donde Michelin presentó la selección de la edición.",
       "consiste": [
         "La gala es el acto en el que la Guía Michelin da a conocer su selección española de la edición 2027.",
         "Es la primera vez que la ceremonia se celebra en Aragón. La ciudad elegida es Huesca.",
         "El acto tiene lugar en el Auditorio Carlos Saura, dentro del Palacio de Congresos de Huesca.",
         "Michelin la anunció para el 24 de noviembre de 2026 y la pospuso una semana, hasta el 1 de diciembre, por el calendario electoral.",
-        "Según la prensa, la presentadora será Anne Igartiburu."
+        "Según la prensa, la presentadora fue Anne Igartiburu, y la música corrió a cargo de Los Secretos."
       ],
       "datos": {
         "organizador": "Guía Michelin",
@@ -716,11 +716,11 @@
       },
       "faq": [
         {
-          "p": "¿Cuándo es la Gala de la Guía Michelin España 2027?",
-          "r": "La Gala de la Guía Michelin España 2027 se celebra el 1 de diciembre de 2026. Michelin la había anunciado para el 24 de noviembre."
+          "p": "¿Cuándo se celebró la Gala de la Guía Michelin España 2027?",
+          "r": "Se celebró el 1 de diciembre de 2026. Michelin la había anunciado para el 24 de noviembre."
         },
         {
-          "p": "¿Dónde se celebra la Gala Michelin 2027?",
+          "p": "¿Dónde se celebró la Gala Michelin 2027?",
           "r": "En el Auditorio Carlos Saura, dentro del Palacio de Congresos de Huesca. Es la primera vez que la gala se celebra en Aragón."
         },
         {
@@ -728,8 +728,8 @@
           "r": "Michelin la pospuso una semana, del 24 de noviembre al 1 de diciembre de 2026, por el calendario electoral."
         },
         {
-          "p": "¿Quién presenta la Gala Michelin 2027?",
-          "r": "Según la prensa, la presentadora de la Gala Michelin de Huesca será Anne Igartiburu."
+          "p": "¿Quién presentó la Gala Michelin 2027?",
+          "r": "Según la prensa, la presentadora fue Anne Igartiburu y la música corrió a cargo de Los Secretos."
         }
       ],
       "fuentes": [
@@ -743,9 +743,16 @@
         }
       ],
       "creado": "2026-11-19",
-      "actualizado": "2026-11-19",
-      "enriquecido": "2026-11-19",
-      "novedades": [],
+      "actualizado": "2026-12-02",
+      "enriquecido": "2026-12-02",
+      "novedades": [
+        {
+          "fecha": "2026-12-01",
+          "texto": "Michelin anunció en Huesca 17 restaurantes con tres estrellas, con Voro (Canyamel, Mallorca) como novedad. Emi, Vandelvira y Villa Retiro suben a dos estrellas y 28 restaurantes estrenan una. Los Bib Gourmand suman 213 (40 novedades) y los recomendados 824 (116 novedades en España y Andorra). Special Awards: Jaione Echarri (sala, Molino de Urdániz), Cristina Navarro (sumiller, Aponiente) y Paula Gutiérrez (joven chef, Tayta). René (Málaga) se llevó la Apertura del año y su primera estrella.",
+          "fuente_url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/01/6b0f0b6f21efa077488b4586.html",
+          "fuente": "El Mundo"
+        }
+      ],
       "guias": [
         "restaurantes-alta-cocina"
       ]

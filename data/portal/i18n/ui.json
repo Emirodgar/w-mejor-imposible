@@ -2166,5 +2166,245 @@
   "de": "Buchen und was es kostet",
   "pt": "Como reservar e quanto custa",
   "it": "Come prenotare e quanto costa"
+ },
+ "rank.lead": {
+  "es": "{h1}: {n1} ({p1}) encabeza el ranking de {updated}, seguido de {n2} y {n3}.",
+  "en": "{h1}: {n1} ({p1}) tops the {updated} ranking, followed by {n2} and {n3}.",
+  "fr": "{h1} : {n1} ({p1}) arrive en tête du classement de {updated}, devant {n2} et {n3}.",
+  "de": "{h1}: {n1} ({p1}) führt das Ranking von {updated} an, gefolgt von {n2} und {n3}.",
+  "pt": "{h1}: {n1} ({p1}) lidera o ranking de {updated}, seguido de {n2} e {n3}.",
+  "it": "{h1}: {n1} ({p1}) guida la classifica di {updated}, seguito da {n2} e {n3}."
+ },
+ "rank.q1": {
+  "es": "¿Cuál es el número 1 de «{h1}»?",
+  "en": "What is number 1 in “{h1}”?",
+  "fr": "Quel est le n° 1 de « {h1} » ?",
+  "de": "Was ist die Nummer 1 bei „{h1}“?",
+  "pt": "Qual é o n.º 1 de “{h1}”?",
+  "it": "Qual è il n. 1 di «{h1}»?"
+ },
+ "rank.a1": {
+  "es": "{n1}, {p1}. {why}",
+  "en": "{n1}, {p1}. {why}",
+  "fr": "{n1}, {p1}. {why}",
+  "de": "{n1}, {p1}. {why}",
+  "pt": "{n1}, {p1}. {why}",
+  "it": "{n1}, {p1}. {why}"
+ },
+ "rank.q2": {
+  "es": "¿Cuáles son los tres primeros de «{h1}»?",
+  "en": "Which are the top three in “{h1}”?",
+  "fr": "Quels sont les trois premiers de « {h1} » ?",
+  "de": "Welche drei liegen bei „{h1}“ vorn?",
+  "pt": "Quais são os três primeiros de “{h1}”?",
+  "it": "Quali sono i primi tre di «{h1}»?"
+ },
+ "rank.a2": {
+  "es": "1. {n1}, {p1}; 2. {n2}, {p2}; 3. {n3}, {p3}.",
+  "en": "1. {n1}, {p1}; 2. {n2}, {p2}; 3. {n3}, {p3}.",
+  "fr": "1. {n1}, {p1}; 2. {n2}, {p2}; 3. {n3}, {p3}.",
+  "de": "1. {n1}, {p1}; 2. {n2}, {p2}; 3. {n3}, {p3}.",
+  "pt": "1. {n1}, {p1}; 2. {n2}, {p2}; 3. {n3}, {p3}.",
+  "it": "1. {n1}, {p1}; 2. {n2}, {p2}; 3. {n3}, {p3}."
+ },
+ "rank.q3": {
+  "es": "¿Cómo se ordena «{h1}» y cuándo se actualizó?",
+  "en": "How is “{h1}” ranked and when was it last updated?",
+  "fr": "Comment « {h1} » est-il classé et quand a-t-il été mis à jour ?",
+  "de": "Wie wird „{h1}“ geordnet und wann wurde es zuletzt aktualisiert?",
+  "pt": "Como se ordena “{h1}” e quando foi atualizado?",
+  "it": "Come è ordinata «{h1}» e quando è stata aggiornata?"
+ },
+ "rank.a3": {
+  "es": "{how} Última actualización: {updated}.",
+  "en": "{how} Last updated: {updated}.",
+  "fr": "{how} Dernière mise à jour : {updated}.",
+  "de": "{how} Zuletzt aktualisiert: {updated}.",
+  "pt": "{how} Última atualização: {updated}.",
+  "it": "{how} Ultimo aggiornamento: {updated}."
+ },
+ "ev.q.what": {
+  "es": "¿Qué es {n}?",
+  "en": "What is {n}?",
+  "fr": "Qu'est-ce que {n} ?",
+  "de": "Was ist {n}?",
+  "pt": "O que é {n}?",
+  "it": "Che cos'è {n}?"
+ },
+ "ev.q.conf": {
+  "es": "¿Está confirmada la fecha de {n}?",
+  "en": "Are the dates of {n} confirmed?",
+  "fr": "Les dates de {n} sont-elles confirmées ?",
+  "de": "Stehen die Termine von {n} fest?",
+  "pt": "As datas de {n} estão confirmadas?",
+  "it": "Le date di {n} sono confermate?"
+ },
+ "ev.a.conf.ok": {
+  "es": "Sí: en nuestra ficha figuran como confirmadas. Aun así, las fechas pueden cambiar; compruébalas en la fuente antes de reservar.",
+  "en": "Yes: our listing shows them as confirmed. Dates can still change, so check the source before booking.",
+  "fr": "Oui : elles figurent comme confirmées dans notre fiche. Elles peuvent néanmoins changer ; vérifiez la source avant de réserver.",
+  "de": "Ja: In unserem Eintrag gelten sie als bestätigt. Termine können sich trotzdem ändern; prüfe die Quelle vor der Buchung.",
+  "pt": "Sim: na nossa ficha constam como confirmadas. Mesmo assim, as datas podem mudar; confirme na fonte antes de reservar.",
+  "it": "Sì: nella nostra scheda risultano confermate. Le date possono comunque cambiare; verifica la fonte prima di prenotare."
+ },
+ "ev.a.conf.tbc": {
+  "es": "Todavía no del todo: la ficha las marca como «por confirmar» hasta que la organización o una fuente oficial las publique. Compruébalas antes de reservar.",
+  "en": "Not entirely yet: our listing marks them “to be confirmed” until the organiser or an official source publishes them. Check before booking.",
+  "fr": "Pas tout à fait : la fiche les marque « à confirmer » tant que l'organisateur ou une source officielle ne les publie pas. Vérifiez avant de réserver.",
+  "de": "Noch nicht ganz: Der Eintrag führt sie als „noch zu bestätigen“, bis der Veranstalter oder eine offizielle Quelle sie veröffentlicht. Vor der Buchung prüfen.",
+  "pt": "Ainda não por completo: a ficha marca-as como «por confirmar» até a organização ou uma fonte oficial as publicar. Confirme antes de reservar.",
+  "it": "Non ancora del tutto: la scheda le segna come «da confermare» finché l'organizzatore o una fonte ufficiale non le pubblica. Verifica prima di prenotare."
+ },
+ "ev.q.src": {
+  "es": "¿Dónde puedo consultar la fuente de los datos de {n}?",
+  "en": "Where can I check the source of the information on {n}?",
+  "fr": "Où consulter la source des informations sur {n} ?",
+  "de": "Wo finde ich die Quelle der Angaben zu {n}?",
+  "pt": "Onde posso consultar a fonte dos dados de {n}?",
+  "it": "Dove posso consultare la fonte dei dati su {n}?"
+ },
+ "ev.a.src": {
+  "es": "La fuente principal de nuestra ficha es {d}.",
+  "en": "The main source of our listing is {d}.",
+  "fr": "La source principale de notre fiche est {d}.",
+  "de": "Die Hauptquelle unseres Eintrags ist {d}.",
+  "pt": "A fonte principal da nossa ficha é {d}.",
+  "it": "La fonte principale della nostra scheda è {d}."
+ },
+ "ev.q.book": {
+  "es": "¿Hay una guía de reservas y precios relacionada con {n}?",
+  "en": "Is there a booking and pricing guide related to {n}?",
+  "fr": "Existe-t-il un guide de réservation et de prix lié à {n} ?",
+  "de": "Gibt es einen Buchungs- und Preisratgeber zu {n}?",
+  "pt": "Existe um guia de reservas e preços relacionado com {n}?",
+  "it": "Esiste una guida su prenotazioni e prezzi legata a {n}?"
+ },
+ "ev.a.book": {
+  "es": "Sí: {g}, con precios y condiciones de reserva tomados de las fuentes consultadas.",
+  "en": "Yes: {g}, with prices and booking terms taken from the sources we consulted.",
+  "fr": "Oui : {g}, avec les prix et conditions de réservation issus des sources consultées.",
+  "de": "Ja: {g}, mit Preisen und Buchungsbedingungen aus den geprüften Quellen.",
+  "pt": "Sim: {g}, com preços e condições de reserva retirados das fontes consultadas.",
+  "it": "Sì: {g}, con prezzi e condizioni di prenotazione tratti dalle fonti consultate."
+ },
+ "ev.q.zone": {
+  "es": "¿Hay una guía de la zona de {n}?",
+  "en": "Is there a guide to the area around {n}?",
+  "fr": "Existe-t-il un guide de la zone de {n} ?",
+  "de": "Gibt es einen Guide zur Umgebung von {n}?",
+  "pt": "Existe um guia da zona de {n}?",
+  "it": "Esiste una guida della zona di {n}?"
+ },
+ "ev.a.zone": {
+  "es": "Sí: la guía de {d}, con rankings y planes de la zona.",
+  "en": "Yes: our {d} guide, with rankings and plans for the area.",
+  "fr": "Oui : notre guide {d}, avec des classements et des séjours de la zone.",
+  "de": "Ja: unser Guide {d}, mit Rankings und Plänen für die Region.",
+  "pt": "Sim: o guia de {d}, com rankings e roteiros da zona.",
+  "it": "Sì: la guida di {d}, con classifiche e itinerari della zona."
+ },
+ "item.q.where": {
+  "es": "¿Dónde está {n}?",
+  "en": "Where is {n}?",
+  "fr": "Où se trouve {n} ?",
+  "de": "Wo liegt {n}?",
+  "pt": "Onde fica {n}?",
+  "it": "Dove si trova {n}?"
+ },
+ "item.a.where": {
+  "es": "{n} está en {l}.",
+  "en": "{n} is in {l}.",
+  "fr": "{n} se trouve à {l}.",
+  "de": "{n} liegt in {l}.",
+  "pt": "{n} fica em {l}.",
+  "it": "{n} si trova a {l}."
+ },
+ "item.q.pos": {
+  "es": "¿Qué puesto ocupa {n} en «{h1}»?",
+  "en": "Where does {n} rank in “{h1}”?",
+  "fr": "Quelle place occupe {n} dans « {h1} » ?",
+  "de": "Welchen Platz belegt {n} bei „{h1}“?",
+  "pt": "Que posição ocupa {n} em “{h1}”?",
+  "it": "Che posizione occupa {n} in «{h1}»?"
+ },
+ "item.a.pos": {
+  "es": "{n} es el n.º {p} de {tot} en «{h1}» (actualizado {u}). {how}",
+  "en": "{n} is No. {p} of {tot} in “{h1}” (updated {u}). {how}",
+  "fr": "{n} est n° {p} sur {tot} dans « {h1} » (mis à jour {u}). {how}",
+  "de": "{n} ist Nr. {p} von {tot} bei „{h1}“ (Stand: {u}). {how}",
+  "pt": "{n} é o n.º {p} de {tot} em “{h1}” (atualizado {u}). {how}",
+  "it": "{n} è il n. {p} su {tot} in «{h1}» (aggiornato {u}). {how}"
+ },
+ "item.q.awards": {
+  "es": "¿Qué premios o distinciones tiene {n}?",
+  "en": "What awards or distinctions does {n} have?",
+  "fr": "Quels prix ou distinctions {n} a-t-il reçus ?",
+  "de": "Welche Auszeichnungen hat {n}?",
+  "pt": "Que prémios ou distinções tem {n}?",
+  "it": "Quali premi o riconoscimenti ha {n}?"
+ },
+ "item.a.awards": {
+  "es": "{a}.",
+  "en": "{a}.",
+  "fr": "{a}.",
+  "de": "{a}.",
+  "pt": "{a}.",
+  "it": "{a}."
+ },
+ "item.q.near": {
+  "es": "¿Qué hay cerca de {n}?",
+  "en": "What is near {n}?",
+  "fr": "Qu'y a-t-il près de {n} ?",
+  "de": "Was gibt es in der Nähe von {n}?",
+  "pt": "O que há perto de {n}?",
+  "it": "Cosa c'è vicino a {n}?"
+ },
+ "item.a.near": {
+  "es": "{l}.",
+  "en": "{l}.",
+  "fr": "{l}.",
+  "de": "{l}.",
+  "pt": "{l}.",
+  "it": "{l}."
+ },
+ "item.q.plans": {
+  "es": "¿Aparece {n} en algún plan completo?",
+  "en": "Is {n} part of any complete itinerary?",
+  "fr": "{n} figure-t-il dans un séjour complet ?",
+  "de": "Ist {n} Teil einer kompletten Reise?",
+  "pt": "{n} faz parte de algum roteiro completo?",
+  "it": "{n} compare in qualche itinerario completo?"
+ },
+ "item.a.plans": {
+  "es": "Sí: {p}.",
+  "en": "Yes: {p}.",
+  "fr": "Oui : {p}.",
+  "de": "Ja: {p}.",
+  "pt": "Sim: {p}.",
+  "it": "Sì: {p}."
+ },
+ "item.q.more": {
+  "es": "¿Dónde puedo consultar más información sobre {n}?",
+  "en": "Where can I find more information about {n}?",
+  "fr": "Où trouver plus d'informations sur {n} ?",
+  "de": "Wo finde ich mehr Informationen zu {n}?",
+  "pt": "Onde posso encontrar mais informação sobre {n}?",
+  "it": "Dove posso trovare maggiori informazioni su {n}?"
+ },
+ "item.a.web": {
+  "es": "Su web oficial es {d}.",
+  "en": "Its official website is {d}.",
+  "fr": "Son site officiel est {d}.",
+  "de": "Die offizielle Website ist {d}.",
+  "pt": "O site oficial é {d}.",
+  "it": "Il sito ufficiale è {d}."
+ },
+ "item.a.src": {
+  "es": "Las fuentes que hemos consultado son {d}.",
+  "en": "The sources we consulted are {d}.",
+  "fr": "Les sources que nous avons consultées sont {d}.",
+  "de": "Die von uns geprüften Quellen sind {d}.",
+  "pt": "As fontes que consultámos são {d}.",
+  "it": "Le fonti che abbiamo consultato sono {d}."
  }
 }

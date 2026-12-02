@@ -107,7 +107,6 @@
       "url": "https://mejorimposible.es{{ page.url | remove: '.html' }}",
       "brand": { "@type": "Brand", "name": "Porsche" },
       "description": "Concesionario oficial Porsche: dirección, teléfono y valoración media en Google.",
-      "inLanguage": "es",
       "address": { "@type": "PostalAddress", "streetAddress": {{ page.address | jsonify }}, "addressCountry": "ES" },{% if page.phone %}
       "telephone": "+34{{ page.phone | replace: ' ', '' }}",{% endif %}{% if page.lat and page.lng %}
       "geo": { "@type": "GeoCoordinates", "latitude": {{ page.lat }}, "longitude": {{ page.lng }} },{% endif %}{% if page.cover_image %}

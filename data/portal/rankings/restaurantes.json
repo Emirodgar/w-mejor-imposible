@@ -1,7 +1,7 @@
 {
   "categoria": "restaurantes",
   "actualizado": {
-    "es": "noviembre 2026"
+    "es": "diciembre 2026"
   },
   "items": [
     "restaurantes/etxebarri",
@@ -12,15 +12,12 @@
     "restaurantes/aponiente",
     "restaurantes/arzak",
     "restaurantes/azurmendi",
-    "restaurantes/mugaritz",
-    "restaurantes/skina"
+    "restaurantes/voro",
+    "restaurantes/mugaritz"
   ],
   "otros": [
     {
-      "ref": "restaurantes/voro",
-      "planes": [
-        "mallorca-mar-golf-y-spa"
-      ]
+      "ref": "restaurantes/skina"
     },
     {
       "nombre": "Akelarre",

@@ -68,7 +68,7 @@
 - [Calendario de eventos](https://mejorimposible.es/eventos/): fechas, lugar y novedades de cada evento
 - [Dan Flavin: Algo de luz, en el Guggenheim Bilbao](https://mejorimposible.es/eventos/dan-flavin-guggenheim-bilbao/): «Dan Flavin: Algo de luz» es una exposición del Museo Guggenheim Bilbao dedicada al artista estadounidense Dan Flavin. Se puede visitar del 11 de noviembre de 2026 al 4 de abril de 2027. (2026-11-11; Museo Guggenheim Bilbao)
 - [Mutua Madrid Horse Week](https://mejorimposible.es/eventos/madrid-horse-week/): Concurso de saltos internacional con pruebas de la Copa del Mundo FEI, en los pabellones de IFEMA Madrid. (2026-11-26; IFEMA Madrid)
-- [Gala de la Guía Michelin España 2027](https://mejorimposible.es/eventos/gala-michelin-2027-huesca/): La Gala de la Guía Michelin España 2027 es la ceremonia en la que Michelin presenta la selección de la edición. Se celebra el 1 de diciembre de 2026 en el Auditorio Carlos Saura del Palacio de Congresos de Huesca. (2026-12-01; Auditorio Carlos Saura, Palacio de Congresos de Huesca)
+- [Gala de la Guía Michelin España 2027](https://mejorimposible.es/eventos/gala-michelin-2027-huesca/): La Gala de la Guía Michelin España 2027 se celebró el 1 de diciembre de 2026 en el Auditorio Carlos Saura del Palacio de Congresos de Huesca, donde Michelin presentó la selección de la edición. (2026-12-01; Auditorio Carlos Saura, Palacio de Congresos de Huesca)
 - [Retromóvil Madrid](https://mejorimposible.es/eventos/retromovil-madrid-2026/): Retromóvil Madrid es el salón del automóvil clásico de IFEMA Madrid. Su 23.ª edición se celebra del 11 al 13 de diciembre de 2026 y dedica una exposición especial al 75.º aniversario del Pegaso Z-102. (2026-12-11; IFEMA Madrid)
 - [Madrid Fusión Alimentos de España](https://mejorimposible.es/eventos/madrid-fusion/): Madrid Fusión Alimentos de España es un congreso gastronómico que se celebrará del 1 al 3 de febrero de 2027 en los pabellones 12 y 14 de IFEMA Madrid. (2027-02-01; IFEMA Madrid)
 - [Carnaval de Cádiz y final del COAC](https://mejorimposible.es/eventos/carnaval-cadiz/): Carnaval callejero de chirigotas, comparsas y coros, con el concurso de agrupaciones del Gran Teatro Falla como eje. (2027-02; Cádiz)
@@ -112,4 +112,6 @@
 
 ## Contexto
 - Sitemap: https://mejorimposible.es/sitemap.xml y https://mejorimposible.es/sitemap-portal.xml
+- Contenido completo en un solo archivo de texto: https://mejorimposible.es/llms-full.txt
+- Novedades (guías, eventos y artículos con fecha): https://mejorimposible.es/feed.xml
 - Traducciones del portal: /en/, /fr/, /de/, /it/, /pt/

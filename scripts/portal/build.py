@@ -279,6 +279,23 @@ def bc_ld(items):
         for i, (n, u_) in enumerate(items)]}
 
 
+def fit_place(node):
+    """schema.org no admite 'award' en un Place a secas: ahí los premios pasan a additionalProperty."""
+    if node.get("@type") == "Place" and node.get("award"):
+        node.setdefault("additionalProperty", []).extend(
+            {"@type": "PropertyValue", "name": "Award", "value": a} for a in node.pop("award"))
+    return node
+
+
+def geo_into(node, c):
+    """Coordenadas en un nodo schema.org: 'geo' en lugares y negocios; en una Organization va dentro de 'location' (Place)."""
+    gc = {"@type": "GeoCoordinates", "latitude": c[0], "longitude": c[1]}
+    if node.get("@type") == "Organization":
+        node["location"] = {"@type": "Place", "geo": gc}
+    else:
+        node["geo"] = gc
+
+
 ORG_ID = SITE + '/#organization'
 SITE_ID = SITE + '/#website'
 # Perfiles oficiales de la marca (LinkedIn, Instagram, Wikidata...). Añadirlos aquí los emite en sameAs.
@@ -398,7 +415,7 @@ def item_extra(cat, f):
 
 
 AIRPORTS = load('aeropuertos.json')['aeropuertos']
-MICHELIN = [r for r in (load('michelin/guia-2026.json')['restaurantes'] if exists('michelin/guia-2026.json') else [])
+MICHELIN = [r for r in (load('michelin/guia-2027.json')['restaurantes'] if exists('michelin/guia-2027.json') else [])
             if r.get('coordenadas') and not r.get('ref')]  # los que ya son ítems del ranking salen como ítem
 LLAVES = [r for r in (load('michelin/llaves-2026.json')['hoteles'] if exists('michelin/llaves-2026.json') else [])
           if r.get('coordenadas') and not r.get('ref')]
@@ -458,7 +475,13 @@ def nearest(item, tipo):
 
 
 def near_tiles(cat, item):
-    tiles = ''
+    return ''.join(f'<a href="{href or "#"}"><span class="sq">{img}</span><span class="k">{e(name)}</span><span class="t">{e(tt)}</span></a>'
+                   for name_l, name, href, img, tt in near_entries(cat, item))
+
+
+def near_entries(cat, item):
+    """Lo mejor cerca de un lugar: lista de (tipo traducido, nombre, enlace, <img>, detalle) sin huecos."""
+    out = []
     for label in CATS[cat]['cerca']:
         tipo = LABEL_TIPO.get(label, label.lower())
         name_l = ui('near.' + tipo)
@@ -479,11 +502,9 @@ def near_tiles(cat, item):
                 name = entry.get('nombre')
         if name:
             detail = entry.get('nota') or (ui('near.min', n=entry['min']) if entry.get('min') else '')
-            k, tt = e(name), e(f'{name_l} · {detail}' if detail else name_l)
-        else:
-            continue  # sin sugerencia cercana: no se muestra el hueco
-        tiles += f'<a href="{href or "#"}"><span class="sq">{img}</span><span class="k">{k}</span><span class="t">{tt}</span></a>'
-    return tiles
+            out.append((name_l, name, href, img, f'{name_l} · {detail}' if detail else name_l))
+        # sin sugerencia cercana: no se muestra el hueco
+    return out
 
 
 def ranking_entries(slug):
@@ -502,7 +523,7 @@ def others_html(slug):
     rk = load(f'rankings/{slug}.json')
     if not rk.get('otros'):
         return ''
-    guia = load('michelin/guia-2026.json')['restaurantes'] if slug == 'restaurantes' else []
+    guia = load('michelin/guia-2027.json')['restaurantes'] if slug == 'restaurantes' else []
     plans = {p['slug']: p for p in all_plans()}
     rows = ''
     for o in rk['otros']:
@@ -581,13 +602,23 @@ def build_rank(slug):
             li["item"] = {"@type": schema, "name": en['nombre'],
                           "address": {"@type": "PostalAddress", "addressLocality": en['lugar'], "addressCountry": "ES"}}
             if coords(en['item']):
-                li["item"]["geo"] = {"@type": "GeoCoordinates", "latitude": coords(en['item'])[0],
-                                     "longitude": coords(en['item'])[1]}
+                geo_into(li["item"], coords(en['item']))
             li["item"].update(item_extra(slug, en['item']['ficha']))
+            fit_place(li["item"])
         ld_items.append(li)
-    itemlist = {"@type": "ItemList", "name": h1, "inLanguage": LANG, "itemListOrder": "https://schema.org/ItemListOrderAscending",
+    itemlist = {"@type": "ItemList", "name": h1, "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "numberOfItems": len(entries), "itemListElement": ld_items}
     itemlist = webpage('CollectionPage', f'/ranking/{slug}/', h1, ui('rank.desc', h1=h1), mainEntity=itemlist)
+    # apertura que responde a "¿cuál es el mejor?" y preguntas frecuentes, a partir de los datos del ranking
+    t1, t2, t3 = entries[:3]
+    pl = lambda en_: en_['lugar'].replace(' · ', ', ')
+    lead = ui('rank.lead', h1=h1, updated=updated, n1=t1['nombre'], p1=pl(t1), n2=t2['nombre'], n3=t3['nombre'])
+    qa = [(ui('rank.q1', h1=h1), ui('rank.a1', n1=t1['nombre'], p1=pl(t1), why=t1['why'])),
+          (ui('rank.q2', h1=h1), ui('rank.a2', n1=t1['nombre'], p1=pl(t1), n2=t2['nombre'], p2=pl(t2), n3=t3['nombre'], p3=pl(t3))),
+          (ui('rank.q3', h1=h1), ui('rank.a3', how=t(c['como_ordenamos']), updated=updated))]
+    faq_html = ''.join(f'\n        <h3>{e(q)}</h3>\n        <p>{e(a)}</p>' for q, a in qa)
+    faq_ld = {"@type": "FAQPage", "@id": SITE + u(f'/ranking/{slug}/') + '#faq', "inLanguage": LANG,
+              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
     body = f'''
 {crumbs(crumb)}
 
@@ -595,6 +626,7 @@ def build_rank(slug):
     <section class="wrap rank-hero">
         <p class="eyebrow">{e(ui('rank.eyebrow', short=short, updated=updated))}</p>
         <h1>{e(h1)}</h1>
+        <p class="lead-text">{e(lead)}</p>
         <div class="chips left" role="group" aria-label="{e(ui('rank.filter_aria'))}">{chips}</div>{extra_link}
     </section>
 
@@ -608,6 +640,9 @@ def build_rank(slug):
         </ol>
     </section>
 {others_html(slug)}
+    <section class="wrap prose ev-faq" id="preguntas">
+        <h2>{e(ui("ev.page.faq"))}</h2>{faq_html}
+    </section>
     <section class="wrap method" id="metodologia">
         <div class="box">
             <div>
@@ -620,7 +655,7 @@ def build_rank(slug):
 </main>
 '''
     write(f'/ranking/{slug}/index.html', page(
-        f'/ranking/{slug}/', f'{h1} · Mejor Imposible', ui('rank.desc', h1=h1), [itemlist, bc_ld(crumb)], body))
+        f'/ranking/{slug}/', f'{h1} · Mejor Imposible', ui('rank.desc', h1=h1), [itemlist, faq_ld, bc_ld(crumb)], body))
 
 
 # ---------------- Planes ----------------
@@ -813,13 +848,12 @@ def build_plan(slug):
         f'\n            <a href="{u("/planes/" + o["slug"] + "/")}"><span class="thumb">{photo_img(plan_cover(o))}</span><span class="m">{e(t(o["meta_corta"]))}</span><span class="t">{e(t(o["titulo"]))}</span></a>'
         for o in other_plans(slug)[:3])
     crumb = [(ui('crumb.home'), u(HOME)), (ui('nav.plans'), u(HOME) + '#planes'), (title, None)]
-    trip = {"@type": "TouristTrip", "@id": SITE + u(f'/planes/{slug}/') + '#trip', "name": title, "inLanguage": LANG,
+    trip = {"@type": "TouristTrip", "@id": SITE + u(f'/planes/{slug}/') + '#trip', "name": title,
             "description": t(p['lead']), "url": SITE + u(f'/planes/{slug}/'),
             "touristType": t(p.get("tipo_turista", "Golf")), "provider": {"@id": ORG_ID},
             "mainEntityOfPage": {"@id": SITE + u(f'/planes/{slug}/') + '#webpage'},
             "itinerary": {"@type": "ItemList", "numberOfItems": len(route_ld), "itemListElement": route_ld}}
-    if len(p['dias']) > 0:
-        trip["duration"] = f"P{len(p['dias'])}D"
+    # sin "duration": schema.org no la admite en TouristTrip (el validador la marca); la duración va en el texto de la página
     cover = plan_cover(p)
     if cover and cover.get('foto_real'):
         trip["image"] = SITE + cover['foto_real']['archivo']
@@ -951,13 +985,16 @@ def build_item(ref):
     if rk:
         rank_line = (f'\n        <p class="rank-line">{e(ui("item.position", n=rk[1], total=rk[2]))} · '
                      f'<a href="{u(f"/ranking/{cat}/")}#{slug}">{e(h1)}</a></p>')
-    ld_obj = {"@type": it.get('schema') or SCHEMA_OF.get(cat, 'Place'), "name": name, "description": why, "inLanguage": LANG,
+    ld_obj = {"@type": it.get('schema') or SCHEMA_OF.get(cat, 'Place'), "name": name, "description": why,
               "url": SITE + u(path), "address": {"@type": "PostalAddress", "addressLocality": it['lugar'], "addressCountry": "ES"}}
     if coords(it):
-        ld_obj["geo"] = {"@type": "GeoCoordinates", "latitude": coords(it)[0], "longitude": coords(it)[1]}
+        geo_into(ld_obj, coords(it))
     ld_obj["@id"] = SITE + u(path) + '#entity'
     ld_obj["mainEntityOfPage"] = {"@id": SITE + u(path) + '#webpage'}
     ld_obj.update(item_extra(cat, it['ficha']))
+    fit_place(ld_obj)
+    if it.get('web_oficial'):
+        ld_obj["sameAs"] = [it['web_oficial']]
     if it.get('foto_real'):
         fr = it['foto_real']
         img = {"@type": "ImageObject", "url": SITE + fr['archivo'], "creditText": fr.get('autor', '')}
@@ -972,6 +1009,34 @@ def build_item(ref):
     if it.get('foto_real'):
         page_node["primaryImageOfPage"] = {"@id": SITE + u(path) + '#image'}
         ld_obj["image"]["@id"] = SITE + u(path) + '#image'
+    # preguntas frecuentes derivadas de los datos de la ficha: (pregunta, respuesta, [(texto, url)])
+    qa = [(ui('ev.q.what', n=name), why, []), (ui('item.q.where', n=name), ui('item.a.where', n=name, l=it['lugar'].replace(' · ', ', ')), [])]
+    if rk:
+        upd = t(load(f'rankings/{cat}.json')['actualizado'])
+        qa.append((ui('item.q.pos', n=name, h1=h1), ui('item.a.pos', n=name, p=rk[1], tot=rk[2], h1=h1, u=upd, how=t(c['como_ordenamos'])), []))
+    awards = item_extra(cat, it['ficha']).get('award')
+    if awards:
+        qa.append((ui('item.q.awards', n=name), ui('item.a.awards', a='; '.join(awards)), []))
+    near = near_entries(cat, it)
+    if near:
+        qa.append((ui('item.q.near', n=name), ui('item.a.near', l='; '.join(f'{nl}: {nm}' + (f' ({tt.split(" · ", 1)[1]})' if ' · ' in tt else '')
+                                                                             for nl, nm, _, _, tt in near)), []))
+    if plans:
+        qa.append((ui('item.q.plans', n=name), ui('item.a.plans', p='; '.join(t(p['titulo']) for p in plans)),
+                   [(t(p['titulo']), u('/planes/' + p['slug'] + '/')) for p in plans]))
+    if it.get('web_oficial'):
+        dom = it['web_oficial'].split('/')[2].replace('www.', '')
+        qa.append((ui('item.q.more', n=name), ui('item.a.web', d=dom), [(dom, it['web_oficial'])]))
+    elif it.get('fuentes'):
+        doms = [x.split('/')[2].replace('www.', '') for x in it['fuentes']]
+        qa.append((ui('item.q.more', n=name), ui('item.a.src', d=', '.join(dict.fromkeys(doms))), list(zip(doms, it['fuentes']))))
+    faq_html = ''.join(
+        f'\n        <h3>{e(q)}</h3>\n        <p>{e(a)}' + ''.join(f' <a href="{e(h)}">{e(l_)}</a>' for l_, h in links) + '</p>'
+        for q, a, links in qa)
+    faq_block = f'\n    <section class="wrap prose ev-faq" id="preguntas">\n        <h2>{e(ui("ev.page.faq"))}</h2>{faq_html}\n    </section>'
+    faq_ld = {"@type": "FAQPage", "@id": SITE + u(path) + '#faq', "inLanguage": LANG, "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a + ''.join(' ' + (h if h.startswith('http') else SITE + h) for _, h in links)}}
+        for q, a, links in qa]}
     ctx_block = ''
     if it.get('contexto'):
         paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in it['contexto'])
@@ -990,10 +1055,10 @@ def build_item(ref):
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>
-    </section>{map_block}{plans_block}{src}{nav}
+    </section>{map_block}{plans_block}{faq_block}{src}{nav}
 </main>
 '''
-    html_page = page(path, title, desc, [page_node, ld_obj, bc_ld(crumb)], body)
+    html_page = page(path, title, desc, [page_node, ld_obj, faq_ld, bc_ld(crumb)], body)
     write(path + 'index.html', html_page.replace('</body>', MAP_JS + '\n</body>') if map_block else html_page)
 
 
@@ -1067,7 +1132,7 @@ def build_directory():
             item["geo"] = {"@type": "GeoCoordinates", "latitude": r['coordenadas']['lat'],
                            "longitude": r['coordenadas']['lon']}
         ld_items.append({"@type": "ListItem", "position": n, "item": item})
-    itemlist = {"@type": "ItemList", "name": ui('dir.title'), "inLanguage": LANG, "itemListElement": ld_items}
+    itemlist = {"@type": "ItemList", "name": ui('dir.title'), "itemListElement": ld_items}
     itemlist = webpage('CollectionPage', '/motor/marcas/', ui('dir.title'), ui('dir.desc'), mainEntity=itemlist)
     body = f'''
 {crumbs(crumb)}
@@ -1143,7 +1208,7 @@ def build_tiendas():
         if coords(r):
             item["geo"] = {"@type": "GeoCoordinates", "latitude": r['coordenadas']['lat'], "longitude": r['coordenadas']['lon']}
         ld_items.append({"@type": "ListItem", "position": n, "item": item})
-    itemlist = {"@type": "ItemList", "name": ui('shop.title'), "inLanguage": LANG, "itemListElement": ld_items}
+    itemlist = {"@type": "ItemList", "name": ui('shop.title'), "itemListElement": ld_items}
     body = f'''
 {crumbs(crumb)}
 
@@ -1258,9 +1323,10 @@ def build_method():
         lis += f'\n            <li><strong>{e(t(CATS[f["cat"]]["corto"]))}.</strong> {txt}</li>'
     dataset = {"@type": "Dataset", "name": t(m['titulo']), "description": t(m['meta']), "inLanguage": LANG,
                "url": SITE + u('/metodologia/'), "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
-               "spatialCoverage": {"@type": "Country", "name": "España"},
+               "spatialCoverage": {"@type": "Country", "name": "España"}, "temporalCoverage": "2026",
+               "isAccessibleForFree": True, "dateModified": datetime.date.today().isoformat(),
                "isBasedOn": [f['url'] for f in m['fuentes'] if f.get('url')],
-               "hasPart": [{"@type": "ItemList", "name": t(CATS[c]['titulo']), "url": SITE + u(f'/ranking/{c}/')}
+               "hasPart": [{"@type": "Dataset", "name": t(CATS[c]['titulo']), "url": SITE + u(f'/ranking/{c}/')}   # Dataset.hasPart solo admite Dataset
                            for c in CATS]}
     body = f'''
 {crumbs(crumb)}
@@ -1421,7 +1487,7 @@ def build_dest(d):
     </section>
 </main>
 '''
-    lds = [webpage('CollectionPage', path, title, desc), {"@type": "ItemList", "name": title, "inLanguage": LANG, "itemListElement": ld_items}, bc_ld(crumb)]
+    lds = [webpage('CollectionPage', path, title, desc), {"@type": "ItemList", "name": title, "itemListElement": ld_items}, bc_ld(crumb)]
     html_page = page(path, f'{title} · Mejor Imposible', desc, lds, body)
     write(path + 'index.html', html_page.replace('</body>', MAP_JS + '\n</body>') if mp else html_page)
 
@@ -1648,7 +1714,7 @@ def build_interes(x):
     <section class="wrap dir-brand"><p><a href="{u(HOME)}">{e(ui('int.back'))}</a></p></section>
 </main>
 '''
-    lds = [webpage('CollectionPage', path, title, desc), {"@type": "ItemList", "name": title, "inLanguage": LANG, "itemListElement": ld_items}, bc_ld(crumb)]
+    lds = [webpage('CollectionPage', path, title, desc), {"@type": "ItemList", "name": title, "itemListElement": ld_items}, bc_ld(crumb)]
     write(path + 'index.html', page(path, f'{title} · Mejor Imposible', desc, lds, body))
 
 
@@ -1815,9 +1881,27 @@ def build_evento(x):
         about = f'\n    <section class="wrap prose" id="que-es">\n        <h2>{e(ui("ev.page.about"))}</h2>{paras}\n    </section>'
 
     # ---- preguntas frecuentes (si la ficha aún no tiene, salen de los datos; después, del enriquecimiento)
-    qa = [] if x.get('faq') else [(ui('ev.q.when', n=name), ui('ev.a.when', n=name, f=when)), (ui('ev.q.where', n=name), ui('ev.a.where', n=name, l=lugar))]
-    qa += [(tr(f['p']), tr(f['r'])) for f in x.get('faq', [])]
-    faq_html = ''.join(f'\n        <h3>{e(q)}</h3>\n        <p>{e(a)}</p>' for q, a in qa)
+    # Cada pregunta: (pregunta, respuesta, enlaces [(texto, url)]). Las derivadas solo usan campos públicos de la ficha
+    # (nunca la nota interna): qué es, fecha confirmada o no, fuente principal y guías relacionadas.
+    qa = []
+    if not x.get('faq'):
+        guias_faq = [g_ for g_ in cargar_guias() if g_['slug'] in x.get('guias', [])]
+        src_dom = dominio_corto(x['fuente_url'])
+        qa += [(ui('ev.q.what', n=name), resumen, []),
+               (ui('ev.q.when', n=name), ui('ev.a.when', n=name, f=when), []),
+               (ui('ev.q.where', n=name), ui('ev.a.where', n=name, l=lugar), []),
+               (ui('ev.q.conf', n=name), ui('ev.a.conf.ok' if ok else 'ev.a.conf.tbc'), []),
+               (ui('ev.q.src', n=name), ui('ev.a.src', d=src_dom), [(src_dom, x['fuente_url'])])]
+        if guias_faq:
+            qa.append((ui('ev.q.book', n=name), ui('ev.a.book', g='; '.join(f'«{tr(g_["titulo"])}»' for g_ in guias_faq)),
+                       [(tr(g_['titulo']), u('/guias/' + g_['slug'] + '/')) for g_ in guias_faq]))
+        if x.get('destino') in dest_names:
+            qa.append((ui('ev.q.zone', n=name), ui('ev.a.zone', d=dest_names[x['destino']]),
+                       [(ui('ev.guide', n=dest_names[x['destino']]), u('/destinos/' + x['destino'] + '/'))]))
+    qa += [(tr(f['p']), tr(f['r']), []) for f in x.get('faq', [])]
+    faq_html = ''.join(
+        f'\n        <h3>{e(q)}</h3>\n        <p>{e(a)}' + ''.join(f' <a href="{e(h)}">{e(l_)}</a>' for l_, h in links) + '</p>'
+        for q, a, links in qa)
 
     # ---- novedades acumuladas
     news = sorted(x.get('novedades', []), key=lambda n: n['fecha'], reverse=True)
@@ -1859,7 +1943,9 @@ def build_evento(x):
              "sameAs": [v for v in dict.fromkeys([datos.get('web_oficial'), x['fuente_url']]) if v]}
     if datos.get('organizador'):
         ev_ld["organizer"] = {"@type": "Organization", "name": datos['organizador'], **({"url": datos['web_oficial']} if datos.get('web_oficial') else {})}
-    faq_ld = {"@type": "FAQPage", "@id": page_url + '#faq', "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+    faq_ld = {"@type": "FAQPage", "@id": page_url + '#faq', "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a + ''.join(' ' + (h if h.startswith('http') else SITE + h) for _, h in links)}}
+        for q, a, links in qa]}
     wp = webpage('WebPage', path, ui('ev.page.title', n=name), recorta(resumen), mainEntity={"@id": page_url + '#event'}, about={"@id": page_url + '#event'},
                  **({"dateModified": upd} if upd else {}), **({"datePublished": x['creado']} if x.get('creado') else {}))
 
@@ -2042,6 +2128,11 @@ def build_guia(g):
     article = {"@type": "Article", "@id": page_url + '#article', "headline": titulo, "description": recorta(resumen), "inLanguage": LANG,
                "mainEntityOfPage": {"@id": page_url + '#webpage'}, "author": {"@id": SITE + '/#autor'}, "publisher": {"@id": ORG_ID},
                **({"dateModified": upd, "datePublished": g.get('publicado') or upd} if upd else {})}
+    # fuentes de la guía (las del apartado "Fuentes" y las de cada fila de precios), sin repetir
+    cites = list(dict.fromkeys([f['url'] for f in g.get('fuentes', []) if f.get('url')]
+                               + [r['fuente_url'] for r in (g.get('precios') or {}).get('filas', []) if r.get('fuente_url')]))
+    if cites:
+        article["citation"] = cites
     howto = {"@type": "HowTo", "@id": page_url + '#howto', "name": titulo, "description": recorta(resumen),
              "step": [{"@type": "HowToStep", "position": i + 1, "name": tr(p['titulo']), "text": tr(p['texto'])} for i, p in enumerate(pasos)]} if pasos else None
     faq_ld = {"@type": "FAQPage", "@id": page_url + '#faq', "mainEntity": [{"@type": "Question", "name": tr(f['p']), "acceptedAnswer": {"@type": "Answer", "text": tr(f['r'])}} for f in faq]} if faq else None

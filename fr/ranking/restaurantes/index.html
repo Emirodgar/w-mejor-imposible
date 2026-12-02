@@ -37,11 +37,10 @@
     "author": {
         "@id": "https://mejorimposible.es/#autor"
     },
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-02",
     "mainEntity": {
         "@type": "ItemList",
         "name": "Les 10 meilleures tables d'Espagne",
-        "inLanguage": "fr",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "numberOfItems": 10,
         "itemListElement": [
@@ -276,6 +275,29 @@
             {
                 "@type": "ListItem",
                 "position": 9,
+                "name": "Voro",
+                "url": "https://mejorimposible.es/fr/ranking/restaurantes/voro/",
+                "item": {
+                    "@type": "Restaurant",
+                    "name": "Voro",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Canyamel · Mallorca",
+                        "addressCountry": "ES"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 39.65685,
+                        "longitude": 3.43976
+                    },
+                    "award": [
+                        "Michelin: 3 étoiles"
+                    ]
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": 10,
                 "name": "Mugaritz",
                 "url": "https://mejorimposible.es/fr/ranking/restaurantes/mugaritz/",
                 "item": {
@@ -300,37 +322,43 @@
                         "jobTitle": "Chef"
                     }
                 }
-            },
-            {
-                "@type": "ListItem",
-                "position": 10,
-                "name": "Skina",
-                "url": "https://mejorimposible.es/fr/ranking/restaurantes/skina/",
-                "item": {
-                    "@type": "Restaurant",
-                    "name": "Skina",
-                    "address": {
-                        "@type": "PostalAddress",
-                        "addressLocality": "Marbella · Málaga",
-                        "addressCountry": "ES"
-                    },
-                    "geo": {
-                        "@type": "GeoCoordinates",
-                        "latitude": 36.51095,
-                        "longitude": -4.88614
-                    },
-                    "award": [
-                        "Michelin: 2 étoiles"
-                    ],
-                    "employee": {
-                        "@type": "Person",
-                        "name": "Mario Cachinero",
-                        "jobTitle": "Chef"
-                    }
-                }
             }
         ]
     }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://mejorimposible.es/fr/ranking/restaurantes/#faq",
+    "inLanguage": "fr",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Quel est le n° 1 de « Les 10 meilleures tables d'Espagne » ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Asador Etxebarri, Axpe, Bizkaia. Cuisson au feu de bois et produit brut dans un asador rural d'Axpe, entre Bilbao et Saint-Sébastien, que Bittor Arginzoniz dirige depuis 1990. Deuxième en 2024 et 2025, il est en 2026 le meilleur restaurant du monde, le premier du Pays basque à y parvenir ; sa côte de vache âgée et son chorizo artisanal se distinguent. Arginzoniz admet que personne dans son équipe ne reprendra les braises."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Quels sont les trois premiers de « Les 10 meilleures tables d'Espagne » ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "1. Asador Etxebarri, Axpe, Bizkaia; 2. Disfrutar, Barcelona; 3. El Celler de Can Roca, Girona."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Comment « Les 10 meilleures tables d'Espagne » est-il classé et quand a-t-il été mis à jour ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cuisine, produits, service et expérience complète à table ; les étoiles du Guide Michelin 2027 servent de point de départ. Aucun restaurant ne paie pour y figurer. Dernière mise à jour : décembre 2026."
+            }
+        }
+    ]
 }
     </script>
     <script type="application/ld+json">
@@ -444,8 +472,9 @@
 
 <main>
     <section class="wrap rank-hero">
-        <p class="eyebrow">Classement · Restaurants · Mis à jour novembre 2026</p>
+        <p class="eyebrow">Classement · Restaurants · Mis à jour décembre 2026</p>
         <h1>Les 10 meilleures tables d&#x27;Espagne</h1>
+        <p class="lead-text">Les 10 meilleures tables d&#x27;Espagne : Asador Etxebarri (Axpe, Bizkaia) arrive en tête du classement de décembre 2026, devant Disfrutar et El Celler de Can Roca.</p>
         <div class="chips left" role="group" aria-label="Filtrer par région"><button type="button" data-filter="todas" aria-pressed="true">Toute l&#x27;Espagne</button><button type="button" data-filter="andalucia" aria-pressed="false">Andalousie</button><button type="button" data-filter="cataluna" aria-pressed="false">Catalogne</button><button type="button" data-filter="baleares" aria-pressed="false">Baléares</button><button type="button" data-filter="canarias" aria-pressed="false">Canaries</button><button type="button" data-filter="resto" aria-pressed="false">Reste de l&#x27;Espagne</button></div>
     </section>
 
@@ -534,8 +563,8 @@
             <li id="aponiente" data-zone="andalucia"><a href="/fr/ranking/restaurantes/aponiente/"><span class="n">06</span><span class="thumb"></span><span class="nm">Aponiente</span><span class="pl">El Puerto de Santa María · Cádiz</span><span class="arrow" aria-hidden="true">→</span></a></li>
             <li id="arzak" data-zone="resto"><a href="/fr/ranking/restaurantes/arzak/"><span class="n">07</span><span class="thumb"></span><span class="nm">Arzak</span><span class="pl">San Sebastián</span><span class="arrow" aria-hidden="true">→</span></a></li>
             <li id="azurmendi" data-zone="resto"><a href="/fr/ranking/restaurantes/azurmendi/"><span class="n">08</span><span class="thumb"></span><span class="nm">Azurmendi</span><span class="pl">Larrabetzu · Bizkaia</span><span class="arrow" aria-hidden="true">→</span></a></li>
-            <li id="mugaritz" data-zone="resto"><a href="/fr/ranking/restaurantes/mugaritz/"><span class="n">09</span><span class="thumb"></span><span class="nm">Mugaritz</span><span class="pl">Errenteria · Gipuzkoa</span><span class="arrow" aria-hidden="true">→</span></a></li>
-            <li id="skina" data-zone="andalucia"><a href="/fr/ranking/restaurantes/skina/"><span class="n">10</span><span class="thumb"></span><span class="nm">Skina</span><span class="pl">Marbella · Málaga</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li id="voro" data-zone="baleares"><a href="/fr/ranking/restaurantes/voro/"><span class="n">09</span><span class="thumb"></span><span class="nm">Voro</span><span class="pl">Canyamel · Mallorca</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li id="mugaritz" data-zone="resto"><a href="/fr/ranking/restaurantes/mugaritz/"><span class="n">10</span><span class="thumb"></span><span class="nm">Mugaritz</span><span class="pl">Errenteria · Gipuzkoa</span><span class="arrow" aria-hidden="true">→</span></a></li>
         </ol>
     </section>
 
@@ -543,7 +572,7 @@
         <h2 id="otros-h">Autres adresses remarquables</h2>
         <p class="others-lead">Hors du top 10, mais récompensées ou présentes dans nos plans. Elles restent dans le guide pour que leurs fiches durent dans le temps.</p>
         <ol class="compact-list">
-            <li><a href="/fr/ranking/restaurantes/voro/"><span class="nm">Voro</span><span class="pl">Canyamel · Mallorca</span><span class="note">2 étoiles Michelin · Dans le séjour : Majorque : mer, golf et spa</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="/fr/ranking/restaurantes/skina/"><span class="nm">Skina</span><span class="pl">Marbella · Málaga</span><span class="note">2 étoiles Michelin</span><span class="arrow" aria-hidden="true">→</span></a></li>
             <li><div class="row"><span class="nm">Akelarre</span><span class="pl">San Sebastián</span><span class="note">3 étoiles Michelin · Dans le séjour : San Sebastián, table après table</span></div></li>
             <li><div class="row"><span class="nm">Casa Marcial</span><span class="pl">Arriondas</span><span class="note">3 étoiles Michelin</span></div></li>
             <li><div class="row"><span class="nm">ABaC</span><span class="pl">Barcelona</span><span class="note">3 étoiles Michelin</span></div></li>
@@ -559,16 +588,25 @@
             <li><div class="row"><span class="nm">BACK</span><span class="pl">Marbella</span><span class="note">1 étoile Michelin · Dans le séjour : Marbella : golf et gastronomie</span></div></li>
             <li><div class="row"><span class="nm">Massana</span><span class="pl">Girona</span><span class="note">1 étoile Michelin · Dans le séjour : Girona : golf et Can Roca</span></div></li>
             <li><div class="row"><span class="nm">Unic</span><span class="pl">Sant Josep de sa Talaia</span><span class="note">1 étoile Michelin · Dans le séjour : Ibiza et Formentera en bateau</span></div></li>
-            <li><div class="row"><span class="nm">La Gaia</span><span class="pl">Eivissa</span><span class="note">1 étoile Michelin · Dans le séjour : Ibiza et Formentera en bateau</span></div></li>
+            <li><div class="row"><span class="nm">La Gaia</span><span class="pl"></span><span class="note">Dans le séjour : Ibiza et Formentera en bateau</span></div></li>
             <li><a href="/fr/ranking/restaurantes/enigma/"><span class="nm">Enigma</span><span class="pl">Barcelona</span><span class="note"></span><span class="arrow" aria-hidden="true">→</span></a></li>
         </ol>
     </section>
 
+    <section class="wrap prose ev-faq" id="preguntas">
+        <h2>Questions fréquentes</h2>
+        <h3>Quel est le n° 1 de « Les 10 meilleures tables d&#x27;Espagne » ?</h3>
+        <p>Asador Etxebarri, Axpe, Bizkaia. Cuisson au feu de bois et produit brut dans un asador rural d&#x27;Axpe, entre Bilbao et Saint-Sébastien, que Bittor Arginzoniz dirige depuis 1990. Deuxième en 2024 et 2025, il est en 2026 le meilleur restaurant du monde, le premier du Pays basque à y parvenir ; sa côte de vache âgée et son chorizo artisanal se distinguent. Arginzoniz admet que personne dans son équipe ne reprendra les braises.</p>
+        <h3>Quels sont les trois premiers de « Les 10 meilleures tables d&#x27;Espagne » ?</h3>
+        <p>1. Asador Etxebarri, Axpe, Bizkaia; 2. Disfrutar, Barcelona; 3. El Celler de Can Roca, Girona.</p>
+        <h3>Comment « Les 10 meilleures tables d&#x27;Espagne » est-il classé et quand a-t-il été mis à jour ?</h3>
+        <p>Cuisine, produits, service et expérience complète à table ; les étoiles du Guide Michelin 2027 servent de point de départ. Aucun restaurant ne paie pour y figurer. Dernière mise à jour : décembre 2026.</p>
+    </section>
     <section class="wrap method" id="metodologia">
         <div class="box">
             <div>
                 <p class="eyebrow">Comment nous classons</p>
-                <p class="txt">Cuisine, produits, service et expérience complète à table ; les étoiles du Guide Michelin 2026 servent de point de départ. Aucun restaurant ne paie pour y figurer.</p>
+                <p class="txt">Cuisine, produits, service et expérience complète à table ; les étoiles du Guide Michelin 2027 servent de point de départ. Aucun restaurant ne paie pour y figurer.</p>
             </div>
             <a href="/fr/metodologia/">Méthodologie complète →</a>
         </div>

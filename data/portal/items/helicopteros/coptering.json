@@ -42,5 +42,6 @@
     "lat": 41.52189,
     "lon": 2.10378
   },
-  "geo_fuente": "Aeròdrom de Sabadell, Carretera de Badia, Campoamor, Sant Pau de Riu-sec, Sabadell, Vallès"
+  "geo_fuente": "Aeròdrom de Sabadell, Carretera de Badia, Campoamor, Sant Pau de Riu-sec, Sabadell, Vallès",
+  "web_oficial": "https://coptering.com/"
 }

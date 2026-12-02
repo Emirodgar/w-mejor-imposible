@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
-"""Genera llms.txt y feed.xml (Atom) a partir del front matter de blog/*.md y de las fichas de modelo.
+"""Genera llms.txt, llms-full.txt y feed.xml (Atom).
 
-Uso:  python scripts/llms_y_feed.py [--portal]
+  llms.txt       índice con una línea por página (front matter de blog/*.md, fichas de modelo y datos del portal).
+  llms-full.txt  el contenido completo del portal y de los artículos Porsche en un solo archivo de texto, para
+                 que un asistente de IA lo lea sin rastrear página a página.
+  feed.xml       entradas con fecha real: artículos Porsche, guías de reserva y fichas de evento.
 
-  --portal   añade al llms.txt el portal nuevo (rankings, planes, metodología). Usarlo cuando el portal
-             deje de ser borrador: mientras tanto sus páginas llevan noindex y no se anuncian.
+Uso:  python scripts/llms_y_feed.py [--sin-portal]
+
+  --sin-portal   deja fuera el portal (rankings, planes, eventos, guías). Solo tiene sentido si vuelve a ser borrador.
 """
 import datetime
 import glob
 import html
+import json
 import os
 import re
 import sys
@@ -53,7 +58,7 @@ def dealers():
     return len(glob.glob(os.path.join(ROOT, 'porsche', 'concesionarios', '*.html')))
 
 
-def llms(with_portal):
+def llms(with_portal=True):
     ps, ms = posts(), models()
     out = ['# Mejor Imposible', '',
            '> Rankings independientes de lo mejor de España en hoteles, golf, restaurantes, bodegas, spas, casas, yates y motor, '
@@ -97,26 +102,235 @@ def llms(with_portal):
                 out += ['', '## Guías de reserva y precios (cómo reservar y cuánto cuesta, con fuente y fecha)', f'- [Todas las guías]({SITE}/guias/): índice']
                 out += [f"- [{g['titulo']}]({SITE}/guias/{g['slug']}/): {g['resumen']}" for g in gs]
     out += ['', '## Contexto', '- Sitemap: ' + SITE + '/sitemap.xml y ' + SITE + '/sitemap-portal.xml',
+            '- Contenido completo en un solo archivo de texto: ' + SITE + '/llms-full.txt',
+            '- Novedades (guías, eventos y artículos con fecha): ' + SITE + '/feed.xml',
             '- Traducciones del portal: /en/, /fr/, /de/, /it/, /pt/', '']
     return '\n'.join(out)
 
 
-def feed():
-    ps = posts()
-    upd = (ps[0]['date'] if ps else datetime.date.today().isoformat()) + 'T00:00:00Z'
+# ---------------------------------------------------------------- datos del portal
+def _t(x):
+    """Texto en español de un campo traducible ({"es": ...} o cadena)."""
+    return x.get('es', '') if isinstance(x, dict) else (x or '')
+
+
+def _jl(rel):
+    with open(os.path.join(ROOT, 'data', 'portal', *rel.split('/')), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def _guias():
+    d = os.path.join(ROOT, 'data', 'portal', 'guias')
+    gs = [_jl('guias/' + f) for f in sorted(os.listdir(d)) if f.endswith('.json')] if os.path.isdir(d) else []
+    return [g for g in gs if g.get('publicar', True)]
+
+
+def _eventos():
+    ev = [x for x in _jl('eventos.json')['eventos'] if x.get('publicar')]
+    ev.sort(key=lambda x: x.get('inicio') or (x.get('mes_aprox') or '9999-12') + '-01')
+    return ev
+
+
+# ---------------------------------------------------------------- llms-full.txt
+FICHA = {'tipo': 'Tipo', 'puesto': 'Posición', 'referencia': 'Referencia', 'galardon': 'Galardón', 'estrellas': 'Michelin',
+         'llaves': 'Llaves Michelin', 'chef': 'Chef', 'aforo': 'Aforo', 'denominacion': 'Denominación', 'arquitecto': 'Arquitecto',
+         'hoyos': 'Hoyos', 'par': 'Par', 'anio': 'Año', 'costa': 'Costa', 'edificio': 'Edificio', 'longitud': 'Longitud',
+         'base': 'Base', 'aoc': 'AOC', 'visitantes': 'Visitantes'}
+
+
+def _cuando(x):
+    if x.get('inicio'):
+        return x['inicio'] if not x.get('fin') or x['fin'] == x['inicio'] else f"{x['inicio']} a {x['fin']}"
+    return f"aprox. {x['mes_aprox']}" if x.get('mes_aprox') else 'fecha por anunciar'
+
+
+def _full_metodologia():
+    m = _jl('metodologia.json')
+    out = ['## Metodología: cómo elaboramos los rankings', f'URL: {SITE}/metodologia/', '', _t(m['lead']), '']
+    for s in m['secciones']:
+        out += [f"### {_t(s['titulo'])}", ''] + [_t(p) + '\n' for p in s.get('parrafos', [])]
+    return out
+
+
+def _full_guias():
+    out = ['## Guías de reserva y precios', '']
+    for g in _guias():
+        out += [f"### {g['titulo']}", f"URL: {SITE}/guias/{g['slug']}/", f"Actualizada: {g.get('actualizado', '')}", '', g['resumen'], '']
+        if g.get('pasos'):
+            out += ['#### Pasos', ''] + [f"{i}. {p['titulo']}. {p['texto']}" for i, p in enumerate(g['pasos'], 1)] + ['']
+        pr = g.get('precios') or {}
+        if pr.get('filas'):
+            out += ['#### Precios y tarifas', '']
+            if pr.get('nota'):
+                out += [pr['nota'], '']
+            for r in pr['filas']:
+                out.append(f"- {r['concepto']}: {r['importe']} ({r['unidad']}; {r['temporada']}). Dato: {r['fecha_dato']}. Fuente: {r['fuente']} ({r['fuente_url']})")
+            out.append('')
+        if g.get('reservas'):
+            out += ['#### Condiciones de reserva por sitio', '']
+            for r in g['reservas']:
+                out.append(f"- {r['concepto']}. Cómo reservar: {r['como']} Antelación: {r['antelacion']} Política: {r['politica']}")
+            out.append('')
+        for key, title in (('consejos', 'Consejos'), ('errores_comunes', 'Errores comunes')):
+            if g.get(key):
+                out += [f'#### {title}', ''] + [f'- {c}' for c in g[key]] + ['']
+        if g.get('faq'):
+            out += ['#### Preguntas frecuentes', ''] + [f"- {f['p']}\n  {f['r']}" for f in g['faq']] + ['']
+        if g.get('huecos'):
+            out += ['#### Qué no hemos podido comprobar', ''] + [f'- {h}' for h in g['huecos']] + ['']
+        if g.get('fuentes'):
+            out += ['#### Fuentes', ''] + [f"- {f['nombre']}: {f['url']}" for f in g['fuentes']] + ['']
+    return out
+
+
+def _items():
+    items = {}
+    for p in glob.glob(os.path.join(ROOT, 'data', 'portal', 'items', '*', '*.json')):
+        with open(p, encoding='utf-8') as f:
+            it = json.load(f)
+        items[it['id']] = it
+    return items
+
+
+def _full_rankings():
+    cats, out = _jl('categorias.json'), ['## Rankings de lo mejor de España', '']
+    items = _items()
+    for cat, c in cats.items():
+        rk = _jl(f'rankings/{cat}.json')
+        out += [f"### {_t(c['titulo'])}", f'URL: {SITE}/ranking/{cat}/', f"Actualizado: {_t(rk['actualizado'])}",
+                f"Cómo ordenamos: {_t(c['como_ordenamos'])}", '']
+        for n, ref in enumerate(rk['items'], 1):
+            it = items[ref]
+            out += [f"#### {n}. {it['nombre']} ({it['lugar']})", f"URL: {SITE}/ranking/{ref}/", '', _t(it['por_que']), '']
+            out += [_t(p) + '\n' for p in it.get('contexto', [])]
+            ficha = '; '.join(f"{FICHA.get(k, k)}: {_t(v)}" for k, v in it.get('ficha', {}).items() if v not in ('', None))
+            if ficha:
+                out += [f'Ficha: {ficha}', '']
+            if it.get('web_oficial'):
+                out += [f"Web oficial: {it['web_oficial']}", '']
+            if it.get('fuentes'):
+                out += ['Fuentes: ' + ', '.join(it['fuentes']), '']
+        otros = [(items[o['ref']]['nombre'] if o.get('ref') else o['nombre']) for o in rk.get('otros', [])]
+        if otros:
+            out += ['Otros lugares destacados fuera del top: ' + ', '.join(otros), '']
+    return out
+
+
+def _full_planes():
+    out = ['## Planes completos', '']
+    items = _items()
+
+    def paso(s):
+        it = items.get(s.get('ref'), {})
+        nombre = _t(s.get('nombre')) or it.get('nombre', '')
+        return f"- {s.get('tipo', '')}: {nombre}. {_t(s.get('por_que')) or _t(it.get('por_que'))}".rstrip()
+    for f in sorted(os.listdir(os.path.join(ROOT, 'data', 'portal', 'planes'))):
+        p = _jl('planes/' + f)
+        out += [f"### {_t(p['titulo'])}", f"URL: {SITE}/planes/{p['slug']}/", f"{_t(p['meta'])}", '', _t(p['lead']), '']
+        for d in p['dias']:
+            out.append(f"#### {_t(d['titulo'])}")
+            out += [paso(s) for s in d['pasos']]
+            out.append('')
+        if p.get('llegar'):
+            nombres = [(_t(l.get('nombre')) or items.get(l.get('ref'), {}).get('nombre', '')) + (f" (a {l['min']} min)" if l.get('min') else '')
+                       for l in p['llegar']]
+            out += ['Cómo llegar: ' + '; '.join(n for n in nombres if n), '']
+    return out
+
+
+def _full_eventos():
+    out = ['## Calendario de eventos de alto standing en España', f'URL: {SITE}/eventos/', '']
+    for x in _eventos():
+        out += [f"### {x['nombre']}", f"URL: {SITE}/eventos/{x['id']}/",
+                f"Cuándo: {_cuando(x)}. Dónde: {x['lugar']}. Fechas: {'confirmadas' if x['confianza'] == 'alta' else 'por confirmar'}.", '',
+                x.get('resumen') or x['que_es'], '']
+        out += [p + '\n' for p in x.get('consiste', [])]
+        datos = {k: v for k, v in (x.get('datos') or {}).items() if v}
+        if datos:
+            out += ['; '.join(f'{k}: {v}' for k, v in datos.items()), '']
+        for f in x.get('faq', []):
+            out += [f"- {f['p']}\n  {f['r']}"]
+        if x.get('faq'):
+            out.append('')
+        for n in sorted(x.get('novedades', []), key=lambda n: n['fecha'], reverse=True):
+            out.append(f"- Novedad ({n['fecha']}): {n['texto']}")
+        out += ['', f"Fuente principal: {x['fuente_url']}", '']
+    return out
+
+
+def _limpia_md(txt):
+    """Cuerpo de un artículo Jekyll en texto plano: sin front matter, sin Liquid, sin HTML (las tablas pasan a filas con '|')."""
+    txt = re.sub(r'\A---\r?\n.*?\r?\n---\r?\n', '', txt, flags=re.S)
+    txt = re.sub(r'\{%.*?%\}|\{\{.*?\}\}', '', txt, flags=re.S)
+    txt = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', txt, flags=re.S)
+    txt = re.sub(r'</t[hd]>\s*', ' | ', txt)
+    txt = re.sub(r'</(tr|p|li|h\d|div|section|figure|table)>|<br\s*/?>', '\n', txt)
+    txt = html.unescape(re.sub(r'<[^>]+>', '', txt))
+    txt = re.sub(r'[ \t]+\n', '\n', txt)
+    txt = txt.replace('](/', f']({SITE}/')                       # enlaces relativos -> absolutos
+    return re.sub(r'\n{3,}', '\n\n', txt).strip()
+
+
+def _full_porsche():
+    out = ['## Guía Porsche: artículos y fichas de modelo', f'URL: {SITE}/porsche/', '']
+    for m in models():
+        out += [f"### {m['title']}", f"URL: {m['url']}", '', m['desc'], '']
+    for f in sorted(glob.glob(os.path.join(ROOT, 'blog', '*.md'))):
+        fm = front(f)
+        if fm.get('feed') != '1' or not fm.get('permalink'):
+            continue
+        body = _limpia_md(open(f, encoding='utf-8').read())
+        body = re.sub(r'\A# .*\n+', '', body)                          # el H1 repite el título de arriba
+        body = re.sub(r'^(#{1,4}) ', lambda m: '###' + m.group(1) + ' ', body, flags=re.M)   # cuelgan del título (###)
+        out += [f"### {fm['title']}", f"URL: {SITE}/{fm['permalink'].strip('/')}", f"Publicado: {fm.get('date', '')}", '', body, '']
+    return out
+
+
+def llms_full(with_portal=True):
+    out = ['# Mejor Imposible: contenido completo', '',
+           '> Rankings independientes de lo mejor de España (hoteles, golf, restaurantes, bodegas, spas, casas, yates, motor, '
+           'museos, vida nocturna, helicópteros) con guías de reserva y precios, calendario de eventos, planes completos y una guía '
+           'en español para comprar y mantener un Porsche. Nadie paga por aparecer. Idioma principal: español.', '',
+           f'Este archivo reúne el texto de las páginas en un solo documento. El índice con una línea por página está en {SITE}/llms.txt. '
+           f'Cada apartado indica la URL de la página original; los precios y fechas son los de la fecha que consta en cada uno.', '']
+    if with_portal:
+        for fn in (_full_metodologia, _full_guias, _full_rankings, _full_planes, _full_eventos):
+            out += fn() + ['']
+    out += _full_porsche()
+    return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).rstrip() + '\n'
+
+
+# ---------------------------------------------------------------- feed.xml
+def feed(with_portal=True):
+    rows = [{'title': p['title'], 'desc': p['desc'], 'date': p['date'], 'url': p['url'], 'cat': 'Porsche'} for p in posts()]
+    if with_portal:
+        for g in _guias():
+            rows.append({'title': g['titulo'], 'desc': g['resumen'], 'date': g.get('actualizado') or g.get('publicado') or '',
+                         'url': f"{SITE}/guias/{g['slug']}/", 'cat': 'Guías de reserva y precios'})
+        for x in _eventos():
+            d = x.get('actualizado') or x.get('creado')
+            if d:   # solo fichas con fecha real de alta o actualización
+                rows.append({'title': x['nombre'], 'desc': x.get('resumen') or x['que_es'], 'date': d,
+                             'url': f"{SITE}/eventos/{x['id']}/", 'cat': 'Eventos'})
+    rows = sorted([r for r in rows if r['date']], key=lambda r: r['date'], reverse=True)
+    upd = (rows[0]['date'] if rows else datetime.date.today().isoformat()) + 'T00:00:00Z'
     e = html.escape
     ents = ''.join(
-        f"\n  <entry>\n    <title>{e(p['title'])}</title>\n    <link href=\"{p['url']}\"/>\n    <id>{p['url']}</id>\n"
-        f"    <updated>{p['date']}T00:00:00Z</updated>\n    <summary>{e(p['desc'])}</summary>\n"
-        f"    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>\n  </entry>" for p in ps)
+        f"\n  <entry>\n    <title>{e(r['title'])}</title>\n    <link href=\"{r['url']}\"/>\n    <id>{r['url']}</id>\n"
+        f"    <updated>{r['date']}T00:00:00Z</updated>\n    <category term=\"{e(r['cat'])}\"/>\n    <summary>{e(r['desc'])}</summary>\n"
+        f"    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>\n  </entry>" for r in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">\n'
-            f'  <title>Mejor Imposible: guías Porsche</title>\n  <subtitle>Guías de compra, costes y novedades de Porsche en España</subtitle>\n'
-            f'  <link href="{SITE}/feed.xml" rel="self"/>\n  <link href="{SITE}/porsche/blog"/>\n  <id>{SITE}/</id>\n'
+            f'  <title>Mejor Imposible: novedades</title>\n  <subtitle>Guías de reserva y precios, eventos y artículos sobre Porsche en España</subtitle>\n'
+            f'  <link href="{SITE}/feed.xml" rel="self"/>\n  <link href="{SITE}/"/>\n  <id>{SITE}/</id>\n'
             f'  <updated>{upd}</updated>{ents}\n</feed>\n')
 
 
-if __name__ == '__main__':
-    for name, content in (('llms.txt', llms('--portal' in sys.argv)), ('feed.xml', feed())):
+def escribir_todo(with_portal=True):
+    for name, content in (('llms.txt', llms(with_portal)), ('llms-full.txt', llms_full(with_portal)), ('feed.xml', feed(with_portal))):
         with open(os.path.join(ROOT, name), 'w', encoding='utf-8', newline='\n') as f:
             f.write(content)
-        print('escrito', name)
+        print('escrito', name, f'({len(content.encode("utf-8")) // 1024} KB)')
+
+
+if __name__ == '__main__':
+    escribir_todo('--sin-portal' not in sys.argv)

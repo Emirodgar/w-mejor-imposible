@@ -31,7 +31,7 @@
       "es": "Skina está en el casco antiguo de Marbella, en la calle Cánovas del Castillo. Según la Guía Michelin, su cocina propone un regreso a las recetas y sabores clásicos andaluces, reinterpretados con creatividad. Al frente de los fogones está Mario Cachinero; en sala trabaja el sumiller Marcos Granda."
     },
     {
-      "es": "La Guía Michelin 2026 le mantiene las dos estrellas, que ya figuraban en la lista de 2022. La oferta incluye carta, un menú Evolution con maridaje opcional y otro, Grand Crú, centrado en vinos y champanes excepcionales."
+      "es": "La Guía Michelin 2027 le mantiene las dos estrellas, que ya figuraban en la lista de 2022. La oferta incluye carta, un menú Evolution con maridaje opcional y otro, Grand Crú, centrado en vinos y champanes excepcionales."
     },
     {
       "es": "El restaurante gestiona él mismo sus reservas."
@@ -43,5 +43,6 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.restauranteskina.com/"
-  }
+  },
+  "web_oficial": "https://www.restauranteskina.com/"
 }
