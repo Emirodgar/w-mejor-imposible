@@ -1,5 +1,80 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:7675995128032617045",
+    "url": "https://www.carscoops.com/2333397/porsche-911-gt3-gt1-tribute/",
+    "source": "CarScoops",
+    "published": "2026-12-03T23:19:56Z",
+    "headline": "Porsche crea un 911 GT3 único en homenaje al 911 GT1 de carreras",
+    "excerpt": "El departamento Sonderwunsch de personalización exclusiva ha culminado un ejemplar único inspirado directamente en el coche de competición.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Este tipo de proyectos a medida eleva el prestigio y el interés coleccionista sobre la base del 911 GT3, reforzando la excelente retención de valor de las variantes atmosféricas de circuito.",
+    "links": [
+      "sm_911",
+      "precios_ocasion"
+    ],
+    "week": "2026-W49"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8594431259805777617",
+    "url": "https://www.motortrader.com/motor-trader-news/automotive-news/romans-international-sells-five-porsche-918-spyders-in-six-weeks-03-12-2026",
+    "source": "Motor Trader",
+    "published": "2026-12-03T21:12:45Z",
+    "headline": "Fuerte aceleración de ventas del Porsche 918 Spyder en el mercado de alta gama",
+    "excerpt": "Un compraventa especializado en hiperdeportivos registra la venta de cinco unidades del 918 Spyder en apenas seis semanas, reflejando un repunte en la demanda.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Confirma la reactivación del mercado para las series limitadas más exclusivas de Porsche, donde la liquidez y el interés inversor siguen marcando la pauta en la cúspide de la marca.",
+    "links": [
+      "precios_ocasion",
+      "vender"
+    ],
+    "week": "2026-W49"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:3762276319705186287",
+    "url": "https://mondial.paris/actualites/auto-news/porsche-718-boxster-electrique-premiere-mondiale-debut-2027-102315.html",
+    "source": "mondial.paris",
+    "published": "2026-12-03T19:40:40Z",
+    "headline": "El Porsche 718 Boxster eléctrico fija su presentación para inicios de 2027",
+    "excerpt": "El nuevo deportivo descapotable de cero emisiones avanza en su puesta a punto con arquitectura propia, componentes de chasis tomados del 911 y cambio virtual.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "La confirmación del relevo eléctrico para principios de 2027 define el horizonte temporal para adquirir los últimos 718 de combustión nuevos o usados antes de que la oferta se concentre en segunda mano.",
+    "links": [
+      "precios_ocasion",
+      "sm_boxster",
+      "sm_cayman"
+    ],
+    "week": "2026-W49"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6887869263251677843",
+    "url": "https://www.auto123.com/en/news/porsche-recall-panamera-911-airbags/74426/",
+    "source": "auto123.com",
+    "published": "2026-12-03T19:20:54Z",
+    "headline": "Porsche llama a revisión a más de 15.000 unidades de 911 y Panamera por el airbag",
+    "excerpt": "La marca ha detectado un fallo en el conjunto del volante que puede provocar el despliegue involuntario del airbag delantero del conductor.",
+    "category": "Modelos",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si tienes o buscas un 911 o Panamera de ocasión, conviene comprobar el historial en concesionario oficial para verificar que la campaña de seguridad del airbag esté ejecutada.",
+    "links": [
+      "fallos",
+      "inspeccion",
+      "garantia_approved"
+    ],
+    "week": "2026-W49"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:4301962983876651874",
     "url": "https://autojosh.com/porsche-has-patented-the-future-steering-wheel-in-sport-mode-the-rim-transforms/",
     "source": "autojosh.com",

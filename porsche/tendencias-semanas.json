@@ -275,24 +275,29 @@
     "updated": "2026-11-28"
   },
   "2026-W49": {
-    "summary": "Esta semana Porsche combina innovación técnica e inversión de futuro tras registrar una patente para un volante que modifica físicamente su grosor en modo Sport y dotar a Porsche Ventures de 150 millones de euros independientes para startups tecnológicas. Al mismo tiempo, el análisis del 911 base frente a alternativas Gran Turismo de precio equivalente subraya el valor de la agilidad deportiva frente al mero confort o la potencia bruta. Para quien evalúa comprar o ya posee un Porsche, estas novedades ratifican el compromiso del fabricante por preservar las sensaciones puras al volante mientras amplía su ecosistema tecnológico.",
+    "summary": "En el apartado de posventa y seguridad, Porsche ha llamado a revisión a más de 15.000 unidades del 911 y Panamera por un fallo en el volante que podría desplegar el airbag involuntariamente. Paralelamente, la marca perfila su futuro deportivo fijando la presentación del 718 Boxster eléctrico para inicios de 2027 y patentando soluciones dinámicas como un volante de grosor variable. Por último, en el mercado de alta gama y personalización destaca una fuerte demanda del 918 Spyder de ocasión junto a un nuevo proyecto exclusivo Sonderwunsch sobre el 911 GT3.",
     "highlights": [
       {
+        "url": "https://www.auto123.com/en/news/porsche-recall-panamera-911-airbags/74426/",
+        "shortTitle": "Llamada a revisión masiva",
+        "note": "Afecta a más de 15.000 unidades de 911 y Panamera por riesgo de despliegue involuntario del airbag del conductor."
+      },
+      {
+        "url": "https://mondial.paris/actualites/auto-news/porsche-718-boxster-electrique-premiere-mondiale-debut-2027-102315.html",
+        "shortTitle": "Boxster eléctrico en 2027",
+        "note": "El próximo descapotable de cero emisiones avanza con chasis derivado del 911 y cambio de marchas virtual."
+      },
+      {
+        "url": "https://www.motortrader.com/motor-trader-news/automotive-news/romans-international-sells-five-porsche-918-spyders-in-six-weeks-03-12-2026",
+        "shortTitle": "Repunte del 918 Spyder",
+        "note": "El hiperdeportivo híbrido acelera su rotación en el mercado secundario de lujo con varias ventas consecutivas en pocas semanas."
+      },
+      {
         "url": "https://autojosh.com/porsche-has-patented-the-future-steering-wheel-in-sport-mode-the-rim-transforms/",
-        "shortTitle": "Volante de grosor variable",
-        "note": "La marca patenta un aro que altera su volumen físico al engranar el modo Sport para mejorar el agarre."
-      },
-      {
-        "url": "https://www.topspeed.com/lexus-lc-has-83-more-horsepower-than-a-base-porsche-911/",
-        "shortTitle": "911 de acceso vs GT",
-        "note": "El modelo de entrada se enfrenta a rivales de gran cilindrada priorizando la agilidad pura sobre la potencia en recta."
-      },
-      {
-        "url": "https://www.pressdigital.es/articulo/economia/2026-12-01/6116948-porsche-lanza-fondo-capital-riesgo-150-millones-euros-dedicado-tecnologia-avanza",
-        "shortTitle": "Independencia para Porsche Ventures",
-        "note": "La división de capital riesgo operará de forma autónoma con un primer fondo internacional de 150 millones de euros."
+        "shortTitle": "Patente de volante adaptable",
+        "note": "La marca registra un aro capaz de engrosarse de forma física al seleccionar el modo de conducción Sport."
       }
     ],
-    "updated": "2026-12-01"
+    "updated": "2026-12-04"
   }
 }
