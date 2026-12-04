@@ -43,5 +43,73 @@
     {
       "es": "Se encuentra en la península de Alcúdia, en el norte de Mallorca, con vistas al mar y al faro de Alcanada. En su día, los lectores de la revista alemana Golf Journal lo eligieron su campo favorito de Europa cinco años seguidos, según Golf Business News."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 857
+      },
+      "resumen": {
+        "es": "Los jugadores de Alcanada destacan las vistas a la bahía de Alcúdia y al faro sobre su islote desde casi todos los hoyos, un recorrido exigente y un servicio cuidado desde la llegada. El restaurante con terraza también atrae a quien no juega. Las críticas apuntan al precio y a un estado que oscila según la época, con daños tras el verano largo de 2026."
+      },
+      "destacan": [
+        {
+          "es": "Las vistas al faro de Alcanada y a la bahía, presentes en 17 de los 18 hoyos."
+        },
+        {
+          "es": "El hoyo 13, un par 5 corto cuesta abajo con el faro de fondo, es el favorito; el 1, con un barranco ante el green, el más temido."
+        },
+        {
+          "es": "Greens rápidos y difíciles, buggies con GPS y muchas barras de salida para cada nivel."
+        },
+        {
+          "es": "Detalles con el jugador: pack de bienvenida la primera vez y una medalla con tu nombre al terminar."
+        },
+        {
+          "es": "El restaurante con terraza y vistas, con un menú del día con vino muy elogiado."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El green fee de 2026 iba de 115 € en invierno a 230 € en primavera y otoño; hay tarifas de tarde más baratas."
+        },
+        {
+          "es": "El buggy no es obligatorio pero se recomienda (48 € en 2026)."
+        },
+        {
+          "es": "Polo con cuello; no se admiten vaqueros, leggings ni chándal."
+        },
+        {
+          "es": "En el invierno 2026-2027 el hoyo 9 y el restaurante tienen obras anunciadas: conviene consultar antes."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio, alto incluso para Mallorca."
+        },
+        {
+          "es": "El estado oscila: en otoño de 2026 había bunkers sin arena y greens dañados tras el verano."
+        },
+        {
+          "es": "El restaurante es irregular, con quejas puntuales por el marisco y el servicio."
+        },
+        {
+          "es": "Para principiantes, los primeros hoyos son duros."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el viajero de golf que busca el campo más escénico de Mallorca. Los principiantes lo encontrarán exigente."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/es/clubs/europa+españa+islas-baleares+mallorca/club-de-golf-alcanada",
+        "https://www.top100golfcourses.com/golf-course/alcanada/reviews",
+        "https://golf-alcanada.com/rates-and-offers"
+      ]
+    }
   ]
 }

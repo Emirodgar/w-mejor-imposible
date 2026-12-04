@@ -46,5 +46,73 @@
     "autor": "Mejor Imposible",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.1,
+        "resenas": 154
+      },
+      "resumen": {
+        "es": "Los jugadores de El Saler coinciden en que su diseño es de los mejores de España: arranca entre pinos y se convierte en un links entre dunas junto al mar, con el viento como protagonista. La crítica que más se repite, y que ha crecido desde 2024, es un mantenimiento irregular para su fama y su precio. Es su nota más baja en Google y la que más divide."
+      },
+      "destacan": [
+        {
+          "es": "El diseño de Javier Arana: los primeros hoyos van entre pinos y a partir del 5 el campo se abre a las dunas y al mar."
+        },
+        {
+          "es": "El cierre de los hoyos 16, 17 y 18, con la playa a la derecha y el ruido del mar; el green del 18 es enorme y muy movido."
+        },
+        {
+          "es": "El viento de mar, que cambia por completo el campo según el día."
+        },
+        {
+          "es": "El entorno del Parque Natural de la Albufera, con aves y un programa de protección de tortugas marinas."
+        },
+        {
+          "es": "Las zonas de prácticas, con dos campos de tiro y área de approach."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Es un campo público ligado al Parador: se reserva en su web o en plataformas, y quien se aloja en el Parador paga menos."
+        },
+        {
+          "es": "En 2026 el green fee publicado iba de unos 115 € en temporada media a 150 € en alta; conviene buscar ofertas."
+        },
+        {
+          "es": "No es para principiantes: campo largo, con poco margen y matorral bajo donde se pierden bolas. Llevar bolas de sobra."
+        },
+        {
+          "es": "Es llano y se puede jugar andando; el carro manual se paga aparte."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El mantenimiento es la queja principal: greens irregulares, tees con arena, bunkers encharcados y piques sin arreglar."
+        },
+        {
+          "es": "Muchos jugadores creen que la relación calidad-precio no está a la altura de su puesto en los rankings."
+        },
+        {
+          "es": "El bar y el restaurante son flojos y no hay servicio de bebidas durante el recorrido."
+        },
+        {
+          "es": "Algunos detalles de gestión: vestuarios cerrados a quien solo va a prácticas, buggies averiados o prisas al final del día."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien valora el diseño clásico y el golf links con viento. No para quien espera un campo impecable de resort."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/clubs/europe+spain+valencian-community/parador-golf-el-saler",
+        "https://www.top100golfcourses.com/golf-course/el-saler/reviews",
+        "https://www.teetimes.pt/golf-course/el-saler/reviews"
+      ]
+    }
+  ]
 }

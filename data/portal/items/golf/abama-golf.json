@@ -49,5 +49,73 @@
     "origen": "propia",
     "fuente": "https://www.abamagolf.com/"
   },
-  "web_oficial": "https://www.abamagolf.com/"
+  "web_oficial": "https://www.abamagolf.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 604
+      },
+      "resumen": {
+        "es": "Los jugadores de Abama destacan las vistas al Atlántico y a La Gomera, un recorrido con mucho desnivel y greens grandes, rápidos y con mucha caída que se convierten en el gran reto. Muchos lo consideran el mejor campo de Tenerife. Las críticas se centran en un green fee alto, en el ritmo de juego lento y en greens recién pinchados o arenados en algunas fechas."
+      },
+      "destacan": [
+        {
+          "es": "Las vistas al mar y a La Gomera, con calles en terrazas, palmeras, lagos y cascadas."
+        },
+        {
+          "es": "Los greens, grandes, rapidísimos y con mucha caída: el gran reto del campo. El hoyo 10 es el más citado."
+        },
+        {
+          "es": "Variedad de hoyos largos y cortos, con tees y greens elevados y golpes ciegos."
+        },
+        {
+          "es": "Las bolas del campo de prácticas, incluidas en el green fee, y profesores muy elogiados."
+        },
+        {
+          "es": "El buggy preparado con agua, tarjeta y el nombre del jugador."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El buggy es obligatorio por el desnivel; el green fee rondaba los 200-300 € en 2025-2026 y hay paquetes con el Ritz-Carlton, Abama."
+        },
+        {
+          "es": "La primera vez conviene salir de una barra más adelantada: el campo es estrecho y largo para hándicaps altos."
+        },
+        {
+          "es": "Mejor sacrificar distancia y buscar calle: las salidas engañan."
+        },
+        {
+          "es": "Preguntar al reservar si los greens se están recuperando de un pinchado."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio, muy por encima de otros campos de la zona."
+        },
+        {
+          "es": "Ritmo de juego lento y falta de marshal o starter en algunas salidas."
+        },
+        {
+          "es": "Greens pinchados, con arena o en mal estado en ciertas fechas, y poco aviso desde el caddie master."
+        },
+        {
+          "es": "Para algunos, greens demasiado rápidos para el golf amateur y un rough casi inexistente."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca un escenario espectacular y un reto en el juego corto. No para el jugador de hándicap alto que sufre con greens rápidos ni para quien mira el precio."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/nl/clubs/europa+spanje+canarische-eilanden+tenerife/abama-golf",
+        "https://teetimes.pt/golf-course/abama/reviews",
+        "https://www.top100golfcourses.com/golf-course/abama/reviews"
+      ]
+    }
+  ]
 }

@@ -41,5 +41,73 @@
     "autor": "Mejor Imposible",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 572
+      },
+      "resumen": {
+        "es": "Los jugadores del Real Club de Golf Sotogrande destacan un clásico de Robert Trent Jones de 1964 en estado impecable, con calles anchas, greens rápidos y un diseño jugable para todos los niveles. La casa club y su restaurante reciben muchos elogios. Las críticas apuntan al precio, al ritmo lento en días concurridos y a un acceso limitado para visitantes."
+      },
+      "destacan": [
+        {
+          "es": "El estado de calles y greens, rápidos y puros, citado en casi todas las reseñas."
+        },
+        {
+          "es": "Un diseño amable para todos los niveles, con calles anchas, pares 3 largos y el viento de poniente o levante como factor."
+        },
+        {
+          "es": "El hoyo 7, un par 4 cuesta abajo con agua a la derecha del green, y el tramo del 12 al 14 junto al agua."
+        },
+        {
+          "es": "El restaurante de la casa club, con terraza sobre el campo; se citan los arroces."
+        },
+        {
+          "es": "El servicio: recogen la bolsa al llegar, agua en el buggy y un caddie master que explica bien el campo."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Es un club privado: los visitantes reservan en franjas limitadas entre semana y deben acreditar hándicap (24 hombres y 30 mujeres, según las reseñas)."
+        },
+        {
+          "es": "En 2026 el green fee publicado iba de unos 340 € entre semana a 400 € en fin de semana."
+        },
+        {
+          "es": "Se puede jugar andando con carro."
+        },
+        {
+          "es": "En la casa club no se admiten vaqueros, y el aparcamiento se llena en verano."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio: varios jugadores creen que no compensa por encima de 350 €."
+        },
+        {
+          "es": "Ritmo lento en días concurridos, con rondas de hasta cinco horas."
+        },
+        {
+          "es": "Algunos encuentran hoyos demasiado parecidos entre sí o echan en falta señalización hacia el siguiente tee."
+        },
+        {
+          "es": "Alguna queja aislada por el trato del caddie master o por greens recién pinchados."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca un gran clásico jugable y en perfecto estado. Menos para quien quiere hoyos espectaculares o va con presupuesto ajustado."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/clubs/europe+spain+andalusia/real-club-de-golf-sotogrande",
+        "https://www.top100golfcourses.com/golf-course/real-sotogrande/reviews/47253",
+        "https://www.teetimes.pt/golf-course/real-sotogrande/reviews"
+      ]
+    }
+  ]
 }

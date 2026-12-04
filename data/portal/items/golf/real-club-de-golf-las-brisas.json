@@ -42,5 +42,72 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://realclubdegolflasbrisas.com/"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 390
+      },
+      "resumen": {
+        "es": "Los jugadores de Las Brisas destacan un Robert Trent Jones de precisión renovado por Kyle Phillips, con agua en buena parte del recorrido y greens en estado excelente. El restaurante de la casa club, con vistas a Puerto Banús, también recibe muchos elogios. Las críticas apuntan a un acceso muy restringido para visitantes y a un green fee alto."
+      },
+      "destacan": [
+        {
+          "es": "Un diseño estratégico que pide precisión más que distancia, con lagos y arroyos en buena parte de los hoyos."
+        },
+        {
+          "es": "Hoyos citados: el 6, el 12, el 15 y el 18, cuyo green cae mucho de atrás hacia delante."
+        },
+        {
+          "es": "El estado de los greens y del campo en general, de los mejor valorados de la Costa del Sol."
+        },
+        {
+          "es": "El restaurante de la casa club, con terraza y vistas; se citan el steak tartar y el soufflé de Grand Marnier."
+        },
+        {
+          "es": "Se puede jugar andando, y el green fee incluye prácticas, vestuario y carro manual."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Es un club privado: los invitados juegan acompañados de un socio o mediante convenios con otros clubes, y hay muy pocas salidas para visitantes, sobre todo en verano."
+        },
+        {
+          "es": "Reservar por teléfono o en la plataforma del club, con certificado de hándicap."
+        },
+        {
+          "es": "El green fee era de unos 350 € en 2025, con el buggy aparte."
+        },
+        {
+          "es": "Vestimenta estricta: nada de vaqueros, pantalones cargo ni camisetas sin cuello, y clavos blandos."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El acceso para visitantes es muy difícil."
+        },
+        {
+          "es": "El precio, que algunos jugadores no ven justificado."
+        },
+        {
+          "es": "Algo corto para pegadores largos, y el bar del hoyo 9 tiene poca oferta."
+        },
+        {
+          "es": "Está dentro de una urbanización y cuesta encontrarlo la primera vez."
+        }
+      ],
+      "para_quien": {
+        "es": "Para hándicaps medios y bajos con acceso a través de un socio o convenio que valoran el diseño estratégico. No encaja con el turista que quiere reservar a su aire."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/clubs/europe+spain+andalusia/real-club-de-golf-las-brisas",
+        "https://www.realclubdegolflasbrisas.com/club-info"
+      ]
+    }
+  ]
 }

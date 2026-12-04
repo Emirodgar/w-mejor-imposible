@@ -41,5 +41,73 @@
     {
       "es": "Se encuentra en Terrassa, a unos 16 kilómetros al noroeste de Barcelona. El club adoptó el nombre de El Prat en 1954, cuando dejó Pedralbes, y sus orígenes se remontan a 1912 con el Barcelona Golf Club. Según el propio club, ha organizado más de 250 campeonatos, entre ellos el Open de España, con ediciones en 2011 y 2015 en la sede actual."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 1368
+      },
+      "resumen": {
+        "es": "Los jugadores de El Prat destacan un campo estrecho entre pinos que premia la precisión más que la distancia, con unos greens rápidos y muy cuidados durante todo el año. El restaurante de la casa club y el trato al visitante reciben muchos elogios. Las críticas apuntan a la confusión entre combinaciones de recorridos, a esperas puntuales y a la falta de buggies algunos días."
+      },
+      "destacan": [
+        {
+          "es": "Los greens, grandes, rápidos y muy defendidos por bunkers, son lo mejor valorado."
+        },
+        {
+          "es": "El entorno de bosque, tranquilo, con tees elevados y más desnivel del que parece en televisión."
+        },
+        {
+          "es": "Hoyos citados: el par 5 del 9, el par 4 corto del 12 y los segundos nueves, los más desafiantes."
+        },
+        {
+          "es": "El restaurante de la casa club y los desayunos, con buena relación calidad-precio."
+        },
+        {
+          "es": "Las prácticas, el pitch and putt y la escuela de profesores."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Es un club privado que admite visitantes con reserva y certificado de hándicap; entre semana es mucho más fácil y se reserva online."
+        },
+        {
+          "es": "El green fee rondaba los 115-150 € en 2026 según día y temporada; el buggy es recomendable."
+        },
+        {
+          "es": "Comprobar qué combinación de nueves se juega: el recorrido Rosa (Pink) une hoy los nueves Bosque y Arriba, y se cierra en torneos."
+        },
+        {
+          "es": "Vestimenta de golf tradicional: no se admiten chándal, leggings ni bañador."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Algunos días faltan buggies o están en mal estado, y hay esperas en la salida."
+        },
+        {
+          "es": "El servicio de tarde es peor que el de mañana y en agosto la hostelería no funciona al completo."
+        },
+        {
+          "es": "Mucho calor en verano."
+        },
+        {
+          "es": "Para socios, todo se paga aparte y el ambiente social puede ser cerrado."
+        }
+      ],
+      "para_quien": {
+        "es": "Para jugadores precisos de hándicap bajo o medio. No para el pegador que se desvía ni para quien busca vistas al mar."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/clubs/europe+spain+catalonia/real-club-de-golf-el-prat",
+        "https://www.top100golfcourses.com/golf-course/el-prat-open/reviews",
+        "https://where2golf.com/spain/real-royal-club-de-golf-el-prat-rosa-course"
+      ]
+    }
   ]
 }

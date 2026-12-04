@@ -49,5 +49,73 @@
     {
       "es": "Está en Casares, en la provincia de Málaga, a unos 1,5 kilómetros del Mediterráneo y a unos 50 minutos en coche del aeropuerto de Málaga según un listado de alojamiento. El diseño se atribuye a Cabell Robinson. Where2golf sitúa la fundación del club en 2006."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 293
+      },
+      "resumen": {
+        "es": "Los jugadores de Finca Cortesín destacan sobre todo el servicio durante la vuelta: agua fría, toallas heladas, fruta y gazpacho a mitad de recorrido. El campo, de Cabell Robinson y sede de la Solheim Cup 2023, está impecable y es exigente, con mucho desnivel y greens rápidos. Las pegas son el precio, unos extras de restaurante caros y que no se puede jugar andando."
+      },
+      "destacan": [
+        {
+          "es": "El servicio en el campo: agua, fruta, toalla fría y gazpacho o consomé a mitad de vuelta, y limpieza de palos al terminar."
+        },
+        {
+          "es": "El estado del campo, impecable, con calles como una alfombra y bunkers perfectos."
+        },
+        {
+          "es": "Hoyos citados: el par 4 corto del 4 alrededor de un lago, el par 3 del 10 muy en bajada y el 15, por encima de vegetación autóctona."
+        },
+        {
+          "es": "Un recorrido exigente: desniveles, golpes con la bola fuera de plano y un rough muy cerrado."
+        },
+        {
+          "es": "Las prácticas, con bolas ilimitadas, y la casa club; el campo forma parte de un resort de cinco estrellas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Admite visitantes todos los días con reserva online."
+        },
+        {
+          "es": "El green fee iba de unos 360 € en temporada baja a 430 € en alta según la tarifa de 2025."
+        },
+        {
+          "es": "El buggy con GPS va incluido y es imprescindible: hay mucho desnivel y largas distancias entre green y tee."
+        },
+        {
+          "es": "Elegir bien la barra de salida: hay varias por hoyo para cada nivel."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio: hay quien cree que cerca hay campos parecidos más baratos."
+        },
+        {
+          "es": "El restaurante de la casa club es caro (más de 30 € un club sándwich)."
+        },
+        {
+          "es": "Algún problema puntual con la gestión de salidas y el ritmo, o greens dañados tras el verano."
+        },
+        {
+          "es": "No se puede jugar andando."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere una experiencia de golf de lujo completa en un campo difícil pero justo. No es para quien quiere caminar ni para quien busca precio."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/clubs/europe+spain+andalusia/finca-cortesín-golf-club",
+        "https://www.top100golfcourses.com/golf-course/finca-cortesin/reviews/49510",
+        "https://www.golfmonthly.com/courses/finca-cortesin-golf-course-review-148560"
+      ]
+    }
   ]
 }

@@ -42,5 +42,70 @@
     "autor": "Mejor Imposible",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de la ficha de Google Maps del resort Camiral (que mezcla golf, hotel y wellness, con 4,6 sobre 5 y 2.775 reseñas en esa fecha) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "resumen": {
+        "es": "Los jugadores del Stadium de Camiral destacan un recorrido de torneo con lagos, desniveles y greens elevados, y unas instalaciones de prácticas de primer nivel. Es la futura sede de la Ryder Cup de 2031 y en 2026 cerró unos meses para pasar a césped bermuda. Las críticas apuntan a un ritmo de juego lento, a un precio discutido y a lo duro que es desde atrás."
+      },
+      "destacan": [
+        {
+          "es": "El hoyo 1, con la calle muy por debajo del tee y vistas al Pirineo, y el 13, con el golpe a green sobre el lago más intimidante del recorrido."
+        },
+        {
+          "es": "Los hoyos de agua 11 y 13, el par 3 del 16 sobre un valle y un 17 que muchos consideran el mejor."
+        },
+        {
+          "es": "Greens elevados que obligan a atacar por el aire, con calles y greens muy cuidados."
+        },
+        {
+          "es": "Las prácticas, con TrackMan y zona de juego corto, y la casa club con terraza sobre el tee del 1."
+        },
+        {
+          "es": "El resort completo: hotel, wellness y un segundo campo, el Tour, más asequible."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Es abierto al público y se reserva online; reservar por teléfono puede salir más caro."
+        },
+        {
+          "es": "El buggy es obligatorio en el Stadium por lo ondulado del terreno."
+        },
+        {
+          "es": "Comprobar las fechas: en 2026 cerró de finales de julio a finales de septiembre para cambiar a bermuda."
+        },
+        {
+          "es": "Para hándicaps altos, el Tour Course o los tees adelantados encajan mejor."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Ritmo de juego lento, y marshals muy encima en algún torneo amateur."
+        },
+        {
+          "es": "La relación calidad-precio divide, sobre todo en temporada alta."
+        },
+        {
+          "es": "Muy duro desde las barras de atrás."
+        },
+        {
+          "es": "Alguna queja puntual del restaurante y el desayuno del resort."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el jugador sólido que busca un campo de torneo con agua y desniveles, idealmente alojado en el resort. A un hándicap alto le encaja mejor el Tour Course."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/clubs/europe+spain+catalonia/camiral",
+        "https://www.top100golfcourses.com/golf-course/pga-catalunya-stadium/reviews/47182",
+        "https://www.golfmonthly.com/travel/the-tpc-sawgrass-of-europe-we-play-one-of-spains-elite-tour-venues",
+        "https://destinationgolf.travel/camiral-golf-wellness-latest-investments-reopening-stadium-pga-course/"
+      ]
+    }
+  ]
 }

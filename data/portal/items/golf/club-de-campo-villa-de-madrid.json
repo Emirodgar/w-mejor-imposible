@@ -44,5 +44,73 @@
     {
       "es": "Está dentro de Madrid, en la zona de la Casa de Campo, por lo que se llega sin salir de la ciudad."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de jugadores en webs de golf y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 192
+      },
+      "resumen": {
+        "es": "Los jugadores del Club de Campo destacan el recorrido Negro de Javier Arana, con árboles centenarios, greens pequeños y vistas al perfil de Madrid a diez minutos del centro. Su estado mejora mucho antes del Open de España. Las críticas se centran en lo difícil que es conseguir salida, la masificación del club municipal, el ruido de las carreteras cercanas y una casa club y una restauración por debajo del campo."
+      },
+      "destacan": [
+        {
+          "es": "El hoyo 1, una salida cuesta abajo entre árboles, es el más citado; también el 12, el punto más alto, y el 13 por sus vistas."
+        },
+        {
+          "es": "Los greens pequeños y con niveles, y unos bunkers muy elogiados."
+        },
+        {
+          "es": "El entorno junto a la Casa de Campo, con vistas a Madrid y unos grados menos que en la ciudad en verano."
+        },
+        {
+          "es": "Es sede habitual del Open de España, y en esas semanas el campo luce en su mejor estado."
+        },
+        {
+          "es": "Es un campo accesible para hándicaps altos: cuesta poco no perder bolas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "No se reserva online como un campo público: tiene decenas de miles de abonados y las salidas se asignan por sorteo; los visitantes juegan invitados por un abonado."
+        },
+        {
+          "es": "Entre semana, y en especial los lunes, es lo más fácil; el fin de semana es casi imposible."
+        },
+        {
+          "es": "En 2026 el green fee de invitado de abonado era de unos 115 €. La semana del Open de España está bloqueada."
+        },
+        {
+          "es": "La entrada al golf es por la Carretera de Castilla, salida 2 (Aravaca-Pozuelo)."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Masificación y muy pocos huecos el fin de semana."
+        },
+        {
+          "es": "El ruido de las autopistas que rodean el club, más notable en los hoyos 16 y 17."
+        },
+        {
+          "es": "El chalet social está anticuado y la restauración es poco variada."
+        },
+        {
+          "es": "Fuera de la temporada del Open, los roughs, tees y calles no siempre están al mismo nivel."
+        }
+      ],
+      "para_quien": {
+        "es": "Para abonados e invitados de cualquier nivel que quieren un gran diseño clásico dentro de Madrid. No para el turista que necesita una reserva garantizada."
+      },
+      "fuentes": [
+        "https://www.leadingcourses.com/clubs/europe+spain+community-of-madrid/club-de-campo-villa-de-madrid",
+        "https://www.top100golfcourses.com/golf-course/club-de-campo-villa-de-madrid-negro/reviews",
+        "https://www.ccvm.es/sites/default/files/2026-04/Normativa%20Invitados%20de%20abonados%202026.pdf"
+      ]
+    }
   ]
 }
