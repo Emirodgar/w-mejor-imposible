@@ -44,5 +44,70 @@
     {
       "es": "La Guía Michelin lo incluyó entre los cinco primeros hoteles de España con tres Llaves cuando se estrenó la distinción, en abril de 2024."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 958
+      },
+      "resumen": {
+        "es": "Los huéspedes de Abadía Retuerta destacan el silencio de una abadía del siglo XII entre viñedos junto al Duero, el servicio de mayordomo y la visita a la bodega. El Refectorio, el spa y las actividades por la finca completan la estancia. La crítica que más se repite es el precio, que varias reseñas de 2025 ven muy subido, y algunos extras que se cobran aparte."
+      },
+      "destacan": [
+        {
+          "es": "Un mayordomo contacta antes de la llegada, hace el check-in en la habitación y acompaña una visita guiada por el hotel."
+        },
+        {
+          "es": "La visita a la bodega con cata y los recorridos por la finca, en globo, a caballo o en todoterreno."
+        },
+        {
+          "es": "El Refectorio, con estrella Michelin en el antiguo comedor de los monjes, y la Vinoteca, más informal (se cita el arroz meloso con pato)."
+        },
+        {
+          "es": "El spa Santuario, con tratamientos de vino, y el desayuno a la carta en el Refectorio o el claustro."
+        },
+        {
+          "es": "Habitaciones amplias con vistas a los viñedos y camas muy elogiadas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Quedarse al menos dos o tres noches para aprovechar las actividades."
+        },
+        {
+          "es": "Reservar spa y visitas con antelación y preguntar qué está incluido: la cata guiada o la visita privada a la bodega se cobran aparte."
+        },
+        {
+          "es": "Entre semana hay más calma. Valladolid queda a unos 30 minutos para ir de tapas."
+        },
+        {
+          "es": "No admite visitas sin reserva."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio supera a menudo los 700 € la noche, y varias reseñas de 2025 dicen que ha subido mucho en poco tiempo."
+        },
+        {
+          "es": "Extras caros: catas y visitas privadas de 60 a 70 € por persona."
+        },
+        {
+          "es": "Algunos encuentran el Refectorio solo correcto, o habitaciones y baños algo justos para su categoría."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una escapada de vino, gastronomía y bienestar de dos o tres noches, o una ocasión especial. No es para quien mira mucho el precio."
+      },
+      "fuentes": [
+        "https://www.businessclass.com/hotel/review/Abadia-Retuerta-LeDomaine",
+        "https://wanderlog.com/place/details/211819",
+        "https://culturviajes.org/tour/escapada-abadia-retuerta-ledomaine/"
+      ]
+    }
   ]
 }

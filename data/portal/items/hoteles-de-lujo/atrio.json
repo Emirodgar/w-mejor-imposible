@@ -43,5 +43,66 @@
     "origen": "propia",
     "fuente": "https://atriocaceres.com/"
   },
-  "web_oficial": "https://atriocaceres.com/"
+  "web_oficial": "https://atriocaceres.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 2166
+      },
+      "resumen": {
+        "es": "Casi todas las opiniones sobre Atrio hablan del restaurante, con tres estrellas Michelin, y de su bodega, más que de la estancia. Los clientes destacan la visita a la bodega antes de cenar, el saludo de Toño Pérez y José Polo y un desayuno degustación muy elogiado. Las pegas son menores: piscinas diminutas, un aparcamiento complicado en el casco antiguo y algún detalle de servicio."
+      },
+      "destacan": [
+        {
+          "es": "La visita a la bodega antes de la cena, con miles de referencias y botellas históricas, es lo más citado."
+        },
+        {
+          "es": "Toño Pérez y José Polo saludan a los clientes, y el servicio es lo mejor valorado en los agregadores."
+        },
+        {
+          "es": "El desayuno servido en mesa, con migas extremeñas, ibéricos y bollería propia, que también se puede reservar sin alojarse."
+        },
+        {
+          "es": "Habitaciones con obras de arte y algunas Junior Suite con patio privado, en pleno casco histórico de Cáceres."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Dormir y cenar la misma noche; la web oficial vende paquetes que lo combinan."
+        },
+        {
+          "es": "Si se regala con vino incluido, cerrar antes qué vino entra para evitar sorpresas."
+        },
+        {
+          "es": "El desayuno se paga aparte (unos 37 € por persona en 2025)."
+        },
+        {
+          "es": "Dejar el coche al aparcacoches: el casco antiguo es empinado y de acceso difícil."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Las piscinas de la azotea son muy pequeñas y alguna reseña critica su limpieza."
+        },
+        {
+          "es": "Hay quien encuentra la visita a la bodega apresurada y en grupo, y el comedor con poca intimidad."
+        },
+        {
+          "es": "No hay cafetera ni tetera en la habitación, y algún extra se cobra aparte."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una escapada gastronómica en pareja de una noche. No es un hotel para estancias largas ni para buscar piscina."
+      },
+      "fuentes": [
+        "https://www.kayak.co.uk/Caceres-Hotels-Atrio-Restaurante-Hotel.612397.ksp",
+        "https://www.elespanol.com/viajes/hoteles/20251212/gran-habitacion-atrio-hotel-estrellas-michelin-caceres-palacio-obras-goya-piano-wagner/1003744039349_0.html"
+      ]
+    }
+  ]
 }

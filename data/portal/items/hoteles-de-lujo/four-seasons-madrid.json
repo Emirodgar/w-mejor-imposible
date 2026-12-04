@@ -44,5 +44,73 @@
     "origen": "propia",
     "fuente": "https://www.fourseasons.com/madrid/"
   },
-  "web_oficial": "https://www.fourseasons.com/madrid/"
+  "web_oficial": "https://www.fourseasons.com/madrid/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 3990
+      },
+      "resumen": {
+        "es": "Muchas opiniones sobre el Four Seasons Madrid son de visitantes de su azotea, sus bares o los conciertos de sus salones. Los huéspedes destacan los edificios históricos de Canalejas, el spa de cuatro plantas, la conserjería y Dani Brasserie en la azotea. Las críticas se centran en el trato a quien no se aloja, un servicio lento en el desayuno y el bar, y algunas habitaciones con poca luz o ruido de calle."
+      },
+      "destacan": [
+        {
+          "es": "Los edificios históricos del complejo Canalejas, como el Palacio de la Equitativa, y su patio y lobby, muy celebrados en Navidad."
+        },
+        {
+          "es": "Dani Brasserie, en la séptima planta, con terraza y vistas; se citan la carne y el tipsy cake."
+        },
+        {
+          "es": "El spa de cuatro plantas con piscina interior."
+        },
+        {
+          "es": "La conserjería y el personal, con detalles como acompañar con paraguas desde el taxi o los gestos con huéspedes habituales en el desayuno."
+        },
+        {
+          "es": "La conexión directa con la Galería Canalejas y una colección de arte repartida por el hotel."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Pedir habitación que dé al patio: son más tranquilas que las de calle, y no todas tienen vistas ni balcón."
+        },
+        {
+          "es": "Reservar para la terraza de la azotea aunque parezca que hay sitio: sin reserva se puede quedar fuera."
+        },
+        {
+          "es": "Llegar al spa con tiempo para usar la sauna y el vapor."
+        },
+        {
+          "es": "Si se va a un concierto en sus salones, esperar al acceso fuera: el hotel no deja esperar dentro."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Visitantes que no se alojan cuentan que les negaron el acceso a la terraza o les hicieron esperar en la calle antes de un concierto."
+        },
+        {
+          "es": "Servicio lento o irregular en el desayuno y el bar del lobby."
+        },
+        {
+          "es": "Precios altos en los extras: un café en el patio ronda los 11 €."
+        },
+        {
+          "es": "Algunas habitaciones tienen ventanas pequeñas o ruido de sirenas y tráfico."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una escapada urbana con gastronomía, spa y compras en el centro de Madrid. Menos para quien busca vistas desde la habitación o precios contenidos."
+      },
+      "fuentes": [
+        "https://onemileatatime.com/reviews/four-seasons-madrid/",
+        "https://lajollamom.com/four-seasons-hotel-madrid/",
+        "https://www.countryandtownhouse.com/travel/four-seasons-madrid-review/"
+      ]
+    }
+  ]
 }

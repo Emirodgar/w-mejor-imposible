@@ -43,5 +43,73 @@
     {
       "es": "Michelin lo incluyó entre los primeros hoteles españoles con tres Llaves en 2024 y lo describe como el gran salón de la capital desde hace más de un siglo."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 4522
+      },
+      "resumen": {
+        "es": "Buena parte de las opiniones sobre el Ritz no son de huéspedes, sino de quien va a tomar el té, al Jardín o a Deessa. Los clientes destacan el edificio Belle Époque recuperado en la reforma de 2021, el Palm Court, la piscina del spa y la ubicación junto al Prado. Las críticas se centran en el precio, en unas habitaciones de entrada pequeñas para lo que cuestan y en el trato desigual a quien no se aloja."
+      },
+      "destacan": [
+        {
+          "es": "El afternoon tea del Palm Court, con pianista, es lo más elogiado por los visitantes; varios lo consideran el mejor de Madrid."
+        },
+        {
+          "es": "La terraza del Jardín del Ritz y Deessa, el restaurante de Quique Dacosta, aparecen en muchas reseñas."
+        },
+        {
+          "es": "La piscina interior del spa, de mármol y con un techo de luces que imita un cielo estrellado."
+        },
+        {
+          "es": "La ubicación, frente al Prado y a un paseo del Retiro y del Thyssen."
+        },
+        {
+          "es": "El personal y la mayordomía de las suites, con nombres propios en muchas reseñas; las suites de las torres son redondas y muy luminosas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Pedir habitación interior o con vistas al jardín, en planta alta y lejos de los ascensores."
+        },
+        {
+          "es": "Reservar con antelación el té del Palm Court, el Jardín y Deessa: sin reserva, los no huéspedes pueden quedarse fuera."
+        },
+        {
+          "es": "Si la tarifa no incluye desayuno, cuesta unos 55 € por persona según reseñas de 2024-2026; conviene llegar pronto al buffet."
+        },
+        {
+          "es": "Admite perros con suplemento por estancia. En el Jardín solo se permiten cigarrillos, no puros."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Las habitaciones de categoría de entrada son pequeñas para su precio, que suele superar los 900 € la noche."
+        },
+        {
+          "es": "Las que dan al Paseo del Prado tienen ruido de tráfico, y alguna al final del pasillo oye los ascensores."
+        },
+        {
+          "es": "Varios visitantes que no se alojan cuentan un trato frío o desigual en el bar y el Palm Court, y copas caras."
+        },
+        {
+          "es": "Algún evento privado cierra el Jardín o zonas comunes sin mucho aviso."
+        }
+      ],
+      "para_quien": {
+        "es": "Para celebraciones, viajes culturales en torno al Prado y amantes de la gastronomía. Menos para quien busca un ambiente relajado e informal."
+      },
+      "fuentes": [
+        "https://thepointsguy.com/hotel/reviews/mandarin-oriental-ritz-madrid",
+        "https://www.roomertravel.com/featured/mandarin-oriental-ritz-madrid.h901220",
+        "https://hotelsforkings.com/best/top-20-madrid-hotels/mandarin-oriental-ritz-madrid"
+      ]
+    }
   ]
 }

@@ -44,5 +44,73 @@
     "origen": "propia",
     "fuente": "https://terradominicata.com/"
   },
-  "web_oficial": "https://terradominicata.com/"
+  "web_oficial": "https://terradominicata.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 968
+      },
+      "resumen": {
+        "es": "Los huéspedes de Terra Dominicata destacan el silencio entre viñedos y olivos al pie del Montsant, unas suites con mucho carácter y la bodega propia. Es solo para adultos, sin televisión y con poca cobertura, algo que la mayoría agradece. Las críticas apuntan a un restaurante con una carta corta que cansa a partir de la segunda noche, a los insectos en verano y a algún extra caro."
+      },
+      "destacan": [
+        {
+          "es": "El entorno de viñedos y olivos bajo el Montsant y el silencio absoluto."
+        },
+        {
+          "es": "Suites amplias con bañera exenta; la 22 tiene un pasadizo tras una estantería y la 26, chimenea."
+        },
+        {
+          "es": "La visita a la bodega propia con cata, el yoga entre olivos y la piscina."
+        },
+        {
+          "es": "El desayuno con platos al momento y el restaurante, con estrella Michelin desde 2025 (se citan el cangrejo en tempura y el soufflé de chocolate)."
+        },
+        {
+          "es": "Es una base cómoda para recorrer el Priorat: Escaladei, Siurana y sus bodegas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Llegar de día: la carretera es estrecha y con curvas, y el coche es imprescindible."
+        },
+        {
+          "es": "Es solo para adultos y no admite mascotas."
+        },
+        {
+          "es": "Subir a Siurana al atardecer. El hotel deja disfrutar de sus zonas comunes después del check-out."
+        },
+        {
+          "es": "Avisar de intolerancias al reservar; el desayuno puede ir aparte según la tarifa."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El restaurante es irregular para su precio y la carta es corta, repetitiva en estancias de varias noches."
+        },
+        {
+          "es": "Moscas y avispas en la terraza y la piscina en verano."
+        },
+        {
+          "es": "El spa exterior tiene poca privacidad y algún huésped encontró el jacuzzi averiado."
+        },
+        {
+          "es": "Extras caros, recepción a veces lenta y wifi débil por los muros de piedra."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que buscan desconexión y vino. No es para familias ni para quien quiere variedad gastronómica en estancias largas."
+      },
+      "fuentes": [
+        "https://www.mrandmrssmith.com/luxury-hotels/terra-dominicata",
+        "https://guide.michelin.com/en/article/travel/terra-dominicata-outside-barcelona-spain-michelin-guide-three-key-inspector-visits",
+        "https://wanderlog.com/place/details/2501205/terra-dominicata-hotel--winery"
+      ]
+    }
+  ]
 }

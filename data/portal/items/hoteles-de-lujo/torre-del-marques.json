@@ -43,5 +43,73 @@
     "origen": "propia",
     "fuente": "https://www.hoteltorredelmarques.com/"
   },
-  "web_oficial": "https://www.hoteltorredelmarques.com/"
+  "web_oficial": "https://www.hoteltorredelmarques.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 608
+      },
+      "resumen": {
+        "es": "Los huéspedes de Torre del Marqués destacan una masía del siglo XVIII aislada entre bosques del Matarraña, el silencio, el spa y la visita al viñedo propio. El desayuno con producto local también se elogia. El restaurante divide: muchos lo valoran y otros lo ven caro e irregular. La pega más citada es una relación calidad-precio por debajo de lo que se espera de un cinco estrellas."
+      },
+      "destacan": [
+        {
+          "es": "La torre rehabilitada en piedra y vigas, entre bosques y prados, con cielo oscuro para ver las estrellas."
+        },
+        {
+          "es": "La visita al viñedo y la bodega propia, con catas de vino y aceite."
+        },
+        {
+          "es": "El spa con baño turco, sauna y piscina interior, y la piscina exterior en temporada."
+        },
+        {
+          "es": "El desayuno con producto de kilómetro cero y platos calientes a la carta."
+        },
+        {
+          "es": "Rutas en quad con pícnic, bicicletas eléctricas y pueblos cercanos como Valderrobres o Beceite."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El coche es imprescindible: está a unas tres horas de Barcelona y de Valencia, y se llega por una pista forestal."
+        },
+        {
+          "es": "Las habitaciones no tienen televisión; las estándar del último piso son pequeñas."
+        },
+        {
+          "es": "Los menores de 16 años solo usan la piscina del spa en horario reservado. Confirmar con el hotel si se viaja con mascota."
+        },
+        {
+          "es": "La ruta al mirador es más dura de lo que indica el mapa del hotel."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El restaurante es caro para la cantidad y la carta es corta."
+        },
+        {
+          "es": "La relación calidad-precio es la nota más baja; algunos detalles de desayuno y servicio no llegan al nivel de un cinco estrellas."
+        },
+        {
+          "es": "Para familias con niños varios días, pocas actividades infantiles."
+        },
+        {
+          "es": "Algún huésped sufrió el aire acondicionado averiado en verano."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que buscan naturaleza, spa y una escapada tranquila. No es para quien quiere ocio o vida nocturna."
+      },
+      "fuentes": [
+        "https://slh.com/hotels/torre-del-marques",
+        "https://www.i-escape.com/torre-del-marques-hotel-spa",
+        "https://www.thehotelguru.com/hotel/torre-del-marques-aragon"
+      ]
+    }
+  ]
 }

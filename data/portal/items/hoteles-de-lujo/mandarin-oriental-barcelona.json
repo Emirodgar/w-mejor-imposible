@@ -43,5 +43,72 @@
     {
       "es": "Su ubicación sobre el principal eje comercial y modernista de la ciudad facilita los desplazamientos a pie."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 4309
+      },
+      "resumen": {
+        "es": "Los clientes del Mandarin Oriental Barcelona destacan su ubicación en el Paseo de Gracia, el spa, la azotea y la cocina, desde el brunch del domingo en Blanc hasta Moments. El personal se nombra en muchas reseñas. Las críticas apuntan a unas habitaciones de entrada justas para el precio, una recepción nocturna y telefónica poco resolutiva y una piscina de azotea pequeña que cierra fuera de temporada."
+      },
+      "destacan": [
+        {
+          "es": "La ubicación en el Paseo de Gracia, a pocos pasos de la Casa Batlló."
+        },
+        {
+          "es": "El brunch del domingo y el desayuno en Blanc, con opciones sin gluten y sin lactosa."
+        },
+        {
+          "es": "El spa, con piscina y terapeutas muy elogiados, y el jardín interior, con arte y clases de yoga al aire libre."
+        },
+        {
+          "es": "La azotea Terrat, con vistas de la ciudad y cócteles; también se cita el negroni del bar."
+        },
+        {
+          "es": "Moments, el restaurante de Carme Ruscalleda y su hijo Raül Balam, con menú degustación."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Evitar la categoría más básica, en planta baja hacia el jardín, que varios encuentran oscura y pequeña; pedir habitación alejada de la calle y de los ascensores."
+        },
+        {
+          "es": "Reservar Moments con antelación. El brunch del domingo combina bien con la visita a la Casa Batlló."
+        },
+        {
+          "es": "La piscina de la azotea cierra fuera de temporada."
+        },
+        {
+          "es": "El desayuno puede ir aparte según la tarifa."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Las habitaciones estándar son justas para lo que cuestan."
+        },
+        {
+          "es": "La recepción nocturna y la atención telefónica no siempre resuelven bien."
+        },
+        {
+          "es": "La piscina de la azotea es pequeña, y en el spa hay quien se queja de niños o de una luz demasiado tenue."
+        },
+        {
+          "es": "Algunas reseñas notan un servicio irregular o distante pese al nivel general."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que buscan ciudad, compras y gastronomía en el centro de Barcelona. No es para quien quiere piscina de resort."
+      },
+      "fuentes": [
+        "https://www.trip.com/hotels/barcelona-hotel-detail-2199128/mandarin-oriental-barcelona/review.html",
+        "https://www.countryandtownhouse.com/travel/hotel-review-mandarin-oriental-barcelona"
+      ]
+    }
   ]
 }

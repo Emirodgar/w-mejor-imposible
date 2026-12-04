@@ -44,5 +44,74 @@
     {
       "es": "La Guía Michelin le otorga dos Llaves desde 2024. El número de habitaciones varía según la edición de la guía y la fuente consultada, por lo que no se concreta aquí."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 1860
+      },
+      "resumen": {
+        "es": "Los clientes del Marbella Club destacan sus jardines tropicales, un ambiente de residencia privada con historia y un personal veterano que muchos conocen por su nombre: es un hotel de clientes que repiten cada año. El club infantil y el Beach Club lo hacen muy familiar. Las críticas hablan del precio, de algunas habitaciones con desgaste o ruido y de un trato desigual en el bar con quien no se aloja."
+      },
+      "destacan": [
+        {
+          "es": "Los jardines y el huerto, con un ambiente de calma muy citado y el glamour de la Milla de Oro."
+        },
+        {
+          "es": "El personal veterano y cálido, con conserjería y limpieza de habitaciones nombradas en muchas reseñas; varios huéspedes vuelven cada año o por aniversarios."
+        },
+        {
+          "es": "El Beach Club, con piscina de agua de mar y buffet, y el chiringuito de la playa, con espetos y paella."
+        },
+        {
+          "es": "El club infantil, de los más grandes de la costa, y las suites con jardín privado para familias."
+        },
+        {
+          "es": "El bar por la noche, con piano y música en directo."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En julio y agosto suele pedir un mínimo de tres noches."
+        },
+        {
+          "es": "El aeropuerto de Málaga queda a unos 30 a 45 minutos. El paseo marítimo lleva al casco antiguo de Marbella en una media hora a pie."
+        },
+        {
+          "es": "El desayuno puede ir aparte según la tarifa, y el club infantil y el servicio de canguro se pagan."
+        },
+        {
+          "es": "Para practicar deporte, hay paddle surf desde el embarcadero de la playa."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio, alto incluso para la Milla de Oro, y una comida cara para lo que ofrece según algunos huéspedes."
+        },
+        {
+          "es": "Algunas habitaciones muestran desgaste o se oyen fiestas y eventos; en 2026 había reformas en marcha."
+        },
+        {
+          "es": "Visitantes que no se alojan cuentan presión para consumir en el bar y copas caras."
+        },
+        {
+          "es": "Caminos irregulares y un recinto laberíntico, poco cómodo para personas con movilidad reducida."
+        }
+      ],
+      "para_quien": {
+        "es": "Para familias con niños y clientes que buscan glamour clásico de la Costa del Sol. Menos para quien quiere calma absoluta o tiene movilidad reducida."
+      },
+      "fuentes": [
+        "https://www.yolojournal.com/marbella-club-hotel-andalusia/",
+        "https://luxurylondon.co.uk/travel/international/the-marbella-club-spain-hotel-review/",
+        "https://sheerluxe.com/culture/sl-stays/marbella-club",
+        "https://www.mrandmrssmith.com/luxury-hotels/marbella-club"
+      ]
+    }
   ]
 }

@@ -42,5 +42,72 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.belmond.com/"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de huéspedes en blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 907
+      },
+      "resumen": {
+        "es": "Los huéspedes de La Residencia destacan su esencia mallorquina, el entorno de Deià en la Tramuntana, el arte por todo el hotel y un personal cálido, en buena parte local. El Olivo, en un antiguo molino de aceite, y las piscinas completan unas estancias en las que casi no hace falta salir. Las críticas hablan del precio de los extras, de un spa irregular, de atención en inglés y de cuestas lejos de la playa."
+      },
+      "destacan": [
+        {
+          "es": "El entorno: casas señoriales en la ladera, pegadas al pueblo de Deià, con vistas a la montaña y al mar, jardines y flores."
+        },
+        {
+          "es": "El carácter mallorquín en arquitectura, decoración y cocina, y un personal cercano, muchos de ellos de la isla."
+        },
+        {
+          "es": "El Olivo, en un antiguo molino de aceite, y el desayuno con producto local y casero."
+        },
+        {
+          "es": "Varias piscinas, una de ellas solo para adultos, y algunas habitaciones con piscina privada."
+        },
+        {
+          "es": "El arte por todo el hotel, con un bar con obra de Miró, y música en directo por la noche."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Comprobar las fechas: cierra en invierno, aproximadamente de noviembre a marzo."
+        },
+        {
+          "es": "Para ir a la Cala de Deià hay unos 10 minutos en coche; el hotel tiene servicio de chófer."
+        },
+        {
+          "es": "Sin alojarse, se puede reservar para comer o tomar algo en la terraza."
+        },
+        {
+          "es": "Hay club infantil desde los cuatro años y servicio de canguro."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio de bar, comidas y excursiones."
+        },
+        {
+          "es": "El spa es irregular: algún baño de vapor averiado y masajes mediocres en varias reseñas."
+        },
+        {
+          "es": "Algunos clientes españoles se quejan de reservas y teléfono atendidos solo en inglés."
+        },
+        {
+          "es": "Muchas cuestas y escaleras, y la playa no está a pie; hay ruido puntual en algunas habitaciones."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas, aniversarios y amantes del arte y el senderismo por la Tramuntana. No es para quien quiere playa a pie o tiene movilidad reducida."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/390962",
+        "https://www.aspiretravelclub.co.uk/reviews/review-belmond-la-residencia"
+      ]
+    }
+  ]
 }
