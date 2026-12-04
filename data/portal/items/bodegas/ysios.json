@@ -45,5 +45,66 @@
     {
       "es": "La visita incluye un paseo en buggy eléctrico por el viñedo, la sala de barricas y una cata en el Laguardia Lounge, con vistas a la sierra."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 1529
+      },
+      "resumen": {
+        "es": "Muchas reseñas de Ysios hablan del edificio de Santiago Calatrava visto desde fuera, integrado bajo la Sierra de Cantabria, que ya justifica la parada. Quienes hacen la visita destacan guías cercanos, una cata cuidada de Tempranillo y vinos de calidad, aunque caros. Las críticas apuntan a una sala de catas grande y fría y a algún tono demasiado comercial."
+      },
+      "destacan": [
+        {
+          "es": "La arquitectura de Calatrava y su integración en el paisaje, con viñedos y la sierra al fondo."
+        },
+        {
+          "es": "Guías cercanos que explican la bodega, los viñedos y la elaboración con pasión."
+        },
+        {
+          "es": "La cata final, profesional y didáctica, con vistas a los viñedos."
+        },
+        {
+          "es": "Vinos de Tempranillo de gama alta muy valorados."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reserva obligatoria; solo para mayores de 18 años. Hay pases por la mañana y a media tarde, menos los domingos por la tarde."
+        },
+        {
+          "es": "En 2026 la visita con cata costaba alrededor de 50 €; existen formatos premium y un recorrido en coche por el viñedo bastante más caros."
+        },
+        {
+          "es": "Se puede llegar andando desde Laguardia por la carretera."
+        },
+        {
+          "es": "Si solo se quiere ver el edificio, la vista exterior merece la parada aunque no se haga la visita."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "La sala de catas es grande, oscura y con eco según varias reseñas."
+        },
+        {
+          "es": "Algún visitante percibió un tono comercial o recibió la visita en un idioma distinto del pedido."
+        },
+        {
+          "es": "Los vinos y los formatos altos son caros."
+        }
+      ],
+      "para_quien": {
+        "es": "Para amantes de la arquitectura y del Rioja de alta gama. Menos para quien busca una cata informal."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/174285",
+        "https://www.picuco.com/es-es/activities/visita-bodegas-ysios-laguardia"
+      ]
+    }
   ]
 }

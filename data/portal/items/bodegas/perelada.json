@@ -44,5 +44,67 @@
     {
       "es": "El conjunto incluye el convento del Carmen, un museo en el castillo con colección privada de arte, un hotel de cinco estrellas con spa y un restaurante con estrella Michelin."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 356
+      },
+      "resumen": {
+        "es": "Los visitantes del nuevo Celler Perelada destacan una bodega subterránea de arquitectura muy original y sostenible, integrada en el paisaje del Empordà, y unos guías dinámicos. Muchos la combinan con el museo del Castillo de Peralada. La crítica más repetida es que la visita habla más del edificio que del vino y que la cata estándar no muestra sus mejores referencias."
+      },
+      "destacan": [
+        {
+          "es": "La arquitectura del nuevo Celler y su apuesta por la sostenibilidad, el tema más citado en Google."
+        },
+        {
+          "es": "El recorrido por las salas subterráneas de elaboración y crianza de vinos y cavas."
+        },
+        {
+          "es": "Guías dinámicos y grupos reducidos."
+        },
+        {
+          "es": "La combinación con el museo del Castillo y con el restaurante Celler 1923."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En 2026 la visita costaba 26-29 € según el día, con tres vinos; con el museo del Castillo, 35-38 €, y hay versión privada con vinos premium."
+        },
+        {
+          "es": "Cierra los lunes; reservar con al menos dos días de antelación."
+        },
+        {
+          "es": "Si se quiere probar lo mejor de la casa, elegir la cata con sumiller o la visita privada."
+        },
+        {
+          "es": "Los niños hasta 11 años entran gratis."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Para varios visitantes, la visita se centra más en el edificio que en el vino."
+        },
+        {
+          "es": "La cata estándar no incluye sus mejores vinos y resulta escasa para el precio."
+        },
+        {
+          "es": "Los vídeos de la visita pasan demasiado rápido."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una escapada en la Costa Brava que combine arquitectura, castillo y vino. Menos para quien busca una cata técnica."
+      },
+      "fuentes": [
+        "https://www.perelada.com/en/visítanos",
+        "https://www.winedering.com/es/wine-tasting-and-tour-at-nueva-bodega-perelada-in-emporda_d4989_travel",
+        "https://www.winetourism.com/es/bodega/nou-celler-perelada/"
+      ]
+    }
   ]
 }

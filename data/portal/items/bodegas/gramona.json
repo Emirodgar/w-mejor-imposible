@@ -44,5 +44,67 @@
     {
       "es": "La gama Enoteca, de largas crianzas, se lanzó en 1997."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 310
+      },
+      "resumen": {
+        "es": "Los visitantes de Gramona destacan una visita muy didáctica, a menudo guiada por alguien de la familia o del equipo de siempre, en la que se aprende de verdad sobre los espumosos de larga crianza. Las cavas históricas, el degüelle a mano y la granja biodinámica son lo más citado. No encontramos críticas que se repitan."
+      },
+      "destacan": [
+        {
+          "es": "La explicación de los espumosos de larga crianza, la diferencia entre Cava y Corpinnat y el papel de la copa."
+        },
+        {
+          "es": "Las cavas históricas de varios niveles y la demostración del degüelle a mano."
+        },
+        {
+          "es": "La granja biodinámica, con caballos que aran el viñedo y huerto."
+        },
+        {
+          "es": "Una cata de cuatro espumosos muy distintos, con tapas, y alguna sorpresa fuera de programa."
+        },
+        {
+          "es": "Guías apasionados; varios visitantes cuentan que les guió alguien de la familia Gramona."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reserva obligatoria; los precios no están publicados y se piden por correo o teléfono."
+        },
+        {
+          "es": "La visita dura entre una hora y hora y media."
+        },
+        {
+          "es": "La bodega está en el casco urbano de Sant Sadurní, accesible en tren desde Barcelona."
+        },
+        {
+          "es": "Preguntar por la cata en el wine bar con sumiller o por el espacio gastronómico si se quiere alargar la visita."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "En las fuentes revisadas no aparecen quejas que se repitan."
+        },
+        {
+          "es": "La falta de precios publicados obliga a escribir para reservar."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere aprender sobre espumosos y biodinámica en grupos pequeños. Ideal para aficionados exigentes."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/175739",
+        "https://grandespagos.com/en/bodegas_enoturismo/gramona-2/",
+        "https://www.theworlds50best.com/vineyards/the-list/21-30/gramona.html"
+      ]
+    }
   ]
 }

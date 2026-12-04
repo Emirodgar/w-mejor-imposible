@@ -45,5 +45,70 @@
     {
       "es": "Las visitas van de menos de dos horas a unas tres, con recorrido por bodega y viñedo y cata de los vinos."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 1062
+      },
+      "resumen": {
+        "es": "Pago de Carraovejas tiene de las mejores notas del ranking. Los visitantes destacan que la cata se acompaña de bocados de Ambivium, su restaurante con estrella Michelin, la explicación del trabajo por gravedad y una bodega que mezcla tradición e innovación. Las pegas son pocas: el precio, alto aunque casi nadie se queja de él, y catas que a algunos se les hacen cortas."
+      },
+      "destacan": [
+        {
+          "es": "Las catas maridadas con pequeñas elaboraciones de Ambivium."
+        },
+        {
+          "es": "La explicación de la elaboración por gravedad, las salas de barricas y la apuesta por la sostenibilidad."
+        },
+        {
+          "es": "Los vinos de pago, Cuesta de las Liebres y El Anejón, cuando entran en la visita."
+        },
+        {
+          "es": "La arquitectura y las vistas sobre los viñedos y el castillo de Peñafiel."
+        },
+        {
+          "es": "Guías muy elogiados, con nombres propios en muchas reseñas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En 2026 la visita con cuatro vinos y cuatro bocados costaba 85 €; la edición Cuesta de las Liebres, con ocho vinos, 110 €, y hay formatos más largos que suben en 2027."
+        },
+        {
+          "es": "Confirmar el idioma y los días de cada formato al reservar: no todos se hacen a diario."
+        },
+        {
+          "es": "Hay pocos taxis en Peñafiel: conviene llevar conductor."
+        },
+        {
+          "es": "Para completar el día, comer en Ambivium (menú desde unos 180 €) o subir al castillo de Peñafiel."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio, por encima de la media de la Ribera del Duero."
+        },
+        {
+          "es": "En los formatos con muchos vinos, la cata se queda corta para disfrutarlos con calma."
+        },
+        {
+          "es": "Alguna queja puntual por la recepción o por vinos que solo se venden en packs."
+        }
+      ],
+      "para_quien": {
+        "es": "Para aficionados con presupuesto y gastrónomos que quieren unir vino y alta cocina."
+      },
+      "fuentes": [
+        "https://www.pagodecarraovejas.com/enoturismo/",
+        "https://wanderlog.com/place/details/211670",
+        "https://www.gastroranking.es/r/bodega-pago-de-carraovejas_280647/"
+      ]
+    }
   ]
 }

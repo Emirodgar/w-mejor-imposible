@@ -45,5 +45,67 @@
     "origen": "propia",
     "fuente": "https://www.tiopepe.com/"
   },
-  "web_oficial": "https://www.tiopepe.com/"
+  "web_oficial": "https://www.tiopepe.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.2,
+        "resenas": 1861
+      },
+      "resumen": {
+        "es": "La visita a Tío Pepe es de las más populares de Jerez: los visitantes destacan el tren por las calles de la bodega, los patios, las botas firmadas por famosos y unos guías amenos. Es también la de nota más baja del ranking en Google. Las críticas hablan de grupos grandes, una visita algo mecánica y pensada para turistas, y una cata básica en la entrada estándar."
+      },
+      "destacan": [
+        {
+          "es": "El tren que recorre las calles interiores de la bodega y los patios con parras."
+        },
+        {
+          "es": "Las botas firmadas por personajes famosos y la historia de la casa."
+        },
+        {
+          "es": "Guías amenos que explican bien el proceso del jerez; en las mejores reseñas se nombra al guía."
+        },
+        {
+          "es": "La posibilidad de catar desde el fino joven hasta vinos muy viejos (VORS) en los formatos superiores."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "La visita básica costaba 26,90 € en 2026, con dos vinos y unos 90 minutos; para catar más, elegir el formato de cuatro copas con tapas."
+        },
+        {
+          "es": "Hay pases en varios idiomas a lo largo del día; se llega a pie desde el centro de Jerez."
+        },
+        {
+          "es": "En Navidad hay zambombas y en otras fechas visitas con cante y tapas."
+        },
+        {
+          "es": "Pasar por la tienda al final."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Grupos grandes y una visita que algunos encuentran mecánica o demasiado turística."
+        },
+        {
+          "es": "La cata de la entrada básica es corta y las tapas, sencillas."
+        },
+        {
+          "es": "Alguna reseña reciente critica la formación del guía o encontró el tren fuera de servicio."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una primera visita al mundo del jerez, familias y turismo general. Menos para el aficionado que busca una cata en profundidad."
+      },
+      "fuentes": [
+        "https://www.tiopepe.com/es-en/experiences/tio-pepe-experience",
+        "https://www.civitatis.com/es/jerez/visita-bodegas-tio-pepe/",
+        "https://wanderlog.com/place/details/173610"
+      ]
+    }
+  ]
 }

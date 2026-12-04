@@ -45,5 +45,70 @@
     {
       "es": "En 2026 el hotel cumple 20 años, según la web de la bodega."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 1895
+      },
+      "resumen": {
+        "es": "Los visitantes de Marqués de Riscal destacan la combinación de historia y arquitectura: la bodega de 1858, el botellero con cosechas antiguas y el edificio de Frank Gehry, que solo se ve por fuera si no se está alojado. La cata final con embutido y unos guías cercanos completan una visita muy didáctica. Las críticas apuntan a grupos grandes y a catas caras en los formatos más altos."
+      },
+      "destacan": [
+        {
+          "es": "El edificio de Gehry y las vistas sobre Elciego y los viñedos; en Google es, con el hotel, el tema más citado."
+        },
+        {
+          "es": "La sala de botellas antiguas, con cosechas históricas, y las naves de barricas."
+        },
+        {
+          "es": "La cata final, acompañada de chorizo y salchichón, y una explicación muy didáctica."
+        },
+        {
+          "es": "Guías cercanos que se nombran en muchas reseñas."
+        },
+        {
+          "es": "La tienda, con buenos precios, y el restaurante 1860, con una carta de vinos amplia."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar con antelación: abre todos los días y hay visitas en varios idiomas."
+        },
+        {
+          "es": "En 2026 la visita básica costaba unos 30 € con tres vinos; los formatos con vinos de alta gama (Barón de Chirel, Gran Reserva) suben a 45-60 € y solo admiten mayores de 18 años."
+        },
+        {
+          "es": "El interior del hotel de Gehry queda reservado a sus huéspedes."
+        },
+        {
+          "es": "Combina bien con una bodega familiar de Laguardia o con el Valle Salado de Añana, que tiene visita combinada."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Grupos grandes en la visita estándar."
+        },
+        {
+          "es": "Los formatos con vinos de gama alta parecen caros para lo que se cata."
+        },
+        {
+          "es": "Para algunos, una visita muy de gran bodega, con menos cercanía que una familiar."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una primera visita a Rioja, amantes de la arquitectura y familias. Menos para quien busca una bodega pequeña y artesana."
+      },
+      "fuentes": [
+        "https://www.marquesderiscal.com/visit-us",
+        "https://wanderlog.com/place/details/1212401",
+        "https://www.gastroranking.es/r/restaurante-marques-de-riscal_21483/"
+      ]
+    }
   ]
 }

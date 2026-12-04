@@ -45,5 +45,64 @@
     "origen": "propia",
     "fuente": "https://www.marquesdemurrieta.com/"
   },
-  "web_oficial": "https://www.marquesdemurrieta.com/"
+  "web_oficial": "https://www.marquesdemurrieta.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 384
+      },
+      "resumen": {
+        "es": "Los visitantes de Marqués de Murrieta destacan la finca Ygay y su castillo, unas salas de cata nuevas y una visita en grupos pequeños con guías muy valorados. Las catas con aperitivos o con menú maridado reciben grandes elogios, con vinos como Castillo Ygay, Dalmau o Capellanía. No hay quejas que se repitan, más allá del precio de los formatos con comida."
+      },
+      "destacan": [
+        {
+          "es": "El Castillo de Ygay, convertido en museo, y el mirador sobre los viñedos."
+        },
+        {
+          "es": "Las salas de cata nuevas y el wine bar."
+        },
+        {
+          "es": "Catas con aperitivos o menús maridados con vinos como Dalmau o Capellanía."
+        },
+        {
+          "es": "Grupos reducidos y guías con nombre propio en muchas reseñas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En 2026 la visita con museo y cata de tres vinos costaba 75 €; con menú maridado, alrededor de 295 €."
+        },
+        {
+          "es": "La reserva solo se confirma tras el pago; cierra los domingos."
+        },
+        {
+          "es": "Está a las afueras de Logroño, junto a la carretera: hace falta coche o conductor."
+        },
+        {
+          "es": "Si se quiere dejar propina, llevar efectivo: no siempre se puede añadir con tarjeta."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "En las fuentes revisadas no aparecen quejas que se repitan."
+        },
+        {
+          "es": "Los formatos con comida tienen un precio alto."
+        }
+      ],
+      "para_quien": {
+        "es": "Para amantes del Rioja clásico y de Castillo Ygay, con presupuesto medio-alto."
+      },
+      "fuentes": [
+        "https://riojawine.com/experiencia/visita-con-cata-profesional",
+        "https://www.winetraveler.com/winery/bodegas-marques-de-murrieta/",
+        "https://www.decanter.com/wine-news/former-king-of-spain-opens-new-tasting-rooms-at-marques-de-murrieta-5200"
+      ]
+    }
+  ]
 }

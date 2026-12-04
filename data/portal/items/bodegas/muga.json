@@ -41,5 +41,67 @@
     "origen": "propia",
     "fuente": "https://www.bodegasmuga.com/"
   },
-  "web_oficial": "https://www.bodegasmuga.com/"
+  "web_oficial": "https://www.bodegasmuga.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 1495
+      },
+      "resumen": {
+        "es": "Lo que distingue la visita a Muga, según sus visitantes, es su tonelería propia en activo: se ve cómo se hacen las barricas y los depósitos de madera. La cata incluye un detalle final que muchos prefieren no desvelar, y el precio se considera contenido. Las críticas apuntan a una terraza con horario corto y servicio lento y a algún guía demasiado directo."
+      },
+      "destacan": [
+        {
+          "es": "La tonelería propia, con maestro cubero y toneleros, y los grandes depósitos de madera."
+        },
+        {
+          "es": "Una cata final bien explicada y un detalle sorpresa al terminar."
+        },
+        {
+          "es": "Un precio contenido para una gran casa de Rioja (30 € la visita estándar en 2026)."
+        },
+        {
+          "es": "El wine bar y la terraza, con vinos por copa a buen precio."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reserva obligatoria, de lunes a sábado; no se entra una vez empezada la visita y cancelar con menos de 48 horas no se reembolsa."
+        },
+        {
+          "es": "Los menores de 12 años no pueden hacer la visita."
+        },
+        {
+          "es": "Hay aparcamiento para visitantes enfrente y se llega a pie desde la estación de tren de Haro."
+        },
+        {
+          "es": "Combinar con López de Heredia, La Rioja Alta o CVNE, en el mismo Barrio de la Estación."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "La terraza tiene un horario corto y el servicio es lento, y no se menciona durante la visita."
+        },
+        {
+          "es": "Algún visitante encontró al guía poco cálido o la cata escasa."
+        },
+        {
+          "es": "En verano, algunas salas son calurosas."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere ver oficio (barricas, madera) a precio razonable, dentro de una ruta a pie por el Barrio de la Estación."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/238530/bodegas-muga",
+        "https://www.bodegasmuga.com/en/faqs/",
+        "https://www.elespanol.com/cocinillas/vinos/20260706/barrio-estacion-reinventa-nuevos-wine-bars-grandes-casas-rioja/1003744307621_0.html"
+      ]
+    }
+  ]
 }

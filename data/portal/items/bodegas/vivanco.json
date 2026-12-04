@@ -45,5 +45,67 @@
     "origen": "propia",
     "fuente": "https://vivancoculturadevino.es/"
   },
-  "web_oficial": "https://vivancoculturadevino.es/"
+  "web_oficial": "https://vivancoculturadevino.es/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota, los temas más citados y las reseñas más relevantes de Google Maps, y opiniones de visitantes en blogs de enoturismo, agregadores de reseñas y plataformas de reserva de visitas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 1732
+      },
+      "resumen": {
+        "es": "Lo que más destacan los visitantes de Vivanco es su Museo de la Cultura del Vino, con obras de arte y una colección de sacacorchos que muchos consideran lo mejor de su paso por La Rioja. El restaurante, con vistas a los viñedos, también recibe muchos elogios. La pega más repetida es una cata corta y un ambiente de gran empresa en la visita a la bodega."
+      },
+      "destacan": [
+        {
+          "es": "El museo, con obras de arte relacionadas con el vino (se citan piezas de Picasso) y una sala con miles de sacacorchos."
+        },
+        {
+          "es": "El restaurante con vistas a los viñedos y a Briones, con menús de cocina riojana muy elogiados."
+        },
+        {
+          "es": "El Jardín de Baco, con variedades de vid de todo el mundo, y la tienda."
+        },
+        {
+          "es": "Experiencias de temporada como la vendimia, con tijera, cesto y almuerzo."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Dedicar al menos una hora y media al museo, mejor antes de comer; hay audioguía gratuita."
+        },
+        {
+          "es": "Hay formatos que combinan museo, bodega y menú (unos 75 € por persona en 2026)."
+        },
+        {
+          "es": "Consultar horarios: en temporada baja abre de miércoles a domingo."
+        },
+        {
+          "es": "Llevar algo de abrigo: dentro de la bodega hace fresco."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "La cata de la visita a la bodega es corta, con dos o tres vinos servidos deprisa."
+        },
+        {
+          "es": "Ambiente de gran bodega, menos personal que en una casa familiar."
+        },
+        {
+          "es": "Alguna queja por un guía con prisas o por textos del museo solo en español."
+        }
+      ],
+      "para_quien": {
+        "es": "Para familias, amantes de la cultura y la historia del vino y primeras visitas a Rioja. Menos para quien busca una cata seria."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/238517",
+        "https://www.winetourism.com/es/bodega/vivanco/",
+        "https://vivancoculturadevino.es/es/reservas/"
+      ]
+    }
+  ]
 }
