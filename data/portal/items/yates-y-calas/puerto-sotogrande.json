@@ -45,5 +45,64 @@
     {
       "es": "La obra del puerto alteró parte del sistema dunar de la playa de Torreguadiaro y la dinámica del delta del río."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del puerto en Google Maps (escritas sobre todo por paseantes, no por navegantes), y valoraciones de navegantes en Navily, guías náuticas, foros de vela y prensa"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 1294
+      },
+      "resumen": {
+        "es": "Los clientes de Puerto Sotogrande destacan un ambiente más tranquilo y discreto que el de Marbella, con restaurantes, tiendas, mercadillo los domingos y aparcamiento fácil. Para los navegantes, su varadero con grúa de 200 toneladas y su cercanía a Gibraltar lo hacen buena escala antes o después del Estrecho y buena base para invernar. Las pegas: poca vida fuera de temporada, notas bajas en comercio y turismo en las apps náuticas y casi ninguna opinión reciente de navegantes."
+      },
+      "destacan": [
+        {
+          "es": "Ambiente tranquilo y cuidado, con tiendas y restaurantes junto al agua."
+        },
+        {
+          "es": "Varadero con grúa de 200 toneladas y talleres."
+        },
+        {
+          "es": "Unos 1.350 amarres para esloras de hasta 50 m."
+        },
+        {
+          "es": "Mercadillo de los domingos y aparcamiento amplio y gratuito."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Llamar por VHF 9 al llegar; no hay tarifa de tránsito publicada."
+        },
+        {
+          "es": "Buena escala camino del Estrecho, a unos 30 minutos de Gibraltar."
+        },
+        {
+          "es": "En verano de 2026 hubo un barco lanzadera gratuito dentro del puerto."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "La urbanización de alrededor tiene poco carácter."
+        },
+        {
+          "es": "Comercio y vida turística mal valorados por los navegantes."
+        },
+        {
+          "es": "Casi no hay opiniones recientes de navegantes."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una escala tranquila con varadero cerca del Estrecho, o como base de invernada. No para quien busca vida nocturna."
+      },
+      "fuentes": [
+        "https://www.navily.com/port/puerto-sotogrande/234",
+        "https://ancasta.com/cruising-guides/where-to-go-sailing-sotogrande/",
+        "https://euroweeklynews.com/2026/08/07/free-water-taxi-vaporetto-keeps-sotogrande-marina-moving-this-summer/"
+      ]
+    }
   ]
 }

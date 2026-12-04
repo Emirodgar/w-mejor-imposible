@@ -43,5 +43,63 @@
     {
       "es": "Velvua la colocó tercera entre los puertos deportivos españoles en su ranking de 2026."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "valoraciones de navegantes en Navily, guías náuticas, foros de vela y prensa (en Google Maps, Marina Ibiza y Marina Botafoch tienen fichas separadas y sus reseñas se mezclan con las del paseo y el ocio nocturno, así que no damos una nota única)"
+      },
+      "resumen": {
+        "es": "Marina Ibiza y Marina Botafoch, hoy Botafoc Ibiza, son dos puertos vecinos en el dique de Botafoc, frente a Dalt Vila. Los clientes destacan las vistas al casco antiguo, el ambiente de lujo, los restaurantes y la cercanía al ocio nocturno, además de unos servicios completos en Marina Ibiza. Las críticas se repiten: precios muy altos en agosto, saturación en temporada, ambiente de postureo de noche y quejas sobre el estado de aseos y duchas para lo que se paga."
+      },
+      "destacan": [
+        {
+          "es": "Vistas a Dalt Vila y puestas de sol desde el pantalán."
+        },
+        {
+          "es": "Restaurantes y locales de noche al lado."
+        },
+        {
+          "es": "Marina Ibiza: capitanía 24 horas, gasolineras, lavandería y amarres hasta unos 60 m."
+        },
+        {
+          "es": "Barco lanzadera al centro de la ciudad."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En julio y agosto reservar es imprescindible; en Botafoch las reservas abren en enero y hay lista de espera."
+        },
+        {
+          "es": "No hay tarifas de tránsito publicadas: pedirlas a cada marina, porque son operadores distintos."
+        },
+        {
+          "es": "Dejar el amarre antes de las 12:00 para no pagar otro día."
+        },
+        {
+          "es": "Para superyates, la opción es otra marina al pie de Dalt Vila."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Precios muy altos en agosto."
+        },
+        {
+          "es": "Saturación en temporada y ambiente de postureo de noche."
+        },
+        {
+          "es": "Quejas por aseos, duchas y servicios que no están a la altura del precio, y cobro aparte de agua y luz."
+        }
+      ],
+      "para_quien": {
+        "es": "Para esloras medias y grandes que quieren estar en el centro de la noche ibicenca y pueden pagar temporada alta."
+      },
+      "fuentes": [
+        "https://www.seeibiza.com/marinas/",
+        "https://www.navily.com/en/port/marina-port-ibiza/1672",
+        "https://www.CruisersWiki.org/wiki/Marina_Botafoch"
+      ]
+    }
   ]
 }

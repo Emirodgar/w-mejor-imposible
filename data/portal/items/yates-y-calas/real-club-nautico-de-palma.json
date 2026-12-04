@@ -44,5 +44,67 @@
     {
       "es": "Velvua lo situó primero entre los puertos deportivos de España en su ranking de 2026."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del puerto en Google Maps (escritas sobre todo por paseantes, no por navegantes), y valoraciones de navegantes en Navily, guías náuticas, foros de vela y prensa"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 1455
+      },
+      "resumen": {
+        "es": "Los navegantes valoran del Real Club Náutico de Palma la acogida y la ayuda de los marineros al atracar, la limpieza de duchas y servicios y su ubicación a un paseo del casco antiguo. En las apps de navegantes es uno de los puertos mejor puntuados de Baleares. Quienes lo usan como socios o deportistas destacan piscinas, gimnasio, restaurante con vistas y la organización de regatas como la Copa del Rey. Las críticas apuntan a problemas puntuales de acceso y trato en la entrada, y a una penalización por cancelar una reserva que no estaba bien avisada."
+      },
+      "destacan": [
+        {
+          "es": "La ayuda de marinería al atracar y la buena acogida, muy bien valoradas por los navegantes."
+        },
+        {
+          "es": "A pocos minutos a pie del centro de Palma."
+        },
+        {
+          "es": "Instalaciones de club: piscina interior y exterior, gimnasio, bar y restaurante con vistas al puerto."
+        },
+        {
+          "es": "La vida de regatas: Copa del Rey y Palma Vela."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Hay amarres para visitantes, pero en temporada alta conviene reservar con mucha antelación."
+        },
+        {
+          "es": "No hay tarifa de tránsito publicada por eslora: pedirla a la oficina, que atiende por VHF 9."
+        },
+        {
+          "es": "Revisar bien las condiciones de cancelación al reservar a través de apps."
+        },
+        {
+          "es": "Si se va en coche, confirmar antes las condiciones de acceso y depósito de la tarjeta."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Quejas puntuales por el trato en el control de acceso."
+        },
+        {
+          "es": "Una penalización por cancelación que el cliente no conocía."
+        },
+        {
+          "es": "La tienda náutica es cara en temporada alta."
+        }
+      ],
+      "para_quien": {
+        "es": "Para navegantes que quieren dormir en el centro de Palma en un club bien atendido y con mucha vida de regatas."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/1233238",
+        "https://blog.navily.com/en/blog/the-best-marinas-in-the-balearic-islands-marina-ranking-2026/",
+        "https://app.metarina.com/en/marinas/real-club-nautico-de-palma"
+      ]
+    }
   ]
 }

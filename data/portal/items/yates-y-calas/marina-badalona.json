@@ -43,5 +43,64 @@
     "origen": "propia",
     "fuente": "https://marinabadalona.cat/"
   },
-  "web_oficial": "https://marinabadalona.cat/"
+  "web_oficial": "https://marinabadalona.cat/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del puerto en Google Maps (escritas sobre todo por paseantes, no por navegantes), y valoraciones de navegantes en Navily, guías náuticas, foros de vela y prensa. Las opiniones de navegantes publicadas son anteriores a 2023"
+      },
+      "google": {
+        "nota": 4.2,
+        "resenas": 3397
+      },
+      "resumen": {
+        "es": "Los navegantes eligen Marina Badalona porque es más barata que los puertos de Barcelona y está a unos 15 minutos en tren del centro, con buena acogida, lavandería y aseos amplios. Los paseantes la valoran para caminar o hacer deporte junto al paseo marítimo y por sus restaurantes de arroces y marisco. Las críticas apuntan a un aparcamiento caro, aseos solo para socios, poca oferta de ocio y una gestión que algún propietario de amarre ve poco resolutiva."
+      },
+      "destacan": [
+        {
+          "es": "Precio de amarre más bajo que en Barcelona."
+        },
+        {
+          "es": "Buena acogida, lavandería y aseos amplios con agua caliente."
+        },
+        {
+          "es": "Paseo marítimo y restaurantes de arroces y marisco."
+        },
+        {
+          "es": "Bandera Azul."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Para ir a Barcelona, tren o metro en unos 15 minutos; la estación queda a 15-20 minutos a pie."
+        },
+        {
+          "es": "El aparcamiento es caro: mejor llegar en transporte público."
+        },
+        {
+          "es": "Eslora máxima de unos 30 m; llamar por VHF 9."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Aparcamiento caro y aseos reservados a usuarios con tarjeta."
+        },
+        {
+          "es": "Poca oferta de ocio."
+        },
+        {
+          "es": "Algún propietario de amarre se queja de la vigilancia y la gestión."
+        }
+      ],
+      "para_quien": {
+        "es": "Para visitar Barcelona en barco gastando menos, sin importar coger el tren."
+      },
+      "fuentes": [
+        "https://www.navily.com/port/marina-badalona/547",
+        "https://www.noonsite.com/report/new-marina-near-barcelona/",
+        "https://www.cruiserswiki.org/wiki/Marina_Badalona"
+      ]
+    }
+  ]
 }

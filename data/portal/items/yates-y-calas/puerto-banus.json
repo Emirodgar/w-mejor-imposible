@@ -44,5 +44,67 @@
     {
       "es": "Velvua lo situó segundo entre los puertos deportivos de España en su ranking de 2026, solo por detrás del Real Club Náutico de Palma."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del puerto en Google Maps (escritas sobre todo por paseantes, no por navegantes), y valoraciones de navegantes en Navily, guías náuticas, foros de vela y prensa"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 26400
+      },
+      "resumen": {
+        "es": "La mayoría de las reseñas de Puerto Banús son de paseantes: valoran ver yates y coches de lujo, las boutiques y el ambiente, sobre todo los fines de semana. Entre los navegantes, la conserjería y la seguridad del recinto puntúan bien, pero la acogida y los servicios reciben notas discretas. La queja central es el precio, con fama de ser uno de los puertos más caros de Europa para grandes esloras, y un ambiente pensado para lanchas de lujo en el que un velero de crucero puede sentirse fuera de lugar."
+      },
+      "destacan": [
+        {
+          "es": "El espectáculo de yates, coches y boutiques: el gran atractivo para el visitante."
+        },
+        {
+          "es": "Conserjería que gestiona coche de alquiler, traslados y aprovisionamiento."
+        },
+        {
+          "es": "Recinto cerrado por la noche y con vigilancia."
+        },
+        {
+          "es": "Más de 900 amarres y marinería que asiste al amarrar a cualquier hora, avisando antes."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar siempre: sin reserva no garantizan sitio. Se paga el 50 % por adelantado."
+        },
+        {
+          "es": "En barcos de 14 m o más, cancelar con 7 días en temporada alta para recuperar el anticipo; en menos de 14 m, con 48 horas."
+        },
+        {
+          "es": "Llamar por VHF 9 a 5 millas y dejar el amarre a las 12:00 para no pagar otra noche."
+        },
+        {
+          "es": "El reglamento de 2026 fija una tarifa máxima por m² y día; el precio real se pide a la oficina."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Precio muy alto, más cobros aparte por electricidad, conectores y depósitos."
+        },
+        {
+          "es": "Muy lleno en temporada y con ambiente de escaparate."
+        },
+        {
+          "es": "Fuera de la calle principal, algunos paseantes lo encuentran menos cuidado de lo esperado."
+        }
+      ],
+      "para_quien": {
+        "es": "Para propietarios de lanchas y yates que buscan escaparate y vida nocturna; no para el crucerista de vela con presupuesto ajustado."
+      },
+      "fuentes": [
+        "https://puerto-banus.com/wp-content/uploads/2026/05/Instrucciones-de-llegada.pdf",
+        "https://www.navily.com/port/puerto-banus/363",
+        "https://theolivepress.es/spain-news/2024/07/01/spains-puerto-banus-is-the-most-expensive-port-to-dock-a-yacht-in-europe-according-to-new-ranking"
+      ]
+    }
   ]
 }

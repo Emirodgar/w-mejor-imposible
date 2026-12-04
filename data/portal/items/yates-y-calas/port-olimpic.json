@@ -44,5 +44,67 @@
     "origen": "propia",
     "fuente": "https://www.portolimpic.barcelona/"
   },
-  "web_oficial": "https://www.portolimpic.barcelona/"
+  "web_oficial": "https://www.portolimpic.barcelona/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del puerto en Google Maps (escritas sobre todo por paseantes, no por navegantes), y valoraciones de navegantes en Navily, guías náuticas, foros de vela y prensa"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 23183
+      },
+      "resumen": {
+        "es": "Los paseantes del Port Olímpic destacan la renovación, que lo ha dejado más limpio y agradable, y sus restaurantes, bares y ambiente de día y de noche junto a las playas. Los navegantes valoran la ubicación, a unos 15 minutos del centro, y los pantalanes renovados en 2026 con tomas inteligentes y cámaras. Las críticas apuntan a las subidas de precio desde que pasó a gestión municipal, la música de los locales por la noche, los carteristas y el cierre temprano del muelle a los paseantes. Las marinas de superyates de OneOcean están en el Port Vell, no aquí."
+      },
+      "destacan": [
+        {
+          "es": "Ubicación en la ciudad, junto a las playas y con metro cerca."
+        },
+        {
+          "es": "Pantalanes renovados en 2026, con 674 amarres, tomas de agua y luz inteligentes y cámaras."
+        },
+        {
+          "es": "Puntos de carga para barcos eléctricos."
+        },
+        {
+          "es": "Mucha oferta de restaurantes y bares."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Llamar por VHF 9 antes de entrar y reservar en línea con los datos del barco."
+        },
+        {
+          "es": "Eslora máxima de unos 30 m; atención a los bajos cerca de la bocana."
+        },
+        {
+          "es": "La demanda se concentra en barcos de 8 a 12 m."
+        },
+        {
+          "es": "Para superyates, la opción es OneOcean Port Vell."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Subidas de precio importantes tras pasar a gestión municipal."
+        },
+        {
+          "es": "Música de los locales algunas noches."
+        },
+        {
+          "es": "Carteristas y patinetes en la zona de ocio."
+        }
+      ],
+      "para_quien": {
+        "es": "Para barcos pequeños y medianos que quieren dormir en Barcelona con vida a pie de pantalán."
+      },
+      "fuentes": [
+        "https://bsmsa.cat/en/press_releases/port-olimpic-completes-renovation-its-jetties-make-them-more-resilient-and-better",
+        "https://www.navily.com/port/port-olimpic-barcelona/549",
+        "https://www.noonsite.com/place/spain/mediterranean-coast/barcelona/"
+      ]
+    }
+  ]
 }
