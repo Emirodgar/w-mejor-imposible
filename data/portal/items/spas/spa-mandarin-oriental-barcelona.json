@@ -49,5 +49,67 @@
     "autor": "Unsplash",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del spa en Google Maps, y opiniones de clientes en revistas de bienestar, blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 47
+      },
+      "resumen": {
+        "es": "Los clientes de The Spa del Mandarin Oriental Barcelona destacan sus masajes, que varios califican como los mejores que han recibido, y un ritual cuidado que empieza con un baño de pies y la elección del aceite. El diseño de Patricia Urquiola y la piscina de 12 metros crean un ambiente de calma. Las críticas apuntan a una piscina y un vapor pequeños y a un ambiente que algunos encuentran demasiado oscuro."
+      },
+      "destacan": [
+        {
+          "es": "Masajes muy elogiados, con terapeutas nombrados en muchas reseñas."
+        },
+        {
+          "es": "El ritual de bienvenida: baño de pies, elección del aceite esencial y un gong para empezar."
+        },
+        {
+          "es": "El diseño en tonos oscuros, madera y malaquita, y la piscina de 12 metros con luz tenue."
+        },
+        {
+          "es": "Faciales Valmont y tratamientos de cabello de Miriam Quevedo, y una zona de relax con tés y frutos secos."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Los externos acceden reservando un tratamiento; la piscina va ligada al tratamiento o a la membresía."
+        },
+        {
+          "es": "Llegar con 45-60 minutos de antelación para disfrutar del circuito."
+        },
+        {
+          "es": "Solo para mayores de 18 años; cancelar con menos de 24 horas se cobra entero."
+        },
+        {
+          "es": "Hay paquetes que combinan spa, masaje y comida en el hotel."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "La piscina y el baño de vapor son pequeños."
+        },
+        {
+          "es": "Ambiente muy oscuro, que algunos encuentran frío o estéril."
+        },
+        {
+          "es": "Fallos puntuales, como una sauna averiada o poca selección de tés."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien está en Barcelona y busca un gran masaje o facial. No para pasar el día en un circuito de aguas."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/4583892/the-spa-at-mandarin-oriental-barcelona",
+        "https://www.forbestravelguide.com/spas/barcelona-spain/the-spa-at-mandarin-oriental-barcelona",
+        "https://www.timeout.es/barcelona/es/salud-y-belleza/the-spa-at-mandarin-oriental"
+      ]
+    }
+  ]
 }

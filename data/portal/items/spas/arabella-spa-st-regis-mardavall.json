@@ -48,5 +48,67 @@
     "autor": "Unsplash",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del spa en Google Maps, y opiniones de clientes en revistas de bienestar, blogs de viaje y agregadores de reseñas. Hay pocas reseñas recientes centradas en el spa"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 29
+      },
+      "resumen": {
+        "es": "Los clientes del Arabella Spa destacan su tamaño, unos 4.700 m², y sobre todo la talasoterapia: piscina de agua de mar templada, baño de salmuera, cueva de hielo, hammam y duchas de sensaciones. La piscina interior que sale al exterior es lo más citado. Las críticas apuntan al precio y a que no compensa si solo se quiere un masaje rápido sin usar el circuito."
+      },
+      "destacan": [
+        {
+          "es": "La piscina de agua de mar templada y el baño de salmuera, con música bajo el agua."
+        },
+        {
+          "es": "Un circuito muy completo: cueva de hielo, hammam, sauna y duchas de sensaciones."
+        },
+        {
+          "es": "La piscina climatizada interior que continúa al aire libre."
+        },
+        {
+          "es": "Una carta que mezcla tratamientos occidentales y asiáticos, con un masaje de firma propio."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Abre a externos según la ocupación del hotel; se vende un pase de spa de 2 horas con desayuno por unos 95 € en temporada (2026)."
+        },
+        {
+          "es": "El hotel cierra aproximadamente de noviembre a febrero."
+        },
+        {
+          "es": "Reservar con antelación en temporada alta y fines de semana."
+        },
+        {
+          "es": "Dedicar al menos dos horas al circuito para que merezca la pena."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Caro para Mallorca."
+        },
+        {
+          "es": "No compensa si solo se quiere un masaje rápido."
+        },
+        {
+          "es": "Muchas reseñas son antiguas: el spa tiene poca opinión reciente publicada."
+        }
+      ],
+      "para_quien": {
+        "es": "Para amantes de la talasoterapia y de los circuitos de agua grandes, mejor en temporada media."
+      },
+      "fuentes": [
+        "https://sandbeds.com/wellness/arabella-spa-mardavall/",
+        "https://www.hoteltreats.com/en/node/12745",
+        "https://www.headforpoints.com/2021/07/13/review-st-regis-mardavall-mallorca-spain"
+      ]
+    }
+  ]
 }

@@ -48,5 +48,61 @@
     "autor": "Unsplash",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del spa en Google Maps, y opiniones de clientes en revistas de bienestar, blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 218
+      },
+      "resumen": {
+        "es": "Los clientes del spa del Mandarin Oriental Ritz destacan los masajes y los faciales, con terapeutas que se repiten con nombre propio en las reseñas, y la piscina de 14 metros en mármol bajo un techo que imita el cielo de Madrid. El gimnasio y su personal también reciben elogios. La crítica más repetida es el precio: la relación calidad-precio es lo peor valorado, y algunos ven las instalaciones un punto por debajo de los tratamientos."
+      },
+      "destacan": [
+        {
+          "es": "Masajistas y entrenadores citados por su nombre en muchas reseñas."
+        },
+        {
+          "es": "La piscina cubierta de mármol blanco, con un techo que recrea el cielo."
+        },
+        {
+          "es": "Faciales de alta gama, como los de Biologique Recherche."
+        },
+        {
+          "es": "Una suite doble para parejas y zona termal con vitality pool y duchas de sensaciones."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El spa abre de 9:00 a 21:00 y la piscina desde las 6:30; los externos acceden reservando tratamiento, según disponibilidad."
+        },
+        {
+          "es": "Un facial de firma de 90 minutos ronda los 275 € y hay rituales de 4 horas de unos 800 € (precios sin fecha en la web oficial)."
+        },
+        {
+          "es": "Para huéspedes: reservar el spa a media mañana del día de llegada."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Precio alto; la relación calidad-precio es la nota más baja en las plataformas."
+        },
+        {
+          "es": "La zona termal es pequeña comparada con la calidad de los tratamientos."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una escapada urbana centrada en faciales y masajes, no para pasar el día en un circuito largo."
+      },
+      "fuentes": [
+        "https://www.rollingstone.com/product-recommendations/lifestyle/editors-review-mandarin-oriental-spa-madrid-1235065193/",
+        "https://spahotels.es/hotel/mandarin-oriental-ritz-madrid/",
+        "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa"
+      ]
+    }
+  ]
 }

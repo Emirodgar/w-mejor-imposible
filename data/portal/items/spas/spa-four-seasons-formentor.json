@@ -49,5 +49,63 @@
     "autor": "Unsplash",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "opiniones de clientes en revistas de bienestar, blogs de viaje y agregadores de reseñas (el spa no tiene ficha propia en Google Maps: la del hotel mezcla estancia, restaurantes y spa)"
+      },
+      "resumen": {
+        "es": "El spa del Four Seasons Formentor, de unos 600 m² y abierto en 2025, recibe buenas opiniones por sus cabinas y sus terapeutas, y por un circuito de contraste frío y calor con piscina exterior. Los tratamientos con productos del Mediterráneo y faciales de alta gama se citan a menudo. La crítica más repetida, que también aparece entre los huéspedes del hotel, es que el spa es pequeño para el tamaño del resort."
+      },
+      "destacan": [
+        {
+          "es": "Siete cabinas muy cuidadas y terapeutas muy elogiados."
+        },
+        {
+          "es": "El circuito de contraste: sauna, baño turco, piscina fría, fuente de hielo y una piscina con chorros al aire libre."
+        },
+        {
+          "es": "Tratamientos inspirados en la isla, como masajes con piedra volcánica y sales del Mediterráneo, y faciales Biologique Recherche."
+        },
+        {
+          "es": "Un deck exterior para yoga."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En 2026 un masaje profundo de 90 minutos costaba unos 340 € y un facial a medida, de 300 a 350 €."
+        },
+        {
+          "es": "No hay pase de día publicado para externos: preguntar al hotel."
+        },
+        {
+          "es": "Reservar los tratamientos con antelación en temporada alta."
+        },
+        {
+          "es": "El resort abre por temporada, aproximadamente de marzo a otoño."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El spa es pequeño para un resort de este tamaño."
+        },
+        {
+          "es": "En días de mucha ocupación, el acceso y las citas se agotan."
+        },
+        {
+          "es": "Precios altos incluso para un cinco estrellas."
+        }
+      ],
+      "para_quien": {
+        "es": "Para huéspedes del resort que quieren masaje y circuito frío-calor con vistas. No es un destino de longevidad ni un retiro médico."
+      },
+      "fuentes": [
+        "https://www.forbestravelguide.com/spas/mallorca-spain/spa-at-four-seasons-resort-mallorca-at-formentor",
+        "https://luxewellnessclub.com/en/we-tried-it-for-you-four-seasons-resort-mallorca-at-formentor",
+        "https://press.fourseasons.com/mallorca/hotel-news/2025/introducing-the-spa-and-wellness-retreat"
+      ]
+    }
+  ]
 }

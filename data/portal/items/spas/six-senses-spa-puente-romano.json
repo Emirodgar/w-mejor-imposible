@@ -50,5 +50,64 @@
     "autor": "Unsplash",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del spa en Google Maps, y opiniones de clientes en revistas de bienestar, blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.3,
+        "resenas": 38
+      },
+      "resumen": {
+        "es": "Los clientes del Six Senses Spa de Puente Romano destacan sobre todo su circuito de aguas, con piscina de hidroterapia, piscina fría, vapor de hierbas, sauna y hammam, y unas cabinas de tratamiento muy cuidadas. Los terapeutas reciben elogios con nombre propio. Las críticas apuntan al precio de los tratamientos y a una zona termal compacta que se llena en horas punta."
+      },
+      "destacan": [
+        {
+          "es": "La zona de aguas completa: hidroterapia, piscina fría, duchas de sensaciones, vapor de hierbas, sauna y hammam."
+        },
+        {
+          "es": "Cabinas de masaje muy bonitas y una carta amplia que se adapta a cada cliente."
+        },
+        {
+          "es": "Rituales largos con dos terapeutas a la vez y vistas al Mediterráneo."
+        },
+        {
+          "es": "Momentos en los que reservan el circuito en exclusiva para una persona o una pareja."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Abre a clientes externos: el acceso a la zona de aguas costaba 90 € la hora o 180 € medio día para no huéspedes, algo menos para huéspedes."
+        },
+        {
+          "es": "Ir antes de las 10:00 o después de las 16:00 para evitar la hora punta."
+        },
+        {
+          "es": "El horario es más amplio en verano que en invierno."
+        },
+        {
+          "es": "Una fuente de 2026 habla de obras en la zona termal y las cabinas: confirmar antes de reservar."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio de los tratamientos, que algunos ven alto para lo que reciben (un masaje de 50 minutos rondaba los 235 € en 2024)."
+        },
+        {
+          "es": "La zona termal es compacta y se llena en horas punta."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca sobre todo circuito de aguas y ambiente en Marbella, más que un tratamiento estrella."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/1849789/six-senses-spa",
+        "https://www.puenteromano.com/spa-wellness",
+        "https://dinewithjp.com/puente-romano-beach-resort-review"
+      ]
+    }
+  ]
 }

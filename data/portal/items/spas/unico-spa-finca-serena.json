@@ -50,5 +50,60 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.unicohotels.com/"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "opiniones de clientes en revistas de bienestar, blogs de viaje y agregadores de reseñas (el spa no tiene ficha propia en Google Maps: la del hotel mezcla estancia, restaurantes y spa)"
+      },
+      "resumen": {
+        "es": "Los clientes del Único Spa de Finca Serena destacan unos masajes que algunos consideran de los mejores de su vida, con aceites de lavanda y romero de la propia finca, en un spa pequeño y tranquilo en pleno campo mallorquín. Las críticas son pocas y puntuales: alguna cita que no se reservó como se había prometido y un espacio reducido."
+      },
+      "destacan": [
+        {
+          "es": "Masajes muy elogiados, con aceites de lavanda y romero cultivados en la finca."
+        },
+        {
+          "es": "Productos Natura Bissé y Comfort Zone."
+        },
+        {
+          "es": "Piscina interior climatizada, sauna, hammam y terraza, en un entorno rural muy tranquilo."
+        },
+        {
+          "es": "Yoga y actividades de bienestar dentro de la finca."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar los masajes con antelación y confirmarlos antes de llegar."
+        },
+        {
+          "es": "Hay pases de día para externos a través de plataformas, con desayuno y acceso al spa (unos 185 € por persona)."
+        },
+        {
+          "es": "El hotel es solo para adultos; la edad mínima del spa varía entre 14 y 16 años según la fuente."
+        },
+        {
+          "es": "El hotel cierra parte del invierno: comprobar fechas."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Alguna cita de spa que no se había reservado como se prometió."
+        },
+        {
+          "es": "Un spa pequeño, con pocas cabinas."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que buscan un retiro rural y tranquilo en el interior de Mallorca."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/399709",
+        "https://theartsshelf.com/2026/03/28/finca-serena-mallorca-review",
+        "https://www.unicohotels.com/en/finca-serena-mallorca/hotel-spa-majorca"
+      ]
+    }
+  ]
 }

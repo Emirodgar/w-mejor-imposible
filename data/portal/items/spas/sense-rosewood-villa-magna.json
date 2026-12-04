@@ -49,5 +49,64 @@
     "autor": "Unsplash",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del spa en Google Maps, y opiniones de clientes en revistas de bienestar, blogs de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 19
+      },
+      "resumen": {
+        "es": "Los clientes de Sense, el spa del Rosewood Villa Magna, destacan sobre todo el hammam de mármol y su ritual tradicional, y unos terapeutas que muchos consideran de los mejores de Madrid. El trato personalizado, con explicaciones y la opción de ajustar intensidad, música o temperatura, también se repite. La única crítica habitual es que el spa es pequeño."
+      },
+      "destacan": [
+        {
+          "es": "El ritual de hammam en mármol, con jabón negro, guante kessa y estiramientos, el tratamiento más elogiado."
+        },
+        {
+          "es": "Terapeutas con nombre propio en casi todas las reseñas y masajes que se ajustan en todo momento a cada cliente."
+        },
+        {
+          "es": "Un espacio pequeño pero muy bien distribuido, con sauna, jacuzzi e infusiones en la zona de descanso."
+        },
+        {
+          "es": "Propuestas originales, como un paseo por el Retiro seguido de un masaje de piernas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En 2026 el ritual de hammam de 60 minutos costaba unos 225 €; hay una versión privada de 30 minutos."
+        },
+        {
+          "es": "Reservar con antelación y llegar 20-30 minutos antes; cancelar con menos de 12 horas se cobra entero."
+        },
+        {
+          "es": "Solo para mayores de 18 años."
+        },
+        {
+          "es": "No hay pase de día publicado: el acceso va ligado a un tratamiento."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El spa es pequeño y limita el aforo."
+        },
+        {
+          "es": "Precios de hotel de gran lujo en el centro de Madrid."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una escapada urbana en pareja o para recuperarse de un viaje con hammam y masaje."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/6228699/sense-a-rosewood-spa",
+        "https://www.rosewoodhotels.com/es/villa-magna/wellness/spa/treatment-menu",
+        "https://www.mrandmrssmith.com/luxury-hotels/rosewood-villa-magna"
+      ]
+    }
+  ]
 }

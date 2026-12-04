@@ -43,5 +43,74 @@
     "autor": "Unsplash",
     "licencia": "Propia",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha de SHA en Google Maps (que cubre toda la clínica: estancia, programas médicos y spa), y opiniones de clientes en blogs de viaje, prensa y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 257
+      },
+      "resumen": {
+        "es": "Los clientes de SHA valoran sobre todo que la estancia empiece con un diagnóstico médico completo y siga con un programa a medida que combina medicina integrativa, nutrición y tratamientos de bienestar. La cocina macrobiótica sorprende para bien a casi todos, y varios médicos y terapeutas reciben elogios con nombre propio. Las críticas apuntan a los extras que encarecen la factura, cierta presión comercial en las consultas, un ambiente más clínico que de spa y habitaciones que piden renovación."
+      },
+      "destacan": [
+        {
+          "es": "El diagnóstico inicial: composición corporal, fuerza, estrés, cognición y otros marcadores."
+        },
+        {
+          "es": "Una carta de terapias muy amplia: acupuntura, crioterapia, presoterapia, fotobiomodulación o baños de arena."
+        },
+        {
+          "es": "La cocina macrobiótica y mediterránea, con varios niveles de exigencia, que casi todos elogian."
+        },
+        {
+          "es": "Médicos y terapeutas citados por su nombre, y las vistas a Sierra Helada y la bahía."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "No hay pase de día: se accede reservando un programa con alojamiento."
+        },
+        {
+          "es": "Los programas cortos parten de unos 1.800 € (referencia de 2023) y los de una semana superan con facilidad los 9.000 €; los análisis y suplementos se cobran aparte."
+        },
+        {
+          "es": "Quien repite recomienda una semana o más para notar resultados."
+        },
+        {
+          "es": "Primavera y principio de verano se llenan: reservar con antelación, a veces con descuento."
+        },
+        {
+          "es": "A principios de 2026 hubo obras en piscina, sauna y jacuzzi: preguntar por el estado de la hidroterapia."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Extras caros que inflan la factura y sensación de venta en algunas consultas."
+        },
+        {
+          "es": "Ambiente clínico e impersonal, que en solitario puede resultar frío."
+        },
+        {
+          "es": "Habitaciones algo anticuadas para el precio."
+        },
+        {
+          "es": "Algún cliente echa en falta proteína y variedad en el menú."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca un programa médico de pérdida de peso, longevidad o desconexión del estrés, más que un spa de relax."
+      },
+      "fuentes": [
+        "https://www.healingholidays.com/blog/sha-spain-review-by-lisa-hart",
+        "https://www.healingholidays.com/blog/sha-spain-review-by-angelica-cerruti",
+        "https://wanderlog.com/place/details/392970",
+        "https://shawellness.com/en/programs-packs/"
+      ]
+    }
+  ]
 }
