@@ -44,5 +44,67 @@
     "origen": "propia",
     "fuente": "https://www.aponiente.com/"
   },
-  "web_oficial": "https://www.aponiente.com/"
+  "web_oficial": "https://www.aponiente.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 2167
+      },
+      "resumen": {
+        "es": "Los clientes de Aponiente valoran sobre todo a la sala, que el propio restaurante llama «tripulación», y la experiencia de descubrir la marisma de la bahía de Cádiz antes de sentarse. La cocina de Ángel León gira en torno al mar: plancton, algas, pescados de descarte y productos de la marisma. Es de las experiencias más elogiadas del TOP10, pero el sabor marino intenso y la relación entre cantidad y precio dividen opiniones."
+      },
+      "destacan": [
+        {
+          "es": "La experiencia empieza fuera: los aperitivos se sirven al aire libre, en la marisma junto al antiguo molino de mareas, y el menú sigue después en el salón del molino. Con mal tiempo todo pasa al interior."
+        },
+        {
+          "es": "El plancton marino aparece en varios pases; el pan o brioche de plancton es de lo más recordado."
+        },
+        {
+          "es": "Platos que se repiten en las opiniones: tortillita de camarones, tarta tatin de algas, morena, cañaíllas y lubina con vinagreta de manzanilla."
+        },
+        {
+          "es": "La sala y los sumilleres reciben elogios casi unánimes, sobre todo por su conocimiento de los vinos de Jerez."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar con antelación y avisar de intolerancias: los comensales cuentan que adaptan el menú sin problema."
+        },
+        {
+          "es": "Hay varios maridajes (uno de vinos del entorno y otro internacional). Si se bebe vino, la mayoría recomienda hacerlo."
+        },
+        {
+          "es": "Calcular unas tres horas en la mesa y planificar alojamiento en El Puerto de Santa María si se viene de lejos."
+        },
+        {
+          "es": "Quien quiera probar la cocina de Ángel León con menos gasto tiene su taberna en la misma ciudad."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio genera críticas: el menú rondaba los 310 € en 2025 y algunas opiniones de 2026 hablan de cifras cercanas a 400 €, con maridajes desde unos 220 €."
+        },
+        {
+          "es": "Hay quien sale con hambre o echa en falta proteína de más valor; el sabor marino del plancton y las algas no gusta a todos."
+        },
+        {
+          "es": "Algunas reseñas critican el ruido del comedor y un ritmo de servicio atropellado en la parte interior."
+        }
+      ],
+      "para_quien": {
+        "es": "Para curiosos de la cocina del mar y de la sostenibilidad, y para celebraciones. Menos para quien busca raciones generosas o marisco clásico."
+      },
+      "fuentes": [
+        "https://thefinediningjournal.com/aponiente-2026-review-angel-leon-el-puerto/",
+        "https://www.gastroranking.es/r/aponiente_3722",
+        "https://yendoporlavida.com/aponiente-chef-del-mar-el-puerto-de-santa-maria/"
+      ]
+    }
+  ]
 }

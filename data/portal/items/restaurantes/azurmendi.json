@@ -44,5 +44,67 @@
     "origen": "propia",
     "fuente": "https://www.azurmendi.restaurant/"
   },
-  "web_oficial": "https://www.azurmendi.restaurant/"
+  "web_oficial": "https://www.azurmendi.restaurant/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 1964
+      },
+      "resumen": {
+        "es": "Lo que más recuerdan los clientes de Azurmendi es el recorrido: un picnic de bienvenida, paso por la cocina, el invernadero y, al final, el comedor acristalado sobre el valle. La cocina de Eneko Atxa se describe como vasca, de producto y muy cuidada, con un servicio cercano. Las críticas apuntan al maridaje y a una venta insistente de extras."
+      },
+      "destacan": [
+        {
+          "es": "El picnic en cesta de la entrada es el momento más citado, seguido de los bocados entre las plantas del invernadero."
+        },
+        {
+          "es": "Platos que se repiten: bogavante, huevo trufado, quisquillas, ostra con granizado de algas (que divide opiniones) y los tomates de su huerta."
+        },
+        {
+          "es": "Eneko Atxa suele pasar por las mesas, y en la cocina el equipo saluda al unísono a cada grupo."
+        },
+        {
+          "es": "El edificio y su enfoque sostenible forman parte de la experiencia para muchos clientes."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Ir con poco desayunado: varios comensales salen llenos incluso con el menú corto."
+        },
+        {
+          "es": "El inicio del recorrido va rápido; el ritmo se relaja ya en la mesa. Calcular unas tres horas."
+        },
+        {
+          "es": "Está a unos 20 minutos en coche de Bilbao. Si se va en taxi, conviene pactar la hora de recogida."
+        },
+        {
+          "es": "Avisar de alergias al reservar. Hay maridajes de vino, de cócteles y sin alcohol."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El maridaje de vino recibe críticas por precio (desde unos 150 €) y por copas escasas o servidas a destiempo."
+        },
+        {
+          "es": "Algunos clientes de 2026 se sintieron presionados para pedir el menú largo, champán o extras caros."
+        },
+        {
+          "es": "Para parte de los comensales sobran platos y los postres quedan por debajo del resto."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una ocasión especial combinada con una escapada a Bilbao, y para quien valora la arquitectura y la sostenibilidad tanto como el plato."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/31198/azurmendi-jatetxea",
+        "https://www.gastroranking.es/r/azurmendi-gastronomico_19250",
+        "https://voyag.art/review-azurmendi-bilbao/"
+      ]
+    }
+  ]
 }

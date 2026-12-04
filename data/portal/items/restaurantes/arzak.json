@@ -44,5 +44,64 @@
     {
       "es": "Michelin sitúa el edificio en el número 273 de la avenida Alcalde José Elosegi, en San Sebastián. Reserva y trato directo con la casa, sin intermediarios."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 2167
+      },
+      "resumen": {
+        "es": "Quienes comen en Arzak destacan una cocina vasca reconocible llevada a la alta cocina, sin espectáculo, y un servicio cercano en el que Elena Arzak pasa por las mesas. Lo que más se valora es que el menú degustación permite elegir en varios pases y que se sale saciado sin exceso. Las críticas se centran en que, para un tres estrellas, algunos platos resultan correctos sin más."
+      },
+      "destacan": [
+        {
+          "es": "El menú degustación deja elegir entre pescado y carne en algunos pases, y al final se entrega impreso el menú que ha comido cada uno."
+        },
+        {
+          "es": "Platos más citados: el huevo «frito» salino que se termina con un caldo, el carabinero, las kokotxas, el pichón y los postres de chocolate."
+        },
+        {
+          "es": "Elena Arzak saluda mesa por mesa y algunos comensales visitan la cocina o la bodega, que guarda una colección de vinos muy amplia."
+        },
+        {
+          "es": "La sala se describe como profesional, cálida y sin pretensiones."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar con dos o tres meses de antelación para fin de semana; el mediodía entre semana es más fácil. Llamar directamente al restaurante también funciona."
+        },
+        {
+          "es": "Adaptan el menú a dietas vegetarianas, veganas y de embarazo si se avisa."
+        },
+        {
+          "es": "El menú costaba 315 € sin bebida en 2025-2026; con una botella de vino, varios clientes hablan de 350 a 400 € por persona."
+        },
+        {
+          "es": "Dejarse aconsejar por la sumiller: varias reseñas destacan la buena relación calidad-precio de sus recomendaciones."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Algunas mesas están juntas o en zona de paso y el comedor resulta pequeño para el nivel del restaurante."
+        },
+        {
+          "es": "Parte de los comensales encuentra platos correctos sin más y compara el precio con lo que ofrecen los bares de pintxos de San Sebastián."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca un clásico de la cocina vasca con trato familiar, y para celebraciones en familia. Quien quiera la vanguardia más arriesgada suele preferir otros restaurantes."
+      },
+      "fuentes": [
+        "https://foodle.pro/restaurants/san-sebastian/restaurante-arzak",
+        "https://wanderlog.com/place/details/367968",
+        "https://www.restaurantguru.com/Arzak-San-Sebastian"
+      ]
+    }
   ]
 }

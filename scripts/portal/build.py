@@ -1037,6 +1037,42 @@ def build_item(ref):
     faq_ld = {"@type": "FAQPage", "@id": SITE + u(path) + '#faq', "inLanguage": LANG, "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a + ''.join(' ' + (h if h.startswith('http') else SITE + h) for _, h in links)}}
         for q, a, links in qa]}
+    # opiniones de clientes: lista acumulativa de lecturas fechadas; se publica la más reciente
+    op_block = ''
+    op = max(it['opiniones'], key=lambda x: x['revisado']) if it.get('opiniones') else None
+    if op:
+        g = op.get('google')
+        meta = ui('op.meta', f=fmt_fecha(op['revisado']), m=t(op['muestra']))
+        if g:
+            nota = f'{g["nota"]:.1f}'.replace('.', ',') if LANG in ('es', 'fr', 'de', 'pt', 'it') else f'{g["nota"]:.1f}'
+            meta += ' ' + ui('op.google', r=nota, c=f'{g["resenas"]:,}'.replace(',', '.' if LANG != 'en' else ','))
+        def op_list(key, xs):
+            if not xs:
+                return ''
+            li = ''.join(f'\n            <li>{e(t(x))}</li>' for x in xs)
+            return f'\n        <h3>{e(ui(key))}</h3>\n        <ul class="guia-lista">{li}\n        </ul>'
+        op_src = ''
+        if op.get('fuentes'):
+            op_src = (f'\n        <p class="op-src">{e(ui("op.sources"))} ' + ', '.join(
+                f'<a href="{e(x)}" rel="noopener">{e(dominio_corto(x))}</a>' for x in op['fuentes']) + '</p>')
+        para = f'\n        <h3>{e(ui("op.who"))}</h3>\n        <p>{e(t(op["para_quien"]))}</p>' if op.get('para_quien') else ''
+        op_block = (f'\n    <section class="wrap prose op" id="opiniones">\n        <h2>{e(ui("op.title"))}</h2>'
+                    f'\n        <p class="op-meta">{e(meta)}</p>\n        <p>{e(t(op["resumen"]))}</p>'
+                    f'{op_list("op.highlights", op.get("destacan"))}{op_list("op.tips", op.get("consejos"))}'
+                    f'{op_list("op.cons", op.get("pegas"))}{para}{op_src}\n    </section>')
+        qa.append((ui('op.q.say', n=name), t(op['resumen']), []))
+        if op.get('consejos'):
+            qa.append((ui('op.q.tips', n=name), ' '.join(t(x) for x in op['consejos']), []))
+        if op.get('pegas'):
+            qa.append((ui('op.q.cons', n=name), ' '.join(t(x) for x in op['pegas']), []))
+        faq_html = ''.join(
+            f'\n        <h3>{e(q)}</h3>\n        <p>{e(a)}' + ''.join(f' <a href="{e(h)}">{e(l_)}</a>' for l_, h in links) + '</p>'
+            for q, a, links in qa)
+        faq_block = f'\n    <section class="wrap prose ev-faq" id="preguntas">\n        <h2>{e(ui("ev.page.faq"))}</h2>{faq_html}\n    </section>'
+        faq_ld["mainEntity"] = [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a + ''.join(' ' + (h if h.startswith('http') else SITE + h) for _, h in links)}}
+            for q, a, links in qa]
+        page_node["citation"] = list(dict.fromkeys((it.get('fuentes') or []) + op.get('fuentes', [])))
     ctx_block = ''
     if it.get('contexto'):
         paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in it['contexto'])
@@ -1051,7 +1087,7 @@ def build_item(ref):
         <p class="lead-text">{e(why)}</p>
         <p class="item-spec">{e(spec)}</p>{rank_line}
         {save_btn(it['id'])}
-    </section>{photo}{ctx_block}
+    </section>{photo}{ctx_block}{op_block}
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>

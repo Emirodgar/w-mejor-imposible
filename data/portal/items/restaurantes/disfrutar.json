@@ -47,5 +47,70 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.disfrutarbarcelona.com/"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 40 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 3889
+      },
+      "resumen": {
+        "es": "Los clientes de Disfrutar destacan la creatividad con humor de sus tres chefs y un menú de más de 25 pases que sorprende de principio a fin. La sala y los sumilleres reciben muchos elogios. Las críticas apuntan al comedor, con mesas juntas y ruido, y a unos postres por debajo de lo salado."
+      },
+      "destacan": [
+        {
+          "es": "El panchino relleno de caviar y crema agria es el plato más citado."
+        },
+        {
+          "es": "Otros que se repiten: el sándwich de gazpacho, las olivas o el pesto multiesféricos, la yema dorada con carabinero y el pichón."
+        },
+        {
+          "es": "Los sumilleres asesoran también el vino a la carta según el presupuesto de cada mesa."
+        },
+        {
+          "es": "Para grupos pequeños existe la «Mesa Viva», una mesa privada en la planta baja que se reserva aparte."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En la primera visita, la mayoría recomienda el menú Clásico, que recoge platos de su historia."
+        },
+        {
+          "es": "Reservar con mucha antelación (hay quien lo hizo con casi un año) o apuntarse a la lista de espera por si hay cancelaciones."
+        },
+        {
+          "es": "Avisar de alergias al reservar: los comensales cuentan que adaptan el menú."
+        },
+        {
+          "es": "Si se necesita una pausa, pedirla con dos o tres pases de antelación. Calcular unas cuatro o cinco horas."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Mesas juntas, ruido y una sala que muchos encuentran fría para el precio (el menú Clásico costaba 315 € en 2026)."
+        },
+        {
+          "es": "Los postres son lo que menos convence a varios comensales."
+        },
+        {
+          "es": "Algunos notan demasiados camareros distintos o un servicio muy encima de la mesa."
+        },
+        {
+          "es": "Al ser un menú tan largo, con mucho mar, huevo y texturas heladas, hay quien termina cansado."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca cocina técnica, lúdica y sorprendente. Menos para quien quiere intimidad o un comedor con encanto."
+      },
+      "fuentes": [
+        "https://laviezine.com/1364263/disfrutar-barcelona-es-july-4-2025/",
+        "https://miseenscene.blog/review/disfrutar-the-living-table-2025-10/",
+        "https://ministryoffoodies.com/disfrutar/"
+      ]
+    }
+  ]
 }

@@ -2406,5 +2406,93 @@
   "de": "Die von uns geprüften Quellen sind {d}.",
   "pt": "As fontes que consultámos são {d}.",
   "it": "Le fonti che abbiamo consultato sono {d}."
+ },
+ "op.title": {
+  "es": "Lo que dicen los clientes",
+  "en": "What guests say",
+  "fr": "Ce qu'en disent les clients",
+  "de": "Was Gäste sagen",
+  "pt": "O que dizem os clientes",
+  "it": "Cosa dicono i clienti"
+ },
+ "op.meta": {
+  "es": "Síntesis propia, revisada el {f}, de {m}.",
+  "en": "Our own synthesis, reviewed on {f}, of {m}.",
+  "fr": "Synthèse réalisée par nos soins, revue le {f}, à partir de {m}.",
+  "de": "Eigene Zusammenfassung, geprüft am {f}, aus {m}.",
+  "pt": "Síntese própria, revista em {f}, de {m}.",
+  "it": "Sintesi nostra, rivista il {f}, di {m}."
+ },
+ "op.google": {
+  "es": "En esa fecha su nota en Google Maps era de {r} sobre 5 con {c} reseñas.",
+  "en": "On that date its Google Maps rating was {r} out of 5 from {c} reviews.",
+  "fr": "À cette date, sa note sur Google Maps était de {r} sur 5 pour {c} avis.",
+  "de": "An diesem Tag lag die Bewertung bei Google Maps bei {r} von 5 aus {c} Rezensionen.",
+  "pt": "Nessa data, a classificação no Google Maps era de {r} em 5, com {c} avaliações.",
+  "it": "A quella data il voto su Google Maps era {r} su 5 con {c} recensioni."
+ },
+ "op.highlights": {
+  "es": "Lo que más se repite",
+  "en": "What comes up most",
+  "fr": "Ce qui revient le plus",
+  "de": "Was am häufigsten genannt wird",
+  "pt": "O que mais se repete",
+  "it": "Ciò che ricorre di più"
+ },
+ "op.tips": {
+  "es": "Consejos de quien ha ido",
+  "en": "Tips from people who have been",
+  "fr": "Conseils de ceux qui y sont allés",
+  "de": "Tipps von Gästen, die dort waren",
+  "pt": "Conselhos de quem já foi",
+  "it": "Consigli di chi c'è stato"
+ },
+ "op.cons": {
+  "es": "Lo que conviene saber",
+  "en": "Worth knowing",
+  "fr": "Bon à savoir",
+  "de": "Gut zu wissen",
+  "pt": "O que convém saber",
+  "it": "Da sapere"
+ },
+ "op.who": {
+  "es": "Para quién es",
+  "en": "Who it is for",
+  "fr": "Pour qui",
+  "de": "Für wen",
+  "pt": "Para quem é",
+  "it": "Per chi è"
+ },
+ "op.sources": {
+  "es": "Opiniones consultadas además de Google Maps:",
+  "en": "Reviews consulted besides Google Maps:",
+  "fr": "Avis consultés en plus de Google Maps :",
+  "de": "Neben Google Maps geprüfte Meinungen:",
+  "pt": "Opiniões consultadas além do Google Maps:",
+  "it": "Opinioni consultate oltre a Google Maps:"
+ },
+ "op.q.say": {
+  "es": "¿Qué dicen los clientes de {n}?",
+  "en": "What do guests say about {n}?",
+  "fr": "Que disent les clients de {n} ?",
+  "de": "Was sagen Gäste über {n}?",
+  "pt": "O que dizem os clientes de {n}?",
+  "it": "Cosa dicono i clienti di {n}?"
+ },
+ "op.q.tips": {
+  "es": "¿Qué consejos dan quienes han ido a {n}?",
+  "en": "What tips do people who have been to {n} give?",
+  "fr": "Quels conseils donnent ceux qui sont allés à {n} ?",
+  "de": "Welche Tipps geben Gäste, die bei {n} waren?",
+  "pt": "Que conselhos dão as pessoas que já foram a {n}?",
+  "it": "Quali consigli dà chi è stato da {n}?"
+ },
+ "op.q.cons": {
+  "es": "¿Qué critican los clientes de {n}?",
+  "en": "What do guests criticise about {n}?",
+  "fr": "Que reprochent les clients à {n} ?",
+  "de": "Was kritisieren Gäste an {n}?",
+  "pt": "O que criticam os clientes de {n}?",
+  "it": "Cosa criticano i clienti di {n}?"
  }
 }

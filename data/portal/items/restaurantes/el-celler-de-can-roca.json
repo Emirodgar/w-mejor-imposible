@@ -42,5 +42,63 @@
     "origen": "propia",
     "fuente": "https://cellercanroca.com/"
   },
-  "web_oficial": "https://cellercanroca.com/"
+  "web_oficial": "https://cellercanroca.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 40 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 4807
+      },
+      "resumen": {
+        "es": "El Celler de Can Roca tiene opiniones muy positivas y pocas críticas. Lo más repetido es el trato cercano de los tres hermanos Roca, que pasan por las mesas, los postres de Jordi Roca y el maridaje de Josep Roca. Las pegas, minoritarias, hablan del precio y de algún altibajo en un menú muy largo."
+      },
+      "destacan": [
+        {
+          "es": "Los postres de Jordi Roca, como el carro de dulces o el postre que se toma con gafas de realidad virtual, son lo más recordado."
+        },
+        {
+          "es": "El menú Festival, de más de 40 pases, empieza con aperitivos que evocan los viajes de los Roca por el mundo."
+        },
+        {
+          "es": "Platos citados: gamba de Palamós, lenguado, el bonsái de olivo con aceitunas y los panes."
+        },
+        {
+          "es": "Los hermanos suelen saludar en las mesas y algunos comensales visitan la cocina y la bodega."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar con unos 11 meses de antelación o apuntarse a la lista de espera."
+        },
+        {
+          "es": "Hacer el maridaje es lo más recomendado; hay quien lo comparte entre dos porque son muchos vinos."
+        },
+        {
+          "es": "Llegar algo antes: el recibimiento es en el patio o la terraza. Calcular entre cuatro y cinco horas."
+        },
+        {
+          "es": "Adaptan el menú a restricciones y explican los platos en otros idiomas si se pide."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "El precio (unos 320 € el menú y 160 € el maridaje, según reseñas de 2025) y algunos extras cobrados aparte."
+        },
+        {
+          "es": "En un menú tan largo, hay quien encuentra salsas parecidas, algún plato menor o un maridaje con demasiados blancos."
+        }
+      ],
+      "para_quien": {
+        "es": "Para celebraciones y aniversarios, y para amantes de la cocina creativa y del vino."
+      },
+      "fuentes": [
+        "https://foodle.pro/intrepidglutton/meals/germans-sabat/el-celler-de-can-roca-1/41876",
+        "https://mundobirruno.blogspot.com/2019/12/el-celler-de-can-roca-girona.html"
+      ]
+    }
+  ]
 }

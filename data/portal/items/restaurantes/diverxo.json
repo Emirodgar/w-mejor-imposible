@@ -48,5 +48,68 @@
     "licencia_url": "https://creativecommons.org/licenses/by/2.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:DiverXO_AV4A3498_(39601796080).jpg",
     "titulo": "File:DiverXO AV4A3498 (39601796080).jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 40 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 3365
+      },
+      "resumen": {
+        "es": "DiverXO divide más que otros tres estrellas. Sus clientes destacan la puesta en escena, la privacidad de las mesas, un servicio muy atento y la cocina de Dabiz Muñoz, intensa y con influencias de Asia y Sudamérica. La queja que más se repite es el precio, que subió a 450 € sin bebida, y hay quien siente que la creatividad pesa más que el disfrute."
+      },
+      "destacan": [
+        {
+          "es": "El comedor con cortinas que separan las mesas y dan intimidad, y una vajilla y decoración muy teatrales."
+        },
+        {
+          "es": "Cada pase llega con una lámina dibujada a modo de boceto que explica el plato."
+        },
+        {
+          "es": "Sabores intensos, con especias y picante; se citan el ceviche, los platos con cangrejo de río y los mochis finales."
+        },
+        {
+          "es": "La sala, con unas 60 personas para menos de 40 comensales, y el sumiller reciben muchos elogios."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Conseguir la reserva antes de organizar el viaje."
+        },
+        {
+          "es": "Calcular de tres horas y media a cinco. Las raciones parecen pequeñas, pero se sale servido."
+        },
+        {
+          "es": "Si no se bebe alcohol, se puede sustituir el maridaje por pases de su menú líquido."
+        },
+        {
+          "es": "Según la prensa, en 2026 estrenó un formato con un menú sólido y otro líquido: conviene confirmar precios al reservar."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "La crítica principal es el precio: 450 € sin bebida desde 2025, vinos desde unos 100 € la botella y extras caros."
+        },
+        {
+          "es": "Para algunos, demasiados elementos por plato y saturación de sabores intensos o picantes."
+        },
+        {
+          "es": "Hay quien echa en falta más postres y quien critica que el chef no pase por todas las mesas."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca espectáculo y cocina de autor arriesgada, y para celebraciones. No es para paladares clásicos ni para quien quiere cocina de confort."
+      },
+      "fuentes": [
+        "https://www.gastroranking.es/r/diverxo_41",
+        "https://ministryoffoodies.com/diverxo/",
+        "https://foodle.pro/talesonthetable/meals/madrid/diverxo-1/45696",
+        "https://madridsecreto.co/en/dabiz-munoz-revolutionizes-diverxo-with-his-latest-e900-menu-we-wanted-it-to-be-a-roller-coaster/"
+      ]
+    }
+  ]
 }

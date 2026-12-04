@@ -48,5 +48,70 @@
     {
       "es": "En 2026 The World's 50 Best lo coloca primero del mundo y también lo premia como mejor restaurante de Europa. Sustituye a Maido, el restaurante de Lima que fue número uno en 2025."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 40 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.3,
+        "resenas": 1978
+      },
+      "resumen": {
+        "es": "Los clientes de Etxebarri coinciden en que lo extraordinario es el producto y el dominio de la brasa de Bittor Arginzoniz, en una casa rural sin ceremonia y con muy pocas explicaciones de los platos. La chuleta de vaca madurada es lo más citado. Las críticas se reparten entre un servicio irregular para su fama, un menú que va de menos a más y lo difícil que es conseguir mesa."
+      },
+      "destacan": [
+        {
+          "es": "La chuleta de vaca vieja madurada aparece en casi todas las opiniones como el mejor plato."
+        },
+        {
+          "es": "Otros platos que se repiten: gamba de Palamós, besugo, chorizo de la casa, caviar a la brasa con mantequilla ahumada y el helado de leche reducida con remolacha."
+        },
+        {
+          "es": "Muchos añaden el bogavante, que se pide fuera del menú, y lo citan entre lo mejor de la comida."
+        },
+        {
+          "es": "Los sumilleres, Mohamed y Paul (hijo de Bittor), aconsejan bien y sin juzgar el presupuesto; varios consideran razonables los precios de la bodega."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "La mayoría consigue mesa por una cancelación: hay que solicitarla en la web y estar atento al aviso, que suele llegar con poco plazo y con pago por adelantado."
+        },
+        {
+          "es": "Calcular una comida larga, de cuatro a seis horas, y llegar con tiempo para tomar algo en el bar de la planta baja."
+        },
+        {
+          "es": "Hace falta coche o taxi: Axpe está a unos 45 minutos de Bilbao."
+        },
+        {
+          "es": "Sin reserva, el bar de abajo sirve raciones; los domingos conviene llegar a la apertura."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Es la queja más repetida: el servicio no siempre está a la altura (agua sin servir, ritmo irregular, olvidos)."
+        },
+        {
+          "es": "El menú costaba unos 280 € sin bebida en 2024-2025 y algunos lo ven caro para una cocina tan austera."
+        },
+        {
+          "es": "Varios comensales cuentan solicitudes de reserva o correos que nunca obtuvieron respuesta."
+        },
+        {
+          "es": "Los primeros pases son más irregulares que los últimos: el menú va de menos a más."
+        }
+      ],
+      "para_quien": {
+        "es": "Para amantes del producto y de la brasa. No es para quien busca técnica de vanguardia o una experiencia con relato."
+      },
+      "fuentes": [
+        "https://www.gastroranking.es/r/etxebarri_20716/",
+        "https://foodtourist.com/etxebarri/",
+        "https://joinpearl.co/blogs/inside-asador-etxebarri-booking-the-visit-thats-worth-it"
+      ]
+    }
   ]
 }

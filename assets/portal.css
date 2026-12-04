@@ -532,3 +532,7 @@ table.cal tbody th { font-weight: 500; }
 .guia-lista li { margin: 0 0 10px; font-size: 17px; }
 .guia-rel { display: flex; flex-wrap: wrap; gap: 12px; }
 @media (max-width: 560px) { .guia-pasos li { padding-left: 50px; } .guia-pasos h3 { font-size: 22px; } }
+.op h3 { margin: 26px 0 10px; font-family: var(--serif); font-weight: 500; font-size: 24px; line-height: 1.25; }
+.op .op-meta { font-size: 14px; color: var(--muted); }
+.op .op-src { margin-top: 18px; font-size: 14px; color: var(--muted); }
+.op .op-src a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }

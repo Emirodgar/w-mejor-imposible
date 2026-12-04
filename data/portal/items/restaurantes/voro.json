@@ -41,5 +41,64 @@
     "origen": "propia",
     "fuente": "https://vororestaurant.com/"
   },
-  "web_oficial": "https://vororestaurant.com/"
+  "web_oficial": "https://vororestaurant.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 332
+      },
+      "resumen": {
+        "es": "Voro tiene una de las notas más altas del TOP10 y muy pocas críticas. Los clientes destacan la cocina de Álvaro Salazar, que mezcla la memoria mallorquina y la andaluza en un menú largo y preciso, y una sala y un equipo de sumilleres muy elogiados. Casi todas las opiniones son anteriores a la tercera estrella Michelin de la Guía 2027."
+      },
+      "destacan": [
+        {
+          "es": "El menú ronda los 28-29 pases en unas tres horas, y cada pase se entrega en una tarjeta que el cliente se lleva."
+        },
+        {
+          "es": "Sabores reconocibles de Mallorca y Andalucía en clave creativa; el bogavante y los postres salen a menudo en las opiniones."
+        },
+        {
+          "es": "El maridaje se considera original, con vinos regionales y también sake."
+        },
+        {
+          "es": "El chef trabaja en cocina vista y suele acercarse a las mesas; tienen detalles en cumpleaños y aniversarios."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Está dentro del resort Cap Vermell, en Canyamel: muchos clientes lo combinan con una estancia en el hotel."
+        },
+        {
+          "es": "Abre en temporada y solo para cenar; según las guías de 2026, la reserva exige un depósito por persona que se descuenta de la cuenta."
+        },
+        {
+          "es": "Preguntar el precio antes de pedir vino por copas: es la queja más concreta de los clientes."
+        },
+        {
+          "es": "Si el ritmo se hace largo, la sala ofrece una pausa a mitad del menú."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "No suelen admitir cambios en el menú y no hay versión vegetariana."
+        },
+        {
+          "es": "Para algunos son demasiados platos y cuesta llegar al postre."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas y celebraciones, y para huéspedes del resort. Menos para vegetarianos o para quien prefiere elegir platos."
+      },
+      "fuentes": [
+        "https://majorque.org/en/best-restaurants-mallorca/voro/",
+        "https://www.countryandtownhouse.com/travel/voro-review-cap-vermell-mallorca/",
+        "https://adictaalacarta.com/voro/"
+      ]
+    }
+  ]
 }

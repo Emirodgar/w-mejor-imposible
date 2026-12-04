@@ -44,5 +44,64 @@
     {
       "es": "Varias fuentes sitúan sus dos estrellas desde 2006."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-04",
+      "muestra": {
+        "es": "unas 30 reseñas recientes de Google Maps (orden de relevancia) y de opiniones de comensales en blogs gastronómicos y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 3.7,
+        "resenas": 1237
+      },
+      "resumen": {
+        "es": "Mugaritz es el restaurante con las opiniones más divididas del TOP10: su nota en Google Maps es la más baja del ranking. El servicio se elogia casi siempre, incluso en las reseñas negativas, pero la comida, centrada en fermentaciones, texturas y conceptos, entusiasma a unos y decepciona a otros. La clave que repiten quienes lo disfrutan es ir sabiendo que es una experiencia experimental."
+      },
+      "destacan": [
+        {
+          "es": "El formato: más de 20 pases, muchos para comer con las manos, sin cubiertos ni pan, y un cuaderno para anotar impresiones."
+        },
+        {
+          "es": "La bienvenida en el jardín y el paso por la cocina; la propuesta cambia cada temporada tras meses de investigación."
+        },
+        {
+          "es": "Los maridajes, con vino, sidra, hidromiel, sake o jerez, y una opción sin alcohol con kombucha."
+        },
+        {
+          "es": "La sala, cercana y atenta, es lo más elogiado en casi todas las opiniones."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Ir con la mente abierta: aquí prima la exploración sobre el sabor reconocible."
+        },
+        {
+          "es": "Abre solo en temporada (aproximadamente de abril a octubre) y conviene reservar en cuanto se abre el plazo."
+        },
+        {
+          "es": "Calcular entre cuatro y cuatro horas y media. Adaptan el menú si se avisa de restricciones."
+        },
+        {
+          "es": "El menú costaba unos 319 € sin bebida en 2026; con maridaje y extras, varios clientes hablan de más de 400 € por persona."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Muchos comensales encuentran platos sin sabor o desagradables, sobre todo los fermentados."
+        },
+        {
+          "es": "Hay quien sale con hambre y a quien incomoda comer con las manos."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca una experiencia intelectual y sorprendente. No es para quien quiere producto y sabor clásico."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/449732",
+        "https://www.gastroranking.es/r/mugaritz_1065/",
+        "https://foodle.pro/restaurants/astigarraga/mugaritz-1"
+      ]
+    }
   ]
 }
