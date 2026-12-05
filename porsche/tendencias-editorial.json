@@ -1,5 +1,44 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:117393577960391666",
+    "url": "https://www.motor16.com/las-ultimas-noticias/recall-porsche-911-airbag-sin-choque/",
+    "source": "motor16.com",
+    "published": "2026-12-05T09:51:18Z",
+    "headline": "Campaña de revisión para más de 14.000 unidades de Porsche 911 y Panamera",
+    "excerpt": "Porsche ha llamado a revisión a 14.345 unidades del 911 y del Panamera por un cable pinzado en el volante que puede provocar la activación involuntaria del airbag del conductor.",
+    "category": "Modelos",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si tienes o vas a comprar una unidad de ocasión de estos modelos, verifica que la intervención gratuita en taller oficial figure ya completada en el historial del coche.",
+    "links": [
+      "fallos",
+      "inspeccion",
+      "garantia_approved"
+    ],
+    "week": "2026-W49"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:11572555582579086318",
+    "url": "https://www.autonext.co/news/porsche-sales-chief-matthias-becker-leaves",
+    "source": "AutoNext",
+    "published": "2026-12-05T07:38:17Z",
+    "headline": "Relevo comercial en Porsche: estrategia hacia menos versiones y precios más altos",
+    "excerpt": "La salida de la dirección de ventas marca una nueva directriz para la marca: simplificar la oferta reduciendo el número de variantes y elevar significativamente las tarifas de los modelos más exclusivos.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Los futuros compradores de modelos nuevos afrontarán catálogos más reducidos y precios de partida superiores, lo que a medio plazo podría sostener o encarecer la reventa en el mercado usado.",
+    "links": [
+      "precios_ocasion",
+      "financiacion",
+      "comparador"
+    ],
+    "week": "2026-W49"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:7675995128032617045",
     "url": "https://www.carscoops.com/2333397/porsche-911-gt3-gt1-tribute/",
     "source": "CarScoops",
