@@ -5,7 +5,16 @@
   <link href="https://mejorimposible.es/feed.xml" rel="self"/>
   <link href="https://mejorimposible.es/"/>
   <id>https://mejorimposible.es/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <entry>
+    <title>Barcelona Open Banc Sabadell (Trofeo Conde de Godó)</title>
+    <link href="https://mejorimposible.es/eventos/barcelona-open-banc-sabadell/"/>
+    <id>https://mejorimposible.es/eventos/barcelona-open-banc-sabadell/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>El Barcelona Open Banc Sabadell es un torneo oficial de tenis de categoría ATP 500 que se celebra del 10 al 18 de abril de 2027 en el Real Club de Tennis Barcelona-1899.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
+  </entry>
   <entry>
     <title>Gala de la Guía Michelin España 2027</title>
     <link href="https://mejorimposible.es/eventos/gala-michelin-2027-huesca/"/>
@@ -160,15 +169,6 @@
     <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
   </entry>
   <entry>
-    <title>Barcelona Open Banc Sabadell (Trofeo Conde de Godó)</title>
-    <link href="https://mejorimposible.es/eventos/barcelona-open-banc-sabadell/"/>
-    <id>https://mejorimposible.es/eventos/barcelona-open-banc-sabadell/</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <category term="Eventos"/>
-    <summary>Torneo ATP 500 de tenis sobre tierra batida que se juega cada abril en el Real Club de Tenis Barcelona.</summary>
-    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
-  </entry>
-  <entry>
     <title>Festival Cruïlla</title>
     <link href="https://mejorimposible.es/eventos/cruilla-barcelona/"/>
     <id>https://mejorimposible.es/eventos/cruilla-barcelona/</id>
@@ -196,21 +196,21 @@
     <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
   </entry>
   <entry>
-    <title>Porsche Macan de segunda mano: qué mirar, precios y versiones que compensan</title>
-    <link href="https://mejorimposible.es/porsche/porsche-macan-segunda-mano"/>
-    <id>https://mejorimposible.es/porsche/porsche-macan-segunda-mano</id>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="Porsche"/>
-    <summary>Guía para comprar un Porsche Macan de segunda mano en España - precios por año, versiones y motores, averías conocidas con su coste, qué revisar antes de firmar y qué Macan elegir según tu presupuesto.</summary>
-    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
-  </entry>
-  <entry>
     <title>Porsche Macan: guía de compra, versiones, precio y fiabilidad (2026)</title>
     <link href="https://mejorimposible.es/porsche/porsche-macan"/>
     <id>https://mejorimposible.es/porsche/porsche-macan</id>
     <updated>2026-09-29T00:00:00Z</updated>
     <category term="Porsche"/>
     <summary>Guía del Porsche Macan en España: versiones (Macan, 4, 4S, GTS, Turbo, S), precio, fiabilidad, problemas conocidos, costes de mantenimiento y qué año o versión comprar.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
+  </entry>
+  <entry>
+    <title>Porsche Macan de segunda mano: qué mirar, precios y versiones que compensan</title>
+    <link href="https://mejorimposible.es/porsche/porsche-macan-segunda-mano"/>
+    <id>https://mejorimposible.es/porsche/porsche-macan-segunda-mano</id>
+    <updated>2026-09-29T00:00:00Z</updated>
+    <category term="Porsche"/>
+    <summary>Guía para comprar un Porsche Macan de segunda mano en España - precios por año, versiones y motores, averías conocidas con su coste, qué revisar antes de firmar y qué Macan elegir según tu presupuesto.</summary>
     <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
   </entry>
   <entry>
