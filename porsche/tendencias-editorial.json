@@ -1,5 +1,43 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:10542882662341350392",
+    "url": "https://www.boerse-express.com/news/articles/porsche-ag-aktie-vorstandsumbau-ist-offiziell-durch-969600",
+    "source": "Börse Express",
+    "published": "2026-12-06T05:41:07Z",
+    "headline": "Porsche reestructura su cúpula y proyecta recortar un 20 % en costes comerciales",
+    "excerpt": "Porsche AG formaliza cambios en su consejo directivo en un contexto de entregas más bajas pero con un margen operativo del 6,9 %, planteando un ahorro del 20 % en gastos de distribución.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "El recorte de costes en el canal de ventas y la defensa del margen de beneficio influyen de forma directa en las políticas comerciales y la flexibilidad de precios en la red oficial.",
+    "links": [
+      "precios_ocasion",
+      "coste_real"
+    ],
+    "week": "2026-W49"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8967112628733147044",
+    "url": "https://www.autonext.co/fr/news/rappel-porsche-911-panamera-airbag",
+    "source": "AutoNext",
+    "published": "2026-12-06T04:13:56Z",
+    "headline": "Llamada a revisión global para los Porsche 911 y Panamera por el volante",
+    "excerpt": "Porsche ha iniciado una campaña de revisión para determinadas unidades de 911 y Panamera debido a un cable que pudo quedar aprisionado durante el montaje del volante, lo que puede provocar un cortocircuito.",
+    "category": "Modelos",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si tienes o estás buscando una unidad de segunda mano de estos modelos, comprueba con el número de bastidor en servicio oficial que la campaña esté debidamente aplicada y resuelta.",
+    "links": [
+      "fallos",
+      "garantia_approved",
+      "inspeccion"
+    ],
+    "week": "2026-W49"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:117393577960391666",
     "url": "https://www.motor16.com/las-ultimas-noticias/recall-porsche-911-airbag-sin-choque/",
     "source": "motor16.com",
