@@ -1,5 +1,80 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:8259590189179134132",
+    "url": "https://observador.pt/2026/12/07/airbag-pode-explodir-porsche-chama-a-oficina-14-345-panamera-e-911/",
+    "source": "Observador",
+    "published": "2026-12-07T23:38:50Z",
+    "headline": "Llamada a revisión para más de 14.000 unidades de los Porsche 911 y Panamera",
+    "excerpt": "Porsche ha lanzado una campaña de revisión en Estados Unidos que afecta a 14.345 ejemplares del 911 y el Panamera por un posible defecto en los airbags.",
+    "category": "Modelos",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si vas a adquirir un 911 o Panamera en el mercado usado o procedente de importación, resulta fundamental comprobar que el vehículo haya pasado esta intervención técnica en el concesionario oficial.",
+    "links": [
+      "fallos",
+      "inspeccion",
+      "garantia_approved"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17242203084218644474",
+    "url": "https://drivemode.pl/news/porsche-zglosilo-do-opatentowania-adaptacyjna-kierownice/",
+    "source": "drivemode.pl",
+    "published": "2026-12-07T22:39:34Z",
+    "headline": "Porsche patenta un volante que cambia de grosor al seleccionar el modo Sport",
+    "excerpt": "La marca ha solicitado la patente de un aro de volante capaz de aumentar de grosor en las zonas de agarre para mejorar la sujeción cuando el conductor activa la conducción deportiva.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Anticipa el rumbo tecnológico en ergonomía que explora la marca, aunque al encontrarse en fase de patente todavía no hay garantías de que se traslade a corto plazo a los modelos de producción.",
+    "links": [
+      "comparador",
+      "opiniones"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:4677879699775033176",
+    "url": "https://www.electrive.com/es/2026/12/07/el-director-de-mini-pasa-a-formar-parte-del-consejo-de-administracion-de-ventas-de-porsche/",
+    "source": "electrive.com",
+    "published": "2026-12-07T20:47:23Z",
+    "headline": "Porsche nombra al responsable de Mini nuevo director comercial y de ventas",
+    "excerpt": "Jean-Philippe Parain asumirá la dirección del consejo de ventas y marketing de Porsche en sustitución de Matthias Becker para liderar la reestructuración comercial de la firma.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Este movimiento en la cúpula directiva puede definir las futuras estrategias de comercialización, red de concesionarios y políticas de cupos y plazos de entrega en toda la gama.",
+    "links": [
+      "comparador",
+      "financiacion"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:696367873364117322",
+    "url": "https://carbuzz.com/performance-cars-that-lost-roughly-half-their-value/",
+    "source": "carbuzz.com",
+    "published": "2026-12-07T20:09:51Z",
+    "headline": "El Porsche Panamera acusa una fuerte depreciación en el mercado de ocasión",
+    "excerpt": "Un informe sobre deportivos de alta gama sitúa al Porsche Panamera entre los modelos que pierden cerca de la mitad de su valor original a los pocos años de su estreno.",
+    "category": "Análisis",
+    "models": [
+      "panamera"
+    ],
+    "impact": "Para quien compra nuevo implica una pérdida patrimonial rápida y notable, pero para el comprador de segunda mano abre una ventana atractiva para acceder a una gran berlina de altas prestaciones a precio contenido.",
+    "links": [
+      "precios_ocasion",
+      "sm_panamera",
+      "coste_real"
+    ],
+    "week": "2026-W50"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:10542882662341350392",
     "url": "https://www.boerse-express.com/news/articles/porsche-ag-aktie-vorstandsumbau-ist-offiziell-durch-969600",
     "source": "Börse Express",
