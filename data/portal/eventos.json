@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-09",
   "eventos": [
     {
       "id": "madrid-horse-week",
@@ -236,7 +236,48 @@
       "fuente_url": "https://www.fallas.com",
       "confianza": "alta",
       "nota": "Las fechas 15-19 son las tradicionales; los actos previos (Crida, 28 de febrero) y posibles cambios de programa no están confirmados por el Ayuntamiento. En 2027 la cremà coincide con el Viernes de Dolores.",
-      "publicar": true
+      "publicar": true,
+      "historial": [],
+      "resumen": "Las Fallas de Valencia son una fiesta tradicional celebrada en Valencia del 15 al 19 de marzo de 2027, con monumentos falleros, mascletàs diarias, ofrenda floral y la quema de los monumentos.",
+      "consiste": [
+        "Las Fallas de Valencia son fiestas tradicionales josefinas dirigidas a todos los públicos que se celebran en las calles de la ciudad.",
+        "La fiesta ofrece monumentos falleros, mascletàs diarias, la ofrenda floral a la Virgen y la quema de las estructuras la noche del 19 de marzo.",
+        "La Junta Central Fallera coordina la fiesta junto a las comisiones falleras, cortes de honor y falleras mayores.",
+        "La sede administrativa de la entidad organizadora se ubica en Valencia y atiende al público de 17:00 a 20:00."
+      ],
+      "datos": {
+        "organizador": "Junta Central Fallera",
+        "edicion": "2027",
+        "horario": "17:00 a 20:00",
+        "web_oficial": "https://www.fallas.com",
+        "acceso": "Avenida de la Plata 117, 46006 Valencia"
+      },
+      "faq": [
+        {
+          "p": "¿Cuándo se celebran las Fallas de Valencia?",
+          "r": "Las Fallas de Valencia se celebran del 15 al 19 de marzo de 2027."
+        },
+        {
+          "p": "¿Quién organiza las Fallas de Valencia?",
+          "r": "Las Fallas de Valencia están organizadas por la Junta Central Fallera."
+        },
+        {
+          "p": "¿Qué actos se pueden ver en las Fallas de Valencia?",
+          "r": "En las Fallas de Valencia se pueden ver monumentos falleros, mascletàs diarias, la ofrenda a la Virgen y la cremà el 19 de marzo."
+        },
+        {
+          "p": "¿Dónde se sitúa la sede oficial de las Fallas de Valencia?",
+          "r": "La sede de la Junta Central Fallera de las Fallas de Valencia se ubica en la Avenida de la Plata 117 de Valencia."
+        }
+      ],
+      "fuentes": [
+        {
+          "url": "https://www.fallas.com",
+          "nombre": "fallas.com"
+        }
+      ],
+      "enriquecido": "2026-12-09",
+      "actualizado": "2026-12-09"
     },
     {
       "id": "semana-santa-sevilla",
@@ -269,7 +310,45 @@
       "publicar": true,
       "guias": [
         "amarres-y-yates"
-      ]
+      ],
+      "historial": [],
+      "resumen": "El Trofeo Princesa Sofía Mallorca es una competición internacional de vela que se celebrará del 26 de marzo al 3 de abril de 2027 en la bahía de Palma, en Mallorca.",
+      "consiste": [
+        "El evento es una regata internacional de clases olímpicas de vela dirigida a deportistas de élite mundial.",
+        "Durante las jornadas de competición se celebran series preliminares clasificatorias y carreras finales que deciden los títulos y medallas en aguas mallorquinas.",
+        "La cita reúne a tripulaciones de decenas de países que compiten en diez disciplinas olímpicas, entre ellas las clases 49er, 49erFX y Nacra 17.",
+        "Fundada en 1968, la regata se ha consolidado como una prueba de referencia dentro del calendario internacional de vela ligera."
+      ],
+      "datos": {
+        "edicion": "56.ª",
+        "web_oficial": "https://49er.org/events/56th-trofeo-sar-princesa-sofia/"
+      },
+      "faq": [
+        {
+          "p": "¿Cuándo se celebra el Trofeo Princesa Sofía 2027?",
+          "r": "El Trofeo Princesa Sofía 2027 se celebra del 26 de marzo al 3 de abril de 2027."
+        },
+        {
+          "p": "¿Dónde se disputa el Trofeo Princesa Sofía?",
+          "r": "El Trofeo Princesa Sofía se disputa en la bahía de Palma, en Palma de Mallorca, España."
+        },
+        {
+          "p": "¿Qué clases náuticas participan en el Trofeo Princesa Sofía?",
+          "r": "El Trofeo Princesa Sofía acoge diez clases olímpicas de vela, entre las que se encuentran 49er, 49erFX y Nacra 17."
+        },
+        {
+          "p": "¿Desde qué año existe el Trofeo Princesa Sofía?",
+          "r": "El Trofeo Princesa Sofía se celebra desde su creación en el año 1968."
+        }
+      ],
+      "fuentes": [
+        {
+          "url": "https://49er.org/events/56th-trofeo-sar-princesa-sofia/",
+          "nombre": "49er.org"
+        }
+      ],
+      "enriquecido": "2026-12-09",
+      "actualizado": "2026-12-09"
     },
     {
       "id": "ibiza-opening-parties",

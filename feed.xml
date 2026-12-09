@@ -5,7 +5,25 @@
   <link href="https://mejorimposible.es/feed.xml" rel="self"/>
   <link href="https://mejorimposible.es/"/>
   <id>https://mejorimposible.es/</id>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <entry>
+    <title>Fallas de Valencia</title>
+    <link href="https://mejorimposible.es/eventos/fallas-valencia/"/>
+    <id>https://mejorimposible.es/eventos/fallas-valencia/</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>Las Fallas de Valencia son una fiesta tradicional celebrada en Valencia del 15 al 19 de marzo de 2027, con monumentos falleros, mascletàs diarias, ofrenda floral y la quema de los monumentos.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
+  </entry>
+  <entry>
+    <title>Trofeo Princesa Sofía Mallorca</title>
+    <link href="https://mejorimposible.es/eventos/trofeo-princesa-sofia/"/>
+    <id>https://mejorimposible.es/eventos/trofeo-princesa-sofia/</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>El Trofeo Princesa Sofía Mallorca es una competición internacional de vela que se celebrará del 26 de marzo al 3 de abril de 2027 en la bahía de Palma, en Mallorca.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
+  </entry>
   <entry>
     <title>Barcelona Open Banc Sabadell (Trofeo Conde de Godó)</title>
     <link href="https://mejorimposible.es/eventos/barcelona-open-banc-sabadell/"/>
@@ -196,21 +214,21 @@
     <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
   </entry>
   <entry>
-    <title>Porsche Macan: guía de compra, versiones, precio y fiabilidad (2026)</title>
-    <link href="https://mejorimposible.es/porsche/porsche-macan"/>
-    <id>https://mejorimposible.es/porsche/porsche-macan</id>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="Porsche"/>
-    <summary>Guía del Porsche Macan en España: versiones (Macan, 4, 4S, GTS, Turbo, S), precio, fiabilidad, problemas conocidos, costes de mantenimiento y qué año o versión comprar.</summary>
-    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
-  </entry>
-  <entry>
     <title>Porsche Macan de segunda mano: qué mirar, precios y versiones que compensan</title>
     <link href="https://mejorimposible.es/porsche/porsche-macan-segunda-mano"/>
     <id>https://mejorimposible.es/porsche/porsche-macan-segunda-mano</id>
     <updated>2026-09-29T00:00:00Z</updated>
     <category term="Porsche"/>
     <summary>Guía para comprar un Porsche Macan de segunda mano en España - precios por año, versiones y motores, averías conocidas con su coste, qué revisar antes de firmar y qué Macan elegir según tu presupuesto.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
+  </entry>
+  <entry>
+    <title>Porsche Macan: guía de compra, versiones, precio y fiabilidad (2026)</title>
+    <link href="https://mejorimposible.es/porsche/porsche-macan"/>
+    <id>https://mejorimposible.es/porsche/porsche-macan</id>
+    <updated>2026-09-29T00:00:00Z</updated>
+    <category term="Porsche"/>
+    <summary>Guía del Porsche Macan en España: versiones (Macan, 4, 4S, GTS, Turbo, S), precio, fiabilidad, problemas conocidos, costes de mantenimiento y qué año o versión comprar.</summary>
     <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>
   </entry>
   <entry>
