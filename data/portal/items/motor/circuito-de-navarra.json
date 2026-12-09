@@ -43,5 +43,67 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Sidorkova_Irina,_Circuito_de_Navarra.jpg",
     "titulo": "File:Sidorkova Irina, Circuito de Navarra.jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 2903
+      },
+      "resumen": {
+        "es": "Los pilotos del Circuito de Navarra destacan un trazado divertido y reformado en 2024, la limpieza, unos boxes amplios y, sobre todo, una organización de tandas que muchos califican de impecable, comisarios incluidos. Los espectadores valoran la entrada barata, el aparcamiento gratis y la terraza del bar, desde la que se ve y se oye el pit lane. El karting también recibe muy buenas notas. Las críticas apuntan al bar, con colas y precios altos, a gradas mejorables, sin pantalla para seguir la carrera, y a la música demasiado alta en la grada de meta."
+      },
+      "destacan": [
+        {
+          "es": "Organización de tandas muy elogiada, con comisarios atentos."
+        },
+        {
+          "es": "Trazado reformado en 2024, limpio y en muy buen estado."
+        },
+        {
+          "es": "Boxes amplios con luz, agua, duchas y wifi."
+        },
+        {
+          "es": "Un karting muy bien valorado y entrada barata en carreras (8 € en una prueba de 2026)."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Suele haber una jornada de tandas de coches y otra de motos al mes; se reservan en la web del circuito."
+        },
+        {
+          "es": "Aparcamiento gratis, camping en el circuito y se puede entrar con comida propia."
+        },
+        {
+          "es": "Desde la terraza del bar se sigue el pit lane; la grada de la curva 4 tiene buena vista."
+        },
+        {
+          "es": "Junto a la A-12, a unos 45 minutos de Pamplona."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Bar pequeño, con colas en fin de semana y precios altos."
+        },
+        {
+          "es": "Sin pantalla gigante y con pocos asientos en las gradas."
+        },
+        {
+          "es": "Música demasiado alta en la grada de meta."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere tandas de coche o moto bien organizadas en el norte, y para familias con karting y camping."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/404175/circuito-de-navarra",
+        "https://www.circuitodenavarra.com/about/faqs",
+        "https://www.circuitodenavarra.com/calendar/trackdays"
+      ]
+    }
+  ]
 }

@@ -42,5 +42,73 @@
     {
       "es": "El motociclismo llegó en 1992. El Gran Premio de Europa se disputó de 1992 a 1995 y el Gran Premio de Catalunya, desde 1996. En 2026 estaba previsto del 15 al 17 de mayo."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 22810
+      },
+      "resumen": {
+        "es": "Los espectadores del Circuit de Barcelona-Catalunya destacan el ambiente de los grandes premios, la buena visibilidad desde muchas gradas, una organización con mucho personal dispuesto a ayudar y detalles contra el calor, como ventiladores con agua y zonas de sombra para niños. Quien hace tandas o compra una experiencia valora poder rodar en un trazado de F1 cerca de Barcelona. Las críticas se repiten: comida, bebida y merchandising muy caros, colas largas y horas de atasco para salir del aparcamiento y de la AP-7 el día de carrera."
+      },
+      "destacan": [
+        {
+          "es": "El ambiente de F1 y MotoGP, con una fan zone muy completa."
+        },
+        {
+          "es": "Buena visibilidad desde gradas como la de la curva 5, con pantalla gigante."
+        },
+        {
+          "es": "Mucho personal de ayuda, aseos limpios y ventiladores con agua por el recinto."
+        },
+        {
+          "es": "Un camino que rodea el circuito y permite ver la carrera desde varios puntos en pruebas como el WEC."
+        },
+        {
+          "es": "Tandas para particulares y experiencias de pilotar deportivos con instructor."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El día del gran premio, llegar muy temprano: con entrada general, hacia las 6:30-8:00 para coger sitio."
+        },
+        {
+          "es": "Ir en tren R2 hasta Montmeló y lanzadera, en lugar de coche: tras la carrera, esperar un par de horas evita lo peor de las colas."
+        },
+        {
+          "es": "Llevar agua, gorra y protección solar; hay fuentes, pero con colas."
+        },
+        {
+          "es": "Comprar el merchandising en la web oficial: en el circuito se vende bastante más caro."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Comida, bebida y merchandising muy caros (en 2026, 12,50 € una cerveza sin alcohol de medio litro con vaso)."
+        },
+        {
+          "es": "Salida del aparcamiento de una a más de dos horas y atascos en la AP-7."
+        },
+        {
+          "es": "Aparcamiento caro y alejado de los accesos."
+        },
+        {
+          "es": "Pantallas que no se ven bien con sol y poca oferta de comida en pruebas menores."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el espectador que quiere vivir un gran premio con buen transporte público, y para quien busca la experiencia de pilotar un deportivo más fácil de reservar."
+      },
+      "fuentes": [
+        "https://gpdestinations.com/readers-experiences-2025-spanish-grand-prix-in-barcelona/",
+        "https://www.circuitcat.com/wp-content/uploads/2025/02/FAQS_F125_ESP.pdf",
+        "https://www.moncloa.com/2026/06/13/retenciones-ap7-gp-barcelona-montmelo-3384659/"
+      ]
+    }
   ]
 }

@@ -42,5 +42,70 @@
     {
       "es": "Está en San Sebastián de los Reyes, a unos 32 km al norte de Madrid. En 2026 recibió el ePrix de Madrid de Fórmula E, con una variante de 3,934 km, y tuvo en calendario el TCR Spain, la Jarama Classic de las Supercars Endurance Series y el Campeonato de Europa de Camiones, entre otras pruebas."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 9333
+      },
+      "resumen": {
+        "es": "Los visitantes del Jarama valoran su historia, al ser el primer circuito permanente de España y antigua sede de la F1, su cercanía a Madrid y una agenda variada con camiones, clásicos y Fórmula E. Los alumnos de los cursos de conducción del RACE elogian a los instructores. Las críticas apuntan a instalaciones que acusan los años, gradas sin techo con mucho calor, colas para recargar la pulsera de pago, megafonía que no llega a todas partes y atascos para aparcar. Las opiniones sobre algunos proveedores de experiencias de conducción son irregulares."
+      },
+      "destacan": [
+        {
+          "es": "Un trazado histórico, técnico y con desniveles."
+        },
+        {
+          "es": "A unos 30 km de Madrid."
+        },
+        {
+          "es": "Cursos de conducción del RACE con instructores muy valorados."
+        },
+        {
+          "es": "Eventos variados: camiones, clásicos y Fórmula E desde 2026."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Llegar temprano a los eventos: el aparcamiento se colapsa."
+        },
+        {
+          "es": "No se puede entrar con latas de bebida."
+        },
+        {
+          "es": "Los socios del RACE tienen descuento en los cursos de la escuela."
+        },
+        {
+          "es": "En tandas y cursos hay un límite de ruido estricto (90 dB): comprobar el escape antes de ir."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Instalaciones algo envejecidas y gradas sin techo con mucho calor."
+        },
+        {
+          "es": "Colas para recargar la pulsera de pago de comida y bebida."
+        },
+        {
+          "es": "Megafonía que no llega a todas las gradas."
+        },
+        {
+          "es": "El conflicto con los vecinos por el ruido puede limitar las fechas de tandas: confirmar calendario."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el madrileño que quiere un curso de conducción o su primera tanda sin viajar; como espectador, para eventos puntuales."
+      },
+      "fuentes": [
+        "https://www.race.es/cursos-de-conduccion",
+        "https://www.diariomotor.com/competicion/noticia/el-eprix-de-madrid-un-espectaculo-memorable-y-mejorable/",
+        "https://www.yumping.com/conducir-un-ferrari/lets-driving-circuito-del-jarama--e19693778"
+      ]
+    }
   ]
 }

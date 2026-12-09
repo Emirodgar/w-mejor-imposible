@@ -43,5 +43,70 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Ricardo_Tormo.jpg",
     "titulo": "File:Ricardo Tormo.jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 4986
+      },
+      "resumen": {
+        "es": "Los espectadores del Circuit Ricardo Tormo destacan su formato de estadio, que permite ver casi todo el trazado desde la grada principal, el buen aparcamiento, el personal amable y una agenda de eventos durante todo el año, no solo el Gran Premio de MotoGP. Los moteros valoran sus tandas a precio contenido. Las críticas se centran en la falta de sombra y de zonas cubiertas, las colas para comprar bebida, aseos mejorables y el tráfico y las esperas del tren a la salida de las grandes carreras."
+      },
+      "destacan": [
+        {
+          "es": "Formato de estadio: desde la grada principal se ve casi todo el circuito."
+        },
+        {
+          "es": "Buen aparcamiento y personal amable."
+        },
+        {
+          "es": "Eventos todo el año, con exhibiciones, food trucks y actividades para niños."
+        },
+        {
+          "es": "Tandas de moto a buen precio, con cronometraje."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En el gran premio, el tren C3 es la opción más fiable; la moto es la más ágil y el coche la más lenta."
+        },
+        {
+          "es": "Reservar el aparcamiento con antelación."
+        },
+        {
+          "es": "Grada Morada para salida y meta, Amarilla para adelantamientos y Roja para vista panorámica."
+        },
+        {
+          "es": "Llevar ropa por capas: el tiempo de noviembre es imprevisible, y en verano no hay sombra."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Mucha exposición al sol y pocas zonas cubiertas."
+        },
+        {
+          "es": "Colas para comprar bebida, con doble cola en algunos eventos."
+        },
+        {
+          "es": "Tráfico y colas en el tren a la salida de las grandes carreras."
+        },
+        {
+          "es": "Aseos mal señalizados y pocas rampas de acceso a las gradas."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el espectador que quiere ver todo el circuito desde la grada, y para el motero que busca tandas a buen precio."
+      },
+      "fuentes": [
+        "https://www.circuitricardotormo.com/en/circuit/access-and-mobility/",
+        "https://news.gp/en/fan-guide-motogp-valencia-2025-everything-you-need-to-know",
+        "https://www.dgt.es/comunicacion/notas-de-prensa/20251113-medidas-especiales-y-mapas-aumentar-la-fluidez-carreteras-a-cheste"
+      ]
+    }
+  ]
 }

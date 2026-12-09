@@ -42,5 +42,63 @@
     {
       "es": "Entre 2012 y 2019 fue sede del Mundial Junior de Moto3 del CEV."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción. Casi todas las reseñas recientes son posteriores a su reapertura en 2026"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 1124
+      },
+      "resumen": {
+        "es": "El Circuito de Albacete reabrió en 2026 tras años de parón y una reforma del asfalto, y quienes han vuelto lo celebran: destacan una pista en buen estado, escapatorias más amplias, comisarios rápidos ante cualquier incidente, boxes cómodos y aparcamiento dentro. Para quien empieza en tandas es un buen sitio. La pega más repetida es la comida: el restaurante cierra pronto o no está abierto, y no hay dónde comprar agua o café cerca, así que conviene llevarlo todo."
+      },
+      "destacan": [
+        {
+          "es": "Asfalto renovado y escapatorias más amplias tras la reapertura de 2026."
+        },
+        {
+          "es": "Comisarios de pista rápidos y bien valorados."
+        },
+        {
+          "es": "Boxes cómodos y aparcamiento dentro del recinto."
+        },
+        {
+          "es": "Buen circuito para la primera tanda, a pocos kilómetros de la ciudad."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Llevar comida y bebida: el servicio de restaurante es limitado y no hay nada cerca."
+        },
+        {
+          "es": "En 2026 una jornada de tandas de moto de un organizador externo costaba unos 130 €."
+        },
+        {
+          "es": "Consultar el calendario: tras la reapertura, la actividad depende de organizadores y eventos."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Restaurante que cierra pronto o no abre, sin opción de comprar agua o café."
+        },
+        {
+          "es": "Algunas instalaciones aún acusan los años de cierre."
+        },
+        {
+          "es": "Pocas opiniones publicadas tras la reapertura."
+        }
+      ],
+      "para_quien": {
+        "es": "Para motoristas y pilotos de Levante y La Mancha que buscan tandas en un trazado clásico recién asfaltado."
+      },
+      "fuentes": [
+        "https://vivirediciones.es/?p=1082507",
+        "https://soymotero.net/opinion/senores-politicos-digan-la-verdad-sobre-el-circuito-de-albacete/"
+      ]
+    }
   ]
 }

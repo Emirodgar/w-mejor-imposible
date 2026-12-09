@@ -43,5 +43,64 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Parcmotor_Castellol%C3%AD_06_Circuit_de_l%27Escola_de_Conducci%C3%B3_FAST.jpg",
     "titulo": "File:Parcmotor Castellolí 06 Circuit de l'Escola de Conducció FAST.jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción. Hay pocas opiniones publicadas fuera de Google"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 1421
+      },
+      "resumen": {
+        "es": "Los clientes de Parcmotor Castellolí destacan un trazado con mucho desnivel, muy pensado para motos, a menos de una hora de Barcelona, que muchos usan con frecuencia para tandas y como escuela por su seguridad. Los cursos de conducción reciben elogios por sus monitores. Las críticas apuntan a baches en algunas zonas del asfalto, la comida del bar en los cursos y días en que el circuito está cerrado por alquiler a empresas."
+      },
+      "destacan": [
+        {
+          "es": "Trazado de unos 4 km con subidas y bajadas, muy valorado por motoristas."
+        },
+        {
+          "es": "Circuito seguro, considerado una buena escuela."
+        },
+        {
+          "es": "Cursos de conducción con monitores bien valorados."
+        },
+        {
+          "es": "Karting, escuela de conducción y otras actividades en el mismo complejo."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Está junto a la A-2, a unos 50-60 minutos de Barcelona y sin transporte público directo."
+        },
+        {
+          "es": "Las tandas las organizan terceros: consultar calendario y precio con cada organizador."
+        },
+        {
+          "es": "Comprobar antes de ir que no esté alquilado para un evento privado."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Baches en algunas zonas del asfalto, según varias reseñas."
+        },
+        {
+          "es": "Comida del bar floja en los cursos."
+        },
+        {
+          "es": "Cerrado al público los días de alquiler privado."
+        }
+      ],
+      "para_quien": {
+        "es": "Para motoristas de Barcelona que quieren rodar o formarse en un trazado con desnivel a menos de una hora."
+      },
+      "fuentes": [
+        "https://racingcircuits.info/europe/spain/parcmotor-castelloli.html",
+        "https://barcelonasecreta.com/en/karting-circuit-karting-barcelona-catalonia/",
+        "https://events.ktm.com/ktm-x-bow-trackdays-2026/pages/parc"
+      ]
+    }
+  ]
 }

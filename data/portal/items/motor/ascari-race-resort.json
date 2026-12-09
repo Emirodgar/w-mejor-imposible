@@ -43,5 +43,67 @@
     {
       "es": "Entre 2006 y 2008 acogió la serie EuroBOSS, y varias marcas europeas lo han usado para presentar modelos. En 2013 fue sede del lanzamiento mundial de Gran Turismo 6, que incluye el trazado. En marzo de 2022 pasó a manos de dos empresas, una suiza y otra argentina."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción. Al ser un club privado, hay pocas opiniones independientes recientes"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 505
+      },
+      "resumen": {
+        "es": "Quienes han rodado en Ascari, en jornadas privadas, cursos de marca o experiencias de conducción, lo describen como uno de los mejores circuitos de España: un trazado técnico de 26 curvas que imita curvas famosas de otros circuitos, en plena sierra de Ronda. También destacan unas instalaciones muy cuidadas, la limpieza, la atención del personal y los monitores, y un restaurante que se elogia. Las pegas son el precio muy alto, el acceso restringido y la escasa información pública."
+      },
+      "destacan": [
+        {
+          "es": "Un trazado técnico de unos 5,4 km y 26 curvas, inspirado en circuitos de todo el mundo."
+        },
+        {
+          "es": "Instalaciones de club muy cuidadas, con restaurante."
+        },
+        {
+          "es": "Monitores y personal muy elogiados en las experiencias de conducción."
+        },
+        {
+          "es": "Pista sin público y un entorno natural espectacular."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "No es de acceso libre: se rueda como socio, en jornadas privadas o en cursos y eventos de marca."
+        },
+        {
+          "es": "No hay precios públicos; las referencias antiguas sitúan una jornada con coche propio por encima de 1.000 €."
+        },
+        {
+          "es": "Cambió de propietarios en 2022: los datos anteriores pueden no ser válidos."
+        },
+        {
+          "es": "No hay carreras con público: no es un destino para espectadores."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Precio muy alto."
+        },
+        {
+          "es": "Acceso restringido e información pública casi nula."
+        },
+        {
+          "es": "Muchas reseñas son de hace años."
+        }
+      ],
+      "para_quien": {
+        "es": "Para conductores con presupuesto alto que quieren un trazado exclusivo sin público, o invitados de eventos de marca."
+      },
+      "fuentes": [
+        "https://www.andalucia.org/blog/post/ascari-pasion-por-el-motor-en-uno-de-los-mejores-circuitos-del-mundo/",
+        "https://euroweeklynews.com/2022/03/05/rondas-ascari-race-circuit-has-new-owners/",
+        "https://www.trackdays.co.uk/tracks/ascari/"
+      ]
+    }
   ]
 }

@@ -43,5 +43,73 @@
     {
       "es": "El complejo incluye circuito de kárting y circuitos de tierra, entre ellos uno off-road. Su web oficial menciona además un parque tecnológico (Technopark) y visitas guiadas. Para noviembre de 2026 anuncia jornadas de pista para coches y motos y el Campeonato de España de Rallycross."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del circuito en Google Maps (de espectadores, pilotos de tandas y alumnos de cursos), y opiniones en prensa del motor, guías de aficionados y webs de experiencias de conducción"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 2558
+      },
+      "resumen": {
+        "es": "Los espectadores de MotorLand Aragón destacan la buena visibilidad desde las pelouses y algunas gradas, el ambiente de las peñas, unas entradas asequibles para un Mundial y una organización de accesos que muchos encuentran ágil. Quienes ruedan en tandas valoran un asfalto con mucho agarre, un trazado técnico, paddock limpio y servicios como duchas, zona de autocaravanas y un buen restaurante. La gran queja es el calor y la falta casi total de sombra, seguida de las caminatas hasta algunas gradas y las retenciones al salir tras MotoGP."
+      },
+      "destacan": [
+        {
+          "es": "Asfalto con mucho agarre y un trazado técnico, muy valorado por quien rueda."
+        },
+        {
+          "es": "Pelouses con gran visibilidad y la zona del Sacacorchos muy cerca de la pista."
+        },
+        {
+          "es": "Paddock limpio, duchas, pernocta en autocaravana y un restaurante con bufé."
+        },
+        {
+          "es": "Entradas del Mundial a buen precio y ambiente de peñas en la grada 3."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Llevar gorra, crema, agua y algo de sombra: casi no hay árboles ni zonas cubiertas."
+        },
+        {
+          "es": "En 2026 la pelouse costaba desde 60 € y las tribunas desde 100-130 €; se encarecen si se compra tarde."
+        },
+        {
+          "es": "La tribuna 1C, en la primera frenada, es la que antes se agota."
+        },
+        {
+          "es": "Contar con un par de horas de retenciones al salir tras MotoGP; reservar alojamiento con antelación porque hay poca oferta cerca."
+        },
+        {
+          "es": "Para el bufé del restaurante en jornadas de tandas hay que reservar."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Calor extremo en verano y casi ninguna sombra."
+        },
+        {
+          "es": "Caminatas largas hasta algunas gradas y pelouses sin asientos."
+        },
+        {
+          "es": "Retenciones a la salida de las grandes carreras."
+        },
+        {
+          "es": "No hay gasolinera en el circuito."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el aficionado a MotoGP y Superbike que va preparado contra el sol, y para quien quiere rodar en un circuito de Mundial."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/220849",
+        "https://www.lacomarca.net/grada-o-pelouse-motorland-aragon/",
+        "https://www.motor16.com/las-ultimas-noticias/gp-aragon-trafico-motorland/"
+      ]
+    }
   ]
 }
