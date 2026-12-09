@@ -10497,7 +10497,7 @@
   </url>
   <url>
     <loc>https://mejorimposible.es/metodologia/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/metodologia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mejorimposible.es/en/metodologia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mejorimposible.es/fr/metodologia/"/>
@@ -15432,5 +15432,23 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/guias/temporadas-y-cierres-alta-cocina/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/guias/temporadas-y-cierres-alta-cocina/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/datos/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/datos/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/observatorio/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/observatorio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/observatorio/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/prensa/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/prensa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/prensa/"/>
   </url>
 </urlset>

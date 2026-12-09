@@ -628,6 +628,222 @@ def build_listas_home():
     write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(T['lead']), lds, body))
 
 
+# ---------------- Observatorio, datos abiertos y prensa (solo en español) ----------------
+OBS = load('observatorio.json')
+
+
+def filas_dataset():
+    """Una fila por ficha y dato comprobado, en el orden de las categorías y de los grupos de atributos."""
+    out = []
+    for cat, grupo in ATR['categorias'].items():
+        for it in sorted((x for x in ITEMS.values() if x['categoria'] == cat and x.get('atributos')), key=lambda x: x['id']):
+            for d in ATR['grupos'][grupo]:
+                v = it['atributos'].get(d['clave'])
+                if not v:
+                    continue
+                val = v['valor']
+                precio = isinstance(val, dict) and 'desde' in val
+                valor = (f"{val['desde']}-{val['hasta']}" if val.get('hasta') else str(val['desde'])) if precio else (t(val) if d['tipo'] == 'texto' and val != 'sin_confirmar' else val)
+                fila = {"ficha": it['id'], "nombre": it['nombre'], "categoria": cat, "lugar": it['lugar'], "url": SITE + item_url(it['id']),
+                        "atributo": d['clave'], "etiqueta": d['etiqueta'], "tipo": d['tipo'], "valor": valor,
+                        "precio_desde": val['desde'] if precio else '', "precio_hasta": val.get('hasta', '') if precio else '',
+                        "detalle": t(v['detalle']) if v.get('detalle') else '', "fuente": v.get('fuente', ''), "verificacion": v.get('verificacion', ''), "fecha": v.get('fecha', '')}
+                out.append(fila)
+    return out
+
+
+def obs_cifras(filas):
+    """Cifras del informe calculadas con las filas del dataset."""
+    sn = [f for f in filas if f['tipo'] == 'si_no']
+    sc = [f for f in sn if f['valor'] == 'sin_confirmar']
+    por = {}
+    for f in sn:
+        k = (ATR['categorias'][f['categoria']], f['atributo'], f['etiqueta'])
+        por.setdefault(k, []).append(f['valor'])
+    tasas = sorted(((sum(1 for v in vs if v == 'sin_confirmar') / len(vs), len(vs), k) for k, vs in por.items() if len(vs) >= 10), key=lambda x: (-x[0], -x[1]))
+    precios = sorted(f['precio_desde'] for f in filas if f['atributo'] == 'precio_menu' and f['precio_desde'] != '')
+    ninos = [f for f in filas if f['atributo'] == 'ninos' and f['valor'] in ('si', 'no')]
+    mitad = len(precios) // 2
+    return {"fichas": len({f['ficha'] for f in filas}), "datos": len(filas), "sn": len(sn), "sc": len(sc), "pct_sc": round(100 * len(sc) / len(sn)),
+            "tasas": tasas, "precios": precios,
+            "mediana": (precios[mitad] if len(precios) % 2 else (precios[mitad - 1] + precios[mitad]) / 2) if precios else 0,
+            "ninos_no": sum(1 for f in ninos if f['valor'] == 'no'), "ninos": len(ninos),
+            "fecha": max(f['fecha'] for f in filas if f['fecha'])}
+
+
+def obs_num(n):
+    return (f'{n:,.0f}' if n == int(n) else f'{n:,.1f}').replace(',', '·').replace('.', ',').replace('·', '.')
+
+
+def build_datos_abiertos(filas, c):
+    """Ficheros CSV y JSON con todos los datos comprobados, y la página que los describe (Dataset)."""
+    import csv, io
+    T = OBS['datos']
+    campos = list(filas[0].keys())
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=campos, lineterminator='\n')
+    w.writeheader()
+    w.writerows(filas)
+    write('/datos/fichas-comprobadas.csv', buf.getvalue())
+    write('/datos/fichas-comprobadas.json', json.dumps({"titulo": T['titulo'], "licencia": OBS['licencia']['url'], "fuente": SITE + '/datos/',
+                                                         "actualizado": c['fecha'], "filas": filas}, ensure_ascii=False, indent=1) + '\n')
+    path = '/datos/'
+    ES_ONLY.add(path)
+    dic = ''.join(f'\n                <tr><th scope="row"><code>{e(k)}</code></th><td>{e(T["campos"][k])}</td></tr>' for k in campos)
+    crumb = [(ui('crumb.home'), u(HOME)), (T['titulo'], None)]
+    lic = OBS['licencia']
+    body = f"""
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'])}</p>
+        <h1>{e(T['titulo'])}</h1>
+        <p class="lead-text">{e(T['lead'].format(n=c['datos'], f=c['fichas']))}</p>
+    </section>
+    <section class="wrap prose" id="descarga">
+        <h2>{e(T['h_descarga'])}</h2>
+        <p class="ev-actions"><a class="ev-btn ev-btn-solid" href="/datos/fichas-comprobadas.csv" download>CSV <span aria-hidden="true">↓</span></a> <a class="ev-btn" href="/datos/fichas-comprobadas.json" download>JSON <span aria-hidden="true">↓</span></a></p>
+        <p>{e(T['actualizado'].format(f=fmt_fecha(c['fecha'])))} {e(T['licencia'])} <a href="{e(lic['url'])}" rel="noopener license">{e(lic['nombre'])}</a>.</p>
+        <p>{e(T['cita'])} <q>{e(OBS['cita'])}</q></p>
+    </section>
+    <section class="wrap prose dat" id="campos">
+        <h2>{e(T['h_campos'])}</h2>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_campo'])}</th><th scope="col">{e(T['col_que'])}</th></tr></thead>
+                <tbody>{dic}
+                </tbody>
+            </table>
+        </div>
+        <p>{e(T['metodo'])} <a href="{u('/metodologia/')}#datos">{e(T['metodo_link'])}</a></p>
+        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a></p>
+    </section>
+</main>
+"""
+    vistos = []
+    for g in ATR['grupos'].values():
+        for d in g:
+            if d['etiqueta'] not in vistos:
+                vistos.append(d['etiqueta'])
+    dataset = {"@type": "Dataset", "@id": SITE + '/datos/#dataset', "name": T['titulo'], "description": T['lead'].format(n=c['datos'], f=c['fichas']),
+               "url": SITE + '/datos/', "inLanguage": 'es', "isAccessibleForFree": True, "license": lic['url'],
+               "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "author": {"@id": SITE + '/#autor'},
+               "dateModified": c['fecha'], "temporalCoverage": c['fecha'][:4], "spatialCoverage": {"@type": "Country", "name": "España"},
+               "keywords": T['keywords'], "variableMeasured": vistos, "measurementTechnique": T['tecnica'],
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + '/datos/fichas-comprobadas.csv'},
+                                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + '/datos/fichas-comprobadas.json'}]}
+    lds = [webpage('WebPage', path, T['titulo'], trim(T['lead'].format(n=c['datos'], f=c['fichas'])), mainEntity={"@id": SITE + '/datos/#dataset'}), dataset, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(T['lead'].format(n=c['datos'], f=c['fichas'])), lds, body))
+
+
+def obs_hallazgos(c):
+    """Frases del informe, en el orden en que se publican."""
+    T = OBS['observatorio']
+    top = c['tasas'][:5]
+    alto = '; '.join(f'{k[2].lower()} en {T["grupo"][k[0]]} ({obs_num(round(100 * p))} % sin confirmar)' for p, n, k in top)
+    bajo = '; '.join(f'{k[2].lower()} en {T["grupo"][k[0]]} ({obs_num(round(100 * p))} % sin confirmar)' for p, n, k in sorted(c['tasas'], key=lambda x: x[0])[:3])
+    pr = c['precios']
+    return [
+        T['h1'].format(sc=c['sc'], sn=c['sn'], pct=c['pct_sc']),
+        T['h2'].format(l=alto),
+        T['h3'].format(l=bajo),
+        T['h4'].format(n=len(pr), med=obs_num(c['mediana']), min=obs_num(pr[0]), max=obs_num(pr[-1])),
+        T['h5'].format(no=c['ninos_no'], n=c['ninos']),
+    ]
+
+
+def build_observatorio(filas, c):
+    T = OBS['observatorio']
+    path = '/observatorio/'
+    ES_ONLY.add(path)
+    hall = obs_hallazgos(c)
+    lis = ''.join(f'\n            <li>{e(h)}</li>' for h in hall)
+    rows = ''.join(f'\n                <tr><th scope="row">{e(k[2])}</th><td>{e(T["grupo"][k[0]])}</td><td>{n}</td><td><strong>{obs_num(round(100 * p))} %</strong></td></tr>'
+                   for p, n, k in c['tasas'])
+    crumb = [(ui('crumb.home'), u(HOME)), (T['titulo'], None)]
+    lead = T['lead'].format(f=c['fichas'], n=c['datos'])
+    url = SITE + path
+    body = f"""
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'].format(f=fmt_fecha(c['fecha'])))}</p>
+        <h1>{e(T['titulo'])}</h1>
+        <p class="lead-text">{e(lead)}</p>
+    </section>
+    <section class="wrap prose" id="hallazgos">
+        <h2>{e(T['h_hallazgos'])}</h2>
+        <ol class="guia-lista">{lis}
+        </ol>
+    </section>
+    <section class="wrap prose dat" id="tabla">
+        <h2>{e(T['h_tabla'])}</h2>
+        <p>{e(T['tabla_lead'])}</p>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_dato'])}</th><th scope="col">{e(T['col_grupo'])}</th><th scope="col">{e(T['col_n'])}</th><th scope="col">{e(T['col_sc'])}</th></tr></thead>
+                <tbody>{rows}
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section class="wrap prose" id="metodo">
+        <h2>{e(T['h_metodo'])}</h2>
+        <p>{e(T['metodo'])}</p>
+        <p>{e(T['limites'])}</p>
+        <p><a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a> · <a href="{u('/metodologia/')}#datos">{e(OBS['datos']['metodo_link'])}</a></p>
+    </section>
+</main>
+"""
+    article = {"@type": "Report", "@id": url + '#informe', "headline": T['titulo'], "description": trim(lead), "inLanguage": 'es',
+               "mainEntityOfPage": {"@id": url + '#webpage'}, "author": {"@id": SITE + '/#autor'}, "publisher": {"@id": ORG_ID},
+               "dateModified": c['fecha'], "datePublished": T['publicado'], "isBasedOn": {"@id": SITE + '/datos/#dataset'}, "abstract": ' '.join(hall)}
+    lds = [webpage('WebPage', path, T['titulo'], trim(lead)), article, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(lead), lds, body))
+
+
+def build_prensa(c):
+    T = OBS['prensa']
+    path = '/prensa/'
+    ES_ONLY.add(path)
+    cifras = ''.join(f'\n            <li>{e(h)}</li>' for h in obs_hallazgos(c)[:4])
+    que = ''.join(f'\n        <p>{e(p)}</p>' for p in T['quienes'])
+    crumb = [(ui('crumb.home'), u(HOME)), (T['titulo'], None)]
+    lic = OBS['licencia']
+    body = f"""
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'])}</p>
+        <h1>{e(T['titulo'])}</h1>
+        <p class="lead-text">{e(T['lead'])}</p>
+    </section>
+    <section class="wrap prose" id="quienes">
+        <h2>{e(T['h_quienes'])}</h2>{que}
+        <p><a href="{u('/metodologia/')}">{e(T['metodo_link'])}</a></p>
+    </section>
+    <section class="wrap prose" id="cifras">
+        <h2>{e(T['h_cifras'])}</h2>
+        <p>{e(T['cifras_lead'].format(f=fmt_fecha(c['fecha'])))}</p>
+        <ul class="guia-lista">{cifras}
+        </ul>
+        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a></p>
+    </section>
+    <section class="wrap prose" id="citar">
+        <h2>{e(T['h_citar'])}</h2>
+        <p>{e(T['citar'])}</p>
+        <p><q>{e(OBS['cita'])}</q></p>
+        <p>{e(T['licencia'])} <a href="{e(lic['url'])}" rel="noopener license">{e(lic['nombre'])}</a>. <a href="/datos/">{e(OBS['datos']['titulo'])}</a></p>
+    </section>
+</main>
+"""
+    lds = [webpage('WebPage', path, T['titulo'], trim(T['lead'])), bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(T['lead']), lds, body))
+
+
 AIRPORTS = load('aeropuertos.json')['aeropuertos']
 MICHELIN = [r for r in (load('michelin/guia-2027.json')['restaurantes'] if exists('michelin/guia-2027.json') else [])
             if r.get('coordenadas') and not r.get('ref')]  # los que ya son ítems del ranking salen como ítem
@@ -2466,6 +2682,11 @@ if __name__ == '__main__':
             build_listas_home()
             for _x in LISTAS_PUB:
                 build_lista(_x)
+            _filas = filas_dataset()
+            _c = obs_cifras(_filas)
+            build_datos_abiertos(_filas, _c)
+            build_observatorio(_filas, _c)
+            build_prensa(_c)
     build_sitemap()
     bad = False
     for lang in PUBLISHED:

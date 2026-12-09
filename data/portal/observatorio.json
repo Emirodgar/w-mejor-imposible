@@ -1,0 +1,89 @@
+{
+ "_doc": "Textos del observatorio (/observatorio/), los datos abiertos (/datos/) y la página de prensa (/prensa/). Solo en español. Las cifras se calculan en build.py con los datos comprobados de las fichas.",
+ "licencia": {
+  "nombre": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.es"
+ },
+ "cita": "Mejor Imposible, Observatorio del lujo en España, mejorimposible.es/observatorio/",
+ "datos": {
+  "titulo": "Datos abiertos: lo que publican los hoteles y restaurantes de lujo",
+  "eyebrow": "Datos abiertos",
+  "lead": "Descarga los {n} datos comprobados de {f} fichas de hoteles, alojamientos históricos y restaurantes de alta cocina: qué servicios confirman en su web oficial, qué no y cuánto cuestan, con la fuente y la fecha de cada dato.",
+  "h_descarga": "Descarga",
+  "h_campos": "Qué contiene cada columna",
+  "actualizado": "Actualizado el {f}.",
+  "licencia": "Puedes reutilizarlos citando la fuente, con licencia",
+  "cita": "Cómo citarlo:",
+  "col_campo": "Columna",
+  "col_que": "Qué contiene",
+  "metodo": "Cada dato sale de la web oficial del sitio o de su sistema de reservas. Si la web no lo dice, el valor es «sin_confirmar».",
+  "metodo_link": "Cómo comprobamos los datos",
+  "keywords": [
+   "hoteles de lujo",
+   "alta cocina",
+   "restaurantes con estrellas Michelin",
+   "España",
+   "servicios de lujo",
+   "precios de menú degustación"
+  ],
+  "tecnica": "Revisión manual de la web oficial y del sistema de reservas de cada hotel y restaurante, con fecha de consulta.",
+  "campos": {
+   "ficha": "Identificador de la ficha (categoría/nombre).",
+   "nombre": "Nombre del hotel o restaurante.",
+   "categoria": "Ranking al que pertenece la ficha.",
+   "lugar": "Localidad y provincia o isla.",
+   "url": "Ficha en Mejor Imposible.",
+   "atributo": "Clave del dato.",
+   "etiqueta": "Qué se pregunta, en palabras.",
+   "tipo": "si_no, numero, texto o precio.",
+   "valor": "si, no o sin_confirmar en los datos de sí o no; el número, el texto o el precio (desde-hasta) en el resto.",
+   "precio_desde": "Precio mínimo en euros, si el dato es un precio.",
+   "precio_hasta": "Precio máximo en euros, si la fuente da un rango.",
+   "detalle": "Matiz que da la fuente: condiciones, edades, horarios.",
+   "fuente": "Página oficial donde se comprobó.",
+   "verificacion": "Cómo se comprobó: publica (lo dice la web) u otro método.",
+   "fecha": "Día de la comprobación."
+  }
+ },
+ "observatorio": {
+  "titulo": "Observatorio del lujo en España: lo que las webs oficiales no cuentan",
+  "eyebrow": "Observatorio · datos a {f}",
+  "publicado": "2026-12-10",
+  "lead": "Hemos revisado una a una las webs oficiales de {f} hoteles, alojamientos históricos y restaurantes de alta cocina de España para responder lo que pregunta quien viaja: si admiten niños o mascotas, si tienen villas o reservado, cuánto cuesta el menú. Estos son los resultados, con {n} datos comprobados.",
+  "h_hallazgos": "Lo más relevante",
+  "h_tabla": "Qué no se puede confirmar, dato a dato",
+  "h_metodo": "Cómo se ha hecho",
+  "tabla_lead": "Porcentaje de fichas en las que la web oficial no permite responder sí o no. Solo se incluyen los datos revisados en diez fichas o más.",
+  "col_dato": "Dato",
+  "col_grupo": "En",
+  "col_n": "Fichas revisadas",
+  "col_sc": "Sin confirmar",
+  "grupo": {
+   "alojamiento": "hoteles",
+   "restaurante": "restaurantes"
+  },
+  "h1": "De las {sn} respuestas de sí o no que buscamos en las webs oficiales, {sc} ({pct} %) no se pueden confirmar: la web no lo dice.",
+  "h2": "Lo que menos se publica: {l}.",
+  "h3": "Lo que más se publica: {l}.",
+  "h4": "Menú degustación: entre los {n} restaurantes de alta cocina que publican precio, la mediana es de {med} €; el más asequible empieza en {min} € y el más caro en {max} €.",
+  "h5": "{no} de los {n} restaurantes que aclaran si admiten niños fijan una edad mínima.",
+  "metodo": "Cada dato se ha comprobado en la web oficial del hotel o del restaurante, o en su sistema de reservas, con fecha. No usamos agencias, foros ni reseñas. Cuando la web no lo dice, lo marcamos como «sin confirmar» en lugar de suponerlo.",
+  "limites": "La muestra son las fichas de nuestros rankings y los restaurantes con tres estrellas Michelin: no es todo el lujo de España. «Sin confirmar» no significa que el servicio no exista, sino que la web oficial no lo dice. Las cifras se recalculan cada vez que añadimos o revisamos un dato."
+ },
+ "prensa": {
+  "titulo": "Prensa: datos sobre el lujo en España",
+  "eyebrow": "Prensa",
+  "lead": "Cifras comprobadas, con fuente y fecha, sobre hoteles de lujo, alojamientos históricos y alta cocina en España, listas para citar.",
+  "h_quienes": "Qué es Mejor Imposible",
+  "quienes": [
+   "Mejor Imposible es una guía del lujo en España: rankings de hoteles, restaurantes, golf, spas, bodegas y experiencias, elaborados con un método publicado.",
+   "Cada ficha recoge datos comprobados en la web oficial del sitio, con su fuente y la fecha de la consulta. Cuando un dato no se puede confirmar, lo decimos."
+  ],
+  "metodo_link": "Cómo elaboramos los rankings",
+  "h_cifras": "Cifras para citar",
+  "cifras_lead": "Datos actualizados a {f}. El detalle está en el observatorio.",
+  "h_citar": "Cómo citarnos",
+  "citar": "Puedes usar estas cifras y los datos abiertos citando la fuente con un enlace:",
+  "licencia": "Licencia de los datos:"
+ }
+}

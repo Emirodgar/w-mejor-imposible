@@ -62,6 +62,9 @@
       "solo_es": true,
       "enlaces": [
         {"url": "/listas/", "texto": {"es": "Listas con datos comprobados"}},
+        {"url": "/datos/", "texto": {"es": "Datos abiertos (CSV y JSON)"}},
+        {"url": "/observatorio/", "texto": {"es": "Observatorio"}},
+        {"url": "/prensa/", "texto": {"es": "Prensa"}},
         {"url": "/guias/lujo-en-familia/", "texto": {"es": "Guía: lujo en familia"}},
         {"url": "/guias/lujo-con-privacidad/", "texto": {"es": "Guía: lujo con privacidad"}},
         {"url": "/guias/temporadas-y-cierres-alta-cocina/", "texto": {"es": "Guía: temporadas y cierres"}}
