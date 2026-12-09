@@ -45,6 +45,60 @@
     "origen": "propia",
     "fuente": "https://www.unicohotels.com/"
   },
+  "atributos": {
+    "suite_destacada": {
+      "valor": {
+        "es": "Residence Suite"
+      },
+      "detalle": {
+        "es": "145 m² para 5 personas: dos suites con jardín, porche y piscina privada."
+      },
+      "fuente": "https://www.unicohotels.com/es/hotel-mas-de-torrent/habitaciones-suites-lujo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "piscina_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "La Residence Suite, la Suite Piscina y la Natur Suite tienen piscina propia."
+      },
+      "fuente": "https://www.unicohotels.com/es/hotel-mas-de-torrent/habitaciones-suites-lujo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Bajo petición, desde el aeropuerto o la estación de tren; Girona está a unos 50 minutos en coche."
+      },
+      "fuente": "https://www.unicohotels.com/es/hotel-mas-de-torrent/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "MasSpa, de más de 600 m², con piscina interior climatizada; solo para mayores de 15 años."
+      },
+      "fuente": "https://www.unicohotels.com/es/hotel-mas-de-torrent/hotel-spa-costa-brava/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Un perro de hasta 20 kg por habitación, solo en algunas suites: 75 € por noche. No puede quedarse solo ni entrar en piscinas, spa, gimnasio, vestíbulo ni restaurante."
+      },
+      "fuente": "https://www.unicohotels.com/es/hotel-mas-de-torrent/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

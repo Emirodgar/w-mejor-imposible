@@ -45,6 +45,77 @@
     "fuente": "https://www.torredelvisco.com/"
   },
   "web_oficial": "https://www.torredelvisco.com/",
+  "atributos": {
+    "habitaciones": {
+      "valor": 16,
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "si",
+      "detalle": {
+        "es": "Se puede reservar en exclusiva todo el hotel, el restaurante, los jardines y la finca, según disponibilidad y época del año."
+      },
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "si",
+      "detalle": {
+        "es": "Se puede llegar en helicóptero avisando con antelación; el hotel da las coordenadas."
+      },
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Organiza traslados privados desde aeropuertos y estaciones de Barcelona, Reus, Zaragoza, Madrid, Castellón y Valencia. Los últimos 5,5 km son de pista de tierra."
+      },
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "no",
+      "detalle": {
+        "es": "No es un hotel spa, pero ofrece masajes y tratamientos con cita previa."
+      },
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Admite niños desde los 6 años; no menciona club infantil ni canguro."
+      },
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "solo_adultos": {
+      "valor": "no",
+      "detalle": {
+        "es": "Niños a partir de 6 años; para menores de esa edad hay que reservar directamente con el hotel."
+      },
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Mascotas educadas previa consulta: 40 € por noche, con un máximo de 90 € por estancia. Atadas en los jardines y sin acceso al restaurante, los salones ni la piscina."
+      },
+      "fuente": "https://torredelvisco.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

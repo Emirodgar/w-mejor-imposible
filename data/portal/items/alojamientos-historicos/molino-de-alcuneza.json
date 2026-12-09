@@ -46,6 +46,53 @@
     "fuente": "https://www.molinodealcuneza.com/"
   },
   "web_oficial": "https://www.molinodealcuneza.com/",
+  "atributos": {
+    "habitaciones": {
+      "valor": 17,
+      "fuente": "https://www.molinodealcuneza.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Premium"
+      },
+      "detalle": {
+        "es": "Dúplex de 60 m² con terraza y acceso independiente desde el jardín."
+      },
+      "fuente": "https://www.molinodealcuneza.com/room-suites/habitaciones-molino-alcuneza-gran-suite/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Tres plantas con hammam, sauna, duchas de sensaciones y escocesa, hidrospa y cabina de masajes."
+      },
+      "fuente": "https://www.molinodealcuneza.com/spa-wellness/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Perros de más de un año, previa reserva y según disponibilidad: 25 € por noche. No pueden quedarse solos en la habitación ni entrar en los restaurantes."
+      },
+      "fuente": "https://www.molinodealcuneza.com/web/wp-content/uploads/2025/01/Politica-de-Mascotas-del-Molino-de-Alcuneza.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

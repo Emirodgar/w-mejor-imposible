@@ -46,6 +46,52 @@
     "fuente": "https://commons.wikimedia.org/wiki/File:Sant_Felip_Neri_-_Barcelona.jpg",
     "titulo": "File:Sant Felip Neri - Barcelona.jpg"
   },
+  "atributos": {
+    "habitaciones": {
+      "valor": 22,
+      "detalle": {
+        "es": "Además, Casa Neri tiene 6 apartamentos de lujo en la misma calle Sant Sever."
+      },
+      "fuente": "https://www.hotelneri.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Neri"
+      },
+      "detalle": {
+        "es": "Con zona de estar separada y techos originales; la web no da su superficie."
+      },
+      "fuente": "https://www.hotelneri.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Sus espacios para eventos se pueden privatizar por completo bajo petición; no dice nada del hotel entero."
+      },
+      "fuente": "https://www.hotelneri.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

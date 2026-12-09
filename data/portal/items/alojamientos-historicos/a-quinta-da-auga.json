@@ -45,6 +45,75 @@
     "fuente": "https://www.aquintadaauga.com/"
   },
   "web_oficial": "https://www.aquintadaauga.com/",
+  "atributos": {
+    "suite_destacada": {
+      "valor": {
+        "es": "Gran Suite"
+      },
+      "detalle": {
+        "es": "100 m², para 2 adultos y 2 niños."
+      },
+      "fuente": "https://www.aquintadaauga.com/habitaciones-y-suites/gran-suite",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "piscina_privada": {
+      "valor": "no",
+      "detalle": {
+        "es": "Una piscina exterior compartida, solo para clientes alojados."
+      },
+      "fuente": "https://www.aquintadaauga.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "no",
+      "detalle": {
+        "es": "No tiene servicio propio, pero gestiona taxi o traslado privado; el aeropuerto está a unos 20 minutos."
+      },
+      "fuente": "https://www.aquintadaauga.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Circuito, spa privado para hasta 8 personas y flotarium; el circuito es para mayores de 16 años."
+      },
+      "fuente": "https://www.aquintadaauga.com/spa-and-wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Habitaciones familiares, camas supletorias y cuna; no menciona club infantil ni canguro."
+      },
+      "fuente": "https://www.aquintadaauga.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "solo_adultos": {
+      "valor": "no",
+      "fuente": "https://www.aquintadaauga.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Bajo condiciones que hay que consultar al hotel antes de llegar."
+      },
+      "fuente": "https://www.aquintadaauga.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

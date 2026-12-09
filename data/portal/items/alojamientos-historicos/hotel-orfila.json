@@ -46,6 +46,52 @@
       "es": "El aeropuerto Adolfo Suárez Madrid-Barajas queda a unos 12 km. Según el portal turístico de Madrid, es el único hotel de la ciudad dentro de esta asociación."
     }
   ],
+  "atributos": {
+    "suite_destacada": {
+      "valor": {
+        "es": "Family Suite"
+      },
+      "detalle": {
+        "es": "113 m² para 4 personas: dos habitaciones comunicadas. La Deluxe Suite tiene 65 m²."
+      },
+      "fuente": "https://hotelorfila.com/family-suite/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Traslados privados reservables en recepción."
+      },
+      "fuente": "https://hotelorfila.com/mapa-y-acceso/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Tiene una suite familiar para 4 personas; no menciona club infantil ni canguro."
+      },
+      "fuente": "https://hotelorfila.com/family-suite/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

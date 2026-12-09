@@ -46,6 +46,84 @@
     "fuente": "https://lafondaheritage.com/"
   },
   "web_oficial": "https://lafondaheritage.com/",
+  "atributos": {
+    "habitaciones": {
+      "valor": 20,
+      "detalle": {
+        "es": "Incluye 3 suites y Casa Olivo; las preguntas frecuentes hablan de 19 habitaciones."
+      },
+      "fuente": "https://lafondaheritage.com/servicios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Heritage Suite y Signature Suite"
+      },
+      "detalle": {
+        "es": "Las dos suites mayores del hotel, de 40 m² cada una."
+      },
+      "fuente": "https://lafondaheritage.com/habitaciones-y-suites/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "villas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Fuera del edificio del hotel: Casa Olivo, residencia de 180 m² para 6 personas, y Studio 23, con acceso independiente."
+      },
+      "fuente": "https://lafondaheritage.com/la-fonda-collection/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Traslado privado de ida y vuelta al aeropuerto de Málaga, a unos 50 minutos, con coste adicional."
+      },
+      "fuente": "https://lafondaheritage.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "no",
+      "detalle": {
+        "es": "Sin spa propio: colabora con uno cercano y organiza masajes en la habitación."
+      },
+      "fuente": "https://lafondaheritage.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Cuna gratis en todas las habitaciones y habitaciones para familias; no menciona club infantil ni canguro."
+      },
+      "fuente": "https://lafondaheritage.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "solo_adultos": {
+      "valor": "no",
+      "fuente": "https://lafondaheritage.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Perros educados de hasta 10 kg, salvo razas potencialmente peligrosas y según la habitación: 50 € por noche. Hay que consultarlo antes de reservar."
+      },
+      "fuente": "https://lafondaheritage.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

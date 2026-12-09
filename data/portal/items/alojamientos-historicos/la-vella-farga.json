@@ -47,6 +47,50 @@
     "fuente": "https://hotelvellafarga.com/"
   },
   "web_oficial": "https://hotelvellafarga.com/",
+  "atributos": {
+    "villas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Dos masías restauradas aparte del hotel: Cirera d'Avall, a 800 m y con spa, para 15 a 20 personas, y L'Avellana, a media hora, para 14 a 18."
+      },
+      "fuente": "https://hotelvellafarga.com/mis-casas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "piscina_privada": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Algunas habitaciones tienen jardín privado; la piscina climatizada del hotel es común."
+      },
+      "fuente": "https://hotelvellafarga.com/habitaciones/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "no",
+      "detalle": {
+        "es": "Sin spa en el hotel: tiene sala de masajes, pilates y entrenador personal. El spa es de la masía Cirera d'Avall."
+      },
+      "fuente": "https://hotelvellafarga.com/salud-y-belleza/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",

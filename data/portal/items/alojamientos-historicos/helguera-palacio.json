@@ -46,6 +46,62 @@
     "fuente": "https://palaciohelguera.com/en/"
   },
   "web_oficial": "https://palaciohelguera.com/en/",
+  "atributos": {
+    "habitaciones": {
+      "valor": 11,
+      "fuente": "https://www.palaciohelguera.com/habitaciones",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Regente Gabriel Císcar"
+      },
+      "detalle": {
+        "es": "52 m², la mayor de las cuatro suites; la web no da la superficie de las demás habitaciones."
+      },
+      "fuente": "https://www.palaciohelguera.com/habitaciones/regente-gabriel-ciscar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Alquila el palacio para eventos privados; no dice si incluye el alojamiento entero."
+      },
+      "fuente": "https://www.palaciohelguera.com/eventos",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Spa de uso privado con sauna y baño turco, además de piscina climatizada y gimnasio."
+      },
+      "fuente": "https://palaciohelguera.com/es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "solo_adultos": {
+      "valor": "si",
+      "detalle": {
+        "es": "La web no indica la edad mínima."
+      },
+      "fuente": "https://palaciohelguera.com/es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-09",
