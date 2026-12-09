@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://mejorimposible.es/ranking/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/ranking/hoteles-de-lujo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mejorimposible.es/en/ranking/hoteles-de-lujo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mejorimposible.es/fr/ranking/hoteles-de-lujo/"/>
@@ -795,7 +795,7 @@
   </url>
   <url>
     <loc>https://mejorimposible.es/ranking/alojamientos-historicos/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/ranking/alojamientos-historicos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mejorimposible.es/en/ranking/alojamientos-historicos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mejorimposible.es/fr/ranking/alojamientos-historicos/"/>
@@ -15378,5 +15378,41 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://mejorimposible.es/pt/ranking/restaurantes/noor/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://mejorimposible.es/it/ranking/restaurantes/noor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/ranking/restaurantes/noor/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/listas/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/listas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/listas/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/listas/hoteles-de-lujo-que-admiten-mascotas/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/listas/hoteles-de-lujo-que-admiten-mascotas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/listas/hoteles-de-lujo-que-admiten-mascotas/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/listas/restaurantes-con-reservado/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/listas/restaurantes-con-reservado/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/listas/restaurantes-con-reservado/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/listas/restaurantes-que-adaptan-el-menu/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/listas/restaurantes-que-adaptan-el-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/listas/restaurantes-que-adaptan-el-menu/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/listas/alta-cocina-con-ninos/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/listas/alta-cocina-con-ninos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/listas/alta-cocina-con-ninos/"/>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/listas/precio-menu-degustacion-alta-cocina/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mejorimposible.es/listas/precio-menu-degustacion-alta-cocina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mejorimposible.es/listas/precio-menu-degustacion-alta-cocina/"/>
   </url>
 </urlset>

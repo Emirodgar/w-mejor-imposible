@@ -176,7 +176,7 @@ def item_url(ref):
 def lang_html(path):
     out = []
     for c, n in LANGS:
-        if c not in PUBLISHED:
+        if c not in PUBLISHED or (path in ES_ONLY and c != 'es'):
             continue
         cur = ' aria-current="true"' if c == LANG else ''
         out.append(f'        <a href="{prefix(c)}{path}" hreflang="{c}" lang="{c}"{cur}>{n}</a>')
@@ -185,7 +185,7 @@ def lang_html(path):
 
 def head_links(path):
     out = [f'    <link rel="canonical" href="{SITE}{prefix(LANG)}{path}">']
-    for c in PUBLISHED:
+    for c in (['es'] if path in ES_ONLY else PUBLISHED):
         out.append(f'    <link rel="alternate" hreflang="{c}" href="{SITE}{prefix(c)}{path}">')
     out.append(f'    <link rel="alternate" hreflang="x-default" href="{SITE}{path}">')
     return '\n'.join(out)
@@ -468,15 +468,164 @@ def atr_block(it, ld_obj):
                 {"@type": "LocationFeatureSpecification", "name": d['etiqueta'], "value": x == 'si'})
     if not rows:
         return '', None
+    en_listas = listas_de_ficha(it)
+    lst = ''
+    if en_listas:
+        lks = ', '.join(f'<a href="{u("/listas/" + x["slug"] + "/")}">{e(x["corto"].lower())}</a>' for x in en_listas)
+        lst = f'\n        <p>{e(LISTAS["textos"]["en_ficha"])}: {lks}.</p>'
     html_ = (f'\n    <section class="wrap prose dat" id="datos">\n        <h2>{e(tx["titulo"])}</h2>'
              f'\n        <p>{e(tx["intro"].format(n=name))} <a href="{u("/metodologia/")}#datos">{e(tx["metodo"])}</a></p>'
              f'\n        <div class="guia-tabla dat-tabla">\n            <table>\n                <thead><tr><th scope="col">{e(tx["col_dato"])}</th>'
              f'<th scope="col">{e(tx["col_valor"])}</th><th scope="col">{e(tx["col_fuente"])}</th></tr></thead>\n                <tbody>{rows}'
-             f'\n                </tbody>\n            </table>\n        </div>\n    </section>')
+             f'\n                </tbody>\n            </table>\n        </div>{lst}\n    </section>')
     qa = None
     if hechos:
         qa = (tx['q'].format(n=name), tx['a'].format(n=name, l=' '.join(hechos)), [])
     return html_, qa
+
+
+LISTAS = load('listas.json')
+ES_ONLY = set()  # rutas que solo existen en español (sin hreflang ni sitemap en otros idiomas)
+
+
+def lista_datos(x):
+    """Fichas del grupo de la lista: (cumplen, no, sin confirmar, revisadas); cada una como (ítem, atributo)."""
+    orden_cat = list(ATR['categorias'])
+    cats = [c for c, g in ATR['categorias'].items() if g == x['grupo']]
+    si, no, sc, total = [], [], [], 0
+    for it in ITEMS.values():
+        if it['categoria'] not in cats or not it.get('atributos'):
+            continue
+        total += 1
+        v = it['atributos'].get(x['clave'])
+        if not v:
+            continue
+        val = v['valor']
+        if val == 'sin_confirmar':
+            sc.append((it, v))
+        elif x['valor'] == 'dato' or val == x['valor']:
+            si.append((it, v))
+        elif val == 'no':
+            no.append((it, v))
+    rank = lambda p: (orden_cat.index(p[0]['categoria']), RANK_POS[p[0]['id']][1] if p[0]['id'] in RANK_POS else 99, p[0]['nombre'])
+    si.sort(key=(lambda p: (p[1]['valor']['desde'], p[0]['nombre'])) if x['orden'] == 'precio' else rank)
+    no.sort(key=rank)
+    sc.sort(key=rank)
+    return si, no, sc, total
+
+
+def listas_de_ficha(it):
+    """Listas publicadas en las que aparece una ficha."""
+    out = []
+    for x in LISTAS_PUB:
+        if it['id'] in {p[0]['id'] for p in lista_datos(x)[0]}:
+            out.append(x)
+    return out
+
+
+def build_lista(x):
+    si, no, sc, total = lista_datos(x)
+    T = LISTAS['textos']
+    d = next(d for d in ATR['grupos'][x['grupo']] if d['clave'] == x['clave'])
+    path = f'/listas/{x["slug"]}/'
+    ES_ONLY.add(path)
+    nombre_lugar = lambda it: f'{it["nombre"]} ({it["lugar"].split(" · ")[0]})'
+    if x['orden'] == 'precio':
+        con_precio = lambda p: f'{p[0]["nombre"]} ({atr_valor(d, p[1])[:1].lower()}{atr_valor(d, p[1])[1:]})'
+        resumen = x['resumen'].format(total=total, n=len(si), min=con_precio(si[0]), max=con_precio(max(si, key=lambda p: p[1]['valor'].get('hasta') or p[1]['valor']['desde'])))
+    else:
+        resumen = x['resumen'].format(total=total, n=len(si), l='; '.join(nombre_lugar(p[0]) for p in si))
+    fecha = max(p[1]['fecha'] for p in si)
+    rows = ''
+    for it, v in si:
+        rk = RANK_POS.get(it['id'])
+        where = e(it['lugar']) + (f' · {e(ui("dest.rank", n=rk[1], t=rk[2]))} {e(t(CATS[rk[0]]["corto"]).lower())}' if rk else '')
+        val = atr_valor(d, v)
+        det = f'<span class="dat-det">{e(t(v["detalle"]))}</span>' if v.get('detalle') else ''
+        how = f'{ATR["verificacion"][v["verificacion"]]}, {fmt_fecha(v["fecha"])}'
+        rows += (f'\n                <tr><th scope="row"><a href="{item_url(it["id"])}">{e(it["nombre"])}</a><span class="dat-det">{where}</span></th>'
+                 f'<td><strong>{e(val)}</strong>{det}</td>'
+                 f'<td><a href="{e(v["fuente"])}" rel="noopener">{e(dominio_corto(v["fuente"]))}</a> · {e(how)}</td></tr>')
+    extra = ''
+    if no:
+        extra += f'\n        <p>{e(T["no_fila"].format(l="; ".join(p[0]["nombre"] for p in no)))}</p>'
+    if sc:
+        extra += f'\n        <p>{e(T["sc_fila"].format(l="; ".join(p[0]["nombre"] for p in sc)))}</p>'
+    otras = ''.join(f'\n            <a href="{u("/listas/" + y["slug"] + "/")}">{e(y["corto"])}</a>' for y in LISTAS_PUB if y is not x)
+    crumb = [(ui('crumb.home'), u(HOME)), (T['titulo'], u('/listas/')), (x['titulo'], None)]
+    title = x['titulo']
+    desc = trim(resumen)
+    body = f'''
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'])}</p>
+        <h1>{e(title)}</h1>
+        <p class="lead-text">{e(x['lead'])}</p>
+    </section>
+    <section class="wrap prose dat" id="lista">
+        <p><strong>{e(resumen)}</strong> {e(T['fecha'].format(f=fmt_fecha(fecha)))} <a href="{u('/metodologia/')}#datos">{e(T['metodo'])}</a></p>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_nombre'])}</th><th scope="col">{e(T['col_detalle'])}</th><th scope="col">{e(T['col_fuente'])}</th></tr></thead>
+                <tbody>{rows}
+                </tbody>
+            </table>
+        </div>{extra}
+    </section>
+    <section class="wrap dir-brand">
+        <nav class="chips left" aria-label="{e(T['ver_todas'])}">
+            <a href="{u('/listas/')}">{e(T['ver_todas'])}</a>{otras}
+        </nav>
+    </section>
+</main>
+'''
+    items_ld = {"@type": "ItemList", "name": title, "numberOfItems": len(si), "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "url": SITE + item_url(it['id']), "name": it['nombre']} for i, (it, _) in enumerate(si)]}
+    lds = [webpage('CollectionPage', path, title, desc, mainEntity={"@id": SITE + u(path) + '#lista'}), {**items_ld, "@id": SITE + u(path) + '#lista'}, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{title} · Mejor Imposible', desc, lds, body))
+
+
+def build_listas_home():
+    T = LISTAS['textos']
+    path = '/listas/'
+    ES_ONLY.add(path)
+    cards = ''
+    for x in LISTAS_PUB:
+        n = len(lista_datos(x)[0])
+        cards += (f'\n            <li class="dealer">\n                <p class="city">{e(T["n_lugares"].format(n=n))}</p>'
+                  f'\n                <h3><a href="{u("/listas/" + x["slug"] + "/")}">{e(x["titulo"])}</a></h3>'
+                  f'\n                <p>{e(x["lead"])}</p>\n            </li>')
+    pend = ''.join(f'\n            <li>{e(x["titulo"])}: {e(T["pendiente_fila"].format(n=len(lista_datos(x)[0]), m=LISTAS["minimo"]))}</li>' for x in LISTAS_PEND)
+    crumb = [(ui('crumb.home'), u(HOME)), (T['titulo'], None)]
+    body = f'''
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'])}</p>
+        <h1>{e(T['titulo'])}</h1>
+        <p class="lead-text">{e(T['lead'])}</p>
+    </section>
+    <section class="wrap dir-brand" aria-labelledby="listas-pub">
+        <h2 id="listas-pub">{e(T['publicadas'])}</h2>
+        <ul class="dealers">{cards}
+        </ul>
+    </section>
+    <section class="wrap prose" aria-labelledby="listas-pend">
+        <h2 id="listas-pend">{e(T['pendientes'])}</h2>
+        <p>{e(T['pendientes_lead'].format(m=LISTAS['minimo']))}</p>
+        <ul class="sources">{pend}
+        </ul>
+        <p><a href="{u('/metodologia/')}#datos">{e(T['metodo'])}</a></p>
+    </section>
+</main>
+'''
+    items_ld = {"@type": "ItemList", "name": T['titulo'], "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "url": SITE + u('/listas/' + x['slug'] + '/'), "name": x['titulo']} for i, x in enumerate(LISTAS_PUB)]}
+    lds = [webpage('CollectionPage', path, T['titulo'], trim(T['lead'])), items_ld, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(T['lead']), lds, body))
 
 
 AIRPORTS = load('aeropuertos.json')['aeropuertos']
@@ -658,6 +807,8 @@ def build_rank(slug):
                   if slug == 'motor' else
                   f'\n        <p class="hero-link"><a href="{u("/ranking/compras-de-lujo/tiendas/")}">{e(ui("rank.shops_link"))}</a></p>'
                   if slug == 'compras-de-lujo' else '')
+    if LANG == 'es' and slug in ATR['categorias'] and LISTAS_PUB:
+        extra_link += f'\n        <p class="hero-link"><a href="{u("/listas/")}">{e(LISTAS["textos"]["titulo"])}</a></p>'
     crumb = [(ui('crumb.home'), u(HOME)), (ui('crumb.rankings'), u(HOME) + '#rankings'), (short, None)]
     schema = CAT_SCHEMA.get(slug)
     ld_items = []
@@ -981,6 +1132,8 @@ def ranking_positions():
 
 
 RANK_POS = ranking_positions()
+LISTAS_PUB = [x for x in LISTAS['listas'] if len(lista_datos(x)[0]) >= LISTAS['minimo']]
+LISTAS_PEND = [x for x in LISTAS['listas'] if x not in LISTAS_PUB]
 
 
 def trim(text, n=170):
@@ -2257,8 +2410,9 @@ def build_sitemap():
     urls = ''
     for path in PAGES:
         loc = lambda c, path=path: SITE + prefix(c) + path
-        for c in PUBLISHED:
-            alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{a}" href="{loc(a)}"/>' for a in PUBLISHED)
+        langs = ['es'] if path in ES_ONLY else PUBLISHED
+        for c in langs:
+            alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{a}" href="{loc(a)}"/>' for a in langs)
             alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{loc("es")}"/>'
             urls += f'\n  <url>\n    <loc>{loc(c)}</loc>\n    <lastmod>{today}</lastmod>{alts}\n  </url>'
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -2297,6 +2451,10 @@ if __name__ == '__main__':
                 build_evento(_ev)
         for _x in INTERESES:
             build_interes(_x)
+        if LANG == 'es':  # listas transversales: solo en español mientras los datos comprobados no estén traducidos
+            build_listas_home()
+            for _x in LISTAS_PUB:
+                build_lista(_x)
     build_sitemap()
     bad = False
     for lang in PUBLISHED:
