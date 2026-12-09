@@ -1,5 +1,62 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:114317423818749560",
+    "url": "https://www.motor.com.co/seccion/revista-motor/porsche-718-boxster-muta-la-electricidad_22631",
+    "source": "Revista Motor",
+    "published": "2026-12-08T22:53:46Z",
+    "headline": "El Porsche 718 Boxster encara su transición hacia la propulsión eléctrica",
+    "excerpt": "Tras la electrificación de sus modelos SUV, Porsche avanza en el desarrollo de baterías para su deportivo biplaza de entrada.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "El cambio hacia una mecánica 100% eléctrica marcará el fin de combustión en la saga 718, lo que suele acelerar el interés y sostener los precios de las versiones gasolina en el mercado de ocasión.",
+    "links": [
+      "precios_ocasion",
+      "sm_boxster",
+      "opiniones"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:661757289681026603",
+    "url": "https://www.panamaamerica.com.pa/mundo/fallo-en-el-cableado-del-volante-obliga-porsche-llamar-revision-51000-autos-1283148",
+    "source": "panamaamerica.com.pa",
+    "published": "2026-12-08T22:36:37Z",
+    "headline": "Porsche llama a revisión 51.000 unidades de 911 y Panamera por fallo en el volante",
+    "excerpt": "La marca revisará en todo el mundo unidades fabricadas entre enero de 2022 y noviembre de 2026. Un problema de montaje en el cableado del volante podría comprometer el funcionamiento del airbag.",
+    "category": "Modelos",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si compras una unidad de segunda mano de estos años, comprueba en el concesionario que la campaña de seguridad se haya aplicado para evitar posibles fallos del sistema de airbag.",
+    "links": [
+      "fallos",
+      "sm_911",
+      "sm_panamera"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1150244401277967494",
+    "url": "https://www.somoselectricos.com/curiosidades/porsche-quiere-reinventar-volante-ultima-idea-es-que-cambie-forma-activar-modo-sport/20261208211024065968.html",
+    "source": "somoselectricos.com",
+    "published": "2026-12-08T20:12:18Z",
+    "headline": "Porsche patenta un volante hidráulico que modifica su forma en modo Sport",
+    "excerpt": "La firma alemana estudia un sistema que permite alterar el grosor del aro, desplegar levas y cambiar de temperatura al seleccionar el modo de conducción deportivo.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Muestra la dirección de desarrollo tecnológico de la marca en ergonomía para futuros lanzamientos, sin impacto directo en la compra a corto plazo.",
+    "links": [
+      "comparador",
+      "opiniones"
+    ],
+    "week": "2026-W50"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:8259590189179134132",
     "url": "https://observador.pt/2026/12/07/airbag-pode-explodir-porsche-chama-a-oficina-14-345-panamera-e-911/",
     "source": "Observador",

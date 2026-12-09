@@ -301,29 +301,29 @@
     "updated": "2026-12-06"
   },
   "2026-W50": {
-    "summary": "En el mercado de ocasión y postventa, el Porsche Panamera es protagonista por partida doble: acusa una depreciación cercana a la mitad de su valor tras sus primeros años y afronta, junto al 911, una llamada a revisión de más de 14.000 unidades en Estados Unidos por posibles defectos en los airbags. En el plano corporativo, la firma incorpora al responsable de Mini, Jean-Philippe Parain, como nuevo director comercial y de ventas para liderar su reestructuración. Por último, en innovación técnica, Porsche ha patentado un aro de volante capaz de ensancharse al seleccionar el modo Sport para optimizar la ergonomía en conducción deportiva.",
+    "summary": "Esta semana viene marcada por una importante llamada a revisión global para miles de unidades del 911 y el Panamera debido a un defecto en el cableado del airbag del volante. En el mercado de ocasión, se constata una acusada depreciación para el Panamera, un dato crítico que favorece a los compradores de segunda mano pero penaliza a quienes estrenan unidad. Al mismo tiempo, Porsche continúa la transición de su gama hacia la electrificación con el futuro 718 Boxster y renueva su dirección comercial para encarar su reestructuración de ventas.",
     "highlights": [
       {
-        "url": "https://observador.pt/2026/12/07/airbag-pode-explodir-porsche-chama-a-oficina-14-345-panamera-e-911/",
-        "shortTitle": "Campaña de revisión de airbags",
-        "note": "Porsche llama a revisión en Estados Unidos a más de 14.000 unidades del 911 y el Panamera por un defecto en el sistema de retención."
+        "url": "https://www.panamaamerica.com.pa/mundo/fallo-en-el-cableado-del-volante-obliga-porsche-llamar-revision-51000-autos-1283148",
+        "shortTitle": "Revisión masiva de volantes",
+        "note": "Una anomalía en el montaje del cableado del airbag obliga a pasar por taller a 51.000 unidades del 911 y Panamera."
       },
       {
         "url": "https://carbuzz.com/performance-cars-that-lost-roughly-half-their-value/",
         "shortTitle": "Fuerte depreciación del Panamera",
-        "note": "Un informe sitúa al Panamera entre los modelos que pierden cerca de la mitad de su valor a los pocos años de su estreno."
+        "note": "La berlina alemana llega a perder cerca de la mitad de su valor original a los pocos años de matriculación."
+      },
+      {
+        "url": "https://www.motor.com.co/seccion/revista-motor/porsche-718-boxster-muta-la-electricidad_22631",
+        "shortTitle": "El 718 eléctrico avanza",
+        "note": "La marca intensifica el desarrollo de las baterías que darán vida a la nueva generación a baterías del biplaza."
       },
       {
         "url": "https://www.electrive.com/es/2026/12/07/el-director-de-mini-pasa-a-formar-parte-del-consejo-de-administracion-de-ventas-de-porsche/",
-        "shortTitle": "Nuevo director comercial global",
-        "note": "Jean-Philippe Parain abandona Mini para asumir la dirección de ventas y marketing de Porsche en plena reorganización comercial."
-      },
-      {
-        "url": "https://drivemode.pl/news/porsche-zglosilo-do-opatentowania-adaptacyjna-kierownice/",
-        "shortTitle": "Volante de grosor variable",
-        "note": "La marca registra la patente de un volante que aumenta su grosor en las zonas de sujeción al activar la conducción deportiva."
+        "shortTitle": "Nuevo director de ventas",
+        "note": "Jean-Philippe Parain asume el mando comercial y de marketing de Porsche para liderar su estrategia global."
       }
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-09"
   }
 }
