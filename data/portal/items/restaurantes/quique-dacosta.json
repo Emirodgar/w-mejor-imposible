@@ -44,6 +44,17 @@
     }
   ],
   "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 315
+      },
+      "detalle": {
+        "es": "Menú Octavo, IVA incluido. Armonía de vinos de 165 € o, la premium, de 215 €."
+      },
+      "fuente": "https://quiquedacosta.es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

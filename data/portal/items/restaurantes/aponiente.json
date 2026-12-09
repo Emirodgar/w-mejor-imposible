@@ -46,6 +46,15 @@
   },
   "web_oficial": "https://www.aponiente.com/",
   "atributos": {
+    "precio_menu": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "El precio de 2027 se hace oficial al empezar la temporada, a mediados de marzo."
+      },
+      "fuente": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

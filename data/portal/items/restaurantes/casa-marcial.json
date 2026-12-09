@@ -1,0 +1,95 @@
+{
+  "id": "restaurantes/casa-marcial",
+  "web_oficial": "https://casamarcial.es/",
+  "categoria": "restaurantes",
+  "nombre": "Casa Marcial",
+  "lugar": "Arriondas · Asturias",
+  "zona": "resto",
+  "foto": {
+    "es": "casa de montaña en La Salgar"
+  },
+  "por_que": {
+    "es": "Tres estrellas en la casa familiar de los Manzano, en La Salgar (Asturias), con un menú que mira al Cantábrico y a la huerta cercana."
+  },
+  "ficha": {
+    "chef": "Nacho Manzano",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://casamarcial.es/",
+    "https://guide.michelin.com/es/es/principado-de-asturias/arriondas/restaurante/casa-marcial"
+  ],
+  "busqueda": "Casa Marcial Arriondas",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 43.4184,
+    "lon": -5.19305
+  },
+  "geo_fuente": "Michelin guía 2027: Casa Marcial, Arriondas (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "Casa Marcial está en La Salgar, en el concejo de Parres, junto a Arriondas (Asturias). La Guía Michelin 2027 le da tres estrellas."
+    },
+    {
+      "es": "Lo lleva Nacho Manzano con sus hermanas: Esther en la cocina y Sandra en la sala, según Michelin. La guía describe un viaje a las raíces asturianas con pescados y mariscos del Cantábrico y producto de la zona, y destaca los guisantes, la merluza y el pescado de río."
+    },
+    {
+      "es": "Abre a mediodía de miércoles a domingo y también el sábado por la noche. La familia tiene además el hotel y restaurante Narbasu, a unos 20 minutos."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 270
+      },
+      "detalle": {
+        "es": "Menú Nordeste: El Cachuchu, con IVA y pan incluidos. Maridaje opcional de 130 €. Se sirve a mesa completa."
+      },
+      "fuente": "https://casamarcial.es/menu-el-cachuchu/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Exige indicar alergias e intolerancias al reservar, sin decir qué puede adaptar; la web no menciona menú vegetariano."
+      },
+      "fuente": "https://casamarcial.es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "no",
+      "detalle": {
+        "es": "Solo a partir de 10 años (la web pide que sean mayores de nueve) y sin carritos."
+      },
+      "fuente": "https://casamarcial.es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Sin sandalias ni pantalón corto"
+      },
+      "fuente": "https://casamarcial.es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}

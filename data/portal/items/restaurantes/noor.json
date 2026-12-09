@@ -1,0 +1,100 @@
+{
+  "id": "restaurantes/noor",
+  "web_oficial": "https://noorrestaurant.es/",
+  "categoria": "restaurantes",
+  "nombre": "Noor",
+  "lugar": "Córdoba",
+  "zona": "andalucia",
+  "foto": {
+    "es": "sala de inspiración andalusí"
+  },
+  "por_que": {
+    "es": "Tres estrellas en Córdoba con la cocina andalusí que investiga Paco Morales, con tres menús que cambian de época histórica cada temporada."
+  },
+  "ficha": {
+    "chef": "Paco Morales",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://noorrestaurant.es/",
+    "https://noorrestaurant.es/Menu_ESP.pdf",
+    "https://guide.michelin.com/es/es/articulo/dining-out/noor-la-cocina-de-inspiracion-andalusi-de-paco-morales"
+  ],
+  "busqueda": "Noor Córdoba",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 37.88979,
+    "lon": -4.75849
+  },
+  "geo_fuente": "Michelin guía 2027: Noor, Córdoba (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "Noor está en la calle Pablo Ruiz Picasso 8, en Córdoba. La Guía Michelin 2027 le da tres estrellas."
+    },
+    {
+      "es": "Paco Morales y Paola Gualandi plantean cada temporada como un periodo de la historia de la cocina hispanoárabe. La carta de la temporada 2025-2026 se dedica al siglo XIX y ofrece tres menús: Ruh, Fath y Kawn."
+    },
+    {
+      "es": "Según Michelin, la primera estrella llegó en la guía de 2017 y la tercera en la de 2024."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 195,
+        "hasta": 305
+      },
+      "detalle": {
+        "es": "Tres menús de la temporada 2025-2026: Ruh, Fath y Kawn, con IVA. Armonía de vinos de 90 a 145 €."
+      },
+      "fuente": "https://noorrestaurant.es/Menu_ESP.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Sin menú vegetariano, pero adapta los platos; no puede hacerlo para veganos. Las alergias, con 48 horas."
+      },
+      "fuente": "https://noorrestaurant.es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "no",
+      "detalle": {
+        "es": "No admite menores de 8 años."
+      },
+      "fuente": "https://noorrestaurant.es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Reconfirmar 2 días antes"
+      },
+      "detalle": {
+        "es": "Garantía con tarjeta. Cancelar con menos de 48 horas cuesta 120 € por persona."
+      },
+      "fuente": "https://noorrestaurant.es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}

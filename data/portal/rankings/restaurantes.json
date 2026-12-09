@@ -20,34 +20,34 @@
       "ref": "restaurantes/skina"
     },
     {
-      "nombre": "Akelarre",
+      "ref": "restaurantes/akelarre",
       "planes": [
         "san-sebastian-mesa-a-mesa"
       ]
     },
     {
-      "nombre": "Casa Marcial"
+      "ref": "restaurantes/casa-marcial"
     },
     {
-      "nombre": "ABaC"
+      "ref": "restaurantes/abac"
     },
     {
-      "nombre": "Cocina Hermanos Torres"
+      "ref": "restaurantes/cocina-hermanos-torres"
     },
     {
-      "nombre": "Lasarte"
+      "ref": "restaurantes/lasarte"
     },
     {
       "nombre": "Atrio"
     },
     {
-      "nombre": "Noor"
+      "ref": "restaurantes/noor"
     },
     {
-      "nombre": "Martín Berasategui"
+      "ref": "restaurantes/martin-berasategui"
     },
     {
-      "nombre": "Cenador de Amós"
+      "ref": "restaurantes/cenador-de-amos"
     },
     {
       "nombre": "El Portal de Echaurren",

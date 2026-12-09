@@ -424,6 +424,12 @@ def atr_valor(d, v):
         return ATR['estados'][v['valor']]
     if d['tipo'] == 'numero':
         return str(v['valor'])
+    if d['tipo'] == 'precio':
+        if v['valor'] == 'sin_confirmar':
+            return ATR['estados']['sin_confirmar']
+        p, tx = v['valor'], ATR['textos']
+        f = lambda n: f'{n:,}'.replace(',', '.')
+        return tx['precio_rango'].format(d=f(p['desde']), h=f(p['hasta'])) if p.get('hasta') else tx['precio_uno'].format(d=f(p['desde']))
     return t(v['valor'])
 
 
@@ -455,6 +461,8 @@ def atr_block(it, ld_obj):
             ld_obj['petsAllowed'] = x == 'si'
         elif sch == 'numberOfRooms' and lodging:
             ld_obj['numberOfRooms'] = x
+        elif sch == 'priceRange':
+            ld_obj['priceRange'] = val
         elif d['tipo'] == 'si_no':
             ld_obj.setdefault('amenityFeature', []).append(
                 {"@type": "LocationFeatureSpecification", "name": d['etiqueta'], "value": x == 'si'})

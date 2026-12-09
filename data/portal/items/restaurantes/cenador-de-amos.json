@@ -1,0 +1,102 @@
+{
+  "id": "restaurantes/cenador-de-amos",
+  "web_oficial": "https://cenadordeamos.com/",
+  "categoria": "restaurantes",
+  "nombre": "El Cenador de Amós",
+  "lugar": "Villaverde de Pontones · Cantabria",
+  "zona": "resto",
+  "foto": {
+    "es": "casona-palacio de 1756"
+  },
+  "por_que": {
+    "es": "Tres estrellas en una casona-palacio de 1756 en Cantabria, donde Jesús Sánchez cocina un único menú dedicado al Cantábrico."
+  },
+  "ficha": {
+    "chef": "Jesús Sánchez",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://cenadordeamos.com/",
+    "https://cenadordeamos.com/el-restaurante-la-carta/"
+  ],
+  "busqueda": "El Cenador de Amós Villaverde de Pontones",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 43.4125,
+    "lon": -3.69918
+  },
+  "geo_fuente": "Michelin guía 2027: Cenador de Amós, Villaverde de Pontones (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "El Cenador de Amós está en la plaza del Sol de Villaverde de Pontones (Cantabria), en una casona-palacio de 1756 declarada Bien de Interés Cultural. La Guía Michelin 2027 le da tres estrellas."
+    },
+    {
+      "es": "Lo dirige el chef Jesús Sánchez. La web propone un solo menú, Colección Cantábrico 2026, de unos 14 pases, que puede cambiar según el mercado y la temporada."
+    },
+    {
+      "es": "La finca también acoge bodas y celebraciones de 20 a 200 invitados en salones privados y terrazas ajardinadas."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 297
+      },
+      "detalle": {
+        "es": "Menú Colección Cantábrico 2026; bebidas aparte. La web no publica precio de maridaje."
+      },
+      "fuente": "https://cenadordeamos.com/el-restaurante-la-carta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Salones privados en la finca; la web no da la capacidad de cada uno."
+      },
+      "fuente": "https://cenadordeamos.com/nuestra-finca/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Adapta el menú a alergias e intolerancias si se avisan al reservar; no tiene menú vegetariano."
+      },
+      "fuente": "https://cenadordeamos.com/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "No recomienda reservar con menores de 8 años; el sitio para carritos es limitado."
+      },
+      "fuente": "https://cenadordeamos.com/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Lo antes posible"
+      },
+      "detalle": {
+        "es": "Sin depósito: se registra la tarjeta. Cancelación gratis hasta 72 horas antes; después, 150 € por persona."
+      },
+      "fuente": "https://cenadordeamos.com/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}

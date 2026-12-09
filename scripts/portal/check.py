@@ -103,6 +103,10 @@ def check_atributos():
                 out.append(f'{ref}.{k}: valor {val!r} (debe ser si, no o sin_confirmar)')
             if d['tipo'] == 'numero' and not (isinstance(val, int) and val > 0):
                 out.append(f'{ref}.{k}: valor {val!r} (debe ser un entero positivo)')
+            if d['tipo'] == 'precio' and val != 'sin_confirmar' and not (
+                    isinstance(val, dict) and set(val) <= {'desde', 'hasta'} and isinstance(val.get('desde'), int)
+                    and val['desde'] > 0 and (val.get('hasta') is None or (isinstance(val['hasta'], int) and val['hasta'] > val['desde']))):
+                out.append(f'{ref}.{k}: valor {val!r} (debe ser {{"desde": euros, "hasta"?: euros}} o sin_confirmar)')
             if d['tipo'] == 'texto' and not (isinstance(val, dict) and val.get('es')):
                 out.append(f'{ref}.{k}: valor {val!r} (debe ser {{"es": ...}})')
             if v.get('verificacion') not in cat_['verificacion']:

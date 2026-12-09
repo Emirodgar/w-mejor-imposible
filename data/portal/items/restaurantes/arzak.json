@@ -45,6 +45,19 @@
       "es": "Michelin sitúa el edificio en el número 273 de la avenida Alcalde José Elosegi, en San Sebastián. Reserva y trato directo con la casa, sin intermediarios."
     }
   ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 315
+      },
+      "detalle": {
+        "es": "Menú degustación, IVA incluido; la armonía de vinos cuesta 220 € más."
+      },
+      "fuente": "https://www.arzak.es/reserva/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

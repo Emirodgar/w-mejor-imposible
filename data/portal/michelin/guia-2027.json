@@ -23,7 +23,8 @@
         "lat": 41.41044,
         "lon": 2.13654
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/abac"
     },
     {
       "nombre": "Akelarre",
@@ -33,7 +34,8 @@
         "lat": 43.30778,
         "lon": -2.04315
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/akelarre"
     },
     {
       "nombre": "Aponiente",
@@ -86,7 +88,8 @@
         "lat": 43.4184,
         "lon": -5.19305
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/casa-marcial"
     },
     {
       "nombre": "Cenador de Amós",
@@ -96,7 +99,8 @@
         "lat": 43.4125,
         "lon": -3.69918
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/cenador-de-amos"
     },
     {
       "nombre": "Cocina Hermanos Torres",
@@ -106,7 +110,8 @@
         "lat": 41.3865,
         "lon": 2.14012
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/cocina-hermanos-torres"
     },
     {
       "nombre": "Disfrutar",
@@ -149,7 +154,8 @@
         "lat": 41.3562,
         "lon": 2.06814
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/lasarte"
     },
     {
       "nombre": "Martín Berasategui",
@@ -159,7 +165,8 @@
         "lat": 43.26677,
         "lon": -2.01545
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/martin-berasategui"
     },
     {
       "nombre": "Noor",
@@ -169,7 +176,8 @@
         "lat": 37.88979,
         "lon": -4.75849
       },
-      "geo_precision": "local"
+      "geo_precision": "local",
+      "ref": "restaurantes/noor"
     },
     {
       "nombre": "Quique Dacosta",

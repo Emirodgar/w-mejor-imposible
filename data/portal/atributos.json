@@ -1,5 +1,5 @@
 {
- "_doc": "Catálogo de datos comprobables de las fichas (fase 0, solo español). Cada ficha puede llevar \"atributos\": {clave: {valor, detalle?, fuente, verificacion, fecha}}. Tipos: si_no (valor si | no | sin_confirmar), numero (valor entero), texto (valor {\"es\": ...}). verificacion: publica | establecimiento | visita. 'schema' indica cómo sale en JSON-LD: amenityFeature, petsAllowed, numberOfRooms o nada. El orden de cada lista es el orden en la ficha.",
+ "_doc": "Catálogo de datos comprobables de las fichas (fase 0, solo español). Cada ficha puede llevar \"atributos\": {clave: {valor, detalle?, fuente, verificacion, fecha}}. Tipos: si_no (valor si | no | sin_confirmar), numero (valor entero), precio (valor {\"desde\": euros, \"hasta\"?: euros} o sin_confirmar; sin bebidas, por persona o por noche), texto (valor {\"es\": ...}). verificacion: publica | establecimiento | visita. 'schema' indica cómo sale en JSON-LD: amenityFeature, petsAllowed, numberOfRooms, priceRange o nada. El orden de cada lista es el orden en la ficha.",
  "estados": {
   "si": "Sí",
   "no": "No",
@@ -18,7 +18,9 @@
   "col_valor": "Respuesta",
   "col_fuente": "Fuente",
   "q": "¿Qué servicios tiene {n}?",
-  "a": "Esto es lo que hemos comprobado de {n}. {l}"
+  "a": "Esto es lo que hemos comprobado de {n}. {l}",
+  "precio_uno": "{d} €",
+  "precio_rango": "De {d} a {h} €"
  },
  "categorias": {
   "hoteles-de-lujo": "alojamiento",
@@ -27,6 +29,7 @@
  },
  "grupos": {
   "alojamiento": [
+   {"clave": "precio_noche", "tipo": "precio", "etiqueta": "Precio orientativo por noche", "schema": "priceRange"},
    {"clave": "habitaciones", "tipo": "numero", "etiqueta": "Habitaciones y suites", "schema": "numberOfRooms"},
    {"clave": "suite_destacada", "tipo": "texto", "etiqueta": "Suite más exclusiva"},
    {"clave": "mayordomo", "tipo": "si_no", "etiqueta": "Servicio de mayordomo", "schema": "amenityFeature"},
@@ -42,6 +45,7 @@
    {"clave": "mascotas", "tipo": "si_no", "etiqueta": "Admite mascotas", "schema": "petsAllowed"}
   ],
   "restaurante": [
+   {"clave": "precio_menu", "tipo": "precio", "etiqueta": "Precio del menú degustación", "schema": "priceRange"},
    {"clave": "reservado", "tipo": "si_no", "etiqueta": "Reservado o sala privada", "schema": "amenityFeature"},
    {"clave": "capacidad_reservado", "tipo": "numero", "etiqueta": "Comensales en el reservado"},
    {"clave": "privatizable", "tipo": "si_no", "etiqueta": "Se puede privatizar entero", "schema": "amenityFeature"},

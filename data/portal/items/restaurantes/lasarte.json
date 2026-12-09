@@ -1,0 +1,121 @@
+{
+  "id": "restaurantes/lasarte",
+  "web_oficial": "https://www.restaurantlasarte.com/es",
+  "categoria": "restaurantes",
+  "nombre": "Lasarte",
+  "lugar": "Barcelona",
+  "zona": "cataluna",
+  "foto": {
+    "es": "comedor del hotel Monument"
+  },
+  "por_que": {
+    "es": "El primer tres estrellas de Barcelona, en el hotel Monument: Paolo Casagrande interpreta la cocina de Martín Berasategui."
+  },
+  "ficha": {
+    "chef": "Paolo Casagrande",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://www.restaurantlasarte.com/es/la-carta",
+    "https://guide.michelin.com/es/es/cataluna/barcelona/restaurante/lasarte"
+  ],
+  "busqueda": "Lasarte Barcelona",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 41.3562,
+    "lon": 2.06814
+  },
+  "geo_fuente": "Michelin guía 2027: Lasarte, Barcelona (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "Lasarte está en la calle Mallorca 259, en Barcelona, dentro del Monument Hotel. Abrió en enero de 2006 y en 2017 se convirtió en el primer tres estrellas de la ciudad, según su web. La Guía Michelin 2027 mantiene las tres."
+    },
+    {
+      "es": "Martín Berasategui es el director gastronómico y Paolo Casagrande, el jefe de cocina. Michelin dice que Casagrande reinterpreta los platos de Berasategui con su propio estilo, con menús y carta."
+    },
+    {
+      "es": "Il Milione es un espacio aparte, sobre la cocina, para 2 a 8 comensales, con menú propio. Abre de miércoles a sábado."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 345
+      },
+      "detalle": {
+        "es": "Menú Degustación; hay uno de mediodía de 245 € (de miércoles a viernes) y el de Il Milione cuesta 490 € por persona."
+      },
+      "fuente": "https://www.restaurantlasarte.com/es/la-carta",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Il Milione, sobre la cocina, queda entero para el grupo."
+      },
+      "fuente": "https://www.restaurantlasarte.com/es/il-milione-1",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "capacidad_reservado": {
+      "valor": 8,
+      "detalle": {
+        "es": "Mínimo 2 personas."
+      },
+      "fuente": "https://www.restaurantlasarte.com/es/il-milione-1",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Tiene un formulario para eventos privados, sin decir si se cierra el restaurante."
+      },
+      "fuente": "https://www.restaurantlasarte.com/es/reserva",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "si",
+      "detalle": {
+        "es": "Michelin lo marca como ideal para mesa del chef: Il Milione está en la antigua mesa del chef."
+      },
+      "fuente": "https://guide.michelin.com/es/es/cataluna/barcelona/restaurante/lasarte",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "no",
+      "detalle": {
+        "es": "Pide no acudir con bebés ni con menores de 7 años."
+      },
+      "fuente": "https://www.restaurantlasarte.com/es/reserva",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Etiqueta formal"
+      },
+      "detalle": {
+        "es": "La chaqueta no es obligatoria, pero sí el pantalón largo y el calzado cerrado; nada de ropa deportiva."
+      },
+      "fuente": "https://www.restaurantlasarte.com/es/reserva",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Garantía con tarjeta"
+      },
+      "detalle": {
+        "es": "Cancelación hasta 24 horas antes; después, 150 € por persona. Il Milione se paga por adelantado."
+      },
+      "fuente": "https://www.restaurantlasarte.com/es/reserva",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}

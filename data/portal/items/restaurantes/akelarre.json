@@ -1,0 +1,82 @@
+{
+  "id": "restaurantes/akelarre",
+  "web_oficial": "https://akelarre.net/",
+  "categoria": "restaurantes",
+  "nombre": "Akelarre",
+  "lugar": "San Sebastián · Gipuzkoa",
+  "zona": "resto",
+  "foto": {
+    "es": "comedor con vistas al Cantábrico"
+  },
+  "por_que": {
+    "es": "Tres estrellas desde 2007 en el monte Igueldo, con el Cantábrico de fondo: la casa de Pedro Subijana, uno de los padres de la nueva cocina vasca."
+  },
+  "ficha": {
+    "chef": "Pedro Subijana",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://akelarre.net/restaurante/",
+    "https://guide.michelin.com/es/es/pais-vasco/es-donostia-san-sebastian/restaurante/akelare"
+  ],
+  "busqueda": "Akelarre San Sebastián",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 43.30778,
+    "lon": -2.04315
+  },
+  "geo_fuente": "Michelin guía 2027: Akelarre, San Sebastián (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "Akelarre está en el paseo del Padre Orcolaga 56, en Igueldo (San Sebastián), dentro del hotel Akelarre, de 22 habitaciones. La Guía Michelin 2027 le da tres estrellas."
+    },
+    {
+      "es": "Según la web del restaurante, la primera estrella llegó en 1978, la segunda en 1982 y la tercera en 2007. Michelin presenta a Subijana como uno de los padres de la nueva cocina vasca, que sigue renovando sin perder las raíces tradicionales."
+    },
+    {
+      "es": "La web indica un cierre anual del 19 de diciembre al 25 de febrero. Para grupos de 10 o más ofrece, previa petición, una demostración de cocina de hora y media antes del menú."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 395
+      },
+      "detalle": {
+        "es": "Menú Akeŕa, IVA incluido y bebidas aparte. La web avisa de que el precio suele subir antes del verano."
+      },
+      "fuente": "https://akelarre.net/menu/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "No tiene mesa del chef; ofrece un aula de cocina con demostración para grupos de 10 o más."
+      },
+      "fuente": "https://akelarre.net/aula-de-cocina/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web dice que la experiencia está pensada para adultos y que no adapta el menú para niños, sin fijar una edad mínima."
+      },
+      "fuente": "https://akelarre.net/reservar-akelarre/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}

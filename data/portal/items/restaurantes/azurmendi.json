@@ -46,6 +46,17 @@
   },
   "web_oficial": "https://www.azurmendi.restaurant/",
   "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 350
+      },
+      "detalle": {
+        "es": "Gran Menú, IVA incluido. Armonía de vinos de 150 € o selección de grandes vinos de 300 €."
+      },
+      "fuente": "https://azurmendi.restaurant/menus/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "si",
       "detalle": {

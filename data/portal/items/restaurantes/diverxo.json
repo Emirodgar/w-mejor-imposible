@@ -50,6 +50,17 @@
     "titulo": "File:DiverXO AV4A3498 (39601796080).jpg"
   },
   "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 450
+      },
+      "detalle": {
+        "es": "La Cocina de los Cerdos Voladores. Se paga al reservar, con un ticket que se descuenta de la cuenta. Maridaje desde 300 €."
+      },
+      "fuente": "https://diverxo.com/es/reservar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

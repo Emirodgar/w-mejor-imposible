@@ -49,6 +49,17 @@
     "fuente": "https://www.disfrutarbarcelona.com/"
   },
   "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 325
+      },
+      "detalle": {
+        "es": "Menús Classic y Festival, al mismo precio hasta el 7 de agosto de 2027. Maridaje de vinos: 180 €."
+      },
+      "fuente": "https://www.disfrutarbarcelona.com/?lang=es",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

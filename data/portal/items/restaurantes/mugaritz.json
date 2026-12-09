@@ -46,6 +46,17 @@
     }
   ],
   "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 319
+      },
+      "detalle": {
+        "es": "Precio de la temporada 2026, IVA incluido; las bebidas van aparte."
+      },
+      "fuente": "https://www.mugaritz.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

@@ -1,0 +1,87 @@
+{
+  "id": "restaurantes/cocina-hermanos-torres",
+  "web_oficial": "https://cocinahermanostorres.com/",
+  "categoria": "restaurantes",
+  "nombre": "Cocina Hermanos Torres",
+  "lugar": "Barcelona",
+  "zona": "cataluna",
+  "foto": {
+    "es": "sala con cocinas en el centro"
+  },
+  "por_que": {
+    "es": "Tres estrellas en Barcelona con la cocina en medio de la sala: los gemelos Sergio y Javier Torres cocinan alrededor de las mesas."
+  },
+  "ficha": {
+    "chef": "Sergio y Javier Torres",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://cocinahermanostorres.com/es/reservar/",
+    "https://guide.michelin.com/es/es/cataluna/barcelona/restaurante/cocina-hermanos-torres"
+  ],
+  "busqueda": "Cocina Hermanos Torres Barcelona",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 41.3865,
+    "lon": 2.14012
+  },
+  "geo_fuente": "Michelin guía 2027: Cocina Hermanos Torres, Barcelona (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "Cocina Hermanos Torres está en la calle Taquígraf Serra 20, en Barcelona, y abrió en 2018. La Guía Michelin 2027 le da tres estrellas."
+    },
+    {
+      "es": "La sala se organiza alrededor de tres módulos de cocina, con las mesas a su alrededor. Michelin describe una cocina creativa de raíz mediterránea, basada en producto de temporada, y destaca su gran bodega, atendida por cinco sumilleres."
+    },
+    {
+      "es": "Abre de martes a sábado, a mediodía y por la noche. Las reservas se piden por formulario y el restaurante confirma después."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 330
+      },
+      "detalle": {
+        "es": "Menú degustación Revolución, IVA incluido y bebidas aparte. Maridaje: 210 €."
+      },
+      "fuente": "https://cocinahermanostorres.com/es/reservar/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Reservado acristalado con baño y guardarropa propios y acceso directo desde la calle."
+      },
+      "fuente": "https://cocinahermanostorres.com/es/descubrir/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "capacidad_reservado": {
+      "valor": 10,
+      "fuente": "https://cocinahermanostorres.com/es/descubrir/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Tiene una página para alquilar el espacio, sin condiciones ni capacidad."
+      },
+      "fuente": "https://cocinahermanostorres.com/es/contacto/alquiler-espacio/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "No hay mesa del chef como tal: toda la sala rodea las cocinas centrales."
+      },
+      "fuente": "https://cocinahermanostorres.com/es/descubrir/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}

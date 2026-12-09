@@ -44,6 +44,15 @@
   },
   "web_oficial": "https://cellercanroca.com/",
   "atributos": {
+    "precio_menu": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web no publica el precio del Menú Festival; las bebidas no están incluidas y el maridaje es opcional."
+      },
+      "fuente": "https://cellercanroca.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

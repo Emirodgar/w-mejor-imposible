@@ -43,6 +43,17 @@
   },
   "web_oficial": "https://vororestaurant.com/",
   "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 340
+      },
+      "detalle": {
+        "es": "Menú Devoro, la propuesta de 2027, que la web presenta aún en creación. Maridajes de 190 y 390 €."
+      },
+      "fuente": "https://vororestaurant.com/menus/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
     "reservado": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

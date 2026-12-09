@@ -1,0 +1,109 @@
+{
+  "id": "restaurantes/martin-berasategui",
+  "web_oficial": "https://www.martinberasategui.com/",
+  "categoria": "restaurantes",
+  "nombre": "Martín Berasategui",
+  "lugar": "Lasarte-Oria · Gipuzkoa",
+  "zona": "resto",
+  "foto": {
+    "es": "casa del chef en Lasarte-Oria"
+  },
+  "por_que": {
+    "es": "La casa de Martín Berasategui en Lasarte-Oria, con tres estrellas desde la guía de 2002 y dos propuestas al mismo precio."
+  },
+  "ficha": {
+    "chef": "Martín Berasategui",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://www.martinberasategui.com/es/menus",
+    "https://www.martinberasategui.com/es/reservar"
+  ],
+  "busqueda": "Martín Berasategui Lasarte-Oria",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 43.26677,
+    "lon": -2.01545
+  },
+  "geo_fuente": "Michelin guía 2027: Martín Berasategui, Lasarte-Oria (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "El restaurante Martín Berasategui está en la calle Loidi 4, en Lasarte-Oria (Gipuzkoa). Abrió el 1 de mayo de 1993. Según su web, la primera estrella llegó a los seis meses, la segunda en 1996 y la tercera en la guía de 2002. La Guía Michelin 2027 mantiene las tres."
+    },
+    {
+      "es": "Ofrece dos propuestas al mismo precio, un menú degustación y un menú a la carta, que se pueden adaptar a restricciones alimentarias."
+    },
+    {
+      "es": "La web anuncia un cierre anual del 13 de diciembre de 2026 al 9 de marzo de 2027."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 395
+      },
+      "detalle": {
+        "es": "Menú degustación o menú a la carta, al mismo precio. Maridaje de vinos: 210 €."
+      },
+      "fuente": "https://www.martinberasategui.com/es/menus",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Las dos propuestas se adaptan a restricciones o preferencias alimentarias."
+      },
+      "fuente": "https://www.martinberasategui.com/es/menus",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "no",
+      "detalle": {
+        "es": "No admite bebés ni menores de 7 años."
+      },
+      "fuente": "https://www.martinberasategui.com/es/reservar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Formal"
+      },
+      "detalle": {
+        "es": "La americana no es obligatoria, pero sí el pantalón largo y el calzado cerrado."
+      },
+      "fuente": "https://www.martinberasategui.com/es/reservar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Confirmación del restaurante"
+      },
+      "detalle": {
+        "es": "Garantía con tarjeta; desde 6 personas, pago previo de 220 € por persona. Cancelar con menos de 48 horas cuesta 220 € por persona."
+      },
+      "fuente": "https://www.martinberasategui.com/es/reservar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}

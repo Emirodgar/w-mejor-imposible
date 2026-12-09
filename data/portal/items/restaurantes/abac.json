@@ -1,0 +1,116 @@
+{
+  "id": "restaurantes/abac",
+  "web_oficial": "https://abacrestaurant.com/es",
+  "categoria": "restaurantes",
+  "nombre": "ABaC",
+  "lugar": "Barcelona",
+  "zona": "cataluna",
+  "foto": {
+    "es": "comedor junto a la cocina acristalada"
+  },
+  "por_que": {
+    "es": "Tres estrellas en lo alto de Barcelona, dentro del hotel ABaC, con un único menú degustación de Jordi Cruz que empieza en la cocina."
+  },
+  "ficha": {
+    "chef": "Jordi Cruz",
+    "estrellas": "3 estrellas"
+  },
+  "cerca": [],
+  "fuentes": [
+    "https://abacrestaurant.com/es/gastronomia",
+    "https://guide.michelin.com/es/es/catalunya/barcelona/restaurante/abac"
+  ],
+  "busqueda": "ABaC Barcelona",
+  "geo_precision": "local",
+  "coordenadas": {
+    "lat": 41.41044,
+    "lon": 2.13654
+  },
+  "geo_fuente": "Michelin guía 2027: ABaC, Barcelona (coordenadas de data/portal/michelin/guia-2027.json)",
+  "contexto": [
+    {
+      "es": "ABaC está en la avenida del Tibidabo 1, en Barcelona, dentro del hotel del mismo nombre. La Guía Michelin 2027 le da tres estrellas."
+    },
+    {
+      "es": "Solo sirve un menú degustación, sin carta. Michelin cuenta que los aperitivos se toman en la propia cocina y que el menú mezcla novedades y clásicos de la casa con sabores mediterráneos y catalanes; de postre destaca Aqua Mirabilis, un homenaje a una perfumería de 1709."
+    },
+    {
+      "es": "Jordi Cruz dirige otros tres restaurantes en Barcelona, así que la web avisa de que no siempre está en el servicio."
+    }
+  ],
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 315
+      },
+      "detalle": {
+        "es": "Único menú degustación. Maridajes de 180 y 260 €, y uno sin alcohol de 100 €."
+      },
+      "fuente": "https://abacrestaurant.com/es/gastronomia",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "reservado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Petit Salon privado; la página de reservas habla de grupos de 14 a 20 personas."
+      },
+      "fuente": "https://abacrestaurant.com/es/espacio",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "capacidad_reservado": {
+      "valor": 20,
+      "fuente": "https://abacrestaurant.com/es/espacio",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Acoge eventos de 14 a 54 comensales, sin decir si se cierra el restaurante entero."
+      },
+      "fuente": "https://abacrestaurant.com/es/grupos-y-eventos",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "No hay mesa del chef; los aperitivos se sirven en la cocina, que se ve tras un cristal."
+      },
+      "fuente": "https://abacrestaurant.com/es/espacio",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Atiende alergias e intolerancias en la medida de lo posible; no tiene menú vegetariano."
+      },
+      "fuente": "https://booking.abacrestaurant.com/abac/bookings_online/index.php?page=faqs&lang=es",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "Lo deja a criterio de los padres y avisa de que el menú puede hacerse largo para los más pequeños."
+      },
+      "fuente": "https://booking.abacrestaurant.com/abac/bookings_online/index.php?page=faqs&lang=es",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Reserva en línea abierta todo el día"
+      },
+      "detalle": {
+        "es": "Pago previo de 100 € por persona, que se descuenta de la cuenta. Cancelación gratis hasta 48 horas antes (10 días en grupos de 10 o más)."
+      },
+      "fuente": "https://booking.abacrestaurant.com/abac/bookings_online/index.php?page=conditions&lang=es",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  }
+}
