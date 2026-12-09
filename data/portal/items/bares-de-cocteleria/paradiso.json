@@ -45,5 +45,70 @@
     "origen": "propia",
     "fuente": "https://paradiso.cat/"
   },
-  "web_oficial": "https://paradiso.cat/"
+  "web_oficial": "https://paradiso.cat/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del bar en Google Maps, y opiniones de clientes en guías de coctelería, revistas de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.3,
+        "resenas": 7742
+      },
+      "resumen": {
+        "es": "Los clientes de Paradiso destacan la experiencia completa: se entra por la nevera de una tienda de pastrami a un bar de techo de madera curvo, con cócteles teatrales como el Gran Gatsby bajo campana de humo, una carta bien explicada y un servicio cálido que recomienda según el gusto de cada uno. Sentarse en la barra para ver el trabajo es el consejo más repetido. Las críticas apuntan a las esperas diarias, la sensación de tener que dejar sitio rápido, precios al alza y, para algunos, más efectismo que equilibrio."
+      },
+      "destacan": [
+        {
+          "es": "La entrada secreta por la nevera de la tienda de pastrami."
+        },
+        {
+          "es": "Cócteles con montajes teatrales, como el Gran Gatsby o el Enigma."
+        },
+        {
+          "es": "Una carta clara y bien explicada, y recomendaciones personalizadas."
+        },
+        {
+          "es": "El bocadillo de pastrami y una carta corta para picar."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "No hay reserva previa: se apunta uno a la lista virtual escaneando el QR de la puerta y avisan por WhatsApp."
+        },
+        {
+          "es": "Entre semana, llegar a primera hora (hacia las 17:00-19:00) para entrar sin cola; el sábado la espera puede llegar a dos horas."
+        },
+        {
+          "es": "En 2026 un cóctel costaba unos 18-20 €."
+        },
+        {
+          "es": "Pedir sitio en la barra para ver cómo se preparan los cócteles."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Colas a diario y mucho turista."
+        },
+        {
+          "es": "Sensación de prisa por dejar la mesa a los siguientes."
+        },
+        {
+          "es": "Precios que han subido en los últimos años."
+        },
+        {
+          "es": "Para algunos, más espectáculo que sabor."
+        }
+      ],
+      "para_quien": {
+        "es": "Para una primera visita a Barcelona con ganas de un speakeasy de espectáculo, sin prisa por la cola."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/62152/paradiso",
+        "https://es.ara.cat/comer/bar-mejores-cocteles-mundo-10-anos-barrio-born-barcelona_1_5643205.html",
+        "https://www.the50.com/bars/the-list/paradiso.html"
+      ]
+    }
+  ]
 }

@@ -44,5 +44,70 @@
     "origen": "propia",
     "fuente": "https://salmonguru.es/"
   },
-  "web_oficial": "https://salmonguru.es/"
+  "web_oficial": "https://salmonguru.es/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del bar en Google Maps, y opiniones de clientes en guías de coctelería, revistas de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 5037
+      },
+      "resumen": {
+        "es": "Los clientes de Salmon Guru destacan un bar con mucha energía: decoración de neones y cómic, buena música, cócteles de autor servidos en vajilla especial y un equipo amable que recomienda sin prisas. El picoteo, con dumplings, bravas o berenjena ahumada, sorprende para bien. Las críticas apuntan a precios altos para cócteles pequeños, una carta difícil de entender, cócteles irregulares que no siempre sorprenden y colas los fines de semana."
+      },
+      "destacan": [
+        {
+          "es": "Ambiente festivo, decoración maximalista y buena música."
+        },
+        {
+          "es": "Cócteles de autor con presentaciones muy cuidadas."
+        },
+        {
+          "es": "Comida para picar muy elogiada."
+        },
+        {
+          "es": "Opciones sin alcohol o de baja graduación."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En 2026 la mayoría de cócteles rondaban los 14-16 €."
+        },
+        {
+          "es": "Abre a diario desde las 16:00; los fines de semana, ir temprano para evitar la cola."
+        },
+        {
+          "es": "Pedir recomendación: la carta cuesta entenderla."
+        },
+        {
+          "es": "Cumplió 10 años en 2026."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Precio alto para cócteles de tamaño pequeño."
+        },
+        {
+          "es": "Carta confusa."
+        },
+        {
+          "es": "Cócteles irregulares para algunos."
+        },
+        {
+          "es": "Colas las noches de fin de semana."
+        }
+      ],
+      "para_quien": {
+        "es": "Para grupos con ganas de ambiente, cócteles divertidos y buen picoteo."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/153908/salmon-guru",
+        "https://www.the50.com/discovery/Establishments/Spain/Madrid/Salmon-Guru.html",
+        "https://www.diffordsguide.com/bars/J7OEA5/salmon-guru"
+      ]
+    }
+  ]
 }

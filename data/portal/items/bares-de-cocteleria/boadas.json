@@ -44,5 +44,67 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Cockteleria_boadas_barcelona.jpg",
     "titulo": "File:Cockteleria boadas barcelona.jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del bar en Google Maps, y opiniones de clientes en guías de coctelería, revistas de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.3,
+        "resenas": 2392
+      },
+      "resumen": {
+        "es": "Los clientes de Boadas valoran entrar en la coctelería más antigua de Barcelona, de 1933: un local diminuto y triangular con aire de los años 30, bartenders de chaqueta que convierten cada cóctel en un pequeño ritual y clásicos muy bien hechos, del daiquiri de la casa al negroni o el martini. Desde 2022 lo llevan los dueños de Sips, que han afinado recetas sin tocar la estética. Las críticas apuntan a cócteles pequeños, un público muy turista y un trato que algunos encuentran serio o distante."
+      },
+      "destacan": [
+        {
+          "es": "Historia y ambiente: la coctelería más antigua de Barcelona."
+        },
+        {
+          "es": "Clásicos bien ejecutados: daiquiri, negroni, martini o cócteles de pizarra."
+        },
+        {
+          "es": "Un servicio de bartenders profesional, casi un espectáculo."
+        },
+        {
+          "es": "Junto a la Rambla y sin reserva."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "No se reserva: ir temprano para tener sitio y mejor atención."
+        },
+        {
+          "es": "En 2026 un cóctel costaba unos 14 €."
+        },
+        {
+          "es": "Es muy pequeño: poco práctico para grupos."
+        },
+        {
+          "es": "Se pueden pedir cócteles fuera de carta."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Cócteles de tamaño pequeño."
+        },
+        {
+          "es": "Mucho turista y ambiente distinto al de hace décadas, según clientes veteranos."
+        },
+        {
+          "es": "Trato que algunos encuentran serio o poco cercano."
+        }
+      ],
+      "para_quien": {
+        "es": "Para amantes de los clásicos y de la historia que quieren una copa cerca de la Rambla."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/422554",
+        "https://www.the50.com/discovery/Establishments/Spain/Barcelona/Boadas.html",
+        "https://www.diffordsguide.com/bars/v9Wqwz/boadas"
+      ]
+    }
+  ]
 }

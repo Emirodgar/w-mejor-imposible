@@ -45,5 +45,67 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Angelita_Madrid_(49173886083).jpg",
     "titulo": "File:Angelita Madrid (49173886083).jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del bar en Google Maps, y opiniones de clientes en guías de coctelería, revistas de viaje y agregadores de reseñas. La ficha de Google reúne el restaurante y la coctelería"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 3536
+      },
+      "resumen": {
+        "es": "Los clientes de Angelita destacan un bar de vinos y restaurante arriba, con producto de su propia huerta, y un sótano de coctelería de autor muy técnica, sin hielo ni cítricos, con cócteles que se llaman por sus ingredientes. El Bloody Mary y el tomate de temporada se citan una y otra vez, igual que la hospitalidad de un equipo que se nombra en las reseñas. Las pegas son pocas: algún plato irregular, algún camarero distante y que cierre los fines de semana."
+      },
+      "destacan": [
+        {
+          "es": "Coctelería de autor muy técnica en el sótano, con el Bloody Mary como firma."
+        },
+        {
+          "es": "Cocina con producto de su huerta: tomate, pisto o canelón de rabo de toro."
+        },
+        {
+          "es": "Una bodega con más de 500 referencias y muchos vinos por copa."
+        },
+        {
+          "es": "Hospitalidad del equipo, con nombres propios en muchas reseñas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar para cenar; para cócteles en el sótano o en la barra de vinos suele haber sitio sin reserva."
+        },
+        {
+          "es": "Abre de lunes a viernes y cierra los fines de semana."
+        },
+        {
+          "es": "Hay un reservado para grupos de 6 a 10 personas."
+        },
+        {
+          "es": "Pedir el tomate solo si está en temporada."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Algún plato irregular o demasiado elaborado."
+        },
+        {
+          "es": "Trato algo distante en la planta de arriba en alguna reseña."
+        },
+        {
+          "es": "Cierra sábado y domingo."
+        }
+      ],
+      "para_quien": {
+        "es": "Para cenar bien y bajar después a tomar cócteles de autor muy técnicos, entre semana."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/477597/angelita-madrid",
+        "https://www.diffordsguide.com/bars/9lvNoz/angelita",
+        "https://www.the50.com/discovery/Establishments/Spain/Madrid/Angelita.html"
+      ]
+    }
+  ]
 }

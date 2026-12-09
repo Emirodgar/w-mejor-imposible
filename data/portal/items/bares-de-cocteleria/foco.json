@@ -40,5 +40,58 @@
     "autor": "Foco",
     "licencia": "Imagen del establecimiento",
     "origen": "propia"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del bar en Google Maps, y opiniones de clientes en guías de coctelería, revistas de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 543
+      },
+      "resumen": {
+        "es": "Los clientes de Foco, en Gràcia, destacan sobre todo la hospitalidad: un equipo atento y apasionado que explica cada cóctel, guía por la carta y no deja de rellenar el agua. Los cócteles, versiones modernas de clásicos como el Clover Club o el Espresso Martini, se describen como complejos y muy equilibrados, en un ambiente íntimo, tranquilo y sin pretensiones. Varios clientes creen que merecería estar más arriba en las listas. No hay quejas repetidas: solo que es pequeño."
+      },
+      "destacan": [
+        {
+          "es": "Hospitalidad excepcional, con nombres del equipo en las reseñas."
+        },
+        {
+          "es": "Clásicos reinventados con mucho equilibrio, como el Clover Club o el Espresso Martini."
+        },
+        {
+          "es": "Ambiente íntimo, tranquilo y sin pretensiones."
+        },
+        {
+          "es": "Lejos de las colas turísticas del centro."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Cócteles de unos 10-14 € en 2026."
+        },
+        {
+          "es": "Es pequeño: mejor reservar, sobre todo en fin de semana."
+        },
+        {
+          "es": "Cierra los martes; sentarse en la barra para que te guíen."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Local pequeño, con pocas plazas."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca clásicos impecables y trato cercano, lejos del circuito turístico."
+      },
+      "fuentes": [
+        "https://www.the50.com/discovery/Establishments/Spain/Barcelona/Foco.html",
+        "https://www.diffordsguide.com/bars/7gGoa7/foco",
+        "https://barcelonaurbana.com/blog/mejores-cocteles-barcelona"
+      ]
+    }
+  ]
 }

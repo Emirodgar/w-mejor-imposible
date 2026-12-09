@@ -45,5 +45,70 @@
     "origen": "propia",
     "fuente": "https://www.sipsbarcelona.com/"
   },
-  "web_oficial": "https://www.sipsbarcelona.com/"
+  "web_oficial": "https://www.sipsbarcelona.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del bar en Google Maps, y opiniones de clientes en guías de coctelería, revistas de viaje y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.0,
+        "resenas": 1868
+      },
+      "resumen": {
+        "es": "Quienes salen encantados de Sips hablan de una coctelería de vanguardia casi de galería de arte: presentación cuidadísima, técnica impecable, el equipo trabajando a la vista en islas centrales y una pequeña tapa con cada cóctel. La barra Esencia, con menú degustación líquido, es para muchos lo mejor de la visita. La nota de 4 se explica por las expectativas: parte de los clientes encuentra las combinaciones más raras que equilibradas, le molesta que la atención sea de entrada en inglés y critica las colas y lo difícil que es conseguir mesa."
+      },
+      "destacan": [
+        {
+          "es": "Presentación y técnica de primer nivel, con cócteles como el Nixtamil o la Tommy's Margarita de fresa y ají."
+        },
+        {
+          "es": "La experiencia Esencia, una barra con menú degustación de cócteles."
+        },
+        {
+          "es": "El equipo trabajando a la vista, sin barra tradicional."
+        },
+        {
+          "es": "Una pequeña tapa distinta con cada cóctel."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Reservar en la web con antelación; sin reserva, llegar a la hora de abrir (18:30)."
+        },
+        {
+          "es": "Cócteles desde unos 14 € en 2026; Esencia se paga como menú aparte."
+        },
+        {
+          "es": "Abre de martes a sábado; cierra domingo y lunes."
+        },
+        {
+          "es": "La carta es digital: hace falta el móvil."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Colas en la calle y mesa difícil de conseguir."
+        },
+        {
+          "es": "Combinaciones que a algunos les parecen más raras que redondas."
+        },
+        {
+          "es": "Atención en inglés de entrada, que molesta a parte del público local."
+        },
+        {
+          "es": "Precio alto para cócteles de pequeño formato."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere coctelería de vanguardia como espectáculo y puede reservar con antelación."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/2109095/sips",
+        "https://www.theinfatuation.com/barcelona/guides/best-bars-barcelona",
+        "https://www.the50.com/bars/the-list/sips.html"
+      ]
+    }
+  ]
 }
