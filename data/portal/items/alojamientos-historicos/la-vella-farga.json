@@ -46,5 +46,67 @@
     "origen": "propia",
     "fuente": "https://hotelvellafarga.com/"
   },
-  "web_oficial": "https://hotelvellafarga.com/"
+  "web_oficial": "https://hotelvellafarga.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 737
+      },
+      "resumen": {
+        "es": "Los huéspedes de La Vella Farga destacan la masía restaurada en plena finca de bosque y olivos, la decoración con gusto, los salones con chimenea y la piscina infinita climatizada con vistas al Prepirineo. Casi todos hablan de un sitio para desconectar y de un personal con muy buena actitud. Las críticas apuntan a una relación calidad-precio discutible para la zona, algún detalle de mantenimiento en las habitaciones y un restaurante que a parte de los clientes le parece más pretencioso que redondo."
+      },
+      "destacan": [
+        {
+          "es": "La masía histórica y la finca, con vistas abiertas al Prepirineo."
+        },
+        {
+          "es": "Piscina infinita climatizada y masajes en el pequeño spa."
+        },
+        {
+          "es": "Silencio y aislamiento para desconectar."
+        },
+        {
+          "es": "Un personal atento y con muy buena actitud."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Hace falta coche: está a unos 10 km de Solsona y a unas dos horas de Barcelona."
+        },
+        {
+          "es": "En diciembre de 2026 la doble partía de unos 260 € por noche."
+        },
+        {
+          "es": "Las Deluxe con terraza y las suites con chimenea son las más amplias."
+        },
+        {
+          "es": "No admite mascotas; confirmar con el hotel la edad mínima de los niños."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Precio alto para algunos huéspedes en relación con lo que ofrece."
+        },
+        {
+          "es": "Detalles de mantenimiento en alguna habitación (climatización, colchón)."
+        },
+        {
+          "es": "Restaurante que no convence a todos por su relación calidad-precio."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que buscan aislamiento rural de lujo y buena mesa a dos horas de Barcelona."
+      },
+      "fuentes": [
+        "https://www.relaischateaux.com/es/hotel/la-vella-farga/",
+        "https://guide.michelin.com/es/es/hotels-stays/lladurs/la-vella-farga-9707",
+        "https://www.es.kayak.com/Lladurs-Hoteles-Rusticae-Hotel-La-Vella-Farga.2374998.ksp"
+      ]
+    }
+  ]
 }

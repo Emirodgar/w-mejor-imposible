@@ -44,5 +44,67 @@
     "origen": "propia",
     "fuente": "https://www.aquintadaauga.com/"
   },
-  "web_oficial": "https://www.aquintadaauga.com/"
+  "web_oficial": "https://www.aquintadaauga.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 2795
+      },
+      "resumen": {
+        "es": "Los huéspedes de A Quinta da Auga destacan una antigua fábrica de papel del siglo XVIII junto al río, a pocos minutos del centro de Santiago, con jardines frondosos, habitaciones amplias y silenciosas decoradas cada una de forma distinta y un spa de primer nivel bajo cubierta de cristal. El personal, desde el restaurante hasta las masajistas, se cita a menudo por su nombre. Las críticas apuntan a un desayuno concurrido, wifi lento, un spa que se paga aparte y un precio alto para Galicia."
+      },
+      "destacan": [
+        {
+          "es": "Un edificio histórico junto al río, con jardines y paseos."
+        },
+        {
+          "es": "Spa amplio con piscinas climatizadas y masajes muy elogiados."
+        },
+        {
+          "es": "Habitaciones amplias, tranquilas y con mucho carácter."
+        },
+        {
+          "es": "Cocina gallega contemporánea en el restaurante."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El spa se reserva y se paga aparte de la habitación."
+        },
+        {
+          "es": "Está a unos 5-10 minutos en taxi del casco histórico."
+        },
+        {
+          "es": "Aparcamiento exterior gratuito y cubierto de pago."
+        },
+        {
+          "es": "Admite mascotas con suplemento; se celebran muchas bodas."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Desayuno concurrido en temporada alta."
+        },
+        {
+          "es": "Wifi lento."
+        },
+        {
+          "es": "Spa no incluido en la tarifa y precio alto para la zona."
+        }
+      ],
+      "para_quien": {
+        "es": "Para dormir en Santiago con encanto rural, spa y buena mesa, lejos del bullicio."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/757662/hotel-spa-a-quinta-da-auga-relais--ch%C3%A2teaux",
+        "https://guide.michelin.com/en/hotels-stays/santiago-de-compostela/hotel-spa-relais-chateaux-a-quinta-da-auga-3601",
+        "https://www.relaischateaux.com/gb/hotel/a-quinta-da-auga-hotel-spa/"
+      ]
+    }
+  ]
 }

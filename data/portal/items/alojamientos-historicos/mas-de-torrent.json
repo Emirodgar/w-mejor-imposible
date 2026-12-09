@@ -44,5 +44,67 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.unicohotels.com/"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 604
+      },
+      "resumen": {
+        "es": "Los huéspedes de Mas de Torrent destacan una masía del siglo XVIII restaurada con encanto entre campos del Empordà, mucha calma, jardines cuidados, un gran spa y una cocina original con desayuno en terraza. El personal se describe en general como atento y resolutivo. Es, sin embargo, el más irregular del ranking: varias reseñas de 2026 hablan de instalaciones algo desgastadas, poca insonorización entre habitaciones, detalles de mantenimiento y un precio que no siempre justifica el nivel."
+      },
+      "destacan": [
+        {
+          "es": "Masía histórica restaurada entre olivos y campos."
+        },
+        {
+          "es": "Un spa amplio con piscina climatizada y circuito de agua."
+        },
+        {
+          "es": "Calma y jardines para desconectar."
+        },
+        {
+          "es": "Cerca de las calas de Begur y Pals."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Cierra en enero y febrero."
+        },
+        {
+          "es": "En diciembre de 2026 las tarifas partían de unos 350 € por noche."
+        },
+        {
+          "es": "Las garden suites con piscina privada son las más buscadas."
+        },
+        {
+          "es": "El spa no admite menores de 16 años."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Instalaciones algo desgastadas: azulejos de la piscina, grifos o duchas."
+        },
+        {
+          "es": "Poca insonorización entre habitaciones."
+        },
+        {
+          "es": "Precio muy alto para los detalles que fallan."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas o familias que quieren spa y campo cerca de la Costa Brava."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/1307750",
+        "https://www.mrandmrssmith.com/luxury-hotels/mas-de-torrent-hotel-and-spa",
+        "https://guide.michelin.com/be/nl/hotels-stays/girona/mas-de-torrent-hotel-spa-7200"
+      ]
+    }
+  ]
 }

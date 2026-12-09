@@ -45,5 +45,67 @@
     "origen": "propia",
     "fuente": "https://palaciohelguera.com/en/"
   },
-  "web_oficial": "https://palaciohelguera.com/en/"
+  "web_oficial": "https://palaciohelguera.com/en/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 182
+      },
+      "resumen": {
+        "es": "Los huéspedes de Helguera Palacio destacan un palacio del siglo XVII decorado con antigüedades, casi todas a la venta, con un jardín que enamora al llegar, habitaciones muy cómodas, piscina interior climatizada y un restaurante de cocina cántabra con toques peruanos. El personal recibe muchos elogios por hacer sentir a los huéspedes como en casa. Las pocas críticas recientes apuntan a algún servicio de restaurante lento y a la sensación puntual de recepción poco atenta."
+      },
+      "destacan": [
+        {
+          "es": "Un palacio decorado con antigüedades y un jardín muy cuidado."
+        },
+        {
+          "es": "Habitaciones cómodas con mucho carácter."
+        },
+        {
+          "es": "Piscina interior climatizada, además de spa y piscina exterior."
+        },
+        {
+          "es": "Un restaurante de cocina cántabra con toques peruanos."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Solo para adultos, a partir de 16 años."
+        },
+        {
+          "es": "Está a unos 30 minutos en coche de Santander; hace falta coche."
+        },
+        {
+          "es": "En diciembre de 2026 la junior suite partía de unos 410 € por noche."
+        },
+        {
+          "es": "Cerca están las cuevas de Monte Castillo."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Servicio de restaurante lento en algunas reseñas."
+        },
+        {
+          "es": "Algún huésped encontró la recepción poco atenta."
+        },
+        {
+          "es": "Pocas reseñas todavía para un hotel de su nivel."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que buscan una casa palacio íntima, con buena mesa y campo cántabro."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/4519775",
+        "https://www.relaischateaux.com/es/hotel/helguera-palacio-boutique-antique-hotel/",
+        "https://www.articulo14.es/estilo-vida/palacio-helguera-dormir-entre-antiguedades-en-la-cantabria-mas-autentica-20261023.html"
+      ]
+    }
+  ]
 }

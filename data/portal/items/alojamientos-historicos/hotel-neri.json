@@ -45,5 +45,67 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Sant_Felip_Neri_-_Barcelona.jpg",
     "titulo": "File:Sant Felip Neri - Barcelona.jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.5,
+        "resenas": 709
+      },
+      "resumen": {
+        "es": "Los huéspedes del Hotel Neri destacan una ubicación difícil de igualar, en la plaza de Sant Felip Neri, en pleno Barrio Gótico, y un palacio antiguo con interiores contemporáneos, camas muy cómodas y una azotea con pequeña piscina. El servicio es lo más elogiado: el personal de recepción se cita por su nombre y resuelve desde el taxi hasta las reservas de restaurante. Las críticas apuntan a habitaciones de tamaño desigual, un precio alto con desayuno aparte, bebidas caras en la terraza y la dificultad de llegar en coche."
+      },
+      "destacan": [
+        {
+          "es": "Ubicación en pleno Gótico, a pie de la catedral y la Rambla."
+        },
+        {
+          "es": "Edificio histórico con diseño contemporáneo y camas muy cómodas."
+        },
+        {
+          "es": "Servicio de recepción muy personal."
+        },
+        {
+          "es": "Azotea con piscina pequeña y terraza en la plaza."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Los taxis no llegan a la puerta: avisar al hotel de la hora de llegada para que ayuden con el equipaje."
+        },
+        {
+          "es": "En diciembre de 2026 la doble partía de unos 310 € por noche; el desayuno se paga aparte."
+        },
+        {
+          "es": "Pedir habitación con terraza; los apartamentos de enfrente son más amplios."
+        },
+        {
+          "es": "Las mascotas solo se admiten en los apartamentos."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Habitaciones de tamaño desigual, algunas pequeñas para su precio."
+        },
+        {
+          "es": "Precios altos en la terraza y el desayuno."
+        },
+        {
+          "es": "Acceso complicado con maletas por las calles peatonales."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que quieren dormir en pleno Gótico con encanto histórico y un servicio muy cuidado."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/82267",
+        "https://www.mrandmrssmith.com/luxury-hotels/hotel-neri",
+        "https://www.relaischateaux.com/es/hotel/hotel-neri/"
+      ]
+    }
+  ]
 }

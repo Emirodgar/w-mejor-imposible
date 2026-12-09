@@ -45,5 +45,67 @@
     "origen": "propia",
     "fuente": "https://www.molinodealcuneza.com/"
   },
-  "web_oficial": "https://www.molinodealcuneza.com/"
+  "web_oficial": "https://www.molinodealcuneza.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas. El restaurante tiene una ficha propia en Google; aquí se usa la del hotel"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 751
+      },
+      "resumen": {
+        "es": "Los huéspedes del Molino de Alcuneza destacan la cocina por encima de todo: los menús degustación, la selección de panes caseros y un desayuno que muchos recuerdan como de los mejores que han probado. El trato familiar y cercano, con detalles para quien viaja con perro, y los masajes del pequeño spa completan la experiencia. Las críticas apuntan a una insonorización mejorable entre habitaciones, algún detalle de los baños y menús que a algunos les parecen cortos para su precio."
+      },
+      "destacan": [
+        {
+          "es": "Menús degustación y panes caseros muy elogiados."
+        },
+        {
+          "es": "El desayuno, de los más alabados del ranking."
+        },
+        {
+          "es": "Trato familiar y cercano, también con las mascotas."
+        },
+        {
+          "es": "Spa pequeño con masajes muy valorados."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Está a unos 5 km de Sigüenza y a una hora larga de Madrid; aparcamiento gratuito."
+        },
+        {
+          "es": "Reservar el restaurante al reservar la habitación."
+        },
+        {
+          "es": "Las suites del edificio nuevo son más amplias; las del molino tienen más carácter."
+        },
+        {
+          "es": "Admite perros con suplemento."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Se oye a los vecinos de habitación."
+        },
+        {
+          "es": "Algún detalle de los baños, como duchas sin mampara."
+        },
+        {
+          "es": "Menús degustación que a algunos les resultan cortos para su precio."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas aficionadas a la gastronomía que buscan escapada con spa a una hora de Madrid."
+      },
+      "fuentes": [
+        "https://www.sensacionrural.es/casas-rurales-en-guadalajara/molino-de-alcuneza_62302",
+        "https://wanderlog.com/place/details/979773",
+        "https://guide.michelin.com/es/es/hotels-stays/siguenza/el-molino-de-alcuneza-9821"
+      ]
+    }
+  ]
 }

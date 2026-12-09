@@ -44,5 +44,67 @@
     "origen": "propia",
     "fuente": "https://www.torredelvisco.com/"
   },
-  "web_oficial": "https://www.torredelvisco.com/"
+  "web_oficial": "https://www.torredelvisco.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.7,
+        "resenas": 284
+      },
+      "resumen": {
+        "es": "Los huéspedes de La Torre del Visco hablan de un refugio de silencio en el Matarraña: una masía del siglo XV con jardines, una piscina descrita como mágica y una finca junto al río. La cocina del restaurante, con producto del huerto propio, y la bodega sorprenden, igual que los detalles del personal, como encender la chimenea de la habitación antes de la llegada. Casi no hay quejas recientes; la pega más repetida es el camino de tierra de acceso y el aislamiento."
+      },
+      "destacan": [
+        {
+          "es": "Silencio, jardines y una finca junto al río."
+        },
+        {
+          "es": "Cocina con producto del huerto propio y una bodega muy recomendada."
+        },
+        {
+          "es": "Detalles personales del equipo durante toda la estancia."
+        },
+        {
+          "es": "Piscina en plena naturaleza."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "El acceso son unos 5 km de pista de tierra; se hace con turismo, pero sin prisas."
+        },
+        {
+          "es": "En diciembre de 2026 la doble partía de unos 350 dólares por noche."
+        },
+        {
+          "es": "Admite perros con suplemento; no hay ascensor."
+        },
+        {
+          "es": "Reservar la cena en el restaurante al reservar la habitación."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Camino de tierra para llegar."
+        },
+        {
+          "es": "Aislamiento: hace falta coche para todo."
+        },
+        {
+          "es": "Las habitaciones Classic no tienen aire acondicionado, según una fuente."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca un retiro rural gastronómico y silencioso, incluso con perro."
+      },
+      "fuentes": [
+        "https://www.sensacionrural.es/casas-rurales-en-teruel/la-torre-del-visco_62542",
+        "https://www.relaischateaux.com/us/hotel/la-torre-del-visco/",
+        "https://guide.michelin.com/en/hotels-stays/teruel/la-torre-del-visco-9765"
+      ]
+    }
+  ]
 }

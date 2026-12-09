@@ -45,5 +45,67 @@
     "origen": "propia",
     "fuente": "https://lafondaheritage.com/"
   },
-  "web_oficial": "https://lafondaheritage.com/"
+  "web_oficial": "https://lafondaheritage.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.8,
+        "resenas": 265
+      },
+      "resumen": {
+        "es": "Los huéspedes de La Fonda Heritage Hotel destacan la rehabilitación de varios edificios históricos del casco antiguo de Marbella, con patios, arcos de piedra y una decoración moderna de mucho gusto. Las habitaciones son amplias y cómodas, el desayuno con huevos a la carta gusta mucho y el personal se describe como cercano y atento. La terraza en la azotea, con vistas sobre los tejados, es de lo más comentado. Las pocas quejas apuntan a alguna suite pequeña, el empedrado para las maletas y que no hay piscina ni aparcamiento propio."
+      },
+      "destacan": [
+        {
+          "es": "Edificios históricos rehabilitados con patios y decoración muy cuidada."
+        },
+        {
+          "es": "Ubicación a pie del casco antiguo y a unos minutos de la playa."
+        },
+        {
+          "es": "Desayuno y trato del personal muy elogiados."
+        },
+        {
+          "es": "Terraza en la azotea con vistas sobre los tejados."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "No tiene aparcamiento propio: hay un parking a unos 200 m con aparcacoches de pago."
+        },
+        {
+          "es": "En diciembre de 2026 la habitación más sencilla partía de unos 255 € por noche."
+        },
+        {
+          "es": "Pedir habitación con terraza o con vistas a la plaza."
+        },
+        {
+          "es": "La terraza de la azotea abre en temporada de verano."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Alguna suite pequeña, con ducha estrecha."
+        },
+        {
+          "es": "Calles empedradas, incómodas con maletas."
+        },
+        {
+          "es": "Sin piscina ni spa."
+        }
+      ],
+      "para_quien": {
+        "es": "Para parejas que prefieren el Marbella con encanto histórico a los resorts de playa."
+      },
+      "fuentes": [
+        "https://www.mrandmrssmith.com/luxury-hotels/la-fonda-heritage-hotel",
+        "https://www.relaischateaux.com/gb/hotel/la-fonda-heritage-hotel/",
+        "https://guide.michelin.com/mx/es/hotels-stays/marbella/la-fonda-heritage-hotel-relais-chateaux-13663"
+      ]
+    }
+  ]
 }

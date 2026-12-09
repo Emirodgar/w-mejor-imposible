@@ -45,5 +45,67 @@
     {
       "es": "El aeropuerto Adolfo Suárez Madrid-Barajas queda a unos 12 km. Según el portal turístico de Madrid, es el único hotel de la ciudad dentro de esta asociación."
     }
+  ],
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del hotel en Google Maps, y opiniones de huéspedes en guías de viaje, agencias de reserva y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.6,
+        "resenas": 710
+      },
+      "resumen": {
+        "es": "Los huéspedes del Hotel Orfila destacan la sensación de alojarse en una casa aristocrática de verdad: un palacete del siglo XIX con muebles de época, chimeneas y un jardín interior poco habitual en Madrid, en una calle tranquila del centro. Las camas y la calidez del personal se elogian una y otra vez. Las críticas apuntan a baños que acusan los años, algo de ruido de otros huéspedes y alguna experiencia floja en el servicio de té o restaurante para clientes de fuera."
+      },
+      "destacan": [
+        {
+          "es": "Un palacete auténtico, con muebles de época y chimeneas."
+        },
+        {
+          "es": "El jardín interior, para comer o cenar al aire libre."
+        },
+        {
+          "es": "Calle tranquila cerca del centro y del Paseo del Prado."
+        },
+        {
+          "es": "Un personal cálido y profesional."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Pedir planta alta para evitar ruidos del patio."
+        },
+        {
+          "es": "En diciembre de 2026 la doble superior partía de unas 290 libras por noche."
+        },
+        {
+          "es": "Aparcamiento en garaje de pago."
+        },
+        {
+          "es": "Admite mascotas con suplemento."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Baños que empiezan a acusar los años."
+        },
+        {
+          "es": "Algo de ruido nocturno de otros huéspedes."
+        },
+        {
+          "es": "Servicio irregular en el té de la tarde y el restaurante para clientes externos."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere un Madrid señorial y discreto, con jardín y lejos del ruido."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/762729",
+        "https://www.relaischateaux.com/gb/hotel/hotel-orfila",
+        "https://www.thehotelguru.com/en-gb/hotel/hotel-orfila-madrid"
+      ]
+    }
   ]
 }
