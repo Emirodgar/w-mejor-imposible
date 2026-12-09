@@ -414,6 +414,64 @@ def item_extra(cat, f):
     return out
 
 
+ATR = load('atributos.json')  # catálogo de datos comprobables de las fichas (de momento solo en español)
+LODGING = {'Hotel', 'Resort', 'LodgingBusiness', 'BedAndBreakfast', 'Hostel', 'Motel'}
+
+
+def atr_valor(d, v):
+    """Texto de la respuesta de un atributo (sin el detalle)."""
+    if d['tipo'] == 'si_no':
+        return ATR['estados'][v['valor']]
+    if d['tipo'] == 'numero':
+        return str(v['valor'])
+    return t(v['valor'])
+
+
+def atr_block(it, ld_obj):
+    """Sección «Datos comprobados», JSON-LD (amenityFeature, petsAllowed, numberOfRooms) y una pregunta frecuente.
+    Solo en español mientras el catálogo no esté traducido: en el resto de idiomas devuelve ('', None)."""
+    grupo = ATR['categorias'].get(it['categoria'])
+    if LANG != 'es' or not grupo or not it.get('atributos'):
+        return '', None
+    tx, name, rows, si, no = ATR['textos'], it['nombre'], '', [], []
+    lodging = ld_obj['@type'] in LODGING
+    for d in ATR['grupos'][grupo]:
+        v = it['atributos'].get(d['clave'])
+        if not v:
+            continue
+        val = atr_valor(d, v)
+        det = f' <span class="dat-det">{e(t(v["detalle"]))}</span>' if v.get('detalle') else ''
+        how = f'{ATR["verificacion"][v["verificacion"]]}, {fmt_fecha(v["fecha"])}'
+        src = (f'<a href="{e(v["fuente"])}" rel="noopener">{e(dominio_corto(v["fuente"]))}</a> · {e(how)}'
+               if v.get('fuente') else e(how))
+        rows += (f'\n                <tr><th scope="row">{e(d["etiqueta"])}</th>'
+                 f'<td><strong>{e(val)}</strong>{det}</td><td>{src}</td></tr>')
+        sch, x = d.get('schema'), v['valor']
+        if x == 'sin_confirmar' or not sch:
+            continue
+        if d['tipo'] == 'si_no':
+            (si if x == 'si' else no).append(d.get('corto') or d['etiqueta'].lower())
+        if sch == 'petsAllowed' and lodging:
+            ld_obj['petsAllowed'] = x == 'si'
+        elif sch == 'numberOfRooms' and lodging:
+            ld_obj['numberOfRooms'] = x
+        elif d['tipo'] == 'si_no':
+            ld_obj.setdefault('amenityFeature', []).append(
+                {"@type": "LocationFeatureSpecification", "name": d['etiqueta'], "value": x == 'si'})
+    if not rows:
+        return '', None
+    html_ = (f'\n    <section class="wrap prose dat" id="datos">\n        <h2>{e(tx["titulo"])}</h2>'
+             f'\n        <p>{e(tx["intro"].format(n=name))} <a href="{u("/metodologia/")}#datos">{e(tx["metodo"])}</a></p>'
+             f'\n        <div class="guia-tabla dat-tabla">\n            <table>\n                <thead><tr><th scope="col">{e(tx["col_dato"])}</th>'
+             f'<th scope="col">{e(tx["col_valor"])}</th><th scope="col">{e(tx["col_fuente"])}</th></tr></thead>\n                <tbody>{rows}'
+             f'\n                </tbody>\n            </table>\n        </div>\n    </section>')
+    qa = None
+    if si or no:
+        a = ' '.join(([tx['a_si'].format(n=name, l=', '.join(si))] if si else []) + ([tx['a_no'].format(l=', '.join(no))] if no else []))
+        qa = (tx['q'].format(n=name), a, [])
+    return html_, qa
+
+
 AIRPORTS = load('aeropuertos.json')['aeropuertos']
 MICHELIN = [r for r in (load('michelin/guia-2027.json')['restaurantes'] if exists('michelin/guia-2027.json') else [])
             if r.get('coordenadas') and not r.get('ref')]  # los que ya son ítems del ranking salen como ítem
@@ -1017,6 +1075,9 @@ def build_item(ref):
     awards = item_extra(cat, it['ficha']).get('award')
     if awards:
         qa.append((ui('item.q.awards', n=name), ui('item.a.awards', a='; '.join(awards)), []))
+    dat_block, dat_qa = atr_block(it, ld_obj)
+    if dat_qa:
+        qa.append(dat_qa)
     near = near_entries(cat, it)
     if near:
         qa.append((ui('item.q.near', n=name), ui('item.a.near', l='; '.join(f'{nl}: {nm}' + (f' ({tt.split(" · ", 1)[1]})' if ' · ' in tt else '')
@@ -1087,7 +1148,7 @@ def build_item(ref):
         <p class="lead-text">{e(why)}</p>
         <p class="item-spec">{e(spec)}</p>{rank_line}
         {save_btn(it['id'])}
-    </section>{photo}{ctx_block}{op_block}
+    </section>{photo}{ctx_block}{dat_block}{op_block}
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>
@@ -1348,6 +1409,8 @@ def build_method():
     crumb = [(ui('crumb.home'), u(HOME)), (ui('nav.method'), None)]
     secs = ''
     for s in m['secciones']:
+        if s.get('solo_es') and LANG != 'es':
+            continue
         paras = ''.join(f'\n            <p>{e(t(p))}</p>' for p in s['parrafos'])
         secs += (f'\n    <section class="wrap prose" id="{s["id"]}" aria-labelledby="h-{s["id"]}">'
                  f'\n        <h2 id="h-{s["id"]}">{e(t(s["titulo"]))}</h2>{paras}\n    </section>')

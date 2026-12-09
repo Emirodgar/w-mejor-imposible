@@ -80,8 +80,48 @@ def file_for(url):
     return p if os.path.splitext(p)[1] else p + '.html'
 
 
+def check_atributos():
+    """Valida el bloque "atributos" de las fichas contra data/portal/atributos.json."""
+    out = []
+    cat_ = build.ATR
+    for ref, it in build.ITEMS.items():
+        atr = it.get('atributos')
+        if not atr:
+            continue
+        grupo = cat_['categorias'].get(it['categoria'])
+        if not grupo:
+            out.append(f'{ref}: la categoría {it["categoria"]} no tiene catálogo de atributos')
+            continue
+        defs = {d['clave']: d for d in cat_['grupos'][grupo]}
+        for k, v in atr.items():
+            d = defs.get(k)
+            if not d:
+                out.append(f'{ref}: atributo desconocido {k!r}')
+                continue
+            val = v.get('valor')
+            if d['tipo'] == 'si_no' and val not in cat_['estados']:
+                out.append(f'{ref}.{k}: valor {val!r} (debe ser si, no o sin_confirmar)')
+            if d['tipo'] == 'numero' and not (isinstance(val, int) and val > 0):
+                out.append(f'{ref}.{k}: valor {val!r} (debe ser un entero positivo)')
+            if d['tipo'] == 'texto' and not (isinstance(val, dict) and val.get('es')):
+                out.append(f'{ref}.{k}: valor {val!r} (debe ser {{"es": ...}})')
+            if v.get('verificacion') not in cat_['verificacion']:
+                out.append(f'{ref}.{k}: verificacion {v.get("verificacion")!r}')
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(v.get('fecha', ''))):
+                out.append(f'{ref}.{k}: fecha {v.get("fecha")!r} (AAAA-MM-DD)')
+            # "sin_confirmar" no necesita fuente; cualquier dato afirmado, sí
+            if val != 'sin_confirmar' and not str(v.get('fuente', '')).startswith('http'):
+                out.append(f'{ref}.{k}: falta la fuente (URL)')
+            if 'detalle' in v and not (isinstance(v['detalle'], dict) and v['detalle'].get('es')):
+                out.append(f'{ref}.{k}: detalle debe ser {{"es": ...}}')
+            extra = set(v) - {'valor', 'detalle', 'fuente', 'verificacion', 'fecha'}
+            if extra:
+                out.append(f'{ref}.{k}: campos desconocidos {sorted(extra)}')
+    return out
+
+
 def main():
-    problems = []
+    problems = check_atributos()
     pages = {}
     for lang in build.PUBLISHED:
         for path in build.PAGE_PATHS:

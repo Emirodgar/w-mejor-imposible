@@ -45,6 +45,115 @@
       "es": "La Guía Michelin lo incluyó entre los cinco primeros hoteles de España con tres Llaves cuando se estrenó la distinción, en abril de 2024."
     }
   ],
+  "atributos": {
+    "habitaciones": {
+      "valor": 30,
+      "detalle": {
+        "es": "27 habitaciones dobles y 3 suites."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/habitaciones/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Master Suite de dos dormitorios"
+      },
+      "detalle": {
+        "es": "Desde 105 m²; es la de mayor superficie en la web oficial."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/habitaciones/habitacion-suite-dos-dormitorios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "si",
+      "detalle": {
+        "es": "Servicio completo de mayordomía las 24 horas, también en la piscina exterior."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/servicios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "villas": {
+      "valor": "no",
+      "detalle": {
+        "es": "Las 30 habitaciones están en la antigua hospedería del monasterio."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/habitaciones/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "piscina_privada": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web solo describe dos piscinas compartidas: una exterior (en verano) y otra interior en el spa."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/servicios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "si",
+      "detalle": {
+        "es": "Se puede reservar en exclusiva; para bodas, mínimo dos noches."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/celebraciones/hotel-en-exclusiva/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "si",
+      "detalle": {
+        "es": "Helipuerto propio; el precio de los vuelos se consulta al hotel."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/servicios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Ofrece traslado privado desde Madrid, Bilbao o Barcelona, pero la web no menciona los aeropuertos."
+      },
+      "fuente": "https://abadia-retuerta.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Santuario Wellness & Spa, con piscina interior y una suite de spa para parejas."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/servicios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "solo_adultos": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Solo en algunas habitaciones y zonas: hay que confirmarlo al reservar. No pueden entrar en el spa, la piscina, los restaurantes ni la bodega."
+      },
+      "fuente": "https://abadia-retuerta.com/hotel/servicios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

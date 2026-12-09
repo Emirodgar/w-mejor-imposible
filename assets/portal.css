@@ -536,3 +536,11 @@ table.cal tbody th { font-weight: 500; }
 .op .op-meta { font-size: 14px; color: var(--muted); }
 .op .op-src { margin-top: 18px; font-size: 14px; color: var(--muted); }
 .op .op-src a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Datos comprobados de las fichas */
+.dat .guia-tabla { margin-top: 18px; }
+.dat .guia-tabla table { min-width: 560px; }
+.dat .guia-tabla td:last-child { font-size: 13px; color: var(--muted); }
+.dat .guia-tabla td:last-child a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.dat .dat-det { display: block; font-size: 14px; color: var(--muted); }
+.dat > p a { text-decoration: underline; text-decoration-color: var(--accent-light); text-underline-offset: 3px; }

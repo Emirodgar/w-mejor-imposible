@@ -58,6 +58,27 @@
       ]
     },
     {
+      "id": "datos",
+      "solo_es": true,
+      "titulo": {
+        "es": "Cómo comprobamos los datos de cada ficha"
+      },
+      "parrafos": [
+        {
+          "es": "Algunas fichas incluyen una tabla de «Datos comprobados»: si hay mayordomo, villas con piscina privada, helipuerto o reservado, si se puede reservar o privatizar el establecimiento entero, si admite mascotas o niños, y otros datos que suelen faltar en las webs de reservas."
+        },
+        {
+          "es": "Cada dato lleva su fuente, la fecha en que lo comprobamos y cómo lo comprobamos: en una fuente pública (casi siempre la web oficial), confirmado por escrito por el propio establecimiento o comprobado en una visita."
+        },
+        {
+          "es": "«No confirmado» quiere decir que lo hemos buscado y ninguna fuente fiable lo aclara. No damos por hecho un servicio porque sea habitual en hoteles o restaurantes de esa categoría."
+        },
+        {
+          "es": "Los servicios cambian; por eso cada dato muestra la fecha en que lo comprobamos, y conviene confirmarlo con el establecimiento al reservar."
+        }
+      ]
+    },
+    {
       "id": "limites",
       "titulo": {
         "es": "Límites y actualización"
