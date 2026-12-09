@@ -1,0 +1,139 @@
+{
+ "slug": "temporadas-y-cierres-alta-cocina",
+ "solo_es": true,
+ "titulo": "Cuándo ir: temporadas, cierres anuales y apertura de reservas de la alta cocina española",
+ "resumen": "Varios grandes restaurantes cierran en invierno: Martín Berasategui del 13 de diciembre de 2026 al 9 de marzo de 2027 y Akelarre del 19 de diciembre al 25 de febrero. Aponiente y Mugaritz trabajan por temporada, de primavera a otoño. Para reservar, Disfrutar abre hasta 12 meses antes, El Celler de Can Roca 11 meses y DiverXO 90 días.",
+ "pasos": [
+  {
+   "titulo": "Evita el invierno en el País Vasco",
+   "texto": "Martín Berasategui cierra del 13 de diciembre de 2026 al 9 de marzo de 2027 y Akelarre, del 19 de diciembre al 25 de febrero. Etxebarri cierra del 24 de diciembre al 10 de enero, en agosto y los lunes y martes, y solo abre a mediodía."
+  },
+  {
+   "titulo": "Aponiente y Mugaritz van por temporada",
+   "texto": "Aponiente abre normalmente de mediados de marzo a finales de octubre o principios de noviembre, y publica el precio al empezar cada temporada. Mugaritz anunció su temporada 2026 del 1 de mayo al 25 de octubre."
+  },
+  {
+   "titulo": "Apunta cuándo se abren las reservas",
+   "texto": "Disfrutar admite reservas con hasta 12 meses de antelación. El Celler de Can Roca, con 11 meses: cada mes nuevo se abre el día 1 a las 00:00. DiverXO abre cada día a las 00:00 una fecha a 90 días."
+  },
+  {
+   "titulo": "Combina mesa y hotel en la misma época",
+   "texto": "Abadía Retuerta LeDomaine cierra del 13 de diciembre de 2026 al 10 de febrero de 2027, así que una escapada a la Ribera del Duero en esas fechas tendrá que buscar otro alojamiento."
+  }
+ ],
+ "reservas": [
+  {
+   "concepto": "Martín Berasategui",
+   "como": "Cierre anual del 13 de diciembre de 2026 al 9 de marzo de 2027.",
+   "antelacion": "La web no fija plazo; la reserva vale cuando el restaurante la confirma."
+  },
+  {
+   "concepto": "Akelarre",
+   "como": "Cierre anual del 19 de diciembre al 25 de febrero; descanso domingo noche, lunes y martes.",
+   "antelacion": "La web no fija plazo."
+  },
+  {
+   "concepto": "Etxebarri",
+   "como": "Cierra del 24 de diciembre al 10 de enero, en agosto y los lunes y martes; solo mediodía.",
+   "antelacion": "Calendario que se abre poco a poco; responde en 7 días."
+  },
+  {
+   "concepto": "Aponiente",
+   "como": "Temporada de mediados de marzo a finales de octubre o principios de noviembre.",
+   "antelacion": "Reservas que se abren de forma progresiva, con lista de espera."
+  },
+  {
+   "concepto": "Mugaritz",
+   "como": "Temporada 2026 del 1 de mayo al 25 de octubre.",
+   "antelacion": "Depósito de 145 € por comensal."
+  },
+  {
+   "concepto": "Disfrutar, El Celler de Can Roca y DiverXO",
+   "como": "Abren las reservas con 12 meses, 11 meses y 90 días de antelación.",
+   "antelacion": "El Celler abre cada mes el día 1 a las 00:00; DiverXO, cada día a las 00:00."
+  }
+ ],
+ "consejos": [
+  "Mugaritz también descansa en invierno: su temporada 2026 terminó el 25 de octubre. De Arzak y Azurmendi no hemos confirmado el cierre anual, así que compruébalo en su web antes de organizar el viaje.",
+  "Para El Celler de Can Roca, pon una alarma a las 00:00 del día 1 del mes que se abre."
+ ],
+ "errores_comunes": [
+  "Planear un viaje gastronómico en enero o febrero contando con Martín Berasategui o Akelarre.",
+  "Buscar mesa en Aponiente en invierno: la temporada empieza a mediados de marzo."
+ ],
+ "faq": [
+  {
+   "p": "¿Cuándo cierra Martín Berasategui?",
+   "r": "Según su web, del 13 de diciembre de 2026 al 9 de marzo de 2027."
+  },
+  {
+   "p": "¿Cuándo cierra Akelarre?",
+   "r": "Su web indica un cierre anual del 19 de diciembre al 25 de febrero."
+  },
+  {
+   "p": "¿Cuándo abre Aponiente?",
+   "r": "Su temporada va normalmente de mediados de marzo a finales de octubre o principios de noviembre; las fechas exactas se anuncian cada año."
+  },
+  {
+   "p": "¿Con cuánta antelación hay que reservar El Celler de Can Roca?",
+   "r": "Admite reservas con hasta 11 meses de antelación; cada mes nuevo se abre el día 1 a las 00:00."
+  }
+ ],
+ "huecos": [
+  "No hemos confirmado los cierres anuales de Arzak, Azurmendi, Quique Dacosta ni del resto de restaurantes y hoteles."
+ ],
+ "fuentes": [
+  {
+   "url": "https://www.disfrutarbarcelona.com/bookings",
+   "nombre": "Disfrutar, web oficial"
+  },
+  {
+   "url": "https://cellercanroca.com/faqs/",
+   "nombre": "El Celler de Can Roca, web oficial"
+  },
+  {
+   "url": "https://diverxo.com/es/reservar",
+   "nombre": "DiverXO, web oficial"
+  },
+  {
+   "url": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+   "nombre": "Aponiente, web oficial"
+  },
+  {
+   "url": "https://www.asadoretxebarri.com/",
+   "nombre": "Asador Etxebarri, web oficial"
+  },
+  {
+   "url": "https://www.mugaritz.com/preguntas-frecuentes/",
+   "nombre": "Mugaritz, web oficial"
+  },
+  {
+   "url": "https://www.martinberasategui.com/es/reservar",
+   "nombre": "Martín Berasategui, reservas y cierre anual"
+  },
+  {
+   "url": "https://akelarre.net/horarios-y-cierres/",
+   "nombre": "Akelarre, horarios y cierres"
+  },
+  {
+   "url": "https://www.abadia-retuerta.com/",
+   "nombre": "Abadía Retuerta LeDomaine, web oficial"
+  }
+ ],
+ "relacionados": {
+  "listas": [
+   "precio-menu-degustacion-alta-cocina"
+  ],
+  "rankings": [
+   "restaurantes"
+  ],
+  "fichas": [
+   "restaurantes/martin-berasategui",
+   "restaurantes/akelarre",
+   "restaurantes/aponiente"
+  ]
+ },
+ "publicar": true,
+ "actualizado": "2026-12-09",
+ "publicado": "2026-12-09"
+}

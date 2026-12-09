@@ -1,0 +1,161 @@
+{
+ "slug": "lujo-con-privacidad",
+ "solo_es": true,
+ "titulo": "Lujo con privacidad en España: hoteles que se reservan enteros, villas, piscinas privadas y helipuerto",
+ "resumen": "Tres hoteles de nuestros rankings se pueden reservar enteros: Abadía Retuerta, Terra Dominicata (26 habitaciones, mínimo dos noches) y La Torre del Visco. Cuatro tienen habitaciones o villas con piscina propia: Marbella Club, Four Seasons Formentor, La Residencia y Mas de Torrent. Abadía Retuerta tiene helipuerto propio y mayordomo las 24 horas, y a La Torre del Visco se puede llegar en helicóptero avisando antes.",
+ "pasos": [
+  {
+   "titulo": "Para un grupo, reserva el hotel entero",
+   "texto": "Abadía Retuerta se puede reservar en exclusiva; para bodas pide un mínimo de dos noches. Terra Dominicata exige reservar sus 26 habitaciones, también dos noches como mínimo, para celebraciones privadas. La Torre del Visco alquila en exclusiva el hotel, el restaurante, los jardines y la finca, según disponibilidad y época."
+  },
+  {
+   "titulo": "Si sois pocos, busca villa o piscina propia",
+   "texto": "Marbella Club tiene villas de dos a cuatro dormitorios con piscina propia. Four Seasons Formentor tiene habitaciones con piscina de inmersión en la terraza. En La Residencia, la Suite Matthew Williamson tiene piscina privada y jardín. Mas de Torrent tiene tres tipos de suite con piscina: Residence, Piscina y Natur."
+  },
+  {
+   "titulo": "Casas aparte del hotel",
+   "texto": "La Fonda Heritage, en Marbella, alquila Casa Olivo (180 m², 6 personas) fuera del edificio del hotel. La Vella Farga tiene dos masías para grupos: Cirera d'Avall, a 800 metros y con spa, y L'Avellana, a media hora."
+  },
+  {
+   "titulo": "Llegar sin pasar por la carretera",
+   "texto": "Abadía Retuerta tiene helipuerto propio. A La Torre del Visco se puede llegar en helicóptero si se avisa con antelación; el hotel facilita las coordenadas."
+  },
+  {
+   "titulo": "Una mesa aparte en alta cocina",
+   "texto": "Azurmendi tiene la Mesa Dom Pérignon para 6 a 12 personas; ABaC, un Petit Salon para 14 a 20; Lasarte, Il Milione, para 2 a 8, sobre la cocina; Cocina Hermanos Torres, un reservado para 10 con entrada desde la calle. Mugaritz se puede privatizar para hasta 170 comensales."
+  }
+ ],
+ "reservas": [
+  {
+   "concepto": "Abadía Retuerta LeDomaine",
+   "como": "Reserva en exclusiva; helipuerto propio y mayordomo las 24 horas.",
+   "politica": "Para bodas, mínimo dos noches."
+  },
+  {
+   "concepto": "Terra Dominicata",
+   "como": "Las celebraciones privadas exigen reservar el hotel entero, con sus 26 habitaciones.",
+   "politica": "Mínimo dos noches."
+  },
+  {
+   "concepto": "La Torre del Visco",
+   "como": "Exclusiva de hotel, restaurante, jardines y finca; llegada en helicóptero avisando antes.",
+   "politica": "Según disponibilidad y época del año."
+  },
+  {
+   "concepto": "Restaurantes con reservado",
+   "como": "Azurmendi (6 a 12), ABaC (14 a 20), Lasarte Il Milione (2 a 8), Cocina Hermanos Torres (10) y salones en El Cenador de Amós.",
+   "politica": "Il Milione se paga por adelantado; en el resto, condiciones del restaurante."
+  }
+ ],
+ "consejos": [
+  "Pide por escrito qué incluye la exclusiva: en La Torre del Visco entra la finca entera, pero no todos los hoteles lo detallan.",
+  "Si buscas mayordomo, Abadía Retuerta lo ofrece en todo el hotel; en Mandarin Oriental Barcelona, la web solo lo menciona en la Grand Suite.",
+  "Para una cena privada en Barcelona hay tres opciones con espacio aparte: ABaC, Lasarte y Cocina Hermanos Torres."
+ ],
+ "errores_comunes": [
+  "Pensar que un hotel con salones para eventos se puede reservar entero: Hotel Neri, Helguera Palacio o A Quinta da Auga alquilan espacios, pero no dicen que se pueda cerrar el hotel.",
+  "Dar por hecho el helipuerto: de los 19 alojamientos revisados, solo dos lo confirman."
+ ],
+ "faq": [
+  {
+   "p": "¿Qué hoteles de lujo de España se pueden reservar enteros?",
+   "r": "De los que hemos comprobado, Abadía Retuerta LeDomaine (Valladolid), Terra Dominicata (Priorat, 26 habitaciones, mínimo dos noches) y La Torre del Visco (Teruel)."
+  },
+  {
+   "p": "¿Qué hoteles tienen villas o suites con piscina privada?",
+   "r": "Marbella Club (villas con piscina propia), Four Seasons Formentor (piscinas de inmersión en la terraza), La Residencia (Suite Matthew Williamson) y Mas de Torrent (Residence Suite, Suite Piscina y Natur Suite)."
+  },
+  {
+   "p": "¿A qué hoteles de lujo se puede llegar en helicóptero?",
+   "r": "Abadía Retuerta LeDomaine tiene helipuerto propio, y a La Torre del Visco se puede llegar en helicóptero avisando con antelación."
+  }
+ ],
+ "huecos": [
+  "La mayoría de hoteles no publica si tiene registro en la habitación o llegada privada: ningún hotel del ranking lo confirma en su web.",
+  "Ocho de los diez hoteles de lujo no aclaran si se pueden reservar enteros."
+ ],
+ "fuentes": [
+  {
+   "url": "https://abadia-retuerta.com/hotel/celebraciones/hotel-en-exclusiva/",
+   "nombre": "Abadía Retuerta LeDomaine, web oficial"
+  },
+  {
+   "url": "https://abadia-retuerta.com/hotel/servicios/",
+   "nombre": "Abadía Retuerta LeDomaine, web oficial"
+  },
+  {
+   "url": "https://terradominicata.com/bodas/",
+   "nombre": "Terra Dominicata, web oficial"
+  },
+  {
+   "url": "https://torredelvisco.com/preguntas-frecuentes/",
+   "nombre": "La Torre del Visco, web oficial"
+  },
+  {
+   "url": "https://www.marbellaclub.com/faq",
+   "nombre": "Marbella Club Hotel, web oficial"
+  },
+  {
+   "url": "https://www.fourseasons.com/es-es/mallorca/",
+   "nombre": "Four Seasons Resort Mallorca at Formentor, web oficial"
+  },
+  {
+   "url": "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&filterRoomCategory=SSS%2CSV",
+   "nombre": "La Residencia, A Belmond Hotel, Mallorca, web oficial"
+  },
+  {
+   "url": "https://www.unicohotels.com/es/hotel-mas-de-torrent/habitaciones-suites-lujo/",
+   "nombre": "Mas de Torrent Hotel & Spa, web oficial"
+  },
+  {
+   "url": "https://lafondaheritage.com/la-fonda-collection/",
+   "nombre": "La Fonda Heritage Hotel, web oficial"
+  },
+  {
+   "url": "https://hotelvellafarga.com/mis-casas/",
+   "nombre": "La Vella Farga, web oficial"
+  },
+  {
+   "url": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/stay",
+   "nombre": "Mandarin Oriental Barcelona, web oficial"
+  },
+  {
+   "url": "https://azurmendi.restaurant/experiencia-azurmendi-dom-perignon/",
+   "nombre": "Azurmendi, web oficial"
+  },
+  {
+   "url": "https://abacrestaurant.com/es/espacio",
+   "nombre": "ABaC, web oficial"
+  },
+  {
+   "url": "https://www.restaurantlasarte.com/es/il-milione-1",
+   "nombre": "Lasarte, web oficial"
+  },
+  {
+   "url": "https://cocinahermanostorres.com/es/descubrir/",
+   "nombre": "Cocina Hermanos Torres, web oficial"
+  },
+  {
+   "url": "https://www.mugaritz.com/preguntas-frecuentes/",
+   "nombre": "Mugaritz, web oficial"
+  }
+ ],
+ "relacionados": {
+  "listas": [
+   "restaurantes-con-reservado"
+  ],
+  "rankings": [
+   "hoteles-de-lujo",
+   "alojamientos-historicos",
+   "helicopteros"
+  ],
+  "fichas": [
+   "hoteles-de-lujo/abadia-retuerta-ledomaine",
+   "alojamientos-historicos/la-torre-del-visco",
+   "hoteles-de-lujo/terra-dominicata"
+  ]
+ },
+ "publicar": true,
+ "actualizado": "2026-12-09",
+ "publicado": "2026-12-09"
+}

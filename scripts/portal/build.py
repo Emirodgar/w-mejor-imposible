@@ -1572,6 +1572,8 @@ def build_method():
         if s.get('solo_es') and LANG != 'es':
             continue
         paras = ''.join(f'\n            <p>{e(t(p))}</p>' for p in s['parrafos'])
+        if s.get('enlaces'):
+            paras += '\n            <p>' + ' · '.join(f'<a href="{u(l["url"])}">{e(t(l["texto"]))}</a>' for l in s['enlaces']) + '</p>'
         secs += (f'\n    <section class="wrap prose" id="{s["id"]}" aria-labelledby="h-{s["id"]}">'
                  f'\n        <h2 id="h-{s["id"]}">{e(t(s["titulo"]))}</h2>{paras}\n    </section>')
     lis = ''
@@ -2252,7 +2254,7 @@ def cargar_guias():
     if not os.path.isdir(d):
         return []
     gs = [json.load(open(os.path.join(d, f), encoding='utf-8')) for f in sorted(os.listdir(d)) if f.endswith('.json')]
-    return [g for g in gs if g.get('publicar', True)]
+    return [g for g in gs if g.get('publicar', True) and (LANG == 'es' or not g.get('solo_es'))]
 
 
 def build_guias():
@@ -2284,6 +2286,8 @@ def build_guias():
 def build_guia(g):
     """Guía de reserva y precios: respuesta primero, tabla de precios con fuente y fecha, pasos, condiciones por sitio, consejos y preguntas."""
     path = f'/guias/{g["slug"]}/'
+    if g.get('solo_es'):
+        ES_ONLY.add(path)
     page_url = SITE + u(path)
     titulo, resumen = tr(g['titulo']), tr(g['resumen'])
     upd = g.get('actualizado')
@@ -2359,6 +2363,13 @@ def build_guia(g):
             links.append((u(f'/eventos/{i}/'), evs[i]['nombre']))
     for d_ in rel.get('destinos', []):
         links.append((u(f'/destinos/{d_}/'), ui('ev.guide', n=tr(next((x['nombre'] for x in DESTS if x['slug'] == d_), d_)))))
+    for sl in rel.get('listas', []):
+        x = next((y for y in LISTAS_PUB if y['slug'] == sl), None)
+        if x:
+            links.append((u(f'/listas/{sl}/'), x['titulo']))
+    for ref in rel.get('fichas', []):
+        if ref in ITEMS:
+            links.append((item_url(ref), ITEMS[ref]['nombre']))
     rel_html = ''
     if links:
         btns = ''.join(f'<a class="ev-btn" href="{h}">{e(n)} <span aria-hidden="true">→</span></a>' for h, n in links)
