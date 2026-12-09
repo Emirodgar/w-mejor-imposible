@@ -45,5 +45,70 @@
     "origen": "propia",
     "fuente": "https://www.hiibiza.com/"
   },
-  "web_oficial": "https://www.hiibiza.com/"
+  "web_oficial": "https://www.hiibiza.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del club en Google Maps, y opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 3.7,
+        "resenas": 7945
+      },
+      "resumen": {
+        "es": "Los clientes de Hï Ibiza destacan su diseño, los jardines, la sala Theatre con su producción y una segunda sala más tranquila donde se puede bailar, además de buenos DJs cada noche, barras rápidas y personal amable. La nota baja tiene una causa clara: la aglomeración. Muchas reseñas hablan de sobreventa, una sala principal tan llena que es difícil quedarse, poco aire acondicionado y, para algunos, una iluminación menos espectacular de lo que esperaban de un club que fue número uno del mundo."
+      },
+      "destacan": [
+        {
+          "es": "Diseño cuidado, con jardines, terraza y varias salas, incluidos los baños con DJ."
+        },
+        {
+          "es": "Carteles de primer nivel cada noche."
+        },
+        {
+          "es": "Barras rápidas y personal amable."
+        },
+        {
+          "es": "La Club Room, más tranquila, para bailar cuando la principal está llena."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Comprar online: se ahorra al menos 10 € frente a la taquilla; en 2026, desde unos 40 € entrando antes de la 1:00."
+        },
+        {
+          "es": "Llegar hacia las 0:30-1:00: se llena entre la 1:00 y las 2:00."
+        },
+        {
+          "es": "Si se puede, evitar viernes y sábados."
+        },
+        {
+          "es": "En 2026 un combinado costaba desde 23 € y el agua 15 €; sin guardarropa ni reentrada."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Sobreventa y sala principal abarrotada, la queja número uno."
+        },
+        {
+          "es": "Poco aire acondicionado con el club lleno."
+        },
+        {
+          "es": "Copas y agua caras."
+        },
+        {
+          "es": "Pocos taxis a la salida."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el clubber que busca producción grande y el sonido de moda, mejor entre semana."
+      },
+      "fuentes": [
+        "https://www.ibiza-spotlight.com/magazine/2025/04/ibiza-virgins-guide-hi-ibiza",
+        "https://www.clubtickets.com/clubbing/hi-ibiza/hi-ibiza-opening-party/2026-04-25",
+        "https://lavozdeibiza.com/actualidad/ibiza-en-el-top-100-clubs-2026-de-dj-mag-las-posiciones-de-cada-club-en-el-ranking/"
+      ]
+    }
+  ]
 }

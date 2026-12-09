@@ -45,5 +45,70 @@
     "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "fuente": "https://commons.wikimedia.org/wiki/File:Ushua%C3%AFa_Ibiza_Beach_Hotel_-_maximum_capacity.jpg",
     "titulo": "File:Ushuaïa Ibiza Beach Hotel - maximum capacity.jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del club en Google Maps, y opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas. Usamos la ficha del club, separada de la del hotel"
+      },
+      "google": {
+        "nota": 4.3,
+        "resenas": 8758
+      },
+      "resumen": {
+        "es": "Los clientes de Ushuaïa destacan la fiesta de día al aire libre alrededor de la piscina, un escenario enorme con mucha producción, sonido potente y nítido y grandes nombres como David Guetta, Calvin Harris o ANTS. La organización y el personal reciben buenas notas pese a las multitudes. La queja universal es el precio de copas y agua; también se repiten las colas en baños y barras, el sol y el calor de las primeras horas, el ruido de los aviones y la dificultad para coger taxi a la salida."
+      },
+      "destacan": [
+        {
+          "es": "Fiesta de día al aire libre, con escenario enorme y mucha producción."
+        },
+        {
+          "es": "Sonido potente y nítido."
+        },
+        {
+          "es": "Grandes cabezas de cartel y la fiesta ANTS."
+        },
+        {
+          "es": "Buena organización y recinto limpio pese a las multitudes."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Horario de 17:00 a 23:00 en punto: el club recomienda llegar antes de las 19:00."
+        },
+        {
+          "es": "Entradas de unos 50-100 € en 2026; comprar con antelación y solo en canales oficiales, porque hay quejas de entradas falsas en reventa."
+        },
+        {
+          "es": "Entrar bien hidratado: no se puede pasar agua y en 2026 costaba de 13 a 17 €."
+        },
+        {
+          "es": "Prohibidos chanclas, bañador, camisetas deportivas y torso descubierto; no se puede salir y volver a entrar."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Copas y agua muy caras."
+        },
+        {
+          "es": "Colas en baños y barras, y sensación de sobreventa en las grandes fiestas."
+        },
+        {
+          "es": "Mucho sol y calor a primera hora, y aviones con ruido."
+        },
+        {
+          "es": "Pocos taxis a la salida en julio y agosto."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere un gran espectáculo de día y al sol con DJs de primera y está dispuesto a pagarlo."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/2077559/ushuaïa-ibiza",
+        "https://theushuaiaexperience.com/en/club/faq",
+        "https://www.ibiza-spotlight.com/magazine/2024/08/ibiza-virgins-guide-ushuaia"
+      ]
+    }
+  ]
 }

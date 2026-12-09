@@ -44,5 +44,67 @@
     "origen": "propia",
     "fuente": "https://dc10ibiza.com/"
   },
-  "web_oficial": "https://dc10ibiza.com/"
+  "web_oficial": "https://dc10ibiza.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del club en Google Maps, y opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 3.6,
+        "resenas": 1696
+      },
+      "resumen": {
+        "es": "Los fans de DC-10 valoran que conserve el espíritu de la Ibiza underground: CircoLoco los lunes, house y techno sin artificios, una terraza al aire libre junto a la pista del aeropuerto y un público que va por la música. Las primeras horas, con el jardín abierto, son las más elogiadas. La nota baja se explica por la queja dominante: el aforo. Cuando cierra el jardín, mucha gente describe salas tan llenas que no se puede bailar, además de calor, baños saturados y sonido saturado."
+      },
+      "destacan": [
+        {
+          "es": "CircoLoco, una residencia mítica con line-ups enormes."
+        },
+        {
+          "es": "Ambiente underground y público que va a bailar."
+        },
+        {
+          "es": "La terraza al aire libre con los aviones pasando por encima."
+        },
+        {
+          "es": "Copas algo más baratas que en otros grandes clubes de Ibiza."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Llegar en las primeras horas: hasta que cierra el jardín, hacia las 23:00, se está mucho mejor."
+        },
+        {
+          "es": "Comprar la entrada online: en 2025-2026, de unos 50 a 90 € según la fecha; en taquilla no está garantizada."
+        },
+        {
+          "es": "Discobus D3 desde San Antonio y Playa d'en Bossa, o taxi (unos 16 € desde Ibiza ciudad)."
+        },
+        {
+          "es": "Ropa cómoda y gorra para la terraza; no hay código de vestimenta."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Aforo desbordado por la noche: la queja más repetida."
+        },
+        {
+          "es": "Calor, baños saturados y casi sin asientos ni comida."
+        },
+        {
+          "es": "Volver de madrugada en taxi es caro y difícil."
+        }
+      ],
+      "para_quien": {
+        "es": "Para clubbers de house y techno que anteponen la música y el ambiente al confort."
+      },
+      "fuentes": [
+        "https://www.ibiza-spotlight.com/magazine/2025/07/ibiza-virgins-guide-ibiza-on-budget",
+        "https://www.ibiza-spotlight.com/night/2024/06/ibiza-virgins-guide-disco-bus",
+        "https://electronicgroove.com/?p=177712"
+      ]
+    }
+  ]
 }

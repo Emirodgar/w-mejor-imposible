@@ -45,5 +45,70 @@
     "origen": "propia",
     "fuente": "https://fabrikmadrid.com/"
   },
-  "web_oficial": "https://fabrikmadrid.com/"
+  "web_oficial": "https://fabrikmadrid.com/",
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del club en Google Maps, y opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.4,
+        "resenas": 12515
+      },
+      "resumen": {
+        "es": "Los clientes de FABRIK destacan su tamaño, con una sala principal tipo hangar, pantalla gigante, buen sonido y varios ambientes, y maratones de techno como CODE con grandes nombres. En 2026 entró entre los diez mejores clubes del mundo de DJ Mag. Las críticas se repiten: llenos en grandes fiestas en los que cuesta moverse, el ticket de salida para volver al parking, entradas caras en eventos especiales, la distancia desde Madrid y la admisión en puerta, que algunos encuentran arbitraria."
+      },
+      "destacan": [
+        {
+          "es": "Sala principal enorme, con escenario elevado, pantalla LED y buen sonido."
+        },
+        {
+          "es": "Hasta siete espacios con distintos estilos."
+        },
+        {
+          "es": "Maratones de techno y grandes nombres internacionales."
+        },
+        {
+          "es": "Seguridad pendiente de las salidas de emergencia en las noches llenas."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Entradas de 20 a 60 € en noches normales; en eventos como CODE de 2026, 50 € la general y 90 € VIP."
+        },
+        {
+          "es": "Autobuses oficiales desde Madrid (Templo de Debod) y Fuenlabrada; parking gratis con la entrada."
+        },
+        {
+          "es": "Salir al parking y volver a entrar exige un ticket de unos 12-14 € con una copa; la entrada VIP permite hacerlo libremente."
+        },
+        {
+          "es": "Mayores de 18 con documento original; guardarropa solo en efectivo."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Abarrotado en las grandes fiestas."
+        },
+        {
+          "es": "La norma de salida y reentrada, de pago."
+        },
+        {
+          "es": "Lejos del centro de Madrid."
+        },
+        {
+          "es": "Quejas puntuales por la admisión en puerta."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca un macroevento de techno en Madrid y va a pasar la noche entera."
+      },
+      "fuentes": [
+        "https://www.technoairlines.com/club/fabrik-madrid",
+        "https://www.vozpopuli.com/gastropoli/el-giro-radical-de-fabrik-por-que-la-catedral-del-techno-madrilena-ya-no-suena-solo-a-techno.html",
+        "https://xceed.me/es/madrid/club/fabrik-madrid"
+      ]
+    }
+  ]
 }

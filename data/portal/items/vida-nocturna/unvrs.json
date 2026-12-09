@@ -45,5 +45,70 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://unvrs.com/"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del club en Google Maps, y opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas. La ficha de Google es la heredada del antiguo Privilege, así que parte de las reseñas antiguas son de esa etapa"
+      },
+      "google": {
+        "nota": 4.3,
+        "resenas": 2764
+      },
+      "resumen": {
+        "es": "Los clientes de [UNVRS] hablan de la mejor producción que han visto en un club: cúpula, pantallas, luces, salas secretas y paneles que se abren al amanecer, con sonido a medida y carteles de estadio como David Guetta, Carl Cox, Fisher o elrow. Muchos lo describen más como una experiencia completa que como una discoteca, con personal amable y buena organización. Las críticas apuntan a precios muy altos de entradas y copas, noches abarrotadas, calor en algunas salas, un público que mira más las pantallas que baila y la vuelta, sin lanzadera de regreso."
+      },
+      "destacan": [
+        {
+          "es": "Una producción espectacular: cúpula, pantallas, efectos y espacios secretos."
+        },
+        {
+          "es": "Sonido diseñado a medida, muy elogiado."
+        },
+        {
+          "es": "Carteles de primer nivel y residencias de las grandes estrellas del momento."
+        },
+        {
+          "es": "Organización ágil en barras, baños y salida hacia los taxis."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Entradas de unos 50 a 120 € según la noche, más baratas entrando pronto; en las grandes noches de 2026 se pagaban desde 120 €."
+        },
+        {
+          "es": "Las copas costaban en 2026 unos 26 € un combinado y 15-20 € el agua; los packs online salen más baratos."
+        },
+        {
+          "es": "Con la entrada hay lanzadera de ida desde Sant Antoni y Playa d'en Bossa; para volver, Discobus o taxi."
+        },
+        {
+          "es": "Prohibidas camisetas de fútbol, chanclas, bañador y chándal."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Entradas y copas muy caras."
+        },
+        {
+          "es": "Aglomeración en las noches de cabeza de cartel."
+        },
+        {
+          "es": "Calor dentro algunas noches."
+        },
+        {
+          "es": "Sin lanzadera de vuelta: a la salida toca Discobus o taxi."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere ver el gran espectáculo del momento con DJs de estadio, más para mirar que para bailar holgado."
+      },
+      "fuentes": [
+        "https://welcometoibiza.com/agenda-ibiza/fiestas/review-unvrs-opening/",
+        "https://forum.ibiza-spotlight.com/threads/unvrs-ibiza-2025.81879/page-39",
+        "https://www.ibiza-spotlight.com/night/venue/unvrs"
+      ]
+    }
+  ]
 }

@@ -44,5 +44,62 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.sala-apolo.com/"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas (Nitsa no tiene ficha propia en Google Maps: la de la sala Apolo mezcla conciertos de todo tipo). Hay pocas opiniones de clientes publicadas"
+      },
+      "resumen": {
+        "es": "Nitsa es una institución de la electrónica en Barcelona desde 1994, en la sala Apolo, un antiguo teatro con balcones en el Poble-sec. Sus clientes valoran la programación de techno, house y electro, el ambiente del teatro y unas entradas mucho más asequibles que las de los grandes clubes. DJ Mag lo incluyó en su lista de los 100 mejores clubes del mundo. Hay pocas opiniones publicadas; las críticas que aparecen hablan de la puerta y la seguridad y de carteristas en la zona."
+      },
+      "destacan": [
+        {
+          "es": "Una noche electrónica clásica de Barcelona, con más de 30 años de historia."
+        },
+        {
+          "es": "La sala principal, un antiguo teatro con balcones."
+        },
+        {
+          "es": "Programación de techno, house, electro y disco."
+        },
+        {
+          "es": "Entradas a precio razonable para la ciudad."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "En 2026 las entradas costaban unos 21-26 € online y algo más en taquilla; comprar antes es más barato y entra más rápido."
+        },
+        {
+          "es": "Abre viernes y sábado desde las 0:30; metro Paral·lel o Nitbus."
+        },
+        {
+          "es": "Mayores de 18 con DNI; no se admiten camisetas de equipos deportivos."
+        },
+        {
+          "es": "Guardarropa barato y pago con tarjeta dentro."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Quejas puntuales por la puerta y el trato de seguridad."
+        },
+        {
+          "es": "Carteristas en la zona a la salida."
+        },
+        {
+          "es": "La lista de invitados puede cerrarse por aforo."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien busca una noche electrónica de referencia en Barcelona sin precios de Ibiza ni pretensiones de VIP."
+      },
+      "fuentes": [
+        "https://djmag.com/top100clubs/2024/58/nitsa",
+        "https://www.technoairlines.com/club/nitsa-barcelona"
+      ]
+    }
+  ]
 }

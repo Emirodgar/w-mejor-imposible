@@ -43,5 +43,70 @@
     "licencia_url": "https://creativecommons.org/licenses/by/2.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Amnesia_ibiza.jpeg",
     "titulo": "File:Amnesia ibiza.jpeg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del club en Google Maps, y opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.2,
+        "resenas": 3850
+      },
+      "resumen": {
+        "es": "Los clientes de Amnesia valoran que conserve la esencia de la Ibiza clásica: pista oscura, sonido espectacular en sus dos salas, la Terrace al amanecer y fiestas de techno con DJs de altísimo nivel, en su temporada del 50 aniversario. El personal de barra y seguridad recibe elogios y el ambiente se describe como de gente que va a bailar. Las críticas apuntan al precio de las copas, alguna presión para dejar propina, esperas en barra, un VIP que algunos ven venido a menos y las colas de taxi al cierre."
+      },
+      "destacan": [
+        {
+          "es": "Sonido espectacular en las dos salas."
+        },
+        {
+          "es": "La Terrace y las sesiones al amanecer."
+        },
+        {
+          "es": "Ambiente de clubbing auténtico, con poco postureo."
+        },
+        {
+          "es": "Fiestas como Pyramid o Metamorfosi y carteles de techno de primer nivel."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Entradas de 40 a 80 € en 2025, más baratas en preventa; los packs de bebida online ahorran algo."
+        },
+        {
+          "es": "Discobus desde Ibiza ciudad y Sant Antoni, o taxi con parada en la puerta (unos 11-16 €)."
+        },
+        {
+          "es": "Mayores de 18 con documento original; prohibidos bañador, chanclas y camisetas deportivas."
+        },
+        {
+          "es": "No se puede entrar en la última media hora ni volver a entrar."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Copas caras (en 2025, 20-24 € un combinado)."
+        },
+        {
+          "es": "Esperas en barra y alguna presión para dejar propina."
+        },
+        {
+          "es": "Colas de taxi enormes al cierre."
+        },
+        {
+          "es": "VIP que algunos habituales ven venido a menos."
+        }
+      ],
+      "para_quien": {
+        "es": "Para el clubber que busca la Ibiza clásica de amanecer y pista oscura, más que el espectáculo."
+      },
+      "fuentes": [
+        "https://wanderlog.com/place/details/384578/amnesia-ibiza",
+        "https://www.ibiza-spotlight.com/night/2024/07/feature-ibiza-virgins-guide-amnesia",
+        "https://www.amnesia.es/en/faqs"
+      ]
+    }
+  ]
 }

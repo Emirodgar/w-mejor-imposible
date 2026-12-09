@@ -45,5 +45,70 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Pacha_Ibiza_nightclub.jpg",
     "titulo": "File:Pacha Ibiza nightclub.jpg"
-  }
+  },
+  "opiniones": [
+    {
+      "revisado": "2026-12-09",
+      "muestra": {
+        "es": "la nota y las reseñas más relevantes de la ficha del club en Google Maps, y opiniones de clientes en guías de ocio nocturno, medios de música electrónica y agregadores de reseñas"
+      },
+      "google": {
+        "nota": 4.1,
+        "resenas": 6187
+      },
+      "resumen": {
+        "es": "Los clientes de Pacha destacan que es un lugar icónico que hay que conocer al menos una vez: un laberinto de salas en la antigua finca, sonido, luces y láseres muy cuidados, camareros amables y noches grandes como Solomun o Music On. Las críticas se repiten en temporada alta: venta de entradas hasta el último momento y aforo desbordado, con escaleras y terraza llenas, copas muy caras, vasos por el suelo de la pista y la sensación, entre clientes veteranos, de que ha perdido parte de su esencia."
+      },
+      "destacan": [
+        {
+          "es": "Un club histórico con varias salas y una pista principal espectacular."
+        },
+        {
+          "es": "Sonido, luces y láseres de primer nivel."
+        },
+        {
+          "es": "Noches de referencia como Solomun, Music On o conciertos especiales."
+        },
+        {
+          "es": "Camareros amables y aseos cuidados."
+        }
+      ],
+      "consejos": [
+        {
+          "es": "Las entradas van por tramos y suben al agotarse: en 2025 iban de unos 40 a más de 100 € según la noche."
+        },
+        {
+          "es": "Los packs de bebidas en preventa online salen más baratos que pedir en barra (en 2026, unos 24 € un combinado)."
+        },
+        {
+          "es": "Llegar antes de las 2:00; el cabeza de cartel suele tocar a partir de las 3:00."
+        },
+        {
+          "es": "Está a 10-20 minutos a pie del centro de Ibiza; en VIP los hombres necesitan pantalón largo."
+        }
+      ],
+      "pegas": [
+        {
+          "es": "Aforo desbordado en las noches grandes, incluso en VIP."
+        },
+        {
+          "es": "Copas muy caras y cajeros con comisión."
+        },
+        {
+          "es": "Vasos y botellas por el suelo de la pista."
+        },
+        {
+          "es": "Clientes veteranos que sienten que prima la facturación."
+        }
+      ],
+      "para_quien": {
+        "es": "Para quien quiere el club clásico y glamuroso de Ibiza con cabezas de cartel y acepta precios de lujo."
+      },
+      "fuentes": [
+        "https://www.ibiza-spotlight.com/magazine/2025/03/ibiza-virgins-guide-pacha",
+        "https://wanderlog.com/place/details/387109",
+        "https://mixmag.net/read/pacha-ibiza-offers-70-discounts-of-pre-ordered-drinks-packages-news"
+      ]
+    }
+  ]
 }
