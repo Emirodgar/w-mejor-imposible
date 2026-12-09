@@ -44,6 +44,73 @@
     "fuente": "https://www.hoteltorredelmarques.com/"
   },
   "web_oficial": "https://www.hoteltorredelmarques.com/",
+  "atributos": {
+    "habitaciones": {
+      "valor": 18,
+      "fuente": "https://www.hoteltorredelmarques.com/alojamiento/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Familiar"
+      },
+      "detalle": {
+        "es": "Más de 65 m², con dos dormitorios y salón con chimenea; es la de mayor superficie en la web."
+      },
+      "fuente": "https://www.hoteltorredelmarques.com/alojamiento/habitacion-familiar/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Ofrece un «transfer exclusivo a medida», sin precisar desde dónde."
+      },
+      "fuente": "https://www.hoteltorredelmarques.com/servicios/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Circuito de aguas, sauna y baño turco; se puede reservar en privado para parejas o familias. Solo para mayores de 16 años."
+      },
+      "fuente": "https://www.hoteltorredelmarques.com/wellness/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

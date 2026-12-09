@@ -18,8 +18,7 @@
   "col_valor": "Respuesta",
   "col_fuente": "Fuente",
   "q": "¿Qué servicios tiene {n}?",
-  "a_si": "Según los datos que hemos comprobado, {n} ofrece: {l}.",
-  "a_no": "No ofrece: {l}."
+  "a": "Esto es lo que hemos comprobado de {n}. {l}"
  },
  "categorias": {
   "hoteles-de-lujo": "alojamiento",
@@ -30,29 +29,29 @@
   "alojamiento": [
    {"clave": "habitaciones", "tipo": "numero", "etiqueta": "Habitaciones y suites", "schema": "numberOfRooms"},
    {"clave": "suite_destacada", "tipo": "texto", "etiqueta": "Suite más exclusiva"},
-   {"clave": "mayordomo", "tipo": "si_no", "etiqueta": "Servicio de mayordomo", "corto": "servicio de mayordomo", "schema": "amenityFeature"},
-   {"clave": "villas", "tipo": "si_no", "etiqueta": "Villas o casas independientes", "corto": "villas o casas independientes", "schema": "amenityFeature"},
-   {"clave": "piscina_privada", "tipo": "si_no", "etiqueta": "Habitaciones o villas con piscina privada", "corto": "alojamiento con piscina privada", "schema": "amenityFeature"},
-   {"clave": "privatizable", "tipo": "si_no", "etiqueta": "Se puede reservar entero", "corto": "reserva del hotel entero", "schema": "amenityFeature"},
-   {"clave": "llegada_privada", "tipo": "si_no", "etiqueta": "Registro en la habitación o llegada privada", "corto": "registro en la habitación", "schema": "amenityFeature"},
-   {"clave": "helipuerto", "tipo": "si_no", "etiqueta": "Helipuerto o zona de aterrizaje", "corto": "helipuerto o zona de aterrizaje", "schema": "amenityFeature"},
-   {"clave": "traslado_privado", "tipo": "si_no", "etiqueta": "Traslado privado desde el aeropuerto", "corto": "traslado privado desde el aeropuerto", "schema": "amenityFeature"},
-   {"clave": "spa", "tipo": "si_no", "etiqueta": "Spa", "corto": "spa", "schema": "amenityFeature"},
-   {"clave": "familias", "tipo": "si_no", "etiqueta": "Club infantil o servicio de canguro", "corto": "club infantil o canguro", "schema": "amenityFeature"},
-   {"clave": "solo_adultos", "tipo": "si_no", "etiqueta": "Solo adultos", "corto": "solo adultos", "schema": "amenityFeature"},
-   {"clave": "mascotas", "tipo": "si_no", "etiqueta": "Admite mascotas", "corto": "admite mascotas", "schema": "petsAllowed"}
+   {"clave": "mayordomo", "tipo": "si_no", "etiqueta": "Servicio de mayordomo", "schema": "amenityFeature"},
+   {"clave": "villas", "tipo": "si_no", "etiqueta": "Villas o casas independientes", "schema": "amenityFeature"},
+   {"clave": "piscina_privada", "tipo": "si_no", "etiqueta": "Habitaciones o villas con piscina privada", "schema": "amenityFeature"},
+   {"clave": "privatizable", "tipo": "si_no", "etiqueta": "Se puede reservar entero", "schema": "amenityFeature"},
+   {"clave": "llegada_privada", "tipo": "si_no", "etiqueta": "Registro en la habitación o llegada privada", "schema": "amenityFeature"},
+   {"clave": "helipuerto", "tipo": "si_no", "etiqueta": "Helipuerto o zona de aterrizaje", "schema": "amenityFeature"},
+   {"clave": "traslado_privado", "tipo": "si_no", "etiqueta": "Traslado privado desde el aeropuerto", "schema": "amenityFeature"},
+   {"clave": "spa", "tipo": "si_no", "etiqueta": "Spa", "schema": "amenityFeature"},
+   {"clave": "familias", "tipo": "si_no", "etiqueta": "Club infantil o servicio de canguro", "schema": "amenityFeature"},
+   {"clave": "solo_adultos", "tipo": "si_no", "etiqueta": "Solo adultos", "schema": "amenityFeature"},
+   {"clave": "mascotas", "tipo": "si_no", "etiqueta": "Admite mascotas", "schema": "petsAllowed"}
   ],
   "restaurante": [
-   {"clave": "reservado", "tipo": "si_no", "etiqueta": "Reservado o sala privada", "corto": "reservado o sala privada", "schema": "amenityFeature"},
+   {"clave": "reservado", "tipo": "si_no", "etiqueta": "Reservado o sala privada", "schema": "amenityFeature"},
    {"clave": "capacidad_reservado", "tipo": "numero", "etiqueta": "Comensales en el reservado"},
-   {"clave": "privatizable", "tipo": "si_no", "etiqueta": "Se puede privatizar entero", "corto": "privatización del restaurante", "schema": "amenityFeature"},
-   {"clave": "mesa_del_chef", "tipo": "si_no", "etiqueta": "Mesa del chef o mesa en cocina", "corto": "mesa del chef", "schema": "amenityFeature"},
-   {"clave": "dietas", "tipo": "si_no", "etiqueta": "Adapta el menú a dietas o alergias", "corto": "adaptación del menú a dietas", "schema": "amenityFeature"},
-   {"clave": "ninos", "tipo": "si_no", "etiqueta": "Admite niños", "corto": "admite niños", "schema": "amenityFeature"},
+   {"clave": "privatizable", "tipo": "si_no", "etiqueta": "Se puede privatizar entero", "schema": "amenityFeature"},
+   {"clave": "mesa_del_chef", "tipo": "si_no", "etiqueta": "Mesa del chef o mesa en cocina", "schema": "amenityFeature"},
+   {"clave": "dietas", "tipo": "si_no", "etiqueta": "Adapta el menú a dietas o alergias", "schema": "amenityFeature"},
+   {"clave": "ninos", "tipo": "si_no", "etiqueta": "Admite niños", "schema": "amenityFeature"},
    {"clave": "codigo_vestimenta", "tipo": "texto", "etiqueta": "Código de vestimenta"},
    {"clave": "antelacion", "tipo": "texto", "etiqueta": "Antelación recomendada para reservar"},
-   {"clave": "acceso_barco", "tipo": "si_no", "etiqueta": "Se puede llegar en barco", "corto": "acceso en barco", "schema": "amenityFeature"},
-   {"clave": "acceso_helicoptero", "tipo": "si_no", "etiqueta": "Se puede llegar en helicóptero", "corto": "acceso en helicóptero", "schema": "amenityFeature"}
+   {"clave": "acceso_barco", "tipo": "si_no", "etiqueta": "Se puede llegar en barco", "schema": "amenityFeature"},
+   {"clave": "acceso_helicoptero", "tipo": "si_no", "etiqueta": "Se puede llegar en helicóptero", "schema": "amenityFeature"}
   ]
  }
 }

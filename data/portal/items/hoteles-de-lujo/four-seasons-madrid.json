@@ -45,6 +45,60 @@
     "fuente": "https://www.fourseasons.com/madrid/"
   },
   "web_oficial": "https://www.fourseasons.com/madrid/",
+  "atributos": {
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web ofrece «reserva de transporte» y alquiler de coches, sin mencionar el aeropuerto."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/madrid/services-and-amenities/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Más de 1.450 m² en cuatro plantas, con piscina interior de 14 metros; la web lo presenta como el spa urbano más grande de Madrid."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/madrid/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "si",
+      "detalle": {
+        "es": "Servicio de cuidado de niños y detalles para los más pequeños."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/madrid/services-and-amenities/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

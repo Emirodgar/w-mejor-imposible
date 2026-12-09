@@ -44,6 +44,72 @@
     "fuente": "https://atriocaceres.com/"
   },
   "web_oficial": "https://atriocaceres.com/",
+  "atributos": {
+    "habitaciones": {
+      "valor": 14,
+      "detalle": {
+        "es": "En el hotel; el Palacio Paredes Saavedra, de la misma casa, suma otras 11."
+      },
+      "fuente": "https://atriocaceres.com/hotel/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Suites del Palacio Paredes Saavedra"
+      },
+      "detalle": {
+        "es": "La web las presenta como las más exclusivas de Atrio; las que hemos leído tienen 56 y 60 m². En el hotel, la Suite Superior tiene entre 60 y 100 m²."
+      },
+      "fuente": "https://atriocaceres.com/el-palacio/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "No lo llama spa: piscinas exteriores, gimnasio y una sala privada con baño de vapor, zona de masaje y piscina de sal de magnesio."
+      },
+      "fuente": "https://atriocaceres.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

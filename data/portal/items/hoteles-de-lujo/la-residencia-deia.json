@@ -43,6 +43,94 @@
     "origen": "propia",
     "fuente": "https://www.belmond.com/"
   },
+  "atributos": {
+    "habitaciones": {
+      "valor": 67,
+      "detalle": {
+        "es": "Incluida una villa."
+      },
+      "fuente": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Miró"
+      },
+      "detalle": {
+        "es": "125 m², en el edificio Son Fony; es la mayor de las suites de firma publicadas."
+      },
+      "fuente": "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&filterRoomCategory=SSS%2CSV",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "villas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Una villa, contada entre las 67 habitaciones y suites."
+      },
+      "fuente": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "piscina_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "La Suite Matthew Williamson tiene piscina privada grande, terraza y jardín."
+      },
+      "fuente": "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&filterRoomCategory=SSS%2CSV",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Spa, gimnasio y piscinas interior y exterior."
+      },
+      "fuente": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "si",
+      "detalle": {
+        "es": "Tiene club infantil."
+      },
+      "fuente": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

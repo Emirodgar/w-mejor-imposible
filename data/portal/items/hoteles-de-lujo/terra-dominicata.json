@@ -45,6 +45,88 @@
     "fuente": "https://terradominicata.com/"
   },
   "web_oficial": "https://terradominicata.com/",
+  "atributos": {
+    "habitaciones": {
+      "valor": 26,
+      "detalle": {
+        "es": "10 clásicas, 7 superiores, 7 junior suites y 2 suites deluxe, en dos edificios históricos."
+      },
+      "fuente": "https://terradominicata.com/sobre-terra-dominicata/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Deluxe"
+      },
+      "detalle": {
+        "es": "Unos 45 m² con salón independiente; hay dos."
+      },
+      "fuente": "https://terradominicata.com/habitaciones/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "si",
+      "detalle": {
+        "es": "Las celebraciones privadas exigen reservar el hotel entero, con sus 26 habitaciones, un mínimo de dos noches."
+      },
+      "fuente": "https://terradominicata.com/bodas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Coche con conductor bajo reserva: 250 € por trayecto desde el aeropuerto de Barcelona."
+      },
+      "fuente": "https://terradominicata.com/como-llegar/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Les Oliveres, spa al aire libre que se reserva en privado por parejas (100 € la hora), y masajes. Solo para huéspedes."
+      },
+      "fuente": "https://terradominicata.com/wellness/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "solo_adultos": {
+      "valor": "si",
+      "detalle": {
+        "es": "No admite menores de 14 años."
+      },
+      "fuente": "https://terradominicata.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "no",
+      "detalle": {
+        "es": "No se admiten animales, porque también es bodega."
+      },
+      "fuente": "https://terradominicata.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

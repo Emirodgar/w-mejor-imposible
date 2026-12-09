@@ -433,7 +433,7 @@ def atr_block(it, ld_obj):
     grupo = ATR['categorias'].get(it['categoria'])
     if LANG != 'es' or not grupo or not it.get('atributos'):
         return '', None
-    tx, name, rows, si, no = ATR['textos'], it['nombre'], '', [], []
+    tx, name, rows, hechos = ATR['textos'], it['nombre'], '', []
     lodging = ld_obj['@type'] in LODGING
     for d in ATR['grupos'][grupo]:
         v = it['atributos'].get(d['clave'])
@@ -450,7 +450,7 @@ def atr_block(it, ld_obj):
         if x == 'sin_confirmar' or not sch:
             continue
         if d['tipo'] == 'si_no':
-            (si if x == 'si' else no).append(d.get('corto') or d['etiqueta'].lower())
+            hechos.append(f"{d['etiqueta']}: {ATR['estados'][x].lower()}.")
         if sch == 'petsAllowed' and lodging:
             ld_obj['petsAllowed'] = x == 'si'
         elif sch == 'numberOfRooms' and lodging:
@@ -466,9 +466,8 @@ def atr_block(it, ld_obj):
              f'<th scope="col">{e(tx["col_valor"])}</th><th scope="col">{e(tx["col_fuente"])}</th></tr></thead>\n                <tbody>{rows}'
              f'\n                </tbody>\n            </table>\n        </div>\n    </section>')
     qa = None
-    if si or no:
-        a = ' '.join(([tx['a_si'].format(n=name, l=', '.join(si))] if si else []) + ([tx['a_no'].format(l=', '.join(no))] if no else []))
-        qa = (tx['q'].format(n=name), a, [])
+    if hechos:
+        qa = (tx['q'].format(n=name), tx['a'].format(n=name, l=' '.join(hechos)), [])
     return html_, qa
 
 

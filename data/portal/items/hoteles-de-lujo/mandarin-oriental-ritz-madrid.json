@@ -44,6 +44,71 @@
       "es": "Michelin lo incluyó entre los primeros hoteles españoles con tres Llaves en 2024 y lo describe como el gran salón de la capital desde hace más de un siglo."
     }
   ],
+  "atributos": {
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Real de dos dormitorios"
+      },
+      "detalle": {
+        "es": "228 m²; ocupa una planta entera de una de las torretas, con vistas al Museo del Prado."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/stay",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "El conserje organiza la recogida con chófer en Barajas si se pide con antelación."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "The Beauty Concept, con piscina cubierta climatizada y suite para parejas; abre también a quien no se aloja."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "si",
+      "detalle": {
+        "es": "Canguro bajo petición, según disponibilidad, y tratamientos de spa para niños desde 6 años."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/family",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

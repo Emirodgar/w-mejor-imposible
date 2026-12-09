@@ -45,6 +45,93 @@
       "es": "La Guía Michelin le otorga dos Llaves desde 2024. El número de habitaciones varía según la edición de la guía y la fuente consultada, por lo que no se concreta aquí."
     }
   ],
+  "atributos": {
+    "suite_destacada": {
+      "valor": {
+        "es": "Bel Air (Grand Villa)"
+      },
+      "detalle": {
+        "es": "620 m² y tres dormitorios; es la mayor superficie de las villas que hemos leído."
+      },
+      "fuente": "https://www.marbellaclub.com/stay-with-us/bel-air",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Las Grand Villas tienen un anfitrión dedicado («Villa Host»); la web no habla de mayordomo."
+      },
+      "fuente": "https://www.marbellaclub.com/stay-with-us",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "villas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Bungalós y villas de dos, tres y cuatro dormitorios, adosados o independientes."
+      },
+      "fuente": "https://www.marbellaclub.com/stay-with-us",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "piscina_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Las villas privadas tienen piscina propia; los bungalós de dos dormitorios, piscina de inmersión."
+      },
+      "fuente": "https://www.marbellaclub.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "Chófer que espera en llegadas del aeropuerto de Málaga, a unos 45 minutos; se reserva con el conserje."
+      },
+      "fuente": "https://www.marbellaclub.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Thalasso Spa con piscina de agua de mar; también abre a quien no se aloja."
+      },
+      "fuente": "https://www.marbellaclub.com/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "si",
+      "detalle": {
+        "es": "Kids Club todos los días de 10:00 a 18:00 (de 4 a 12 años) y canguro bajo petición."
+      },
+      "fuente": "https://www.marbellaclub.com/kids-club",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

@@ -44,6 +44,79 @@
       "es": "Su ubicación sobre el principal eje comercial y modernista de la ciudad facilita los desplazamientos a pie."
     }
   ],
+  "atributos": {
+    "suite_destacada": {
+      "valor": {
+        "es": "Suite Penthouse"
+      },
+      "detalle": {
+        "es": "Dos dormitorios en la última planta. La web la llama «la joya de la colección» sin dar su superficie; la mayor con superficie publicada es la Grand Suite, de 167 m²."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/stay",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mayordomo": {
+      "valor": "si",
+      "detalle": {
+        "es": "Incluido en la Grand Suite, de tres dormitorios; la web no lo menciona en el resto de habitaciones."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/stay",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "si",
+      "detalle": {
+        "es": "El hotel organiza traslados privados desde El Prat (20 a 30 minutos) si se piden con antelación."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "The Spa, con piscina cubierta de 12 metros; también abre a quien no se aloja."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Tiene suites familiares, menú infantil y detalles para niños, pero la web no menciona club infantil ni canguro."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/family",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Admite mascotas; pide contactar con el hotel antes de llegar para conocer las condiciones."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/stay",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

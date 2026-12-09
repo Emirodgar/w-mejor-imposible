@@ -45,6 +45,69 @@
     "fuente": "https://www.fourseasons.com/mallorca/"
   },
   "web_oficial": "https://www.fourseasons.com/mallorca/",
+  "atributos": {
+    "mayordomo": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "piscina_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Habitaciones y suites con «plunge pool» en la terraza, con vistas al jardín o a los pinos."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "llegada_privada": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "helipuerto": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "traslado_privado": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web ofrece «reserva de transporte» y alquiler de coches, sin mencionar el aeropuerto. Tiene muelle privado."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/services-and-amenities/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "spa": {
+      "valor": "si",
+      "detalle": {
+        "es": "Spa con piscina Vitality, gimnasio abierto las 24 horas y zona de yoga al aire libre."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/services-and-amenities/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "familias": {
+      "valor": "si",
+      "detalle": {
+        "es": "Club infantil gratuito Kids For All Seasons (de 10:00 a 17:00), espacio para adolescentes y cuidado de niños."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/services-and-amenities/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mascotas": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",
