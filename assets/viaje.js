@@ -49,7 +49,48 @@
                 }).join('') + '</ul></li>';
             });
             list.innerHTML = out;
+            renderPlan(rows);
         };
+        /* Presupuesto y perfil (solo en español: los datos comprobados aún no están traducidos) */
+        var plan = document.getElementById('trip-plan'), T = plan ? JSON.parse(plan.dataset.t) : null, lastRows = [];
+        function fmt(n) { return Math.round(n).toLocaleString('es-ES'); }
+        function renderPlan(rows) {
+            lastRows = rows;
+            if (!plan) return;
+            plan.hidden = !rows.length;
+            if (!rows.length) return;
+            var pers = Math.max(1, parseInt(document.getElementById('tp-pers').value, 10) || 1);
+            var noches = Math.max(1, parseInt(document.getElementById('tp-noches').value, 10) || 1);
+            var perfil = document.getElementById('tp-perfil').value, hab = Math.ceil(pers / 2), total = 0, sin = [], filas = '';
+            rows.forEach(function (d) {
+                if (!d.pr) { sin.push(d.n); return; }
+                var c = d.pt === 'n' ? d.pr * noches * hab : d.pr * pers;
+                var calc = d.pt === 'n' ? T.noche.replace('{p}', fmt(d.pr)).replace('{n}', noches).replace('{h}', hab) : T.menu.replace('{p}', fmt(d.pr)).replace('{n}', pers);
+                total += c;
+                filas += '<tr><th scope="row">' + esc(d.n) + '</th><td>' + esc(calc) + '</td><td><strong>' + fmt(c) + ' €</strong></td></tr>';
+            });
+            var html = filas ? '<div class="guia-tabla dat-tabla"><table><thead><tr><th scope="col">' + esc(T.col_lugar) + '</th><th scope="col">' + esc(T.col_calc) + '</th><th scope="col">' + esc(T.col_total) + '</th></tr></thead><tbody>' + filas +
+                '<tr><th scope="row">' + esc(T.total) + '</th><td></td><td><strong>' + fmt(total) + ' €</strong></td></tr></tbody></table></div>' : '<p>' + esc(T.nada) + '</p>';
+            if (sin.length) html += '<p class="muted">' + esc(T.sin_precio.replace('{l}', sin.join('; '))) + '</p>';
+            if (perfil) {
+                var keys = { familia: ['ninos', 'familias', 'solo_adultos'], mascota: ['mascotas'], adultos: ['solo_adultos'] }[perfil], li = '', nodata = [];
+                rows.forEach(function (d) {
+                    var a = d.a || {}, k = keys.filter(function (x) { return a[x]; })[0];
+                    if (!k) { nodata.push(d.n); return; }
+                    var v = a[k][0], det = a[k][1];
+                    if (k === 'solo_adultos' && !det) det = v === 'si' ? T.solo_adultos_si : T.solo_adultos_no;
+                    var bad = perfil === 'adultos' ? v === 'no' : (k === 'solo_adultos' ? v === 'si' : v === 'no');
+                    var tag = v === 'sin_confirmar' ? T.sc : (bad ? T.aviso : T.ok);
+                    li += '<li><strong>' + esc(tag) + '</strong> · ' + esc(d.n) + (det ? ': ' + esc(det) : '') + '</li>';
+                });
+                html += '<h3>' + esc(T.perfil_titulo) + '</h3>' + (li ? '<ul class="guia-lista">' + li + '</ul>' : '') +
+                    (nodata.length ? '<p class="muted">' + esc(T.sin_datos.replace('{l}', nodata.join('; '))) + '</p>' : '');
+            }
+            document.getElementById('tp-out').innerHTML = html;
+        }
+        if (plan) ['tp-pers', 'tp-noches', 'tp-perfil'].forEach(function (id) {
+            document.getElementById(id).addEventListener('input', function () { renderPlan(lastRows); });
+        });
         list.addEventListener('click', function (ev) {
             var b = ev.target.closest('[data-remove]');
             if (b) toggle(b.dataset.remove);

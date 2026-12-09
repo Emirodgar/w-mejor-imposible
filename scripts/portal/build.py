@@ -750,7 +750,7 @@ def obs_hallazgos(c):
         T['h3'].format(l=bajo),
         T['h4'].format(n=len(pr), med=obs_num(c['mediana']), min=obs_num(pr[0]), max=obs_num(pr[-1])),
         T['h5'].format(no=c['ninos_no'], n=c['ninos']),
-    ]
+    ] + ([T['h6'].format(n=h['n'], med=obs_num(h['mediana']), min=obs_num(h['min']), max=obs_num(h['max']))] if (h := indice_resumen(indice_serie('precio_noche'))) else [])
 
 
 def build_observatorio(filas, c):
@@ -793,7 +793,7 @@ def build_observatorio(filas, c):
         <h2>{e(T['h_metodo'])}</h2>
         <p>{e(T['metodo'])}</p>
         <p>{e(T['limites'])}</p>
-        <p><a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a> · <a href="{u('/metodologia/')}#datos">{e(OBS['datos']['metodo_link'])}</a></p>
+        <p><a href="/observatorio/indice-de-precios/">{e(OBS['indice']['titulo'])}</a> · <a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a> · <a href="{u('/metodologia/')}#datos">{e(OBS['datos']['metodo_link'])}</a></p>
     </section>
 </main>
 """
@@ -842,6 +842,100 @@ def build_prensa(c):
 """
     lds = [webpage('WebPage', path, T['titulo'], trim(T['lead'])), bc_ld(crumb)]
     write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(T['lead']), lds, body))
+
+
+def indice_serie(clave):
+    """[(ítem, euros desde, atributo)] con precio comprobado para la clave dada, de menor a mayor."""
+    out = [(it, it['atributos'][clave]['valor']['desde'], it['atributos'][clave]) for it in ITEMS.values()
+           if isinstance((it.get('atributos') or {}).get(clave, {}).get('valor'), dict)]
+    return sorted(out, key=lambda x: (x[1], x[0]['nombre']))
+
+
+def indice_resumen(serie):
+    v = [p for _, p, _ in serie]
+    if not v:
+        return None
+    m = len(v) // 2
+    return {"n": len(v), "mediana": v[m] if len(v) % 2 else (v[m - 1] + v[m]) / 2, "min": v[0], "max": v[-1]}
+
+
+def build_indice_precios():
+    T = OBS['indice']
+    path = '/observatorio/indice-de-precios/'
+    ES_ONLY.add(path)
+    secs, res_ld, lead_bits = '', [], []
+    for s in T['series']:
+        serie = indice_serie(s['clave'])
+        r = indice_resumen(serie)
+        if not r:
+            continue
+        lead_bits.append(s['frase'].format(n=r['n'], med=obs_num(r['mediana']), min=obs_num(r['min']), max=obs_num(r['max'])))
+        rows = ''.join(f'\n                <tr><th scope="row"><a href="{item_url(it["id"])}">{e(it["nombre"])}</a><span class="dat-det">{e(it["lugar"])}</span></th>'
+                       f'<td><strong>{obs_num(p)} €</strong>{"<span class=" + chr(34) + "dat-det" + chr(34) + ">" + e(t(v["detalle"])) + "</span>" if v.get("detalle") else ""}</td>'
+                       f'<td><a href="{e(v["fuente"])}" rel="noopener">{e(dominio_corto(v["fuente"]))}</a> · {e(fmt_fecha(v["fecha"]))}</td></tr>' for it, p, v in serie)
+        secs += f"""
+    <section class="wrap prose dat" id="{s['id']}">
+        <h2>{e(s['titulo'])}</h2>
+        <p><strong>{e(lead_bits[-1])}</strong> {e(s['nota'])}</p>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_nombre'])}</th><th scope="col">{e(T['col_precio'])}</th><th scope="col">{e(T['col_fuente'])}</th></tr></thead>
+                <tbody>{rows}
+                </tbody>
+            </table>
+        </div>
+    </section>"""
+        res_ld.append(s['titulo'])
+    cortes = ''.join(f'\n                <tr><th scope="row">{e(fmt_fecha(c["fecha"]))}</th>' + ''.join(
+        f'<td>{obs_num(c[s["id"]]["mediana"])} € <span class="dat-det">{e(T["n_rango"].format(n=c[s["id"]]["n"], min=obs_num(c[s["id"]]["min"]), max=obs_num(c[s["id"]]["max"])))}</span></td>'
+        if c.get(s['id']) else '<td>—</td>' for s in T['series']) + '</tr>' for c in T['cortes'])
+    crumb = [(ui('crumb.home'), u(HOME)), (OBS['observatorio']['titulo'], '/observatorio/'), (T['titulo'], None)]
+    lead = T['lead']
+    body = f"""
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'])}</p>
+        <h1>{e(T['titulo'])}</h1>
+        <p class="lead-text">{e(lead)}</p>
+    </section>{secs}
+    <section class="wrap prose dat" id="cortes">
+        <h2>{e(T['h_cortes'])}</h2>
+        <p>{e(T['cortes_lead'])}</p>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_fecha'])}</th>{''.join(f'<th scope="col">{e(s["corto"])}</th>' for s in T['series'])}</tr></thead>
+                <tbody>{cortes}
+                </tbody>
+            </table>
+        </div>
+        <p>{e(T['metodo'])}</p>
+        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="{u('/mi-viaje/')}">{e(T['viaje_link'])}</a></p>
+    </section>
+</main>
+"""
+    url = SITE + path
+    ds = {"@type": "Dataset", "@id": url + '#indice', "name": T['titulo'], "description": ' '.join(lead_bits), "url": url, "inLanguage": 'es',
+          "isAccessibleForFree": True, "license": OBS['licencia']['url'], "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
+          "variableMeasured": res_ld, "temporalCoverage": T['cortes'][0]['fecha'] + '/..', "spatialCoverage": {"@type": "Country", "name": "España"},
+          "isBasedOn": {"@id": SITE + '/datos/#dataset'}}
+    lds = [webpage('WebPage', path, T['titulo'], trim(' '.join(lead_bits)), mainEntity={"@id": url + '#indice'}), ds, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(' '.join(lead_bits)), lds, body))
+
+
+def viaje_datos(it):
+    """Precio y datos de perfil de una ficha para «Mi viaje» (solo español)."""
+    a = it.get('atributos') or {}
+    out = {}
+    for k, tipo in (('precio_noche', 'n'), ('precio_menu', 'm')):
+        v = (a.get(k) or {}).get('valor')
+        if isinstance(v, dict):
+            out['pr'], out['pt'] = v['desde'], tipo
+    perf = {k: [a[k]['valor'], t(a[k]['detalle']) if a[k].get('detalle') else ''] for k in ('ninos', 'familias', 'solo_adultos', 'mascotas') if k in a}
+    if perf:
+        out['a'] = perf
+    return out
 
 
 AIRPORTS = load('aeropuertos.json')['aeropuertos']
@@ -1974,7 +2068,7 @@ def build_search():
     for it in ITEMS.values():
         cat = it['categoria']
         idx.append({'id': it['id'], 'n': it['nombre'], 'p': it['lugar'], 'c': cat, 'z': it['zona'], 'u': item_url(it['id']),
-                    's': spec_text(cat, it['ficha']), 'w': t(it['por_que'])})
+                    's': spec_text(cat, it['ficha']), 'w': t(it['por_que']), **(viaje_datos(it) if LANG == 'es' else {})})
     idx.sort(key=lambda x: (HOME_CHIPS.index(x['c']) if x['c'] in HOME_CHIPS else 99, x['n']))
     write('/buscar/indice.json', json.dumps(idx, ensure_ascii=False, separators=(',', ':')))
     cat_opts = f'<option value="">{e(ui("search.all_cats"))}</option>' + ''.join(
@@ -2019,6 +2113,24 @@ def save_btn(ref):
             f'aria-pressed="false">{e(ui("save.off"))}</button>')
 
 
+def trip_plan():
+    """Presupuesto y perfil de «Mi viaje» con los precios y datos comprobados (solo en español)."""
+    if LANG != 'es':
+        return ''
+    T = OBS['viaje']
+    opts = ''.join(f'<option value="{k}">{e(v)}</option>' for k, v in T['perfiles'].items())
+    return f"""    <section class="wrap prose" id="trip-plan" hidden data-t="{e(json.dumps(T['js'], ensure_ascii=False))}">
+        <h2>{e(T['h'])}</h2>
+        <div class="trip-form no-print">
+            <label>{e(T['personas'])} <input type="number" id="tp-pers" min="1" max="20" value="2" inputmode="numeric"></label>
+            <label>{e(T['noches'])} <input type="number" id="tp-noches" min="1" max="30" value="1" inputmode="numeric"></label>
+            <label>{e(T['perfil'])} <select id="tp-perfil">{opts}</select></label>
+        </div>
+        <div id="tp-out" aria-live="polite"></div>
+        <p class="muted">{e(T['nota'])} <a href="/observatorio/indice-de-precios/">{e(OBS['indice']['titulo'])}</a></p>
+    </section>"""
+
+
 def build_trip():
     cat_names = json.dumps({c: t(CATS[c]['corto']) for c in HOME_CHIPS if c in CATS}, ensure_ascii=False)
     crumb = [(ui('crumb.home'), u(HOME)), (ui('trip.h1'), None)]
@@ -2041,6 +2153,7 @@ def build_trip():
             <p class="muted" id="trip-count" aria-live="polite" hidden></p>
         </div>
     </section>
+{trip_plan()}
     <section class="wrap">
         <p id="trip-msg">{e(ui('trip.empty'))}</p>
         <ul id="trip-list"></ul>
@@ -2687,6 +2800,7 @@ if __name__ == '__main__':
             build_datos_abiertos(_filas, _c)
             build_observatorio(_filas, _c)
             build_prensa(_c)
+            build_indice_precios()
     build_sitemap()
     bad = False
     for lang in PUBLISHED:

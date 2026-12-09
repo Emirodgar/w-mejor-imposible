@@ -544,3 +544,8 @@ table.cal tbody th { font-weight: 500; }
 .dat .guia-tabla td:last-child a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .dat .dat-det { display: block; font-size: 14px; color: var(--muted); }
 .dat > p a { text-decoration: underline; text-decoration-color: var(--accent-light); text-underline-offset: 3px; }
+
+/* Mi viaje: presupuesto y perfil */
+.trip-form { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 8px 0 20px; }
+.trip-form label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; }
+.trip-form input, .trip-form select { font: inherit; padding: 6px 8px; min-width: 7rem; border: 1px solid currentColor; background: transparent; color: inherit; }

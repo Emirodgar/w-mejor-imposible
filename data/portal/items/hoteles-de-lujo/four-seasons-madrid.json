@@ -46,6 +46,17 @@
   },
   "web_oficial": "https://www.fourseasons.com/madrid/",
   "atributos": {
+    "precio_noche": {
+      "valor": {
+        "desde": 2945
+      },
+      "detalle": {
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Superior Room, precio «desde» por noche que muestra el motor."
+      },
+      "fuente": "https://reservations.fourseasons.com/choose-your-room?hotelCode=MAD166&checkIn=2027-05-12&checkOut=2027-05-13&adults=2&children=0",
+      "verificacion": "publica",
+      "fecha": "2026-12-10"
+    },
     "mayordomo": {
       "valor": "sin_confirmar",
       "verificacion": "publica",

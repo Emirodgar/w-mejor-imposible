@@ -45,6 +45,15 @@
   },
   "web_oficial": "https://www.hoteltorredelmarques.com/",
   "atributos": {
+    "precio_noche": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "El motor oficial aún no tiene abiertas las fechas de mayo de 2027."
+      },
+      "fuente": "https://reservas.hoteltorredelmarques.com/es/hotel/torredelmarques",
+      "verificacion": "publica",
+      "fecha": "2026-12-10"
+    },
     "habitaciones": {
       "valor": 18,
       "fuente": "https://www.hoteltorredelmarques.com/alojamiento/",

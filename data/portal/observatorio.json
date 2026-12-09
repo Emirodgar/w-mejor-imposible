@@ -68,7 +68,8 @@
   "h4": "Menú degustación: entre los {n} restaurantes de alta cocina que publican precio, la mediana es de {med} €; el más asequible empieza en {min} € y el más caro en {max} €.",
   "h5": "{no} de los {n} restaurantes que aclaran si admiten niños fijan una edad mínima.",
   "metodo": "Cada dato se ha comprobado en la web oficial del hotel o del restaurante, o en su sistema de reservas, con fecha. No usamos agencias, foros ni reseñas. Cuando la web no lo dice, lo marcamos como «sin confirmar» en lugar de suponerlo.",
-  "limites": "La muestra son las fichas de nuestros rankings y los restaurantes con tres estrellas Michelin: no es todo el lujo de España. «Sin confirmar» no significa que el servicio no exista, sino que la web oficial no lo dice. Las cifras se recalculan cada vez que añadimos o revisamos un dato."
+  "limites": "La muestra son las fichas de nuestros rankings y los restaurantes con tres estrellas Michelin: no es todo el lujo de España. «Sin confirmar» no significa que el servicio no exista, sino que la web oficial no lo dice. Las cifras se recalculan cada vez que añadimos o revisamos un dato.",
+  "h6": "Una noche de hotel: entre los {n} alojamientos con precio comprobado para la noche del 12 de mayo de 2027, la mediana es de {med} €; el más asequible empieza en {min} € y el más caro en {max} €."
  },
  "prensa": {
   "titulo": "Prensa: datos sobre el lujo en España",
@@ -85,5 +86,84 @@
   "h_citar": "Cómo citarnos",
   "citar": "Puedes usar estas cifras y los datos abiertos citando la fuente con un enlace:",
   "licencia": "Licencia de los datos:"
+ },
+ "indice": {
+  "titulo": "Índice de precios del lujo en España",
+  "eyebrow": "Observatorio · índice de precios",
+  "lead": "Cuánto cuesta el lujo en España, con precios comprobados en las webs y motores de reserva oficiales: el menú degustación de la alta cocina y una noche en los hoteles y alojamientos históricos de nuestros rankings. Cada corte queda fechado para seguir su evolución.",
+  "series": [
+   {
+    "id": "menu",
+    "clave": "precio_menu",
+    "corto": "Menú degustación",
+    "titulo": "Menú degustación de alta cocina, por persona",
+    "frase": "Menú degustación: {n} restaurantes con precio comprobado; mediana de {med} €, de {min} a {max} €.",
+    "nota": "Precio del menú más asequible de cada casa, sin bebidas, tal como lo publica su web."
+   },
+   {
+    "id": "hotel",
+    "clave": "precio_noche",
+    "corto": "Noche de hotel",
+    "titulo": "Una noche de hotel, habitación doble",
+    "frase": "Noche de hotel: {n} alojamientos con precio comprobado; mediana de {med} €, de {min} a {max} €.",
+    "nota": "Noche del miércoles 12 al jueves 13 de mayo de 2027, 2 adultos, habitación doble más asequible en el motor de reservas oficial. Unos precios incluyen impuestos y desayuno y otros no: lo indica cada fila."
+   }
+  ],
+  "n_rango": "{n} precios, de {min} a {max} €",
+  "h_cortes": "Cortes del índice",
+  "cortes_lead": "Mediana de cada serie en cada corte. Se añade un corte nuevo en cada informe del observatorio.",
+  "col_nombre": "Sitio",
+  "col_precio": "Desde",
+  "col_fuente": "Fuente y fecha",
+  "col_fecha": "Corte",
+  "metodo": "Solo entran precios comprobados en la fuente oficial. Los que no se pueden confirmar quedan fuera y figuran como «no confirmado» en cada ficha. La mediana es el precio central de la serie: la mitad de los sitios cuesta menos y la otra mitad, más.",
+  "viaje_link": "Calcula el presupuesto de tu viaje",
+  "cortes": [
+   {
+    "fecha": "2026-12-10",
+    "menu": {
+     "n": 16,
+     "mediana": 322,
+     "min": 195,
+     "max": 450
+    },
+    "hotel": {
+     "n": 11,
+     "mediana": 553,
+     "min": 233,
+     "max": 2945
+    }
+   }
+  ]
+ },
+ "viaje": {
+  "h": "Presupuesto y perfil",
+  "personas": "Personas",
+  "noches": "Noches",
+  "perfil": "Viajo",
+  "perfiles": {
+   "": "Sin preferencia",
+   "familia": "Con niños",
+   "mascota": "Con mascota",
+   "adultos": "Solo adultos"
+  },
+  "nota": "Precios «desde» comprobados en las webs oficiales, sin bebidas en los restaurantes. Los hoteles se calculan con una habitación doble por cada dos personas y el precio de la noche del 12 de mayo de 2027; en otras fechas puede variar.",
+  "js": {
+   "col_lugar": "Lugar",
+   "col_calc": "Cálculo",
+   "col_total": "Desde",
+   "total": "Total orientativo",
+   "sin_precio": "Sin precio comprobado: {l}.",
+   "noche": "{p} € × {n} noches × {h} hab.",
+   "menu": "{p} € × {n} personas",
+   "perfil_titulo": "Para tu viaje",
+   "ok": "Encaja",
+   "aviso": "Atención",
+   "sc": "No confirmado",
+   "sin_datos": "Sin datos comprobados de {l}.",
+   "solo_adultos_si": "Solo para adultos.",
+   "solo_adultos_no": "Admite niños.",
+   "nada": "Ningún sitio guardado tiene precio comprobado todavía."
+  }
  }
 }

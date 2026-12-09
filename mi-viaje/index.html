@@ -37,7 +37,7 @@
     "author": {
         "@id": "https://mejorimposible.es/#autor"
     },
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-10"
 }
     </script>
     <script type="application/ld+json">
@@ -159,6 +159,16 @@
             </div>
             <p class="muted" id="trip-count" aria-live="polite" hidden></p>
         </div>
+    </section>
+    <section class="wrap prose" id="trip-plan" hidden data-t="{&quot;col_lugar&quot;: &quot;Lugar&quot;, &quot;col_calc&quot;: &quot;Cálculo&quot;, &quot;col_total&quot;: &quot;Desde&quot;, &quot;total&quot;: &quot;Total orientativo&quot;, &quot;sin_precio&quot;: &quot;Sin precio comprobado: {l}.&quot;, &quot;noche&quot;: &quot;{p} € × {n} noches × {h} hab.&quot;, &quot;menu&quot;: &quot;{p} € × {n} personas&quot;, &quot;perfil_titulo&quot;: &quot;Para tu viaje&quot;, &quot;ok&quot;: &quot;Encaja&quot;, &quot;aviso&quot;: &quot;Atención&quot;, &quot;sc&quot;: &quot;No confirmado&quot;, &quot;sin_datos&quot;: &quot;Sin datos comprobados de {l}.&quot;, &quot;solo_adultos_si&quot;: &quot;Solo para adultos.&quot;, &quot;solo_adultos_no&quot;: &quot;Admite niños.&quot;, &quot;nada&quot;: &quot;Ningún sitio guardado tiene precio comprobado todavía.&quot;}">
+        <h2>Presupuesto y perfil</h2>
+        <div class="trip-form no-print">
+            <label>Personas <input type="number" id="tp-pers" min="1" max="20" value="2" inputmode="numeric"></label>
+            <label>Noches <input type="number" id="tp-noches" min="1" max="30" value="1" inputmode="numeric"></label>
+            <label>Viajo <select id="tp-perfil"><option value="">Sin preferencia</option><option value="familia">Con niños</option><option value="mascota">Con mascota</option><option value="adultos">Solo adultos</option></select></label>
+        </div>
+        <div id="tp-out" aria-live="polite"></div>
+        <p class="muted">Precios «desde» comprobados en las webs oficiales, sin bebidas en los restaurantes. Los hoteles se calculan con una habitación doble por cada dos personas y el precio de la noche del 12 de mayo de 2027; en otras fechas puede variar. <a href="/observatorio/indice-de-precios/">Índice de precios del lujo en España</a></p>
     </section>
     <section class="wrap">
         <p id="trip-msg">Todavía no has guardado ningún lugar. Pulsa «Guardar en Mi viaje» en cualquier ficha o resultado.</p>

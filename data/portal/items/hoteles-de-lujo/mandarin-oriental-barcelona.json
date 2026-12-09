@@ -45,6 +45,15 @@
     }
   ],
   "atributos": {
+    "precio_noche": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "El motor oficial no tiene disponibilidad para esa noche."
+      },
+      "fuente": "https://be.synxis.com/?hotel=23895&chain=507&arrive=2027-05-12&depart=2027-05-13&rooms=1&adult=2&child=0&currency=EUR&locale=es-ES",
+      "verificacion": "publica",
+      "fecha": "2026-12-10"
+    },
     "suite_destacada": {
       "valor": {
         "es": "Suite Penthouse"
