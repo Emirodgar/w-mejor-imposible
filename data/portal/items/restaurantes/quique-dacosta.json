@@ -43,6 +43,52 @@
       "es": "En 2026 Michelin concedió a Dacosta el Premio Michelin al Chef Mentor, entregado en la gala de Málaga. La guía destacó en 2025 su plato «Blanco sobre negro» entre los mejores de España según los inspectores."
     }
   ],
+  "atributos": {
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Intenta adaptar el menú en la medida de lo posible; no tiene menú vegetariano propio."
+      },
+      "fuente": "https://quiquedacosta.es/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "No está pensado para menores de 10 años y recomienda no venir con ellos; sin tronas ni menú infantil."
+      },
+      "fuente": "https://quiquedacosta.es/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Smart casual"
+      },
+      "detalle": {
+        "es": "Es una sugerencia, no una norma."
+      },
+      "fuente": "https://quiquedacosta.es/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

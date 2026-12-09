@@ -48,6 +48,56 @@
     "origen": "propia",
     "fuente": "https://www.disfrutarbarcelona.com/"
   },
+  "atributos": {
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "si",
+      "detalle": {
+        "es": "Mesa Viva: la mesa M#01 está en la cocina de I+D, en la planta -1."
+      },
+      "fuente": "https://www.disfrutarbarcelona.com/?lang=es",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Pide indicar alergias e intolerancias al reservar para ofrecer platos alternativos."
+      },
+      "fuente": "https://www.disfrutarbarcelona.com/terms-conditions-booking",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "No recomienda venir con menores de 8 años por la duración de la comida."
+      },
+      "fuente": "https://www.disfrutarbarcelona.com/bookings",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Hasta 12 meses"
+      },
+      "detalle": {
+        "es": "Cancelación gratuita hasta 15 días antes; después, 150 € por persona."
+      },
+      "fuente": "https://www.disfrutarbarcelona.com/bookings",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

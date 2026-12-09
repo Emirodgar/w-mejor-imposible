@@ -43,6 +43,58 @@
     "fuente": "https://cellercanroca.com/"
   },
   "web_oficial": "https://cellercanroca.com/",
+  "atributos": {
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Organiza eventos particulares y de empresa en sus instalaciones mediante un formulario, sin precisar si se cierra el restaurante."
+      },
+      "fuente": "https://cellercanroca.com/events/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Adapta el menú si se avisa con antelación."
+      },
+      "fuente": "https://cellercanroca.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Sin etiqueta obligatoria"
+      },
+      "detalle": {
+        "es": "Recomienda vestimenta formal para los hombres: pantalón largo y calzado cerrado."
+      },
+      "fuente": "https://cellercanroca.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Hasta 11 meses"
+      },
+      "detalle": {
+        "es": "Cada mes se abre un periodo nuevo el día 1 a las 00:00. Hay que reconfirmar 10 días antes; cancelar después cuesta 100 € por persona."
+      },
+      "fuente": "https://cellercanroca.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

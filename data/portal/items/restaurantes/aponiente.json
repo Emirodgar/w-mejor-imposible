@@ -45,6 +45,63 @@
     "fuente": "https://www.aponiente.com/"
   },
   "web_oficial": "https://www.aponiente.com/",
+  "atributos": {
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "no",
+      "detalle": {
+        "es": "Sin menú vegetariano; no se compromete a modificar el menú y estudia cada alergia avisada con 48 horas."
+      },
+      "fuente": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "Tiene menú infantil si se consulta antes; sin tronas ni espacio para carritos."
+      },
+      "fuente": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "No exige vestimenta formal"
+      },
+      "detalle": {
+        "es": "Recomienda pantalón largo y calzado cerrado y cómodo, porque parte de la visita es al aire libre en la marisma."
+      },
+      "fuente": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "Reservas abiertas de forma progresiva"
+      },
+      "detalle": {
+        "es": "Hay lista de espera. Cuatro días antes se retienen 300 € por comensal en la tarjeta."
+      },
+      "fuente": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

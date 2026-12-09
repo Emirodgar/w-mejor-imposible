@@ -45,6 +45,54 @@
     "fuente": "https://www.azurmendi.restaurant/"
   },
   "web_oficial": "https://www.azurmendi.restaurant/",
+  "atributos": {
+    "reservado": {
+      "valor": "si",
+      "detalle": {
+        "es": "La Mesa Dom Pérignon, un espacio reservado para grupos de 6 a 12 personas."
+      },
+      "fuente": "https://azurmendi.restaurant/experiencia-azurmendi-dom-perignon/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "capacidad_reservado": {
+      "valor": 12,
+      "detalle": {
+        "es": "Mínimo 6 personas."
+      },
+      "fuente": "https://azurmendi.restaurant/experiencia-azurmendi-dom-perignon/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Pide avisar de alergias e intolerancias, sin decir qué puede adaptar."
+      },
+      "fuente": "https://azurmendi.restaurant/reservar/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "no",
+      "detalle": {
+        "es": "No admite menores de 10 años."
+      },
+      "fuente": "https://azurmendi.restaurant/reservar/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

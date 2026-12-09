@@ -42,6 +42,52 @@
     "fuente": "https://vororestaurant.com/"
   },
   "web_oficial": "https://vororestaurant.com/",
+  "atributos": {
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "no",
+      "detalle": {
+        "es": "Sin menú vegano ni vegetariano, y no puede adaptarse a algunas alergias graves."
+      },
+      "fuente": "https://vororestaurant.com/condiciones-de-reserva/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "no",
+      "detalle": {
+        "es": "Restaurante solo para adultos: no admite menores de 16 años."
+      },
+      "fuente": "https://vororestaurant.com/condiciones-de-reserva/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Elegante informal"
+      },
+      "detalle": {
+        "es": "Los hombres, con pantalón largo y calzado cerrado."
+      },
+      "fuente": "https://vororestaurant.com/condiciones-de-reserva/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

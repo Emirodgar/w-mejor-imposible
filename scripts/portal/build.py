@@ -450,7 +450,7 @@ def atr_block(it, ld_obj):
         if x == 'sin_confirmar' or not sch:
             continue
         if d['tipo'] == 'si_no':
-            hechos.append(f"{d['etiqueta']}: {ATR['estados'][x].lower()}.")
+            hechos.append(f"{d['etiqueta']}: {ATR['estados'][x].lower()}." + (f" {t(v['detalle'])}" if v.get('detalle') else ''))
         if sch == 'petsAllowed' and lodging:
             ld_obj['petsAllowed'] = x == 'si'
         elif sch == 'numberOfRooms' and lodging:

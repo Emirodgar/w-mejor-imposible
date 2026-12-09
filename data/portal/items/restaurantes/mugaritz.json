@@ -45,6 +45,53 @@
       "es": "Varias fuentes sitúan sus dos estrellas desde 2006."
     }
   ],
+  "atributos": {
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "si",
+      "detalle": {
+        "es": "Previa privatización del espacio admite hasta 170 comensales; en un servicio normal, 25."
+      },
+      "fuente": "https://www.mugaritz.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Personaliza el menú según alergias, intolerancias, restricciones o gustos que se indiquen al reservar."
+      },
+      "fuente": "https://www.mugaritz.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "Los niños pueden venir; hay que avisarlo al reservar."
+      },
+      "fuente": "https://www.mugaritz.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Sin código de vestimenta"
+      },
+      "fuente": "https://www.mugaritz.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",

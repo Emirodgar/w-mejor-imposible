@@ -49,6 +49,60 @@
     "fuente": "https://commons.wikimedia.org/wiki/File:DiverXO_AV4A3498_(39601796080).jpg",
     "titulo": "File:DiverXO AV4A3498 (39601796080).jpg"
   },
+  "atributos": {
+    "reservado": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "privatizable": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "mesa_del_chef": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "dietas": {
+      "valor": "no",
+      "detalle": {
+        "es": "Sin menús vegetarianos ni veganos, y no siempre puede adaptarse a alergias graves: hay que consultarlo antes de reservar."
+      },
+      "fuente": "https://diverxo.com/es/reservar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "No lo recomienda para menores de 10 años; sin tronas ni menú infantil."
+      },
+      "fuente": "https://diverxo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Sin código de vestimenta"
+      },
+      "fuente": "https://diverxo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    },
+    "antelacion": {
+      "valor": {
+        "es": "90 días"
+      },
+      "detalle": {
+        "es": "Cada día a las 00:00 se abre una fecha nueva. Exige un ticket de 450 € por persona que se descuenta de la cuenta."
+      },
+      "fuente": "https://diverxo.com/es/reservar",
+      "verificacion": "publica",
+      "fecha": "2026-12-09"
+    }
+  },
   "opiniones": [
     {
       "revisado": "2026-12-04",
