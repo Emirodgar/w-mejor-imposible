@@ -61,7 +61,7 @@
       "id": "datos",
       "solo_es": true,
       "enlaces": [
-        {"url": "/listas/", "texto": {"es": "Listas con datos comprobados"}},
+        {"url": "/listas/", "texto": {"es": "Listas según lo que necesitas"}},
         {"url": "/datos/", "texto": {"es": "Datos abiertos (CSV y JSON)"}},
         {"url": "/observatorio/", "texto": {"es": "Observatorio"}},
         {"url": "/prensa/", "texto": {"es": "Prensa"}},
@@ -74,16 +74,16 @@
       },
       "parrafos": [
         {
-          "es": "Algunas fichas incluyen una tabla de «Datos comprobados»: si hay mayordomo, villas con piscina privada, helipuerto o reservado, si se puede reservar o privatizar el establecimiento entero, si admite mascotas o niños, y otros datos que suelen faltar en las webs de reservas."
+          "es": "Algunas fichas incluyen una tabla «Antes de reservar»: si hay mayordomo, villas con piscina privada, helipuerto o reservado, si se puede reservar o privatizar el establecimiento entero, si admite mascotas o niños, y otros datos que suelen faltar en las webs de reservas."
         },
         {
-          "es": "Cada dato lleva su fuente, la fecha en que lo comprobamos y cómo lo comprobamos: en una fuente pública (casi siempre la web oficial), confirmado por escrito por el propio establecimiento o comprobado en una visita."
+          "es": "Debajo de la tabla citamos las fuentes y la fecha de consulta. Los datos salen de una fuente pública (casi siempre la web oficial), de una confirmación por escrito del propio establecimiento o de una visita."
         },
         {
           "es": "«No confirmado» quiere decir que lo hemos buscado y ninguna fuente fiable lo aclara. No damos por hecho un servicio porque sea habitual en hoteles o restaurantes de esa categoría."
         },
         {
-          "es": "Los servicios cambian; por eso cada dato muestra la fecha en que lo comprobamos, y conviene confirmarlo con el establecimiento al reservar."
+          "es": "Los servicios cambian; por eso la tabla indica la fecha de consulta, y conviene confirmarlo con el establecimiento al reservar."
         },
         {
           "es": "Los precios son orientativos: el del menú degustación es por persona y sin bebidas, y el de los hoteles, por noche en la habitación más sencilla. Los tomamos de la web oficial y suben cada temporada, así que valen como referencia y no como presupuesto."

@@ -433,13 +433,40 @@ def atr_valor(d, v):
     return t(v['valor'])
 
 
+def pie_fuentes(vals, metodo):
+    """Pie de una tabla de atributos: cada dominio citado una vez y la fecha una sola vez si todas coinciden."""
+    tx, fuentes, origen = ATR['textos'], {}, {}  # (dominio, verificación) -> fechas
+    for v in vals:
+        dom = dominio_corto(v['fuente']) if v.get('fuente') else ''
+        if dom:
+            origen.setdefault(dom, re.match(r'https?://[^/]+', v['fuente']).group(0) + '/')
+        if dom or v['verificacion'] != 'publica':
+            fuentes.setdefault((dom, v['verificacion']), set()).add(v['fecha'])
+    fechas = set().union(*fuentes.values()) if fuentes else set()
+    una_fecha = len(fechas) == 1
+    citas = []
+    for (dom, ver), fs in fuentes.items():
+        c = f'<a href="{e(origen[dom])}" rel="noopener">{e(dom)}</a>' if dom else ''
+        nota = [] if (ver == 'publica' and dom) else [ATR['verificacion'][ver]]
+        if not una_fecha:
+            nota.append(fmt_fecha(max(fs)))
+        if nota:
+            c = f'{c} ({e(", ".join(nota))})' if c else e(', '.join(nota))
+        citas.append(c)
+    pie = ((tx['fuente_una'] if len(citas) == 1 else tx['fuente_varias']).format(l=', '.join(citas))
+           if citas else '')
+    if una_fecha:
+        pie += ' ' + e(tx['fuente_fecha'].format(f=fmt_fecha(fechas.pop())))
+    return f'<p class="dat-src">{pie} <a href="{u("/metodologia/")}#datos">{e(metodo)}</a></p>'
+
+
 def atr_block(it, ld_obj):
-    """Sección «Datos comprobados», JSON-LD (amenityFeature, petsAllowed, numberOfRooms) y una pregunta frecuente.
+    """Sección «Antes de reservar», JSON-LD (amenityFeature, petsAllowed, numberOfRooms) y una pregunta frecuente.
     Solo en español mientras el catálogo no esté traducido: en el resto de idiomas devuelve ('', None)."""
     grupo = ATR['categorias'].get(it['categoria'])
     if LANG != 'es' or not grupo or not it.get('atributos'):
         return '', None
-    tx, name, rows, hechos = ATR['textos'], it['nombre'], '', []
+    tx, name, rows, hechos, vals = ATR['textos'], it['nombre'], '', [], []
     lodging = ld_obj['@type'] in LODGING
     for d in ATR['grupos'][grupo]:
         v = it['atributos'].get(d['clave'])
@@ -447,11 +474,9 @@ def atr_block(it, ld_obj):
             continue
         val = atr_valor(d, v)
         det = f' <span class="dat-det">{e(t(v["detalle"]))}</span>' if v.get('detalle') else ''
-        how = f'{ATR["verificacion"][v["verificacion"]]}, {fmt_fecha(v["fecha"])}'
-        src = (f'<a href="{e(v["fuente"])}" rel="noopener">{e(dominio_corto(v["fuente"]))}</a> · {e(how)}'
-               if v.get('fuente') else e(how))
+        vals.append(v)
         rows += (f'\n                <tr><th scope="row">{e(d["etiqueta"])}</th>'
-                 f'<td><strong>{e(val)}</strong>{det}</td><td>{src}</td></tr>')
+                 f'<td><strong>{e(val)}</strong>{det}</td></tr>')
         sch, x = d.get('schema'), v['valor']
         if x == 'sin_confirmar' or not sch:
             continue
@@ -474,10 +499,9 @@ def atr_block(it, ld_obj):
         lks = ', '.join(f'<a href="{u("/listas/" + x["slug"] + "/")}">{e(x["corto"].lower())}</a>' for x in en_listas)
         lst = f'\n        <p>{e(LISTAS["textos"]["en_ficha"])}: {lks}.</p>'
     html_ = (f'\n    <section class="wrap prose dat" id="datos">\n        <h2>{e(tx["titulo"])}</h2>'
-             f'\n        <p>{e(tx["intro"].format(n=name))} <a href="{u("/metodologia/")}#datos">{e(tx["metodo"])}</a></p>'
-             f'\n        <div class="guia-tabla dat-tabla">\n            <table>\n                <thead><tr><th scope="col">{e(tx["col_dato"])}</th>'
-             f'<th scope="col">{e(tx["col_valor"])}</th><th scope="col">{e(tx["col_fuente"])}</th></tr></thead>\n                <tbody>{rows}'
-             f'\n                </tbody>\n            </table>\n        </div>{lst}\n    </section>')
+             f'\n        <div class="guia-tabla dat-tabla">\n            <table>\n                <tbody>{rows}'
+             f'\n                </tbody>\n            </table>\n        </div>'
+             f'\n        {pie_fuentes(vals, tx["metodo"])}{lst}\n    </section>')
     qa = None
     if hechos:
         qa = (tx['q'].format(n=name), tx['a'].format(n=name, l=' '.join(hechos)), [])
@@ -535,17 +559,18 @@ def build_lista(x):
         resumen = x['resumen'].format(total=total, n=len(si), min=con_precio(si[0]), max=con_precio(max(si, key=lambda p: p[1]['valor'].get('hasta') or p[1]['valor']['desde'])))
     else:
         resumen = x['resumen'].format(total=total, n=len(si), l='; '.join(nombre_lugar(p[0]) for p in si))
-    fecha = max(p[1]['fecha'] for p in si)
     rows = ''
     for it, v in si:
         rk = RANK_POS.get(it['id'])
         where = e(it['lugar']) + (f' · {e(ui("dest.rank", n=rk[1], t=rk[2]))} {e(t(CATS[rk[0]]["corto"]).lower())}' if rk else '')
         val = atr_valor(d, v)
-        det = f'<span class="dat-det">{e(t(v["detalle"]))}</span>' if v.get('detalle') else ''
-        how = f'{ATR["verificacion"][v["verificacion"]]}, {fmt_fecha(v["fecha"])}'
+        if x['valor'] == 'si' and v.get('detalle'):
+            celda = e(t(v['detalle']))  # todas las filas son «Sí»: basta con el detalle
+        else:
+            det = f'<span class="dat-det">{e(t(v["detalle"]))}</span>' if v.get('detalle') else ''
+            celda = f'<strong>{e(val)}</strong>{det}'
         rows += (f'\n                <tr><th scope="row"><a href="{item_url(it["id"])}">{e(it["nombre"])}</a><span class="dat-det">{where}</span></th>'
-                 f'<td><strong>{e(val)}</strong>{det}</td>'
-                 f'<td><a href="{e(v["fuente"])}" rel="noopener">{e(dominio_corto(v["fuente"]))}</a> · {e(how)}</td></tr>')
+                 f'<td>{celda}</td></tr>')
     extra = ''
     if no:
         extra += f'\n        <p>{e(T["no_fila"].format(l="; ".join(p[0]["nombre"] for p in no)))}</p>'
@@ -565,14 +590,15 @@ def build_lista(x):
         <p class="lead-text">{e(x['lead'])}</p>
     </section>
     <section class="wrap prose dat" id="lista">
-        <p><strong>{e(resumen)}</strong> {e(T['fecha'].format(f=fmt_fecha(fecha)))} <a href="{u('/metodologia/')}#datos">{e(T['metodo'])}</a></p>
-        <div class="guia-tabla dat-tabla">
+        <p><strong>{e(resumen)}</strong></p>
+        <div class="guia-tabla dat-tabla dat-lista">
             <table>
-                <thead><tr><th scope="col">{e(T['col_nombre'])}</th><th scope="col">{e(T['col_detalle'])}</th><th scope="col">{e(T['col_fuente'])}</th></tr></thead>
+                <thead><tr><th scope="col">{e(T['col_nombre'])}</th><th scope="col">{e(x.get('col_dato') or (T['col_detalle'] if x['valor'] == 'si' else d['etiqueta']))}</th></tr></thead>
                 <tbody>{rows}
                 </tbody>
             </table>
         </div>{extra}
+        {pie_fuentes([p[1] for p in si], T['metodo'])}
     </section>
     <section class="wrap dir-brand">
         <nav class="chips left" aria-label="{e(T['ver_todas'])}">
@@ -615,7 +641,6 @@ def build_listas_home():
     </section>
     <section class="wrap prose" aria-labelledby="listas-pend">
         <h2 id="listas-pend">{e(T['pendientes'])}</h2>
-        <p>{e(T['pendientes_lead'].format(m=LISTAS['minimo']))}</p>
         <ul class="sources">{pend}
         </ul>
         <p><a href="{u('/metodologia/')}#datos">{e(T['metodo'])}</a></p>

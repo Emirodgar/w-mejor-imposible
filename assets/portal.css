@@ -537,13 +537,22 @@ table.cal tbody th { font-weight: 500; }
 .op .op-src { margin-top: 18px; font-size: 14px; color: var(--muted); }
 .op .op-src a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 
-/* Datos comprobados de las fichas */
+/* «Antes de reservar» en las fichas (atributos comprobados) */
 .dat .guia-tabla { margin-top: 18px; }
-.dat .guia-tabla table { min-width: 560px; }
-.dat .guia-tabla td:last-child { font-size: 13px; color: var(--muted); }
-.dat .guia-tabla td:last-child a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.dat .guia-tabla table { min-width: 0; }
+.dat .guia-tabla th[scope="row"] { width: 38%; }
+.dat .guia-tabla tbody tr:first-child > * { border-top: 0; }
+@media (max-width: 600px) {
+  .dat .guia-tabla th[scope="row"], .dat .guia-tabla td { display: block; width: auto; }
+  .dat .guia-tabla th[scope="row"] { padding-bottom: 2px; font-size: 13px; color: var(--muted); }
+  .dat .guia-tabla td { border-top: 0; padding-top: 0; }
+  .dat .dat-lista thead { display: none; }
+  .dat .dat-lista th[scope="row"] { font-size: 15px; color: inherit; }
+}
 .dat .dat-det { display: block; font-size: 14px; color: var(--muted); }
 .dat > p a { text-decoration: underline; text-decoration-color: var(--accent-light); text-underline-offset: 3px; }
+.dat .dat-src { margin-top: 12px; font-size: 13px; color: var(--muted); }
+.dat .dat-src a { color: inherit; text-decoration-color: currentColor; }
 
 /* Mi viaje: presupuesto y perfil */
 .trip-form { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 8px 0 20px; }

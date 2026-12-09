@@ -11,14 +11,13 @@
   "visita": "comprobado en visita"
  },
  "textos": {
-  "titulo": "Datos comprobados",
-  "intro": "Lo que hemos comprobado de {n}, con la fuente y la fecha de cada dato. «No confirmado» quiere decir que lo hemos buscado y ninguna fuente fiable lo aclara.",
-  "metodo": "Cómo comprobamos estos datos",
-  "col_dato": "Dato",
-  "col_valor": "Respuesta",
-  "col_fuente": "Fuente",
+  "titulo": "Antes de reservar",
+  "fuente_una": "Fuente: {l}.",
+  "fuente_varias": "Fuentes: {l}.",
+  "fuente_fecha": "Consultado el {f}.",
+  "metodo": "Cómo elaboramos las fichas",
   "q": "¿Qué servicios tiene {n}?",
-  "a": "Esto es lo que hemos comprobado de {n}. {l}",
+  "a": "{l}",
   "precio_uno": "{d} €",
   "precio_rango": "De {d} a {h} €"
  },
