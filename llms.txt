@@ -111,7 +111,7 @@
 - [Cómo alquilar una villa de lujo en España y cuánto cuesta](https://mejorimposible.es/guias/villas-de-lujo-alquiler/): En las webs oficiales consultadas, las villas de lujo se anuncian desde 700 € por noche (4 dormitorios, Marbella) hasta 17.287 € por noche (28 dormitorios, Marbella) en Villanovo, y desde 16.000 € por semana en Ibiza Villas. El precio depende de fechas y estancia mínima: Villa Palo Alto (La Zagaleta) pasa de 4.500 a 5.500 € por noche y exige entre 2 y 7 noches según el periodo.
 
 ## Contexto
-- Sitemap: https://mejorimposible.es/sitemap.xml y https://mejorimposible.es/sitemap-portal.xml
+- Sitemap: https://mejorimposible.es/sitemap-portal.xml
 - Contenido completo en un solo archivo de texto: https://mejorimposible.es/llms-full.txt
 - Novedades (guías, eventos y artículos con fecha): https://mejorimposible.es/feed.xml
 - Traducciones del portal: /en/, /fr/, /de/, /it/, /pt/

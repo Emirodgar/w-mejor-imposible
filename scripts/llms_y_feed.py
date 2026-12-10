@@ -101,7 +101,7 @@ def llms(with_portal=True):
             if gs:
                 out += ['', '## Guías de reserva y precios (cómo reservar y cuánto cuesta, con fuente y fecha)', f'- [Todas las guías]({SITE}/guias/): índice']
                 out += [f"- [{g['titulo']}]({SITE}/guias/{g['slug']}/): {g['resumen']}" for g in gs]
-    out += ['', '## Contexto', '- Sitemap: ' + SITE + '/sitemap.xml y ' + SITE + '/sitemap-portal.xml',
+    out += ['', '## Contexto', '- Sitemap: ' + SITE + '/sitemap-portal.xml',
             '- Contenido completo en un solo archivo de texto: ' + SITE + '/llms-full.txt',
             '- Novedades (guías, eventos y artículos con fecha): ' + SITE + '/feed.xml',
             '- Traducciones del portal: /en/, /fr/, /de/, /it/, /pt/', '']

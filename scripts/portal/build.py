@@ -174,6 +174,10 @@ def item_url(ref):
 
 # ---------------- Plantilla común ----------------
 def lang_html(path):
+    # Dic-2026: las páginas en español no enlazan a las traducciones (foco de rastreo e indexación en es).
+    # Las traducciones siguen publicadas, con hreflang en <head> y su selector enlazando de vuelta a es.
+    if LANG == 'es':
+        return ''
     out = []
     for c, n in LANGS:
         if c not in PUBLISHED or (path in ES_ONLY and c != 'es'):
@@ -2775,16 +2779,12 @@ PAGE_PATHS = ([HOME] + [f'/ranking/{c}/' for c in CATS] + [f'/planes/{p["slug"]}
 def build_sitemap():
     today = datetime.date.today().isoformat()
     urls = ''
+    # Dic-2026: solo las URL en español. Las traducciones no van al sitemap (siguen enlazadas por hreflang en <head>).
     for path in PAGES:
-        loc = lambda c, path=path: SITE + prefix(c) + path
-        langs = ['es'] if path in ES_ONLY else PUBLISHED
-        for c in langs:
-            alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{a}" href="{loc(a)}"/>' for a in langs)
-            alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{loc("es")}"/>'
-            urls += f'\n  <url>\n    <loc>{loc(c)}</loc>\n    <lastmod>{today}</lastmod>{alts}\n  </url>'
+        urls += f'\n  <url>\n    <loc>{SITE}{path}</loc>\n    <lastmod>{today}</lastmod>\n  </url>'
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-           '<!-- Sitemap del portal (es, en, fr, de, pt, it). Referenciado desde robots.txt. -->\n'
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+           '<!-- Sitemap del portal (solo español). Referenciado desde robots.txt. -->\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
            f'{urls}\n</urlset>\n')
     with open(os.path.join(ROOT, 'sitemap-portal.xml'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(xml)
