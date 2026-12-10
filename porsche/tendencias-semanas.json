@@ -301,29 +301,29 @@
     "updated": "2026-12-06"
   },
   "2026-W50": {
-    "summary": "Esta semana viene marcada por una importante llamada a revisión global para miles de unidades del 911 y el Panamera debido a un defecto en el cableado del airbag del volante. En el mercado de ocasión, se constata una acusada depreciación para el Panamera, un dato crítico que favorece a los compradores de segunda mano pero penaliza a quienes estrenan unidad. Al mismo tiempo, Porsche continúa la transición de su gama hacia la electrificación con el futuro 718 Boxster y renueva su dirección comercial para encarar su reestructuración de ventas.",
+    "summary": "Esta semana Porsche ha iniciado una llamada a revisión que afecta a unas 51.000 unidades del 911 y Panamera en todo el mundo debido a un defecto de cableado en el volante que compromete el airbag. En el plano de producto y electrificación, la marca asegura que mantendrá deportivos en su escalón de entrada mientras avanza en los test de frío y recarga del próximo 718 Boxster biplaza eléctrico. Por último, los análisis del mercado de ocasión reflejan una fuerte depreciación del Panamera, un factor determinante para calcular el valor residual y el momento idóneo de compra.",
     "highlights": [
       {
         "url": "https://www.panamaamerica.com.pa/mundo/fallo-en-el-cableado-del-volante-obliga-porsche-llamar-revision-51000-autos-1283148",
-        "shortTitle": "Revisión masiva de volantes",
-        "note": "Una anomalía en el montaje del cableado del airbag obliga a pasar por taller a 51.000 unidades del 911 y Panamera."
+        "shortTitle": "Revisión de 911 y Panamera",
+        "note": "Porsche revisará 51.000 unidades en todo el mundo por un problema de montaje en el cableado del volante que afecta al airbag."
+      },
+      {
+        "url": "https://www.caranddriver.com/news/a74654811/porsche-keeping-entry-level-cars/",
+        "shortTitle": "Continuidad de deportivos accesibles",
+        "note": "La directiva asegura que Porsche no renunciará a comercializar modelos deportivos en su escalón de acceso a la gama."
+      },
+      {
+        "url": "https://carsauce.com/news/2027-porsche-718-boxster-ev-spy-photos-charging",
+        "shortTitle": "Carga del 718 eléctrico",
+        "note": "Un prototipo del Boxster a batería registra una recarga del 44% al 97% en algo más de 31 minutos durante pruebas invernales."
       },
       {
         "url": "https://carbuzz.com/performance-cars-that-lost-roughly-half-their-value/",
         "shortTitle": "Fuerte depreciación del Panamera",
-        "note": "La berlina alemana llega a perder cerca de la mitad de su valor original a los pocos años de matriculación."
-      },
-      {
-        "url": "https://www.motor.com.co/seccion/revista-motor/porsche-718-boxster-muta-la-electricidad_22631",
-        "shortTitle": "El 718 eléctrico avanza",
-        "note": "La marca intensifica el desarrollo de las baterías que darán vida a la nueva generación a baterías del biplaza."
-      },
-      {
-        "url": "https://www.electrive.com/es/2026/12/07/el-director-de-mini-pasa-a-formar-parte-del-consejo-de-administracion-de-ventas-de-porsche/",
-        "shortTitle": "Nuevo director de ventas",
-        "note": "Jean-Philippe Parain asume el mando comercial y de marketing de Porsche para liderar su estrategia global."
+        "note": "Los informes de ocasión indican que la berlina pierde cerca del 50% de su valor inicial a los pocos años de su estreno."
       }
     ],
-    "updated": "2026-12-09"
+    "updated": "2026-12-10"
   }
 }

@@ -1,5 +1,81 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:3796053580164593073",
+    "url": "https://carsauce.com/news/porsche-panamera-911-us-recall-airbag-wiring-fault",
+    "source": "carsauce.com",
+    "published": "2026-12-10T02:51:11Z",
+    "headline": "Porsche llama a revisión a más de 14.000 unidades del 911 y Panamera en EE. UU.",
+    "excerpt": "La llamada a revisión afecta a 14.345 coches por un riesgo de despliegue involuntario del airbag del volante.",
+    "category": "Guías",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si vas a adquirir un 911 o Panamera en el mercado de ocasión, especialmente unidades de importación, verifica en el historial de servicio que la campaña oficial del airbag esté tramitada.",
+    "links": [
+      "fallos",
+      "garantia_approved",
+      "importacion"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12287883515183397641",
+    "url": "https://carsauce.com/news/2027-porsche-718-boxster-ev-spy-photos-charging",
+    "source": "carsauce.com",
+    "published": "2026-12-09T22:31:33Z",
+    "headline": "El futuro Porsche 718 Boxster eléctrico revela sus tiempos de recarga en pruebas de frío",
+    "excerpt": "Imágenes espía muestran un prototipo del Boxster eléctrico recargando del 44% al 97% en poco más de 31 minutos conectado a un cargador de 150 kW.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Aporta referencias reales sobre el rendimiento de recarga en clima frío para quienes dudan entre esperar a la nueva generación eléctrica o comprar el 718 de combustión en el mercado actual.",
+    "links": [
+      "sm_boxster",
+      "coste_real"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2026764045297744266",
+    "url": "https://www.caranddriver.com/news/a74654811/porsche-keeping-entry-level-cars/",
+    "source": "Car and Driver",
+    "published": "2026-12-09T22:17:26Z",
+    "headline": "Porsche mantendrá deportivos accesibles en su gama de acceso",
+    "excerpt": "Pese a que la marca está explorando techos de gama más altos, la dirección asegura que no renunciará a vender modelos deportivos en su escalón de entrada.",
+    "category": "Análisis",
+    "models": [
+      "marca",
+      "718",
+      "911"
+    ],
+    "impact": "Tranquilidad para quienes planean comprar un deportivo nuevo en el escalón de acceso, ya que Porsche descarta convertirse en una marca que solo atienda a segmentos de hiperlujo.",
+    "links": [
+      "precios_ocasion",
+      "comparador"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7577217053374472193",
+    "url": "https://es-us.noticias.yahoo.com/bmw-m350-xdrive-frente-porsche-220500149.html",
+    "source": "Yahoo Noticias",
+    "published": "2026-12-09T22:13:08Z",
+    "headline": "Porsche Macan Electric frente a alternativas de combustión en uso deportivo",
+    "excerpt": "Las comparativas analizan la convivencia entre la respuesta inmediata del nuevo SUV eléctrico de Stuttgart y la agilidad de berlinas turbo de altas prestaciones.",
+    "category": "Análisis",
+    "models": [
+      "macan"
+    ],
+    "impact": "Ayuda a valorar si compensa dar el salto al Macan eléctrico frente a alternativas tradicionales de combustión en términos de polivalencia, coste de uso y sensaciones de conducción.",
+    "links": [
+      "comparativas",
+      "sm_macan"
+    ],
+    "week": "2026-W50"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:114317423818749560",
     "url": "https://www.motor.com.co/seccion/revista-motor/porsche-718-boxster-muta-la-electricidad_22631",
     "source": "Revista Motor",
