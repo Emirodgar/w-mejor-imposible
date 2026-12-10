@@ -63,6 +63,14 @@
   "pt": "Rodapé",
   "it": "Piè di pagina"
  },
+ "foot.author": {
+  "es": "Mejor Imposible es un proyecto independiente creado por <a href=\"https://emirodgar.com/emilio-rodriguez\">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO y especialista en IA y datos, profesor en la Universidad de Salamanca, Deusto y UNIR.",
+  "en": "Mejor Imposible is an independent project created by <a href=\"https://emirodgar.com/emilio-rodriguez\">Emilio Rodríguez García (Emirodgar)</a>, SEO consultant and AI and data specialist, lecturer at the University of Salamanca, Deusto and UNIR.",
+  "fr": "Mejor Imposible est un projet indépendant créé par <a href=\"https://emirodgar.com/emilio-rodriguez\">Emilio Rodríguez García (Emirodgar)</a>, consultant SEO et spécialiste de l'IA et des données, enseignant à l'Université de Salamanque, à Deusto et à l'UNIR.",
+  "de": "Mejor Imposible ist ein unabhängiges Projekt von <a href=\"https://emirodgar.com/emilio-rodriguez\">Emilio Rodríguez García (Emirodgar)</a>, SEO-Berater und Spezialist für KI und Daten, Dozent an der Universität Salamanca, Deusto und UNIR.",
+  "pt": "Mejor Imposible é um projeto independente criado por <a href=\"https://emirodgar.com/emilio-rodriguez\">Emilio Rodríguez García (Emirodgar)</a>, consultor SEO e especialista em IA e dados, professor na Universidade de Salamanca, Deusto e UNIR.",
+  "it": "Mejor Imposible è un progetto indipendente creato da <a href=\"https://emirodgar.com/emilio-rodriguez\">Emilio Rodríguez García (Emirodgar)</a>, consulente SEO e specialista in IA e dati, docente all'Università di Salamanca, Deusto e UNIR."
+ },
  "aria.crumbs": {
   "es": "Migas de pan",
   "en": "Breadcrumb",

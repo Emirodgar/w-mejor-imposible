@@ -35,9 +35,9 @@
         "@id": "https://mejorimposible.es/#organization"
     },
     "author": {
-        "@id": "https://mejorimposible.es/#autor"
+        "@id": "https://emirodgar.com/#person"
     },
-    "dateModified": "2026-12-03",
+    "dateModified": "2026-12-10",
     "mainEntity": {
         "@type": "ItemList",
         "name": "The 10 most exclusive residential areas in Spain",
@@ -170,44 +170,43 @@
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://mejorimposible.es/#organization",
-    "name": "Mejor Imposible",
-    "url": "https://mejorimposible.es/",
-    "logo": {
-        "@type": "ImageObject",
-        "url": "https://mejorimposible.es/img/logo_mi_transparent.png"
-    }
-}
-    </script>
-    <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://mejorimposible.es/#autor",
-    "name": "Emilio Rodríguez García",
-    "alternateName": "Emirodgar",
-    "url": "https://emirodgar.com/",
-    "jobTitle": "Consultor SEO y especialista en IA aplicada",
-    "sameAs": [
-        "https://x.com/emirodgar",
-        "https://www.linkedin.com/in/emirodgar/",
-        "https://es.slideshare.net/emirodgar",
-        "https://emirodgar.es"
+    "@graph": [
+        {
+            "@type": "WebSite",
+            "@id": "https://mejorimposible.es/#website",
+            "url": "https://mejorimposible.es/en/",
+            "name": "Mejor Imposible",
+            "description": "Rankings of the best hotels, golf courses, restaurants, residential areas, wineries, spas, yachting and motoring in Spain. Few, chosen and ranked.",
+            "inLanguage": "en",
+            "creator": {
+                "@id": "https://emirodgar.com/#person"
+            },
+            "publisher": {
+                "@id": "https://mejorimposible.es/#organization"
+            }
+        },
+        {
+            "@type": "Person",
+            "@id": "https://emirodgar.com/#person",
+            "name": "Emilio Rodríguez García",
+            "alternateName": "Emirodgar",
+            "url": "https://emirodgar.com/emilio-rodriguez",
+            "image": "https://emirodgar.com/assets/images/emirodgar.jpg"
+        },
+        {
+            "@type": "Organization",
+            "@id": "https://mejorimposible.es/#organization",
+            "name": "Mejor Imposible",
+            "url": "https://mejorimposible.es/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://mejorimposible.es/img/logo_mi_transparent.png"
+            },
+            "founder": {
+                "@id": "https://emirodgar.com/#person"
+            }
+        }
     ]
-}
-    </script>
-    <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": "https://mejorimposible.es/#website",
-    "name": "Mejor Imposible",
-    "url": "https://mejorimposible.es/en/",
-    "inLanguage": "en",
-    "publisher": {
-        "@id": "https://mejorimposible.es/#organization"
-    }
 }
     </script>
     <!-- Open Graph / Twitter -->
@@ -379,6 +378,7 @@
             <a href="/en/novedades/">What has changed</a>
         </nav>
     </div>
+    <p class="wrap footer-author">Mejor Imposible is an independent project created by <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a>, SEO consultant and AI and data specialist, lecturer at the University of Salamanca, Deusto and UNIR.</p>
 
 <section class="wrap credits" aria-label="Photo credits">
     <details>

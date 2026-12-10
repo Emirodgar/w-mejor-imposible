@@ -237,6 +237,7 @@ FOOT = '''
             <a href="@@CHANGES@@">@@N_CHANGES@@</a>
         </nav>
     </div>
+    <p class="wrap footer-author">@@AUTHOR@@</p>
 </footer>
 '''
 
@@ -300,28 +301,29 @@ ORG_ID = SITE + '/#organization'
 SITE_ID = SITE + '/#website'
 # Perfiles oficiales de la marca (LinkedIn, Instagram, Wikidata...). Añadirlos aquí los emite en sameAs.
 SAME_AS = []
+# Entidad del autor: su ficha completa vive solo en emirodgar.com. Aquí solo se referencia (no añadir cargo, sameAs, etc.).
+PERSON_ID = 'https://emirodgar.com/#person'
+PERSON = {"@type": "Person", "@id": PERSON_ID, "name": "Emilio Rodríguez García", "alternateName": "Emirodgar",
+          "url": "https://emirodgar.com/emilio-rodriguez", "image": "https://emirodgar.com/assets/images/emirodgar.jpg"}
 
 
 def entity_nodes():
-    """Organización y sitio web: se emiten en todas las páginas para que los @id de publisher/isPartOf se resuelvan."""
+    """Sitio web, autor y organización en un único @graph: se emite en todas las páginas para que los @id se resuelvan."""
     org = {"@type": "Organization", "@id": ORG_ID, "name": "Mejor Imposible", "url": SITE + '/',
-           "logo": {"@type": "ImageObject", "url": SITE + '/img/logo_mi_transparent.png'}}
+           "logo": {"@type": "ImageObject", "url": SITE + '/img/logo_mi_transparent.png'}, "founder": {"@id": PERSON_ID}}
     if SAME_AS:
         org["sameAs"] = SAME_AS
-    person = {"@type": "Person", "@id": SITE + '/#autor', "name": "Emilio Rodríguez García", "alternateName": "Emirodgar",
-              "url": "https://emirodgar.com/", "jobTitle": "Consultor SEO y especialista en IA aplicada",
-              "sameAs": ["https://x.com/emirodgar", "https://www.linkedin.com/in/emirodgar/",
-                         "https://es.slideshare.net/emirodgar", "https://emirodgar.es"]}
-    site = {"@type": "WebSite", "@id": SITE_ID, "name": "Mejor Imposible", "url": SITE + prefix(LANG) + '/',
-            "inLanguage": LANG, "publisher": {"@id": ORG_ID}}
-    return [org, person, site]
+    site = {"@type": "WebSite", "@id": SITE_ID, "url": SITE + prefix(LANG) + '/', "name": "Mejor Imposible",
+            "description": ui('home.desc'), "inLanguage": LANG,
+            "creator": {"@id": PERSON_ID}, "publisher": {"@id": ORG_ID}}
+    return [{"@graph": [site, dict(PERSON), org]}]
 
 
 def webpage(kind, path, name, desc, **extra):
     """Nodo WebPage (o subtipo) de la página, enlazado al sitio y a la organización."""
     return {"@type": kind, "@id": SITE + u(path) + '#webpage', "url": SITE + u(path), "name": name,
             "description": desc, "inLanguage": LANG, "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
-            "author": {"@id": SITE + '/#autor'}, "dateModified": datetime.date.today().isoformat(), **extra}
+            "author": {"@id": PERSON_ID}, "dateModified": datetime.date.today().isoformat(), **extra}
 
 
 def ld(*objs):
@@ -341,7 +343,7 @@ def page(path, title, desc, lds, body):
            '@@LD@@': ld(*lds, *entity_nodes()), '@@HOME@@': u(HOME), '@@DEST@@': u('/destinos/'), '@@SEARCH@@': u('/buscar/'), '@@TRIP@@': u('/mi-viaje/'), '@@N_TRIP@@': e(ui('nav.trip')), '@@N_SEARCH@@': e(ui('nav.search')), '@@METHOD@@': u('/metodologia/'), '@@CHANGES@@': u('/novedades/'), '@@EVENTS@@': u('/eventos/'), '@@N_EVENTS@@': e(ui('nav.events')), '@@GUIDES@@': u('/guias/'), '@@N_GUIDES@@': e(ui('nav.guides')), '@@N_CHANGES@@': e(ui('nav.changes')),
            '@@ARIA_MAIN@@': e(ui('aria.main')), '@@ARIA_LANG@@': e(ui('aria.lang')), '@@ARIA_FOOT@@': e(ui('aria.footer')),
            '@@N_RANK@@': e(ui('nav.rankings')), '@@N_PLANS@@': e(ui('nav.plans')), '@@N_DEST@@': e(ui('nav.destinations')),
-           '@@N_PORSCHE@@': e(ui('nav.porsche')), '@@N_METHOD@@': e(ui('nav.method')), '@@LANG@@': lang_html(path)}
+           '@@AUTHOR@@': ui('foot.author'), '@@N_PORSCHE@@': e(ui('nav.porsche')), '@@N_METHOD@@': e(ui('nav.method')), '@@LANG@@': lang_html(path)}
     h, f = HEAD, FOOT
     if LANG != 'es':  # la guía Porsche solo existe en español: en el resto de idiomas no se enlaza
         h, f = (x.replace('        <a href="/porsche/">@@N_PORSCHE@@</a>\n', '').replace('            <a href="/porsche/">@@N_PORSCHE@@</a>\n', '') for x in (h, f))
@@ -753,7 +755,7 @@ def build_datos_abiertos(filas, c):
                 vistos.append(d['etiqueta'])
     dataset = {"@type": "Dataset", "@id": SITE + '/datos/#dataset', "name": T['titulo'], "description": T['lead'].format(n=c['datos'], f=c['fichas']),
                "url": SITE + '/datos/', "inLanguage": 'es', "isAccessibleForFree": True, "license": lic['url'],
-               "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "author": {"@id": SITE + '/#autor'},
+               "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "author": {"@id": PERSON_ID},
                "dateModified": c['fecha'], "temporalCoverage": c['fecha'][:4], "spatialCoverage": {"@type": "Country", "name": "España"},
                "keywords": T['keywords'], "variableMeasured": vistos, "measurementTechnique": T['tecnica'],
                "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + '/datos/fichas-comprobadas.csv'},
@@ -823,7 +825,7 @@ def build_observatorio(filas, c):
 </main>
 """
     article = {"@type": "Report", "@id": url + '#informe', "headline": T['titulo'], "description": trim(lead), "inLanguage": 'es',
-               "mainEntityOfPage": {"@id": url + '#webpage'}, "author": {"@id": SITE + '/#autor'}, "publisher": {"@id": ORG_ID},
+               "mainEntityOfPage": {"@id": url + '#webpage'}, "author": {"@id": PERSON_ID}, "publisher": {"@id": ORG_ID},
                "dateModified": c['fecha'], "datePublished": T['publicado'], "isBasedOn": {"@id": SITE + '/datos/#dataset'}, "abstract": ' '.join(hall)}
     lds = [webpage('WebPage', path, T['titulo'], trim(lead)), article, bc_ld(crumb)]
     write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(lead), lds, body))
@@ -2750,7 +2752,7 @@ def build_guia(g):
 </main>
 '''
     article = {"@type": "Article", "@id": page_url + '#article', "headline": titulo, "description": recorta(resumen), "inLanguage": LANG,
-               "mainEntityOfPage": {"@id": page_url + '#webpage'}, "author": {"@id": SITE + '/#autor'}, "publisher": {"@id": ORG_ID},
+               "mainEntityOfPage": {"@id": page_url + '#webpage'}, "author": {"@id": PERSON_ID}, "publisher": {"@id": ORG_ID},
                **({"dateModified": upd, "datePublished": g.get('publicado') or upd} if upd else {})}
     # fuentes de la guía (las del apartado "Fuentes" y las de cada fila de precios), sin repetir
     cites = list(dict.fromkeys([f['url'] for f in g.get('fuentes', []) if f.get('url')]

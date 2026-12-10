@@ -318,7 +318,7 @@ def feed(with_portal=True):
     ents = ''.join(
         f"\n  <entry>\n    <title>{e(r['title'])}</title>\n    <link href=\"{r['url']}\"/>\n    <id>{r['url']}</id>\n"
         f"    <updated>{r['date']}T00:00:00Z</updated>\n    <category term=\"{e(r['cat'])}\"/>\n    <summary>{e(r['desc'])}</summary>\n"
-        f"    <author><name>Emilio Rodríguez García</name><uri>https://www.linkedin.com/in/emirodgar/</uri></author>\n  </entry>" for r in rows)
+        f"    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>\n  </entry>" for r in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">\n'
             f'  <title>Mejor Imposible: novedades</title>\n  <subtitle>Guías de reserva y precios, eventos y artículos sobre Porsche en España</subtitle>\n'
             f'  <link href="{SITE}/feed.xml" rel="self"/>\n  <link href="{SITE}/"/>\n  <id>{SITE}/</id>\n'

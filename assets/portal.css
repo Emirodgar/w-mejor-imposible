@@ -154,6 +154,10 @@ h1, h2, p, ol { margin: 0; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 24px; }
 .footer-links a { color: var(--muted); }
 .footer-links a:hover { color: var(--ink); }
+/* Línea de autoría: en el portal es un <p class="wrap"> propio; en la guía Porsche va junto al aviso legal */
+.site-footer .footer-author { display: block; flex-basis: 100%; padding-top: 0; font-size: 13px; line-height: 1.6; color: var(--muted); }
+.site-footer > .footer-author { margin: 0 auto; padding-bottom: 40px; }
+.site-footer .footer-author a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 @media (max-width: 720px) {
     .wrap { padding: 0 20px; }
