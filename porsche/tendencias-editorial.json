@@ -1,5 +1,82 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:13696579173271207146",
+    "url": "https://www.automobilwoche.de/autohersteller/volkswagen/porsche/amw-porsche-usa-wir-geben-die-einstiegsmodelle-nicht-auf/",
+    "source": "Automobilwoche",
+    "published": "2026-12-11T05:14:50Z",
+    "headline": "Porsche reafirma su compromiso con los modelos de acceso a la gama",
+    "excerpt": "La dirección de la firma alemana en Norteamérica asegura que no renunciarán al escalón de entrada de su catálogo frente a un 2027 que prevén complejo para la industria.",
+    "category": "Análisis",
+    "models": [
+      "marca",
+      "718",
+      "macan"
+    ],
+    "impact": "Confirma que seguirá habiendo alternativas más asequibles al 911, lo que ofrece certidumbre a quienes buscan entrar en la marca mediante un deportivo o SUV sin dar el salto a presupuestos superiores.",
+    "links": [
+      "precios_ocasion",
+      "comparador",
+      "opiniones"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:689201859078684024",
+    "url": "https://bwautoworld.com/article/swindon-powertrain-unveils-400hp-11-000rpm-crate-engine-for-classic-porsche-911s-637752",
+    "source": "bwautoworld.com",
+    "published": "2026-12-11T05:01:47Z",
+    "headline": "Swindon Powertrain crea un motor M64 de 400 CV y 11.000 rpm para 911 clásicos",
+    "excerpt": "El especialista británico presenta un propulsor completo montado a mano sobre la base de la arquitectura M64 de Porsche, pensado para proyectos 'restomod' y restauraciones de alto rendimiento.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Ofrece una vía de potenciación atmosférica para dueños de 911 clásicos refrigerados por aire, si bien supone un desembolso elevado y requiere homologación técnica específica.",
+    "links": [
+      "sm_911",
+      "coste_real"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12870901829128920593",
+    "url": "https://autos.yahoo.com/ev-and-future-tech/articles/fake-gears-futuristic-sounds-mid-103011327.html",
+    "source": "autos.yahoo.com",
+    "published": "2026-12-10T23:56:42Z",
+    "headline": "El nuevo Porsche 718 Boxster eléctrico se deja ver casi sin camuflaje y apunta a 2027",
+    "excerpt": "Los prototipos del próximo descapotable eléctrico ruedan casi al descubierto de cara a su presentación oficial a principios de 2027, incorporando simulación de marchas y sonido sintético.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "La llegada del 718 eléctrico marcará el fin definitivo de la combustión en la gama de acceso, un factor que previsiblemente sostendrá el valor residual de las unidades Boxster y Cayman de gasolina en el mercado de ocasión.",
+    "links": [
+      "sm_boxster",
+      "sm_cayman",
+      "precios_ocasion"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1290696425108154112",
+    "url": "https://www.autoevolution.com/news/the-second-gen-porsche-cayenne-is-now-worth-less-than-your-monthly-paycheck-279713.html",
+    "source": "autoevolution.com",
+    "published": "2026-12-10T21:00:36Z",
+    "headline": "El Porsche Cayenne de segunda generación marca precios mínimos en el mercado usado",
+    "excerpt": "Las unidades del Cayenne MK2 se sitúan en cifras especialmente bajas de adquisición pese a conservar dotaciones tecnológicas avanzadas como faros bi-xenón o el sistema Torque Vectoring Plus.",
+    "category": "Guías",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Un precio de compra tentador no debe hacer olvidar que los recambios y el mantenimiento siguen siendo de coche de lujo; conviene revisar suspensiones y transmisión antes de cerrar la compra.",
+    "links": [
+      "sm_cayenne",
+      "coste_real",
+      "fallos"
+    ],
+    "week": "2026-W50"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:3796053580164593073",
     "url": "https://carsauce.com/news/porsche-panamera-911-us-recall-airbag-wiring-fault",
     "source": "carsauce.com",
