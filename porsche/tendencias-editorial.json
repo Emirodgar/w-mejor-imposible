@@ -1,5 +1,65 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:284753781114763745",
+    "url": "https://www.motorsafety.org/porsche-recalls-panamera-911-cars-with-faulty-airbags/",
+    "source": "motorsafety.org",
+    "published": "2026-12-12T00:46:06Z",
+    "headline": "Llamada a revisión para más de 14.000 unidades de Porsche 911 y Panamera",
+    "excerpt": "Porsche ha emitido una llamada a revisión que afecta a 14.345 vehículos de las gamas 911 y Panamera ante el riesgo de que los airbags se desplieguen de forma imprevista.",
+    "category": "Guías",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si posees o estás negociando la compra de un 911 o Panamera de segunda mano, comprueba en concesionario oficial que esta campaña gratuita de seguridad haya sido aplicada.",
+    "links": [
+      "fallos",
+      "inspeccion",
+      "garantia_approved"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2739089271293457195",
+    "url": "https://www.topspeed.com/porsche-718-cayman-vs-toyota-tacoma-5-year-depreciation/",
+    "source": "Top Speed",
+    "published": "2026-12-12T00:22:35Z",
+    "headline": "El Porsche 718 Cayman conserva más del 90% de su valor tras cinco años",
+    "excerpt": "Un informe de mercado destaca que el 718 Cayman retiene el 90,4% de su valor original a los cinco años, situándose entre los deportivos con menor depreciación.",
+    "category": "Análisis",
+    "models": [
+      "718"
+    ],
+    "impact": "Un dato determinante para futuros compradores: el Cayman demuestra ser un valor seguro en el mercado de ocasión con una pérdida patrimonial mínima a medio plazo.",
+    "links": [
+      "precios_ocasion",
+      "vender",
+      "sm_cayman"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2214508203735410272",
+    "url": "https://roadethos.com/news/porsche-promises-entry-level-models-are-staying-with-a-gas-macan-return-and-electric-718-ahead",
+    "source": "roadethos.com",
+    "published": "2026-12-11T18:32:22Z",
+    "headline": "Porsche mantendrá su gama de acceso con un nuevo SUV de gasolina en 2028",
+    "excerpt": "La marca confirma la continuidad de sus modelos de entrada, con un SUV térmico del tamaño del Macan previsto para 2028 y la transición eléctrica de la gama 718 Boxster.",
+    "category": "Análisis",
+    "models": [
+      "macan",
+      "718",
+      "marca"
+    ],
+    "impact": "Tranquilidad para quienes buscan acceder a la marca: Porsche mantendrá alternativas de combustión en el segmento del Macan junto al relevo eléctrico del 718.",
+    "links": [
+      "comparador",
+      "precios_ocasion",
+      "sm_macan"
+    ],
+    "week": "2026-W50"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:13696579173271207146",
     "url": "https://www.automobilwoche.de/autohersteller/volkswagen/porsche/amw-porsche-usa-wir-geben-die-einstiegsmodelle-nicht-auf/",
     "source": "Automobilwoche",

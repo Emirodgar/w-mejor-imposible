@@ -301,29 +301,29 @@
     "updated": "2026-12-06"
   },
   "2026-W50": {
-    "summary": "Esta semana Porsche ha centrado la atención en la seguridad tras convocar una llamada a revisión global de más de 50.000 unidades del 911 y Panamera por posibles fallos en el airbag del volante. En el plano de producto, la marca confirma que mantendrá modelos de acceso en su catálogo mientras intensifica los ensayos del futuro 718 Boxster eléctrico de cara a 2027. Por último, el mercado de ocasión ofrece oportunidades clave para compradores de modelos usados, con el Cayenne de segunda generación en precios mínimos y una depreciación acelerada en el Panamera.",
+    "summary": "Esta semana destaca la llamada a revisión que afecta al cableado del volante y airbag en unidades del 911 y Panamera, un punto crítico que los compradores del mercado de ocasión deben verificar. En valores residuales, el 718 Cayman demuestra una retención récord superior al 90% a los cinco años, contrastando con la fuerte depreciación del Panamera y del Cayenne de segunda generación. De cara a los próximos años, Porsche asegura la continuidad de su gama de acceso con un nuevo SUV de gasolina para 2028 mientras ultima las pruebas del futuro 718 Boxster eléctrico.",
     "highlights": [
       {
         "url": "https://www.panamaamerica.com.pa/mundo/fallo-en-el-cableado-del-volante-obliga-porsche-llamar-revision-51000-autos-1283148",
         "shortTitle": "Revisión de 911 y Panamera",
-        "note": "La marca revisará 51.000 unidades a nivel global por un problema de montaje en el cableado del volante que compromete el airbag."
+        "note": "Un problema en el cableado del volante obliga a revisar unidades a nivel mundial por riesgo de despliegue imprevisto del airbag."
+      },
+      {
+        "url": "https://www.topspeed.com/porsche-718-cayman-vs-toyota-tacoma-5-year-depreciation/",
+        "shortTitle": "Mínima depreciación del Cayman",
+        "note": "El 718 Cayman mantiene el 90,4% de su valor tras un lustro de uso y se sitúa como una compra excepcionalmente sólida."
+      },
+      {
+        "url": "https://roadethos.com/news/porsche-promises-entry-level-models-are-staying-with-a-gas-macan-return-and-electric-718-ahead",
+        "shortTitle": "Nuevo SUV gasolina en 2028",
+        "note": "La marca confirma que mantendrá su escalón de entrada con un todocamino térmico del tamaño del Macan."
       },
       {
         "url": "https://autos.yahoo.com/ev-and-future-tech/articles/fake-gears-futuristic-sounds-mid-103011327.html",
-        "shortTitle": "Pruebas del 718 eléctrico",
-        "note": "El descapotable a baterías rueda casi al descubierto antes de su debut previsto en 2027, incorporando sonido sintético y marchas simuladas."
-      },
-      {
-        "url": "https://www.automobilwoche.de/autohersteller/volkswagen/porsche/amw-porsche-usa-wir-geben-die-einstiegsmodelle-nicht-auf/",
-        "shortTitle": "Modelos de acceso asegurados",
-        "note": "La dirección de Porsche reafirma que mantendrá deportivos en su escalón de entrada pese al complejo escenario industrial para 2027."
-      },
-      {
-        "url": "https://carbuzz.com/performance-cars-that-lost-roughly-half-their-value/",
-        "shortTitle": "Fuerte depreciación del Panamera",
-        "note": "La berlina de lujo pierde cerca de la mitad de su valor original a los pocos años de matriculación según los últimos informes de ocasión."
+        "shortTitle": "Avance del Boxster eléctrico",
+        "note": "Los prototipos del biplaza descapotable ruedan casi sin camuflaje afinando detalles como el sonido sintético de cara a 2027."
       }
     ],
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   }
 }
