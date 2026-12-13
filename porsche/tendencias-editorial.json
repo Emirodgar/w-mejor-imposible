@@ -1,5 +1,63 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:4017375440086135239",
+    "url": "https://www.car-diary.net/bg/blog/porsche-911-panamera-servizna-akciya-airbag-51000-koli",
+    "source": "CarDiary",
+    "published": "2026-12-13T01:02:30Z",
+    "headline": "Llamada a revisión para más de 51.000 Porsche 911 y Panamera por el airbag",
+    "excerpt": "Organismos del sector informan de una campaña técnica que involucra a más de 51.000 unidades a nivel global tras detectarse la activación involuntaria de un airbag frontal sin colisión previa.",
+    "category": "Análisis",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si vas a adquirir un 911 o un Panamera en el mercado de ocasión, solicita al vendedor o al servicio oficial la confirmación de que esta campaña técnica ha sido subsanada.",
+    "links": [
+      "fallos",
+      "sm_911",
+      "sm_panamera"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6225971512939496050",
+    "url": "https://www.rushmagazine.co.uk/post/swindon-powertrain-s24r-porsche-911-crate-engine",
+    "source": "Rush Car Magazine",
+    "published": "2026-12-12T22:00:48Z",
+    "headline": "Swindon Powertrain lanza un bloque bóxer de 11.000 rpm para Porsche 911 clásicos",
+    "excerpt": "La firma de ingeniería presenta el S24R, un motor atmosférico de seis cilindros y 24 válvulas desarrollado para conversiones y proyectos sobre plataformas clásicas del deportivo alemán.",
+    "category": "Modelos",
+    "models": [
+      "911"
+    ],
+    "impact": "Supone una alternativa de altas prestaciones para restauraciones tipo restomod, aunque su integración exige presupuestos elevados y verificación minuciosa de homologaciones.",
+    "links": [
+      "sm_911",
+      "coste_real",
+      "inspeccion"
+    ],
+    "week": "2026-W50"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2718094009933548771",
+    "url": "https://motoguru.pl/na-czasie/porsche-chce-podniesc-ceny-najdrozszych-samochodow-o-22/",
+    "source": "MotoGuru.pl",
+    "published": "2026-12-12T21:02:14Z",
+    "headline": "Porsche contempla incrementar hasta un 22% las tarifas de sus versiones más exclusivas",
+    "excerpt": "La dirección de la marca ha avanzado en declaraciones recientes su intención de revisar al alza los precios en las configuraciones más altas del catálogo dentro de su estrategia financiera.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Un aumento sensible en las tarifas de configuraciones de alta gama suele empujar la cotización de unidades seminuevas y proteger el valor residual en el mercado de segunda mano.",
+    "links": [
+      "precios_ocasion",
+      "financiacion",
+      "vender"
+    ],
+    "week": "2026-W50"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:284753781114763745",
     "url": "https://www.motorsafety.org/porsche-recalls-panamera-911-cars-with-faulty-airbags/",
     "source": "motorsafety.org",
