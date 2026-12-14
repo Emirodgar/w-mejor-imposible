@@ -1,5 +1,63 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:2316398554546647728",
+    "url": "https://carsauce.com/news/porsche-911-panamera-australia-recall-airbag-wiring",
+    "source": "carsauce.com",
+    "published": "2026-12-14T01:09:34Z",
+    "headline": "Porsche llama a revisión unidades de 911 y Panamera por un fallo en el cableado del airbag",
+    "excerpt": "La llamada a revisión afecta a vehículos fabricados entre 2022 y 2026 por un defecto en el cableado que podría provocar el despliegue involuntario del airbag del conductor. Las intervenciones se realizan sin coste para los propietarios.",
+    "category": "Modelos",
+    "models": [
+      "911",
+      "panamera"
+    ],
+    "impact": "Si vas a adquirir en el mercado de ocasión reciente un 911 o Panamera de estos años, comprueba en el historial oficial si la campaña del airbag ya ha sido realizada o está pendiente.",
+    "links": [
+      "fallos",
+      "inspeccion",
+      "garantia_approved"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12646789373831821577",
+    "url": "https://redriven.com/reviews/porsche/cayenne/used-porsche-cayenne-2nd-gen-review/",
+    "source": "ReDriven",
+    "published": "2026-12-14T00:47:58Z",
+    "headline": "El Porsche Cayenne de segunda generación a examen como compra de ocasión",
+    "excerpt": "Un nuevo análisis evalúa las virtudes y puntos críticos del Cayenne de segunda generación, el SUV insignia que consolidó el equilibrio entre practicidad familiar y dinamismo deportivo.",
+    "category": "Guías",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "El Cayenne de segunda generación ofrece una puerta de entrada accesible a la marca, pero exige verificar a fondo mantenimientos y desgastes para que los costes de puesta a punto no eclipsen el precio de compra.",
+    "links": [
+      "sm_cayenne",
+      "fallos",
+      "coste_real"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16923092828826041928",
+    "url": "https://www.merca2.es/2026/12/13/porsche-repasa-el-boxster-981-y-adelanta-el-sonido-del-718-electrico-2574929/",
+    "source": "Merca2.es",
+    "published": "2026-12-13T19:47:18Z",
+    "headline": "Porsche repasa el Boxster 981 mientras avanza detalles sonoros del futuro 718 eléctrico",
+    "excerpt": "A través de su serie conmemorativa, la marca rememora la generación 981 de motor central producida entre 2012 y 2016 y ofrece pistas sobre cómo abordará el apartado acústico de su sucesor cero emisiones.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "La inminente llegada del 718 eléctrico sigue reforzando el interés y la retención de valor de las generaciones anteriores con motores atmosféricos y de combustión en el mercado de segunda mano.",
+    "links": [
+      "sm_boxster",
+      "sm_cayman",
+      "precios_ocasion"
+    ],
+    "week": "2026-W50"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:4017375440086135239",
     "url": "https://www.car-diary.net/bg/blog/porsche-911-panamera-servizna-akciya-airbag-51000-koli",
     "source": "CarDiary",

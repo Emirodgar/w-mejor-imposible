@@ -301,29 +301,45 @@
     "updated": "2026-12-06"
   },
   "2026-W50": {
-    "summary": "Esta semana está marcada por una importante llamada a revisión global que afecta a más de 51.000 unidades de 911 y Panamera por riesgo de despliegue involuntario del airbag, un detalle crucial a revisar si estás buscando unidades recientes en el mercado de ocasión. En estrategia comercial, Porsche planea encarecer hasta un 22% sus acabados más exclusivos, aunque ratifica que mantendrá su gama de acceso con un nuevo SUV de gasolina previsto para 2028 mientras avanza el 718 Boxster eléctrico. Asimismo, los análisis de mercado muestran un fuerte contraste en valor residual: el 718 Cayman retiene más del 90% de su precio tras cinco años, mientras berlinas como el Panamera o generaciones pasadas del Cayenne sufren depreciaciones muy acusadas.",
+    "summary": "En el ámbito de la fiabilidad y el mantenimiento, Porsche ha emitido una llamada a revisión global para más de 51.000 unidades del 911 y Panamera por un posible fallo de montaje que activa el airbag de forma involuntaria. A nivel comercial, la marca prevé encarecer hasta un 22% sus versiones más exclusivas, aunque asegura la continuidad de su escalón de acceso con un nuevo SUV de gasolina previsto para 2028 y el inminente 718 eléctrico. Por su parte, el mercado de ocasión ofrece contrastes notables: mientras el 718 Cayman consolida su valor reteniendo más del 90% a los cinco años, el Panamera y los Cayenne de segunda generación presentan depreciaciones pronunciadas favorables para los compradores de segunda mano.",
     "highlights": [
       {
-        "url": "https://www.car-diary.net/bg/blog/porsche-911-panamera-servizna-akciya-airbag-51000-koli",
-        "shortTitle": "Campaña técnica por airbags",
-        "note": "Afecta a más de 51.000 unidades de 911 y Panamera en todo el mundo debido al riesgo de activación frontal sin impacto previo."
+        "url": "https://www.panamaamerica.com.pa/mundo/fallo-en-el-cableado-del-volante-obliga-porsche-llamar-revision-51000-autos-1283148",
+        "shortTitle": "Revisión masiva de airbags",
+        "note": "Porsche revisará más de 51.000 unidades del 911 y Panamera por fallos de montaje en el cableado del volante que comprometen la seguridad."
       },
       {
         "url": "https://motoguru.pl/na-czasie/porsche-chce-podniesc-ceny-najdrozszych-samochodow-o-22/",
-        "shortTitle": "Subida en versiones exclusivas",
-        "note": "Porsche contempla elevar hasta un 22% las tarifas de las configuraciones más altas del catálogo para reforzar sus márgenes."
+        "shortTitle": "Subida en gamas altas",
+        "note": "La marca planea elevar hasta un 22% el precio de sus configuraciones más exclusivas como parte de su estrategia financiera."
       },
       {
         "url": "https://www.topspeed.com/porsche-718-cayman-vs-toyota-tacoma-5-year-depreciation/",
         "shortTitle": "Mínima depreciación del Cayman",
-        "note": "El 718 Cayman conserva el 90,4% de su valor inicial a los cinco años, situándose como una compra especialmente sólida en reventa."
+        "note": "Un informe certifica que el 718 Cayman retiene el 90,4% de su valor tras un lustro de uso, situándose líder en retención."
       },
       {
         "url": "https://roadethos.com/news/porsche-promises-entry-level-models-are-staying-with-a-gas-macan-return-and-electric-718-ahead",
-        "shortTitle": "Nuevo SUV gasolina en 2028",
-        "note": "La marca mantendrá su escalón de entrada con un modelo térmico del tamaño del Macan junto a la electrificación de los deportivos biplaza."
+        "shortTitle": "Nuevo SUV térmico en 2028",
+        "note": "La firma mantendrá su oferta de acceso con un modelo de gasolina del tamaño del Macan que llegará al mercado en 2028."
       }
     ],
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
+  },
+  "2026-W51": {
+    "summary": "Esta semana las novedades de Porsche se centran en la seguridad de modelos recientes y en el mercado de ocasión. La marca ha emitido una llamada a revisión preventiva para unidades de 911 y Panamera producidas entre 2022 y 2026 debido a un defecto en el cableado del airbag del conductor. Por su parte, el Cayenne de segunda generación vuelve al foco con un análisis detallado sobre sus puntos clave y fiabilidad como opción de segunda mano. Información relevante tanto si conduces un deportivo reciente como si buscas un SUV consolidado.",
+    "highlights": [
+      {
+        "url": "https://carsauce.com/news/porsche-911-panamera-australia-recall-airbag-wiring",
+        "shortTitle": "Revisión de 911 y Panamera",
+        "note": "Afecta a unidades de 2022 a 2026 por un fallo en el cableado del airbag que se reparará sin coste."
+      },
+      {
+        "url": "https://redriven.com/reviews/porsche/cayenne/used-porsche-cayenne-2nd-gen-review/",
+        "shortTitle": "Cayenne usado a examen",
+        "note": "Un análisis evalúa las virtudes y puntos críticos del Cayenne de segunda generación en el mercado de ocasión."
+      }
+    ],
+    "updated": "2026-12-14"
   }
 }
