@@ -1,5 +1,80 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:10215685071864399725",
+    "url": "https://www.motor1.com/news/818851/porsche-says-more-911-surprises/",
+    "source": "motor1.com",
+    "published": "2026-12-15T10:42:54Z",
+    "headline": "Porsche sumará nuevas versiones inéditas a la gama 911 en los próximos años",
+    "excerpt": "La marca de Stuttgart planea ampliar la oferta del 911 con variantes inesperadas y de alta carga emocional, a pesar de que la demanda actual ya sobrepasa la capacidad productiva.",
+    "category": "Lanzamientos",
+    "models": [
+      "911"
+    ],
+    "impact": "Si buscas configurar un 911 nuevo, conviene vigilar el calendario de lanzamientos por si encajan estas futuras versiones especiales, aunque los plazos de entrega y las cuotas de asignación seguirán siendo muy ajustados.",
+    "links": [
+      "precios_ocasion",
+      "sm_911"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15495260972947027437",
+    "url": "https://www.theglobeandmail.com/drive/reviews/article-electric-porsche-718-boxster-prototype-fakes-the-shifts-nails-the-soul/",
+    "source": "The Globe and Mail",
+    "published": "2026-12-15T10:07:46Z",
+    "headline": "El futuro Porsche 718 Boxster eléctrico recurre a cambios simulados para preservar las sensaciones",
+    "excerpt": "Los ensayos con prototipos del descapotable eléctrico muestran el esfuerzo de Porsche por replicar el tacto mecánico y el sonido tradicional antes de su presentación comercial.",
+    "category": "Modelos",
+    "models": [
+      "718"
+    ],
+    "impact": "Para quienes duden entre comprar el 718 de combustión en el mercado de ocasión o esperar al eléctrico, el foco en la implicación de conducción anticipa el carácter con el que llegará a los concesionarios.",
+    "links": [
+      "sm_boxster",
+      "sm_cayman",
+      "precios_ocasion"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5867604588037233780",
+    "url": "https://www.sportschosun.com/en/culture/2026-12-15/202612140100080840006224",
+    "source": "sportschosun.com",
+    "published": "2026-12-15T07:09:27Z",
+    "headline": "Porsche amplía su estrategia eléctrica con deportivos y SUV de más de 1.100 CV",
+    "excerpt": "La compañía alemana acelera su plan de electrificación incorporando propuestas de muy altas prestaciones, entre las que figuran SUV eléctricos de hasta 1.156 CV y futuros modelos deportivos.",
+    "category": "Análisis",
+    "models": [
+      "marca",
+      "cayenne"
+    ],
+    "impact": "El rumbo técnico de Porsche confirma que la electrificación en gamas altas buscará cifras de rendimiento elevadísimas, lo que condicionará la depreciación y la demanda de los modelos térmicos e híbridos actuales.",
+    "links": [
+      "precios_ocasion",
+      "comparador"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16288747131564089409",
+    "url": "https://roadethos.com/news/2026-porsche-macan-electric-vs-2026-audi-q6-e-tron-same-bones-different-personalities",
+    "source": "roadethos.com",
+    "published": "2026-12-14T22:08:14Z",
+    "headline": "Porsche Macan Electric frente a Audi Q6 e-tron: la justificación del diferencial de precio",
+    "excerpt": "Aunque ambos SUV comparten base técnica y costes de recarga idénticos, el Macan 4 eléctrico exige un sobreprecio de más de 20.000 dólares que se concentra en el chasis, la dirección y la dinámica de conducción.",
+    "category": "Análisis",
+    "models": [
+      "macan"
+    ],
+    "impact": "Al evaluar la compra de un Macan eléctrico frente a alternativas del grupo como Audi, el desembolso extra responde estrictamente a la puesta a punto deportiva y al valor residual de la marca, no a ventajas de batería o autonomía.",
+    "links": [
+      "comparativas",
+      "comparador",
+      "coste_real"
+    ],
+    "week": "2026-W51"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:2316398554546647728",
     "url": "https://carsauce.com/news/porsche-911-panamera-australia-recall-airbag-wiring",
     "source": "carsauce.com",
