@@ -1,5 +1,96 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:608948060167882328",
+    "url": "https://www.auto-motor-und-sport.de/verkehr/porsche-designchef-tobias-suehlmann-interview/",
+    "source": "aber mit mehr Leichtigkeit",
+    "published": "2026-12-16T01:28:41Z",
+    "headline": "El diseño de los próximos Porsche priorizará la ligereza y menos pantallas",
+    "excerpt": "El responsable de diseño Tobias Sühlmann avanza una estética enfocada en devolver protagonismo a la deportividad visual y reducir el exceso de superficies digitales.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Un diseño con mandos físicos y menor dependencia de pantallas táctiles promete mitigar la rápida obsolescencia tecnológica en el interior de los modelos futuros.",
+    "links": [
+      "opiniones",
+      "comparador"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10530452892782246214",
+    "url": "https://www.evo.co.uk/porsche/cayenne/209354/porsche-cayenne-s-electric-review-pictures",
+    "source": "evo.co.uk",
+    "published": "2026-12-15T22:25:26Z",
+    "headline": "El Porsche Cayenne mantiene su liderazgo dinámico frente a la competencia",
+    "excerpt": "Las últimas valoraciones del SUV de Porsche destacan una precisión de chasis y agilidad al volante difíciles de igualar por rivales como el Range Rover Sport.",
+    "category": "Modelos",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Reafirma al modelo como la compra obligada para quien antepone la experiencia al volante por encima del confort puro en el segmento SUV prémium.",
+    "links": [
+      "sm_cayenne",
+      "comparativas"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14072490703774460516",
+    "url": "https://espirituracer.com/noticias/el-porsche-boxster-987-hizo-mayor-al-roadster-de-motor-central-sin-quitarle-las-ganas-de-jugar/",
+    "source": "espirituracer.com",
+    "published": "2026-12-15T22:19:05Z",
+    "headline": "El Porsche Boxster 987: madurez mecánica y vigencia como roadster de acceso",
+    "excerpt": "En un repaso retrospectivo, se pone en valor cómo la segunda generación del Boxster afinó el chasis y la calidad general manteniendo un comportamiento ágil y puro.",
+    "category": "Modelos",
+    "models": [
+      "718"
+    ],
+    "impact": "El 987 se posiciona como una opción muy atractiva por relación sensaciones-precio en segunda mano, aunque exige comprobar al detalle su historial de mantenimiento preventivo.",
+    "links": [
+      "sm_boxster",
+      "fallos",
+      "inspeccion"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15027773163450444818",
+    "url": "https://carbuzz.com/upcoming-unexpected-porsche-911-special-editions-december-2026/",
+    "source": "CarBuzz",
+    "published": "2026-12-15T21:02:50Z",
+    "headline": "Porsche confirma nuevas variantes del 911 y anticipa versiones inéditas",
+    "excerpt": "La firma de Stuttgart planea seguir ampliando la familia del 911 con versiones sorprendentes y fuera de lo convencional, tras la senda iniciada por propuestas como el Dakar.",
+    "category": "Lanzamientos",
+    "models": [
+      "911"
+    ],
+    "impact": "Abre la puerta a configuraciones más especializadas de fábrica y suele revalorizar ediciones especiales frente a versiones convencionales en el mercado de ocasión.",
+    "links": [
+      "sm_911",
+      "precios_ocasion"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:4816222359442566062",
+    "url": "https://www.autoplus.fr/actualite/porsche-refuse-de-fabriquer-moins-de-voitures-pour-vendre-plus-cher-1481459.html",
+    "source": "Auto Plus",
+    "published": "2026-12-15T20:05:28Z",
+    "headline": "Porsche rechaza limitar su producción para inflar los precios",
+    "excerpt": "La compañía aclara que su estrategia de rentabilidad no pasará por provocar una escasez deliberada de automóviles en el mercado.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Ofrece certidumbre a quienes buscan unidades nuevas, reduciendo el riesgo de sobreprecios especulativos impuestos por una oferta restringida a propósito.",
+    "links": [
+      "coste_real",
+      "precios_ocasion"
+    ],
+    "week": "2026-W51"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:10215685071864399725",
     "url": "https://www.motor1.com/news/818851/porsche-says-more-911-surprises/",
     "source": "motor1.com",
