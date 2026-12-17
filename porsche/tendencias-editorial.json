@@ -1,5 +1,82 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:18377898569405768792",
+    "url": "https://ecomento.de/2026/12/17/porsche-will-batteriebraende-bei-elektroautos-mit-aloe-vera-bekaempfen/",
+    "source": "ecomento.de",
+    "published": "2026-12-17T14:47:12Z",
+    "headline": "Porsche patenta un sistema con gel de aloe vera para enfriar baterías en caso de incendio",
+    "excerpt": "La compañía ha solicitado la patente de un sistema de extinción que utiliza un gel vegetal de aloe vera concebido para refrigerar las celdas de las baterías en coches eléctricos.",
+    "category": "Análisis",
+    "models": [
+      "marca",
+      "taycan"
+    ],
+    "impact": "Aunque se trata de una patente técnica sin confirmación de implantación en modelos de serie, evidencia el foco de la marca en perfeccionar la seguridad térmica de sus plataformas eléctricas.",
+    "links": [
+      "fallos",
+      "coste_real",
+      "sm_taycan"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10550256537222904346",
+    "url": "https://www.autonocion.com/denza-z-record-nurburgring-coche-electrico/",
+    "source": "autonocion.com",
+    "published": "2026-12-17T12:11:21Z",
+    "headline": "El Denza Z de BYD supera el registro de vuelta del Porsche Taycan Turbo GT en Nürburgring",
+    "excerpt": "El nuevo modelo chino con más de 1.600 CV ha firmado un tiempo de 6:50.964 en Nürburgring, rebajando en algo más de cuatro segundos la marca del eléctrico de Stuttgart.",
+    "category": "Análisis",
+    "models": [
+      "taycan"
+    ],
+    "impact": "La llegada de rivales de altas prestaciones añade presión competitiva a las berlinas eléctricas de Porsche, un factor a vigilar por la rápida depreciación que sufre este segmento frente a los deportivos térmicos.",
+    "links": [
+      "comparativas",
+      "sm_taycan",
+      "precios_ocasion"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7586823629319813977",
+    "url": "https://www.autoblog.com/news/old-porsche-cayennes-may-get-a-new-lease-on-life-with-american-v8s",
+    "source": "Autoblog",
+    "published": "2026-12-17T11:08:14Z",
+    "headline": "Preparan kits de sustitución de motor con bloques V8 para los primeros Porsche Cayenne",
+    "excerpt": "Desarrollan componentes y mazos de cableado compatibles con los conectores originales de fábrica para adaptar motores V8 alternativos en carrocerías antiguas del Cayenne.",
+    "category": "Guías",
+    "models": [
+      "cayenne"
+    ],
+    "impact": "Abre una alternativa viable para recuperar unidades veteranas de Cayenne con averías graves de motor, cuyo presupuesto de reparación original suele superar el valor de mercado del propio coche.",
+    "links": [
+      "sm_cayenne",
+      "fallos",
+      "coste_real"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16628137054165941736",
+    "url": "https://www.auto-motor-und-sport.de/verkehr/porsche-neuheiten-2027-diese-modelle-stehen-auf-dem-programm/",
+    "source": "Auto Motor und Sport",
+    "published": "2026-12-17T10:20:08Z",
+    "headline": "El relevo generacional de los Porsche 718 Boxster y Cayman llegará en 2027",
+    "excerpt": "Porsche contempla para 2027 la llegada de la nueva generación de su gama de deportivos de motor central, los 718 Boxster y 718 Cayman.",
+    "category": "Lanzamientos",
+    "models": [
+      "718"
+    ],
+    "impact": "Para quien valore comprar un 718 actual, este calendario define la ventana para adquirir los últimos ejemplares de la presente generación antes del cambio de ciclo y su previsible impacto en la cotización de segunda mano.",
+    "links": [
+      "sm_boxster",
+      "sm_cayman",
+      "precios_ocasion"
+    ],
+    "week": "2026-W51"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:608948060167882328",
     "url": "https://www.auto-motor-und-sport.de/verkehr/porsche-designchef-tobias-suehlmann-interview/",
     "source": "aber mit mehr Leichtigkeit",
