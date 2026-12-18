@@ -1,5 +1,78 @@
 [
   {
+    "id": "tag:google.com,2013:googlealerts/feed:15579820634533877854",
+    "url": "https://carbuzz.com/porsche-gps-enabled-ev-shift-patent-december-2026/",
+    "source": "carbuzz.com",
+    "published": "2026-12-18T19:05:30Z",
+    "headline": "Porsche patenta un cambio simulado por GPS para sus deportivos eléctricos",
+    "excerpt": "La marca ha patentado un sistema que utiliza datos de navegación y GPS para automatizar cambios de marcha virtuales en sus vehículos eléctricos.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Anticipa las soluciones que estudia Porsche para retener a conductores puristas que buscan la implicación de un cambio de marchas en coches sin caja mecánica.",
+    "links": [
+      "opiniones",
+      "comparativas"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:676648351817130125",
+    "url": "https://www.automotiveworld.com/news/porsche-agrees-sale-of-cetitec-software-business-to-tmc/",
+    "source": "Automotive World",
+    "published": "2026-12-18T18:19:04Z",
+    "headline": "Porsche acuerda la venta de su filial de conectividad Cetitec a TMC",
+    "excerpt": "La compañía automovilística ha pactado el traspaso del negocio de software de conectividad para vehículos de su filial Cetitec a la consultora tecnológica TMC.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Muestra la estrategia de la compañía para simplificar su cartera de filiales y focalizar recursos en la ingeniería directa de sus vehículos.",
+    "links": [
+      "coste_real"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16208026617090282876",
+    "url": "https://www.motorpasion.com/pruebas-de-coches/porsche-boxster-electrico-prueba",
+    "source": "motorpasion.com",
+    "published": "2026-12-18T15:51:51Z",
+    "headline": "Primeras pruebas al volante del futuro Porsche Boxster eléctrico",
+    "excerpt": "Los primeros ensayos con prototipos de desarrollo del nuevo Boxster eléctrico arrojan sensaciones dinámicas positivas sobre su capacidad de emocionar en carretera.",
+    "category": "Modelos",
+    "models": [
+      "718"
+    ],
+    "impact": "Para quienes dudan entre comprar un 718 de combustión actual o esperar a la nueva plataforma, estas pruebas apuntan a que Porsche intenta mantener el dinamismo tradicional en el formato a batería.",
+    "links": [
+      "sm_boxster",
+      "precios_ocasion",
+      "comparador"
+    ],
+    "week": "2026-W51"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13553775964362438977",
+    "url": "https://finimize.com/content/porsches-2027-looks-like-a-slow-reset-hsbc-says",
+    "source": "Finimize",
+    "published": "2026-12-18T15:45:07Z",
+    "headline": "HSBC proyecta un ajuste de entregas en Porsche con ingresos estables hacia 2027",
+    "excerpt": "Un informe de HSBC anticipa una bajada de entregas cercana al 9% interanual en 2027, aunque estima que los ingresos por vehículo comercializado se mantendrán.",
+    "category": "Análisis",
+    "models": [
+      "marca"
+    ],
+    "impact": "Un volumen de producción más controlado junto a precios firmes contribuye a mantener los valores residuales altos en el mercado de ocasión.",
+    "links": [
+      "precios_ocasion",
+      "coste_real",
+      "vender"
+    ],
+    "week": "2026-W51"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:18377898569405768792",
     "url": "https://ecomento.de/2026/12/17/porsche-will-batteriebraende-bei-elektroautos-mit-aloe-vera-bekaempfen/",
     "source": "ecomento.de",
