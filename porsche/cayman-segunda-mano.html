@@ -230,6 +230,18 @@
     <meta name="twitter:description" content="Guía para comprar un Porsche Cayman de segunda mano en España: precios reales de anuncios del 987, el 981 y el 718, qué generación elegir, los fallos del motor que hay que descartar y cuánto cuesta mantenerlo.">
     <meta name="twitter:image" content="https://mejorimposible.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="Mejor Imposible: Porsche, lujo y España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #5E574C); }
+        .chart-data-scroll { overflow-x: auto; }
+        .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(22,20,15,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="theme-light">
 
@@ -284,7 +296,21 @@
                     <div class="anuncios-kpi"><b id="anuncios-precio"></b><span id="anuncios-fecha"></span></div>
                 </div>
                 <p class="anuncios-nota" id="anuncios-aviso" hidden>Hemos empezado a registrar esta serie en octubre de 2026 y el dato de arriba es el primer punto. El gráfico se dibujará en cuanto tengamos el segundo mes y se ampliará cada mes sin modificar el histórico.</p>
-                <div id="anuncios-grafico" style="height: 320px;"><canvas id="anuncios-chart" role="img" aria-label="Evolución mensual del precio mediano de anuncio del Cayman"></canvas></div>
+                <div id="anuncios-grafico" style="height: 320px;"><canvas id="anuncios-chart" data-eje="Mes" role="img" aria-label="Evolución mensual del precio mediano de anuncio del Cayman"></canvas></div>
+        <!-- datos-grafico:anuncios-chart -->
+        <details class="chart-data">
+            <summary>Ver los datos del gráfico en tabla</summary>
+            <div class="chart-data-scroll"><table>
+                <caption>Evolución mensual del precio mediano de anuncio del Cayman</caption>
+                <thead><tr><th>Mes</th><th>Precio mediano de anuncio (€)</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">oct 26</th><td>32.100</td></tr>
+                <tr><th scope="row">nov 26</th><td>32.100</td></tr>
+                <tr><th scope="row">dic 26</th><td>29.700</td></tr>
+                </tbody>
+            </table></div>
+        </details>
+        <!-- /datos-grafico:anuncios-chart -->
                 <p class="anuncios-leyenda" id="anuncios-leyenda"><i class="up"></i>Tramo al alza <i class="down"></i>Tramo a la baja <span id="anuncios-muestra"></span></p>
                 <div class="anuncios-prog" id="anuncios-prog"></div>
                 <p class="anuncios-nota" id="anuncios-nota"></p>
@@ -394,6 +420,7 @@
                 data: {
                     labels: datos.map(function (d) { return etiqueta(d.mes); }),
                     datasets: [{
+                        label: 'Precio mediano de anuncio (€)',
                         data: datos.map(function (d) { return d.precio; }),
                         fill: 'origin', tension: 0.25, borderWidth: 2.2,
                         pointRadius: datos.map(function (d) { return d.n < MIN_N ? 3 : 0; }),

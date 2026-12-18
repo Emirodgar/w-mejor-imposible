@@ -1,0 +1,158 @@
+{
+ "fuente": "https://mejorimposible.es/porsche/precios",
+ "licencia": "CC BY 4.0 (citar mejorimposible.es)",
+ "filas": [
+  {
+   "Modelo": "911 Carrera",
+   "Generación / Versión": "991.1",
+   "Año Lanzamiento": "2012",
+   "Precio Lanzamiento (€)": "104.300",
+   "Cambio vs. Anterior": "N/A",
+   "Justificación del Aumento": "Generación completamente nueva."
+  },
+  {
+   "Modelo": "911 Carrera",
+   "Generación / Versión": "991.2",
+   "Año Lanzamiento": "2016",
+   "Precio Lanzamiento (€)": "110.800",
+   "Cambio vs. Anterior": "+6.2%",
+   "Justificación del Aumento": "Motores turbo, nuevo PCM, +30cv."
+  },
+  {
+   "Modelo": "911 Carrera",
+   "Generación / Versión": "992",
+   "Año Lanzamiento": "2019",
+   "Precio Lanzamiento (€)": "120.450",
+   "Cambio vs. Anterior": "+8.7%",
+   "Justificación del Aumento": "Nueva plataforma, interior digital, +20cv, más ancho."
+  },
+  {
+   "Modelo": "911 Carrera",
+   "Generación / Versión": "992.2",
+   "Año Lanzamiento": "2024",
+   "Precio Lanzamiento (€)": "148.500",
+   "Cambio vs. Anterior": "+23.3%",
+   "Justificación del Aumento": "Primer 911 Híbrido (T-Hybrid), cuadro digital completo, inflación."
+  },
+  {
+   "Modelo": "718 Cayman",
+   "Generación / Versión": "981",
+   "Año Lanzamiento": "2013",
+   "Precio Lanzamiento (€)": "57.500",
+   "Cambio vs. Anterior": "N/A",
+   "Justificación del Aumento": "Nuevo chasis, más ligero y rígido."
+  },
+  {
+   "Modelo": "718 Cayman",
+   "Generación / Versión": "718 (4-Cil)",
+   "Año Lanzamiento": "2017",
+   "Precio Lanzamiento (€)": "60.500",
+   "Cambio vs. Anterior": "+5.2%",
+   "Justificación del Aumento": "Cambio a motores 4-cilindros turbo, más par motor."
+  },
+  {
+   "Modelo": "718 Cayman Style",
+   "Generación / Versión": "718 (Actual)",
+   "Año Lanzamiento": "2023",
+   "Precio Lanzamiento (€)": "77.850",
+   "Cambio vs. Anterior": "+28.7%",
+   "Justificación del Aumento": "Reposicionamiento de gama, más equipamiento de serie, inflación."
+  },
+  {
+   "Modelo": "Cayenne",
+   "Generación / Versión": "958.2 (S E-Hybrid)",
+   "Año Lanzamiento": "2014",
+   "Precio Lanzamiento (€)": "85.100",
+   "Cambio vs. Anterior": "N/A",
+   "Justificación del Aumento": "Primer híbrido enchufable de la marca."
+  },
+  {
+   "Modelo": "Cayenne",
+   "Generación / Versión": "E-Hybrid (E3)",
+   "Año Lanzamiento": "2018",
+   "Precio Lanzamiento (€)": "93.400",
+   "Cambio vs. Anterior": "+9.8%",
+   "Justificación del Aumento": "Plataforma MLB, interior digital, más autonomía eléctrica."
+  },
+  {
+   "Modelo": "Cayenne",
+   "Generación / Versión": "E-Hybrid (E3.2)",
+   "Año Lanzamiento": "2023",
+   "Precio Lanzamiento (€)": "107.300",
+   "Cambio vs. Anterior": "+14.9%",
+   "Justificación del Aumento": "Restyling profundo, nuevo interior (similar a Taycan), más potencia."
+  },
+  {
+   "Modelo": "Macan",
+   "Generación / Versión": "Base",
+   "Año Lanzamiento": "2016",
+   "Precio Lanzamiento (€)": "63.100",
+   "Cambio vs. Anterior": "N/A",
+   "Justificación del Aumento": "Versión de acceso con motor 4 cilindros."
+  },
+  {
+   "Modelo": "Macan",
+   "Generación / Versión": "Restyling",
+   "Año Lanzamiento": "2019",
+   "Precio Lanzamiento (€)": "66.500",
+   "Cambio vs. Anterior": "+5.4%",
+   "Justificación del Aumento": "Nuevo diseño trasero (banda LED), pantalla PCM más grande."
+  },
+  {
+   "Modelo": "Macan T",
+   "Generación / Versión": "Actual",
+   "Año Lanzamiento": "2022",
+   "Precio Lanzamiento (€)": "79.600",
+   "Cambio vs. Anterior": "+19.7%",
+   "Justificación del Aumento": "Versión T con enfoque deportivo, más equipamiento, inflación."
+  },
+  {
+   "Modelo": "Macan Eléctrico",
+   "Generación / Versión": "PPE",
+   "Año Lanzamiento": "2024",
+   "Precio Lanzamiento (€)": "85.300",
+   "Cambio vs. Anterior": "+7.2%",
+   "Justificación del Aumento": "Plataforma 100% eléctrica (PPE), arquitectura de 800V."
+  },
+  {
+   "Modelo": "Panamera",
+   "Generación / Versión": "971 (4 E-Hybrid)",
+   "Año Lanzamiento": "2017",
+   "Precio Lanzamiento (€)": "110.900",
+   "Cambio vs. Anterior": "N/A",
+   "Justificación del Aumento": "Generación completamente nueva, diseño mejorado."
+  },
+  {
+   "Modelo": "Panamera",
+   "Generación / Versión": "971.2 (4 E-Hybrid)",
+   "Año Lanzamiento": "2021",
+   "Precio Lanzamiento (€)": "116.500",
+   "Cambio vs. Anterior": "+5.1%",
+   "Justificación del Aumento": "Batería más grande, más autonomía eléctrica."
+  },
+  {
+   "Modelo": "Panamera",
+   "Generación / Versión": "972 (4 E-Hybrid)",
+   "Año Lanzamiento": "2024",
+   "Precio Lanzamiento (€)": "127.800",
+   "Cambio vs. Anterior": "+9.7%",
+   "Justificación del Aumento": "Nuevo interior digital, suspensión Active Ride opcional."
+  },
+  {
+   "Modelo": "Taycan",
+   "Generación / Versión": "4S",
+   "Año Lanzamiento": "2020",
+   "Precio Lanzamiento (€)": "108.000",
+   "Cambio vs. Anterior": "N/A",
+   "Justificación del Aumento": "Primer coche 100% eléctrico de Porsche."
+  },
+  {
+   "Modelo": "Taycan",
+   "Generación / Versión": "Restyling",
+   "Año Lanzamiento": "2024",
+   "Precio Lanzamiento (€)": "121.000",
+   "Cambio vs. Anterior": "+12.0%",
+   "Justificación del Aumento": "Mayor autonomía, carga más rápida, más potencia."
+  }
+ ]
+}

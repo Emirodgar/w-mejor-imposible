@@ -196,6 +196,18 @@
     <meta name="twitter:description" content="Compara la potencia, el 0-100 km/h y la personalidad de cada Porsche: descubre cuál es el modelo más rápido, el más potente y cuál encaja mejor con tu forma de conducir, circuito, viaje o día a día.">
     <meta name="twitter:image" content="https://mejorimposible.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="Mejor Imposible: Porsche, lujo y España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #5E574C); }
+        .chart-data-scroll { overflow-x: auto; }
+        .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(22,20,15,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="theme-light">
 
@@ -231,6 +243,23 @@
             <section class="card chart-section">
                 <h2 class="card-title">Gráfico de personalidad del modelo</h2>
                 <div style="height: 500px;"><canvas id="personalityChart"></canvas></div>
+        <!-- datos-grafico:personalityChart -->
+        <details class="chart-data">
+            <summary>Ver los datos del gráfico en tabla</summary>
+            <div class="chart-data-scroll"><table>
+                <caption>Gráfico de personalidad del modelo</caption>
+                <thead><tr><th></th><th>911 Carrera T (992)</th><th>718 Cayman GT4 RS</th><th>Taycan Turbo S</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">Uso en Circuito</th><td>7</td><td>10</td><td>6</td></tr>
+                <tr><th scope="row">Comodidad en Viajes</th><td>7</td><td>3</td><td>9</td></tr>
+                <tr><th scope="row">Practicidad Diaria</th><td>6</td><td>2</td><td>8</td></tr>
+                <tr><th scope="row">Factor Diversión</th><td>9</td><td>10</td><td>7</td></tr>
+                <tr><th scope="row">Exclusividad</th><td>6</td><td>10</td><td>7</td></tr>
+                <tr><th scope="row">Tecnología a Bordo</th><td>8</td><td>6</td><td>10</td></tr>
+                </tbody>
+            </table></div>
+        </details>
+        <!-- /datos-grafico:personalityChart -->
             </section>
 
             <section class="card selector-section">
@@ -264,9 +293,21 @@
                                 <th>Tracción</th>
                             </tr>
                         </thead>
-                        <tbody id="specs-table-body"></tbody>
+                        <tbody id="specs-table-body">
+                            <tr><td>911 Carrera T (992)</td><td>385</td><td>450</td><td>4</td><td>1470</td><td>Turbo</td><td>Trasera</td></tr>
+                            <tr><td>911 GT3 RS (992)</td><td>525</td><td>465</td><td>3.2</td><td>1450</td><td>Atmosférico</td><td>Trasera</td></tr>
+                            <tr><td>718 Cayman GT4 RS</td><td>500</td><td>450</td><td>3.4</td><td>1415</td><td>Atmosférico</td><td>Trasera</td></tr>
+                            <tr><td>718 Cayman S (4-Cil)</td><td>350</td><td>420</td><td>4.2</td><td>1385</td><td>Turbo</td><td>Trasera</td></tr>
+                            <tr><td>Taycan Turbo S</td><td>761</td><td>1050</td><td>2.8</td><td>2295</td><td>Eléctrico</td><td>Total</td></tr>
+                            <tr><td>Cayenne Turbo GT</td><td>640</td><td>850</td><td>3.3</td><td>2220</td><td>Turbo</td><td>Total</td></tr>
+                            <tr><td>Macan GTS</td><td>440</td><td>550</td><td>4.3</td><td>1960</td><td>Turbo</td><td>Total</td></tr>
+                            <tr><td>Panamera Turbo S</td><td>630</td><td>820</td><td>3.1</td><td>2080</td><td>Turbo</td><td>Total</td></tr>
+                        </tbody>
                     </table>
                 </div>
+        <!-- descarga:specs-table-body -->
+        <p class="dataset-links">Descarga estos datos: <a href="/datos/porsche/comparador-specs.csv" download>CSV</a> · <a href="/datos/porsche/comparador-specs.json">JSON</a> <span>(8 filas, licencia CC BY 4.0)</span></p>
+        <!-- /descarga:specs-table-body -->
             </section>
         </main>
 

@@ -1,0 +1,216 @@
+{
+ "fuente": "https://mejorimposible.es/porsche/precio-segunda-mano",
+ "licencia": "CC BY 4.0 (citar mejorimposible.es)",
+ "filas": [
+  {
+   "Modelo": "911 (Classic)",
+   "Generación": "G-Model",
+   "Año de Lanzamiento": "1974",
+   "Precio Lanzamiento (€)": "25.000",
+   "Precio 2021 (€)": "55.000",
+   "Precio 2023 (€)": "65.000",
+   "Precio 2025 (€)": "75.000 ▲",
+   "Veredicto de Inversión": "Apreciación constante. Inversión sólida."
+  },
+  {
+   "Modelo": "911 (Classic)",
+   "Generación": "993",
+   "Año de Lanzamiento": "1994",
+   "Precio Lanzamiento (€)": "70.000",
+   "Precio 2021 (€)": "80.000",
+   "Precio 2023 (€)": "100.000",
+   "Precio 2025 (€)": "120.000 ▲",
+   "Veredicto de Inversión": "Fuerte apreciación. El último \"air-cooled\"."
+  },
+  {
+   "Modelo": "911",
+   "Generación": "996",
+   "Año de Lanzamiento": "1998",
+   "Precio Lanzamiento (€)": "85.000",
+   "Precio 2021 (€)": "22.000",
+   "Precio 2023 (€)": "28.000",
+   "Precio 2025 (€)": "35.000 ▲",
+   "Veredicto de Inversión": "Tocó fondo. Ahora en fase de apreciación."
+  },
+  {
+   "Modelo": "911",
+   "Generación": "997.2",
+   "Año de Lanzamiento": "2009",
+   "Precio Lanzamiento (€)": "105.000",
+   "Precio 2021 (€)": "65.000",
+   "Precio 2023 (€)": "70.000",
+   "Precio 2025 (€)": "72.000 ▲",
+   "Veredicto de Inversión": "Muy estable. Retiene valor excepcionalmente bien."
+  },
+  {
+   "Modelo": "911",
+   "Generación": "991.1",
+   "Año de Lanzamiento": "2012",
+   "Precio Lanzamiento (€)": "104.300",
+   "Precio 2021 (€)": "90.000",
+   "Precio 2023 (€)": "85.000",
+   "Precio 2025 (€)": "82.000 ▼",
+   "Veredicto de Inversión": "Depreciación suave. Valor muy sólido."
+  },
+  {
+   "Modelo": "Cayman/Boxster",
+   "Generación": "986",
+   "Año de Lanzamiento": "1996",
+   "Precio Lanzamiento (€)": "50.000",
+   "Precio 2021 (€)": "10.000",
+   "Precio 2023 (€)": "12.000",
+   "Precio 2025 (€)": "14.000 ▲",
+   "Veredicto de Inversión": "Asequible y empezando a subir. Punto de entrada."
+  },
+  {
+   "Modelo": "Cayman/Boxster",
+   "Generación": "987.2",
+   "Año de Lanzamiento": "2009",
+   "Precio Lanzamiento (€)": "65.000",
+   "Precio 2021 (€)": "40.000",
+   "Precio 2023 (€)": "45.000",
+   "Precio 2025 (€)": "48.000 ▲",
+   "Veredicto de Inversión": "Muy buscado por su fiabilidad. Se aprecia lentamente."
+  },
+  {
+   "Modelo": "Cayenne",
+   "Generación": "955/957",
+   "Año de Lanzamiento": "2003",
+   "Precio Lanzamiento (€)": "75.000",
+   "Precio 2021 (€)": "8000",
+   "Precio 2023 (€)": "6500",
+   "Precio 2025 (€)": "5000 ▼",
+   "Veredicto de Inversión": "Depreciación muy fuerte. Coste de compra bajo, mantenimiento alto."
+  },
+  {
+   "Modelo": "Macan",
+   "Generación": "95B.1",
+   "Año de Lanzamiento": "2014",
+   "Precio Lanzamiento (€)": "63.100",
+   "Precio 2021 (€)": "45.000",
+   "Precio 2023 (€)": "38.000",
+   "Precio 2025 (€)": "32.000 ▼",
+   "Veredicto de Inversión": "Depreciación estándar para un SUV premium."
+  },
+  {
+   "Modelo": "Panamera",
+   "Generación": "970",
+   "Año de Lanzamiento": "2010",
+   "Precio Lanzamiento (€)": "110.000",
+   "Precio 2021 (€)": "35.000",
+   "Precio 2023 (€)": "28.000",
+   "Precio 2025 (€)": "24.000 ▼",
+   "Veredicto de Inversión": "Depreciación significativa. Lujo asequible en el mercado de ocasión."
+  },
+  {
+   "Modelo": "Taycan",
+   "Generación": "J1",
+   "Año de Lanzamiento": "2020",
+   "Precio Lanzamiento (€)": "108.000",
+   "Precio 2021 (€)": "95.000",
+   "Precio 2023 (€)": "80.000",
+   "Precio 2025 (€)": "70.000 ▼",
+   "Veredicto de Inversión": "Depreciación inicial fuerte, típica de los EVs de lujo."
+  },
+  {
+   "Modelo": "911 (Classic)",
+   "Generación": "964",
+   "Año de Lanzamiento": "1989",
+   "Precio Lanzamiento (€)": "62.000",
+   "Precio 2021 (€)": "70.000",
+   "Precio 2023 (€)": "82.000",
+   "Precio 2025 (€)": "95.000 ▲",
+   "Veredicto de Inversión": "Fuerte apreciación; el último 911 clásico que ya montaba dirección asistida y ABS de serie."
+  },
+  {
+   "Modelo": "911",
+   "Generación": "997.1",
+   "Año de Lanzamiento": "2005",
+   "Precio Lanzamiento (€)": "95.000",
+   "Precio 2021 (€)": "48.000",
+   "Precio 2023 (€)": "52.000",
+   "Precio 2025 (€)": "58.000 ▲",
+   "Veredicto de Inversión": "Precio de compra atractivo, pero exige presupuestar una inspección de bore scoring antes de comprar."
+  },
+  {
+   "Modelo": "911",
+   "Generación": "991.2",
+   "Año de Lanzamiento": "2016",
+   "Precio Lanzamiento (€)": "110.800",
+   "Precio 2021 (€)": "98.000",
+   "Precio 2023 (€)": "94.000",
+   "Precio 2025 (€)": "90.000 ▼",
+   "Veredicto de Inversión": "Depreciación suave; los motores turbo de esta generación dan más potencia sin penalizar mucho la reventa."
+  },
+  {
+   "Modelo": "911",
+   "Generación": "992",
+   "Año de Lanzamiento": "2019",
+   "Precio Lanzamiento (€)": "120.450",
+   "Precio 2021 (€)": "115.000",
+   "Precio 2023 (€)": "112.000",
+   "Precio 2025 (€)": "108.000 ▼",
+   "Veredicto de Inversión": "Depreciación muy suave; el 992.2 híbrido (2024) mantiene firme la demanda del 992.1 de combustión entre los puristas."
+  },
+  {
+   "Modelo": "Cayman/Boxster",
+   "Generación": "987.1",
+   "Año de Lanzamiento": "2005",
+   "Precio Lanzamiento (€)": "55.000",
+   "Precio 2021 (€)": "24.000",
+   "Precio 2023 (€)": "21.000",
+   "Precio 2025 (€)": "19.000 ▼",
+   "Veredicto de Inversión": "El más económico de entrada, pero el riesgo real de IMS y bore scoring justifica el descuento frente al 987.2."
+  },
+  {
+   "Modelo": "Cayman/Boxster",
+   "Generación": "981",
+   "Año de Lanzamiento": "2013",
+   "Precio Lanzamiento (€)": "57.500",
+   "Precio 2021 (€)": "50.000",
+   "Precio 2023 (€)": "46.000",
+   "Precio 2025 (€)": "42.000 ▼",
+   "Veredicto de Inversión": "Buena relación prestaciones/precio si se descarta el bore scoring con un análisis de aceite o boroscopia previa."
+  },
+  {
+   "Modelo": "Cayman/Boxster",
+   "Generación": "718, 4 Cil.",
+   "Año de Lanzamiento": "2017",
+   "Precio Lanzamiento (€)": "60.500",
+   "Precio 2021 (€)": "56.000",
+   "Precio 2023 (€)": "54.000",
+   "Precio 2025 (€)": "52.000 ▼",
+   "Veredicto de Inversión": "El motor de 4 cilindros turbo divide opiniones frente al 6 cilindros clásico, lo que frena algo su revalorización."
+  },
+  {
+   "Modelo": "Cayenne",
+   "Generación": "958",
+   "Año de Lanzamiento": "2011",
+   "Precio Lanzamiento (€)": "85.100",
+   "Precio 2021 (€)": "45.000",
+   "Precio 2023 (€)": "38.000",
+   "Precio 2025 (€)": "33.000 ▼",
+   "Veredicto de Inversión": "El usado más recomendable de la gama Cayenne: fiabilidad notable a un precio ya muy accesible."
+  },
+  {
+   "Modelo": "Panamera",
+   "Generación": "971",
+   "Año de Lanzamiento": "2017",
+   "Precio Lanzamiento (€)": "110.900",
+   "Precio 2021 (€)": "70.000",
+   "Precio 2023 (€)": "60.000",
+   "Precio 2025 (€)": "52.000 ▼",
+   "Veredicto de Inversión": "Depreciación fuerte, típica de las berlinas de lujo; forma asequible de acceder a un Porsche con mucho equipamiento."
+  },
+  {
+   "Modelo": "Macan",
+   "Generación": "Restyling",
+   "Año de Lanzamiento": "2019",
+   "Precio Lanzamiento (€)": "66.500",
+   "Precio 2021 (€)": "58.000",
+   "Precio 2023 (€)": "50.000",
+   "Precio 2025 (€)": "42.000 ▼",
+   "Veredicto de Inversión": "Depreciación estándar de SUV premium; el diseño trasero con banda LED es el cambio más visible."
+  }
+ ]
+}

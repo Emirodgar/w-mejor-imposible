@@ -172,6 +172,18 @@
     ]
 }
     </script>
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #5E574C); }
+        .chart-data-scroll { overflow-x: auto; }
+        .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(22,20,15,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="theme-light">
 
@@ -214,12 +226,52 @@
 
             <section class="card sentiment-chart-section">
                 <h2 class="card-title">Distribución de sentimiento</h2>
-                <div style="height: 250px;"><canvas id="sentimentChart"></canvas></div>
+                <div style="height: 250px;"><canvas id="sentimentChart" data-eje="Sentimiento"></canvas></div>
+        <!-- datos-grafico:sentimentChart -->
+        <details class="chart-data">
+            <summary>Ver los datos del gráfico en tabla</summary>
+            <div class="chart-data-scroll"><table>
+                <caption>Distribución de sentimiento</caption>
+                <thead><tr><th>Sentimiento</th><th>Menciones</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">Positivo</th><td>9</td></tr>
+                <tr><th scope="row">Negativo</th><td>1</td></tr>
+                <tr><th scope="row">Neutro</th><td>9</td></tr>
+                </tbody>
+            </table></div>
+        </details>
+        <!-- /datos-grafico:sentimentChart -->
             </section>
 
             <section class="card channel-chart-section">
                 <h2 class="card-title">Volumen de menciones por fuente</h2>
-                <div style="height: 250px;"><canvas id="channelChart"></canvas></div>
+                <div style="height: 250px;"><canvas id="channelChart" data-eje="Fuente"></canvas></div>
+        <!-- datos-grafico:channelChart -->
+        <details class="chart-data">
+            <summary>Ver los datos del gráfico en tabla</summary>
+            <div class="chart-data-scroll"><table>
+                <caption>Volumen de menciones por fuente</caption>
+                <thead><tr><th>Fuente</th><th>Menciones</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">Motor1.com</th><td>2</td></tr>
+                <tr><th scope="row">Car Magazine</th><td>1</td></tr>
+                <tr><th scope="row">Drive</th><td>1</td></tr>
+                <tr><th scope="row">Toronto Star</th><td>1</td></tr>
+                <tr><th scope="row">Evo</th><td>1</td></tr>
+                <tr><th scope="row">Motor Illustrated</th><td>1</td></tr>
+                <tr><th scope="row">Motor.es</th><td>1</td></tr>
+                <tr><th scope="row">EVO India</th><td>1</td></tr>
+                <tr><th scope="row">Auto Express</th><td>1</td></tr>
+                <tr><th scope="row">El Periódico</th><td>1</td></tr>
+                <tr><th scope="row">Autocar India</th><td>1</td></tr>
+                <tr><th scope="row">The Edge Singapore</th><td>1</td></tr>
+                <tr><th scope="row">ACKO Drive</th><td>1</td></tr>
+                <tr><th scope="row">driving.ca</th><td>4</td></tr>
+                <tr><th scope="row">El Desmarque</th><td>1</td></tr>
+                </tbody>
+            </table></div>
+        </details>
+        <!-- /datos-grafico:channelChart -->
             </section>
 
             <section class="card mentions-feed-section">
@@ -229,7 +281,30 @@
 
             <section class="card wordcloud-section">
                 <h2 class="card-title">Temas de conversación populares</h2>
-                <div style="height: 400px;"><canvas id="wordCloudChart"></canvas></div>
+                <div style="height: 400px;"><canvas id="wordCloudChart" data-eje="Tema"></canvas></div>
+        <!-- datos-grafico:wordCloudChart -->
+        <details class="chart-data">
+            <summary>Ver los datos del gráfico en tabla</summary>
+            <div class="chart-data-scroll"><table>
+                <caption>Temas de conversación populares</caption>
+                <thead><tr><th>Tema</th><th>Peso relativo (0-100)</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">Cayenne eléctrico</th><td>100</td></tr>
+                <tr><th scope="row">Boxster eléctrico</th><td>60</td></tr>
+                <tr><th scope="row">Macan GTS</th><td>55</td></tr>
+                <tr><th scope="row">Cayenne Turbo</th><td>50</td></tr>
+                <tr><th scope="row">primera prueba</th><td>35</td></tr>
+                <tr><th scope="row">Cayenne Coupé</th><td>30</td></tr>
+                <tr><th scope="row">850 CV</th><td>30</td></tr>
+                <tr><th scope="row">circuito</th><td>25</td></tr>
+                <tr><th scope="row">Bugatti Veyron</th><td>25</td></tr>
+                <tr><th scope="row">exceso</th><td>25</td></tr>
+                <tr><th scope="row">prestigio</th><td>20</td></tr>
+                <tr><th scope="row">¿sigue siendo un Porsche?</th><td>20</td></tr>
+                </tbody>
+            </table></div>
+        </details>
+        <!-- /datos-grafico:wordCloudChart -->
             </section>
 
             <section class="card historico-section">
@@ -378,6 +453,7 @@
                 data: {
                     labels: ['Positivo', 'Negativo', 'Neutro'],
                     datasets: [{
+                        label: 'Menciones',
                         data: [socialData.sentiment.positive, socialData.sentiment.negative, socialData.sentiment.neutral],
                         backgroundColor: ['#28a745', '#dc3545', '#6c757d'],
                         borderColor: document.body.classList.contains('theme-dark') ? '#282c34' : '#ffffff',
@@ -427,7 +503,7 @@
                 data: {
                     labels: socialData.wordCloud.map(d => d.key),
                     datasets: [{
-                        label: '',
+                        label: 'Peso relativo (0-100)',
                         data: socialData.wordCloud.map(d => d.value)
                     }]
                 },

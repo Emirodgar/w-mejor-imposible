@@ -225,6 +225,18 @@
     <meta name="twitter:description" content="Cuánto vale un Porsche de segunda mano por modelo y generación: evolución de precio de mercado del 911, Cayenne, Macan, Panamera, Boxster, Cayman y Taycan, y qué modelos se deprecian más o mejor mantienen su valor.">
     <meta name="twitter:image" content="https://mejorimposible.es/img/og-default.jpg">
     <meta name="twitter:image:alt" content="Mejor Imposible: Porsche, lujo y España">
+    <!-- estilos-prerender -->
+    <style>
+        .chart-data { margin-top: 12px; font-size: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--muted, #5E574C); }
+        .chart-data-scroll { overflow-x: auto; }
+        .chart-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+        .chart-data caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+        .chart-data th, .chart-data td { padding: 4px 8px; border-bottom: 1px solid rgba(22,20,15,.1); text-align: left; }
+        .chart-note { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+        .dataset-links { font-size: 13px; margin-top: 8px; color: var(--muted, #5E574C); }
+    </style>
+    <!-- /estilos-prerender -->
 </head>
 <body class="theme-light">
 
@@ -260,7 +272,8 @@
             <section class="card chart-section">
                 <h2 class="card-title">Curvas de valor de mercado (segunda mano )</h2>
                 <div class="filter-bar" id="price-filter-bar"></div>
-                <div style="height: 450px;"><canvas id="priceChart"></canvas></div>
+                <div style="height: 450px;"><canvas id="priceChart" data-sin-tabla></canvas></div>
+                <p class="chart-note">Los valores de estas curvas están en el <a href="#price-table">análisis detallado de precios por modelo</a> de más abajo.</p>
             </section>
 
             <section class="card chart-section" id="anuncios-section" hidden>
@@ -271,7 +284,21 @@
                     <div class="anuncios-kpi"><b id="anuncios-precio"></b><span id="anuncios-fecha"></span></div>
                 </div>
                 <p class="anuncios-nota" id="anuncios-aviso" hidden>Hemos empezado a registrar esta serie en octubre de 2026 y el dato de arriba es el primer punto. El gráfico se dibujará en cuanto tengamos el segundo mes y se ampliará cada mes sin modificar el histórico.</p>
-                <div id="anuncios-grafico" style="height: 320px;"><canvas id="anuncios-chart" role="img" aria-label="Evolución mensual del precio medio de anuncio"></canvas></div>
+                <div id="anuncios-grafico" style="height: 320px;"><canvas id="anuncios-chart" data-eje="Mes" role="img" aria-label="Evolución mensual del precio medio de anuncio"></canvas></div>
+        <!-- datos-grafico:anuncios-chart -->
+        <details class="chart-data">
+            <summary>Ver los datos del gráfico en tabla</summary>
+            <div class="chart-data-scroll"><table>
+                <caption>Evolución mensual del precio medio de anuncio</caption>
+                <thead><tr><th>Mes</th><th>Precio medio de anuncio (€)</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">oct 26</th><td>68.250</td></tr>
+                <tr><th scope="row">nov 26</th><td>107.000</td></tr>
+                <tr><th scope="row">dic 26</th><td>99.000</td></tr>
+                </tbody>
+            </table></div>
+        </details>
+        <!-- /datos-grafico:anuncios-chart -->
                 <p class="anuncios-leyenda" id="anuncios-leyenda"><i class="up"></i>Tramo al alza <i class="down"></i>Tramo a la baja <span id="anuncios-muestra"></span></p>
                 <div class="anuncios-prog" id="anuncios-prog"></div>
                 <p class="anuncios-nota" id="anuncios-nota"></p>
@@ -293,9 +320,34 @@
                                 <th>Veredicto de Inversión</th>
                             </tr>
                         </thead>
-                        <tbody id="price-table-body"></tbody>
+                        <tbody id="price-table-body">
+                            <tr data-id="911-g"><td>911 (Classic)</td><td>G-Model</td><td>1974</td><td>25.000</td><td>55.000</td><td>65.000</td><td class="price-up">75.000 ▲</td><td>Apreciación constante. Inversión sólida.</td></tr>
+                            <tr data-id="993"><td>911 (Classic)</td><td>993</td><td>1994</td><td>70.000</td><td>80.000</td><td>100.000</td><td class="price-up">120.000 ▲</td><td>Fuerte apreciación. El último "air-cooled".</td></tr>
+                            <tr data-id="911-996"><td>911</td><td>996</td><td>1998</td><td>85.000</td><td>22.000</td><td>28.000</td><td class="price-up">35.000 ▲</td><td>Tocó fondo. Ahora en fase de apreciación.</td></tr>
+                            <tr data-id="911-997-2"><td>911</td><td>997.2</td><td>2009</td><td>105.000</td><td>65.000</td><td>70.000</td><td class="price-up">72.000 ▲</td><td>Muy estable. Retiene valor excepcionalmente bien.</td></tr>
+                            <tr data-id="911-991"><td>911</td><td>991.1</td><td>2012</td><td>104.300</td><td>90.000</td><td>85.000</td><td class="price-down">82.000 ▼</td><td>Depreciación suave. Valor muy sólido.</td></tr>
+                            <tr data-id="boxster-986"><td>Cayman/Boxster</td><td>986</td><td>1996</td><td>50.000</td><td>10.000</td><td>12.000</td><td class="price-up">14.000 ▲</td><td>Asequible y empezando a subir. Punto de entrada.</td></tr>
+                            <tr data-id="cayman-987-2"><td>Cayman/Boxster</td><td>987.2</td><td>2009</td><td>65.000</td><td>40.000</td><td>45.000</td><td class="price-up">48.000 ▲</td><td>Muy buscado por su fiabilidad. Se aprecia lentamente.</td></tr>
+                            <tr data-id="cayenne-955"><td>Cayenne</td><td>955/957</td><td>2003</td><td>75.000</td><td>8000</td><td>6500</td><td class="price-down">5000 ▼</td><td>Depreciación muy fuerte. Coste de compra bajo, mantenimiento alto.</td></tr>
+                            <tr data-id="macan-95b"><td>Macan</td><td>95B.1</td><td>2014</td><td>63.100</td><td>45.000</td><td>38.000</td><td class="price-down">32.000 ▼</td><td>Depreciación estándar para un SUV premium.</td></tr>
+                            <tr data-id="panamera-970"><td>Panamera</td><td>970</td><td>2010</td><td>110.000</td><td>35.000</td><td>28.000</td><td class="price-down">24.000 ▼</td><td>Depreciación significativa. Lujo asequible en el mercado de ocasión.</td></tr>
+                            <tr data-id="taycan-j1"><td>Taycan</td><td>J1</td><td>2020</td><td>108.000</td><td>95.000</td><td>80.000</td><td class="price-down">70.000 ▼</td><td>Depreciación inicial fuerte, típica de los EVs de lujo.</td></tr>
+                            <tr data-id="911-964"><td>911 (Classic)</td><td>964</td><td>1989</td><td>62.000</td><td>70.000</td><td>82.000</td><td class="price-up">95.000 ▲</td><td>Fuerte apreciación; el último 911 clásico que ya montaba dirección asistida y ABS de serie.</td></tr>
+                            <tr data-id="911-997-1"><td>911</td><td>997.1</td><td>2005</td><td>95.000</td><td>48.000</td><td>52.000</td><td class="price-up">58.000 ▲</td><td>Precio de compra atractivo, pero exige presupuestar una inspección de bore scoring antes de comprar.</td></tr>
+                            <tr data-id="911-991-2"><td>911</td><td>991.2</td><td>2016</td><td>110.800</td><td>98.000</td><td>94.000</td><td class="price-down">90.000 ▼</td><td>Depreciación suave; los motores turbo de esta generación dan más potencia sin penalizar mucho la reventa.</td></tr>
+                            <tr data-id="911-992"><td>911</td><td>992</td><td>2019</td><td>120.450</td><td>115.000</td><td>112.000</td><td class="price-down">108.000 ▼</td><td>Depreciación muy suave; el 992.2 híbrido (2024) mantiene firme la demanda del 992.1 de combustión entre los puristas.</td></tr>
+                            <tr data-id="cayman-987-1"><td>Cayman/Boxster</td><td>987.1</td><td>2005</td><td>55.000</td><td>24.000</td><td>21.000</td><td class="price-down">19.000 ▼</td><td>El más económico de entrada, pero el riesgo real de IMS y bore scoring justifica el descuento frente al 987.2.</td></tr>
+                            <tr data-id="cayman-981"><td>Cayman/Boxster</td><td>981</td><td>2013</td><td>57.500</td><td>50.000</td><td>46.000</td><td class="price-down">42.000 ▼</td><td>Buena relación prestaciones/precio si se descarta el bore scoring con un análisis de aceite o boroscopia previa.</td></tr>
+                            <tr data-id="cayman-718"><td>Cayman/Boxster</td><td>718, 4 Cil.</td><td>2017</td><td>60.500</td><td>56.000</td><td>54.000</td><td class="price-down">52.000 ▼</td><td>El motor de 4 cilindros turbo divide opiniones frente al 6 cilindros clásico, lo que frena algo su revalorización.</td></tr>
+                            <tr data-id="cayenne-958"><td>Cayenne</td><td>958</td><td>2011</td><td>85.100</td><td>45.000</td><td>38.000</td><td class="price-down">33.000 ▼</td><td>El usado más recomendable de la gama Cayenne: fiabilidad notable a un precio ya muy accesible.</td></tr>
+                            <tr data-id="panamera-971"><td>Panamera</td><td>971</td><td>2017</td><td>110.900</td><td>70.000</td><td>60.000</td><td class="price-down">52.000 ▼</td><td>Depreciación fuerte, típica de las berlinas de lujo; forma asequible de acceder a un Porsche con mucho equipamiento.</td></tr>
+                            <tr data-id="macan-restyling"><td>Macan</td><td>Restyling</td><td>2019</td><td>66.500</td><td>58.000</td><td>50.000</td><td class="price-down">42.000 ▼</td><td>Depreciación estándar de SUV premium; el diseño trasero con banda LED es el cambio más visible.</td></tr>
+                        </tbody>
                     </table>
                 </div>
+        <!-- descarga:price-table-body -->
+        <p class="dataset-links">Descarga estos datos: <a href="/datos/porsche/precio-segunda-mano-price.csv" download>CSV</a> · <a href="/datos/porsche/precio-segunda-mano-price.json">JSON</a> <span>(21 filas, licencia CC BY 4.0)</span></p>
+        <!-- /descarga:price-table-body -->
             </section>
         </main>
 
@@ -549,6 +601,7 @@
                 data: {
                     labels: datos.map(function (d) { return etiqueta(d.mes); }),
                     datasets: [{
+                        label: 'Precio medio de anuncio (€)',
                         data: datos.map(function (d) { return d.precio; }),
                         fill: 'origin', tension: 0.25, borderWidth: 2.2,
                         pointRadius: datos.map(function (d) { return d.n < MIN_N ? 3 : 0; }),

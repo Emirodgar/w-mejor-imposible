@@ -1,0 +1,29 @@
+﻿Modelo,Generación (Años),Índice Fiabilidad,Fallo Común,Criticidad,Coste Estimado
+911,G-Model (1974-1989),75/100,Fugas de aceite (Motor y Caja),Media,"500 - 3,000"
+911,G-Model (pre-1984),70/100,Tensores de cadena de distribución,Alta,"1,500 - 2,500 (actualización)"
+911,964 (1989-1994),65/100,Fugas de aceite severas (Motor),Alta,"3,000 - 8,000 (re-sellado)"
+911,993 (1995-1998),88/100,Obstrucción de pasos de aire secundario (SAI),Media-Baja,"800 - 2,000"
+911,996 (1998-2004),48/100,Fallo del rodamiento IMS,Crítica,"2,000 - 20,000+"
+911,997.1 (2005-2008),55/100,Rayado de cilindros (Bore Scoring),Crítica,">18,000"
+911,997.2 (2009-2012),92/100,Fallo de bomba de alta presión de combustible (DFI),Alta,"1,000 - 1,800"
+911,991.1 (2012-2015),85/100,Fallos en válvulas de cambio (PDK),Alta,"1,500 - 12,000"
+911,991.1 (2012-2015),78/100,Rayado de cilindros en motores 3.4L/3.8L (9A1),Alta,"15,000 - 22,000 (motor)"
+911,992 (2019-Hoy),96/100,Errores menores de software (PCM),Baja,Garantía
+Boxster/Cayman,986 (1997-2004 ),52/100,Fallo del rodamiento IMS,Crítica,"2,000 - 15,000+"
+Boxster/Cayman,987.1 (2005-2008 ),58/100,IMS / Bore Scoring,Crítica,">15,000"
+Boxster/Cayman,987.2 (2009-2012 ),94/100,Motor 9A1 muy fiable,Baja,N/A
+Boxster/Cayman,981 (2012-2016 ),80/100,Rayado de cilindros en motores 3.4L (D-Chunk),Alta,"10,000 - 20,000 (motor)"
+Boxster/Cayman,718 (982 ) (2017-Hoy),97/100,Acumulación de carbonilla en válvulas,Media-Baja,500 - 900 (limpieza)
+Cayenne,Cayenne 955/957 (2003-2010 ),68/100,Rotura de tuberías de refrigerante,Alta,"800 - 1,500"
+Cayenne,Cayenne 958 (2011-2017 ),88/100,Fallo del motor de la caja transfer,Media,"600 - 1,200"
+Macan,Macan (2014-2018 ),82/100,Fuga de aceite en tapa de distribución,Media,"1,500 - 2,500"
+Macan,Macan I / II con suspensión neumática (2015-2024 ),80/100,Fallo del compresor de suspensión neumática,Media,"700 - 1,500"
+Panamera,Panamera 970 (2010-2016 ),75/100,Fallos en la suspensión neumática,Alta,"1,000 - 2,000 / eje"
+Panamera,Panamera 971 / G2 (2017-2023 ),90/100,Fugas en fuelles de la suspensión neumática,Media,"1,200 - 2,200 / eje"
+Taycan,Taycan (2020-2023 ),92/100,Problemas con batería de 12V y software,Media-Baja,Garantía
+Transaxle,924 (1976-1988 ),68/100,"Corrosión en bajos, subchasis y pasos de rueda",Alta,"2,000 - 6,000 (reparación estructural)"
+Transaxle,944 (1982-1991 ),80/100,Mantenimiento de correas y bomba de agua,Crítica,"800 - 1,500 (preventivo)"
+Transaxle,928 (1978-1995 ),70/100,Complejidad eléctrica,Alta,Variable (muy alto)
+Transaxle,968 (1992-1995 ),85/100,Fallo del sistema Variocam,Alta,"1,500 - 2,500"
+Carrera GT,Carrera GT (2004-2006 ),80/100,Embrague cerámico (PCCC) sensible a la mala praxis,Alta,">30,000 (motor y transaxle fuera)"
+918 Spyder,918 Spyder (2013-2015 ),78/100,Degradación de la batería híbrida y complejidad electrónica,Alta,"Variable (muy alto, piezas de producción muy limitada)"
