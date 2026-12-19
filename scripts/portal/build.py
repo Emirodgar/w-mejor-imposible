@@ -1907,7 +1907,7 @@ def build_marca(m):
                      f'\n        <ul class="dealers">{cards}\n        </ul>\n    </section>')
     # preguntas frecuentes, a partir de los datos
     bout = [r for r in rows if destacado(r)]
-    qa = [(f'¿{"Cuántas" if m["termino"].startswith("tiendas") else "Cuántos"} {m["termino"]} hay en España?',
+    qa = [(f'¿{"Cuántas" if m["termino"].startswith(("tiendas", "boutiques")) else "Cuántos"} {m["termino"]} hay en España?',
            f'{n} en {nc} ciudades: ' + '; '.join(f'{c} ({len(por_ciudad[c])})' for c in ciudades) + '.')]
     if bout and len(bout) < n:
         qa.append((f'¿Dónde hay {m["tipo_plural"]} en España?',

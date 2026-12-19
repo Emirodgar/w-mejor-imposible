@@ -4,7 +4,7 @@
     "hub_crumb": "Marcas",
     "hub_eyebrow": "Boutiques y distribuidores oficiales",
     "hub_lead": "Las tiendas oficiales de cada marca en España, ciudad por ciudad, con dirección y teléfono.",
-    "hub_desc": "Dónde comprar Rolex, Patek Philippe, Hermès o Chanel en España: boutiques y distribuidores oficiales por ciudad, con dirección y teléfono.",
+    "hub_desc": "Dónde comprar Rolex, Patek Philippe, Cartier, Hermès, Chanel o Louis Vuitton en España: boutiques y distribuidores oficiales por ciudad, con dirección y teléfono.",
     "n_tiendas": "{n} tiendas en {c} ciudades",
     "en_ciudad": "{m} en {c}",
     "todas": "Todas",
@@ -31,7 +31,10 @@
       "termino": "distribuidores oficiales de Rolex",
       "tipo_tienda": "Boutique Rolex",
       "tipo_plural": "boutiques Rolex",
-      "fuente": {"nombre": "localizador oficial de Rolex", "url": "https://www.rolex.com/es/store-locator/spain"},
+      "fuente": {
+        "nombre": "localizador oficial de Rolex",
+        "url": "https://www.rolex.com/es/store-locator/spain"
+      },
       "consultado": "2026-12-19",
       "nota": "Rolex no vende relojes nuevos por internet: la compra se hace en uno de estos distribuidores. Las boutiques Rolex también las gestionan joyerías (Grassy, Tous, Rabat, Ideal, Relojería Alemana)."
     },
@@ -46,9 +49,30 @@
       "termino": "puntos de venta oficiales de Patek Philippe",
       "tipo_tienda": "Boutique Patek Philippe",
       "tipo_plural": "boutiques Patek Philippe",
-      "fuente": {"nombre": "localizador oficial de Patek Philippe", "url": "https://www.patek.com/en/points-of-sale/europe/spain"},
+      "fuente": {
+        "nombre": "localizador oficial de Patek Philippe",
+        "url": "https://www.patek.com/en/points-of-sale/europe/spain"
+      },
       "consultado": "2026-12-19",
       "nota": "Las dos boutiques de la marca las gestionan joyerías españolas: Suárez en Madrid y Unión Suiza en Barcelona."
+    },
+    {
+      "slug": "cartier",
+      "marca": "Cartier",
+      "titulo": "Tiendas Cartier en España: boutiques en Madrid, Barcelona y Palma",
+      "h1": "Tiendas Cartier en España",
+      "eyebrow": "Boutiques Cartier",
+      "lead": "Cartier tiene cuatro boutiques propias en España: dos en Madrid (Serrano y Galería Canalejas), una en el Passeig de Gràcia de Barcelona y otra en la plaza de Cort de Palma.",
+      "desc": "Las {n} boutiques Cartier de España: Serrano 74 y Galería Canalejas en Madrid, Passeig de Gràcia 82 en Barcelona y plaza de Cort 12 en Palma. Dirección y teléfono.",
+      "termino": "boutiques Cartier",
+      "tipo_tienda": "Boutique Cartier",
+      "tipo_plural": "boutiques Cartier",
+      "fuente": {
+        "nombre": "localizador oficial de Cartier",
+        "url": "https://stores.cartier.com/en_es/spain"
+      },
+      "consultado": "2026-12-19",
+      "nota": "El localizador de Cartier solo recoge sus boutiques propias."
     },
     {
       "slug": "hermes",
@@ -61,7 +85,10 @@
       "termino": "tiendas Hermès",
       "tipo_tienda": "Boutique Hermès",
       "tipo_plural": "boutiques Hermès",
-      "fuente": {"nombre": "localizador oficial de Hermès", "url": "https://www.hermes.com/es/es/find-store/espana/"},
+      "fuente": {
+        "nombre": "localizador oficial de Hermès",
+        "url": "https://www.hermes.com/es/es/find-store/espana/"
+      },
       "consultado": "2026-12-19",
       "nota": "Los bolsos Birkin y Kelly no se venden en la tienda online de Hermès."
     },
@@ -76,9 +103,30 @@
       "termino": "tiendas Chanel",
       "tipo_tienda": "Boutique Chanel",
       "tipo_plural": "boutiques Chanel",
-      "fuente": {"nombre": "localizador oficial de Chanel", "url": "https://www.chanel.com/es/storelocator/"},
+      "fuente": {
+        "nombre": "localizador oficial de Chanel",
+        "url": "https://www.chanel.com/es/storelocator/"
+      },
       "consultado": "2026-12-19",
       "nota": "Los perfumes y el maquillaje de Chanel se venden además en grandes almacenes y perfumerías; aquí solo se recogen las tiendas de moda, bolsos, relojería y joyería."
+    },
+    {
+      "slug": "louis-vuitton",
+      "marca": "Louis Vuitton",
+      "titulo": "Tiendas Louis Vuitton en España: Madrid, Barcelona, Marbella, Palma e Ibiza",
+      "h1": "Tiendas Louis Vuitton en España",
+      "eyebrow": "Boutiques Louis Vuitton",
+      "lead": "Louis Vuitton vende en España en boutiques propias de Madrid, Barcelona, Marbella, Palma e Ibiza, y en dos espacios dentro de El Corte Inglés (Castellana en Madrid y Diagonal en Barcelona).",
+      "desc": "Las {n} tiendas Louis Vuitton de España: Serrano, Canalejas y El Corte Inglés Castellana en Madrid; Passeig de Gràcia y Diagonal en Barcelona; Marbella, Palma e Ibiza.",
+      "termino": "tiendas Louis Vuitton",
+      "tipo_tienda": "Boutique Louis Vuitton",
+      "tipo_plural": "boutiques Louis Vuitton",
+      "fuente": {
+        "nombre": "localizador oficial de Louis Vuitton",
+        "url": "https://uk.louisvuitton.com/eng-gb/stores/spain"
+      },
+      "consultado": "2026-12-19",
+      "nota": "Todas las tiendas comparten el teléfono de atención al cliente de Louis Vuitton España (+34 913 75 30 70). La cita en tienda se pide desde la web de la marca."
     }
   ]
 }

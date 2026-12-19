@@ -1,6 +1,6 @@
 {
   "actualizado": "2026-12-19",
-  "nota": "Boutiques y distribuidores oficiales de grandes marcas en España. Rolex, Patek Philippe y Chanel, según sus localizadores oficiales (19-dic-2026); el resto, de webs oficiales, prensa y guías.",
+  "nota": "Boutiques y distribuidores oficiales de grandes marcas en España. Rolex, Patek Philippe, Chanel, Cartier y Louis Vuitton, según sus localizadores oficiales (19-dic-2026); el resto, de webs oficiales, prensa y guías.",
   "tiendas": [
     {
       "id": "lv-madrid-serrano",
@@ -9,17 +9,17 @@
       "nombre": "Louis Vuitton Madrid Serrano",
       "direccion": "Calle de Serrano 66, 28001 Madrid",
       "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Louis Vuitton",
       "fuentes": [
-        "https://us.louisvuitton.com/eng-us/point-of-sale/spain/louis-vuitton-madrid-serrano",
-        "https://uk.louisvuitton.com/eng-gb/stores/spain"
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-madrid-serrano"
       ],
       "busqueda": "Calle de Serrano 66 Madrid",
       "telefono": "+34 913 75 30 70",
       "coordenadas": {
         "lat": 40.42964,
-        "lon": -3.68688
+        "lon": -3.68685
       },
-      "geo_fuente": "Louis Vuitton, 66, Calle de Serrano, Castellana, Salamanca, Madrid, Comunidad de Madrid, 2"
+      "geo_fuente": "louisvuitton.com"
     },
     {
       "id": "lv-madrid-canalejas",
@@ -28,16 +28,17 @@
       "nombre": "Louis Vuitton Galería Canalejas",
       "direccion": "Plaza de Canalejas 1, 28014 Madrid",
       "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Louis Vuitton",
       "fuentes": [
-        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-madrid-galeria-canalejas",
-        "https://uk.louisvuitton.com/eng-gb/stores/spain"
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-madrid-galeria-canalejas"
       ],
       "busqueda": "Plaza de Canalejas 1 Madrid",
+      "telefono": "+34 913 75 30 70",
       "coordenadas": {
-        "lat": 40.41662,
-        "lon": -3.70046
+        "lat": 40.41673,
+        "lon": -3.70074
       },
-      "geo_fuente": "Plaza de Canalejas, Sol, Centro, Madrid, Comunidad de Madrid, 28014, España"
+      "geo_fuente": "louisvuitton.com"
     },
     {
       "id": "lv-barcelona-pg",
@@ -45,17 +46,18 @@
       "ciudad": "Barcelona",
       "nombre": "Louis Vuitton Passeig de Gràcia",
       "direccion": "Passeig de Gràcia 71, 08008 Barcelona",
-      "estado": "por verificar: el número no coincide entre fuentes",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Louis Vuitton",
       "fuentes": [
-        "https://uk.louisvuitton.com/eng-gb/stores/spain"
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-barcelona-paseo-de-gracia"
       ],
       "busqueda": "Passeig de Gràcia 71 Barcelona",
-      "notas": "La web oficial indica el número 71 y otra fuente el 80; la boutique principal estuvo en reformas.",
+      "telefono": "+34 913 75 30 70",
       "coordenadas": {
-        "lat": 41.3935,
-        "lon": 2.16274
+        "lat": 41.39328,
+        "lon": 2.16246
       },
-      "geo_fuente": "71, Passeig de Gràcia (lateral Llobregat), la Dreta de l'Eixample, l'Eixample, Barcelona, "
+      "geo_fuente": "louisvuitton.com"
     },
     {
       "id": "lv-marbella-banus",
@@ -64,15 +66,17 @@
       "nombre": "Louis Vuitton Puerto Banús",
       "direccion": "Muelle Ribera, Casa N, 29660 Marbella",
       "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Louis Vuitton",
       "fuentes": [
-        "https://uk.louisvuitton.com/eng-gb/stores/spain"
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-puerto-banus"
       ],
-      "busqueda": "Puerto Banús, Marbella",
+      "busqueda": "Muelle Ribera Marbella",
+      "telefono": "+34 913 75 30 70",
       "coordenadas": {
-        "lat": 36.4889,
-        "lon": -4.95295
+        "lat": 36.4892,
+        "lon": -4.95006
       },
-      "geo_fuente": "Puerto Banús, Calle José Saramago, Nueva Andalucía, San Pedro Alcántara, Marbella, Costa d"
+      "geo_fuente": "louisvuitton.com"
     },
     {
       "id": "lv-palma-born",
@@ -81,15 +85,17 @@
       "nombre": "Louis Vuitton Palma",
       "direccion": "Passeig des Born 19, 07012 Palma",
       "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Louis Vuitton",
       "fuentes": [
-        "https://uk.louisvuitton.com/eng-gb/stores/spain"
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-palma-de-mallorca"
       ],
       "busqueda": "Passeig des Born 19 Palma",
+      "telefono": "+34 913 75 30 70",
       "coordenadas": {
-        "lat": 39.56983,
-        "lon": 2.64622
+        "lat": 39.56972,
+        "lon": 2.64623
       },
-      "geo_fuente": "19, Passeig des Born, La Llotja - Born, Canamunt, Districte Centre, Palma, Illes Balears, "
+      "geo_fuente": "louisvuitton.com"
     },
     {
       "id": "hermes-madrid-ortega",
@@ -215,18 +221,19 @@
       "marca": "Cartier",
       "ciudad": "Madrid",
       "nombre": "Cartier Serrano",
-      "direccion": "Calle Serrano 74, 28006 Madrid",
+      "direccion": "Calle de Serrano 74, 28006 Madrid",
       "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Cartier",
       "fuentes": [
-        "https://stores.cartier.com/spain/madrid/madrid/c/-serrano,-74"
+        "https://stores.cartier.com/en_es/spain/madrid/madrid/c/-serrano,-74"
       ],
       "busqueda": "Calle de Serrano 74 Madrid",
-      "notas": "El listado oficial anunció cierre por reformas hasta el 31 de marzo de 2026.",
+      "telefono": "+34 914 14 24 58",
       "coordenadas": {
-        "lat": 40.43068,
-        "lon": -3.68671
+        "lat": 40.43063,
+        "lon": -3.68656
       },
-      "geo_fuente": "74, Calle de Serrano, Castellana, Salamanca, Madrid, Comunidad de Madrid, 28006, España"
+      "geo_fuente": "stores.cartier.com"
     },
     {
       "id": "cartier-madrid-canalejas",
@@ -235,15 +242,17 @@
       "nombre": "Cartier Galería Canalejas",
       "direccion": "Plaza de Canalejas 1, 28014 Madrid",
       "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Cartier",
       "fuentes": [
         "https://stores.cartier.com/en_es/spain/madrid/madrid/plaza-canalejas,-1"
       ],
       "busqueda": "Plaza de Canalejas 1 Madrid",
+      "telefono": "+34 911 14 80 36",
       "coordenadas": {
-        "lat": 40.41662,
-        "lon": -3.70046
+        "lat": 40.41686,
+        "lon": -3.70053
       },
-      "geo_fuente": "Plaza de Canalejas, Sol, Centro, Madrid, Comunidad de Madrid, 28014, España"
+      "geo_fuente": "stores.cartier.com"
     },
     {
       "id": "cartier-barcelona-pg",
@@ -251,16 +260,18 @@
       "ciudad": "Barcelona",
       "nombre": "Cartier Passeig de Gràcia",
       "direccion": "Passeig de Gràcia 82, 08008 Barcelona",
-      "estado": "contrastado en varias fuentes (prensa)",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Cartier",
       "fuentes": [
-        "https://forbes.es/empresas/180651/cartier-inaugura-su-emblematica-boutique-de-paseo-de-gracia-de-barcelona/"
+        "https://stores.cartier.com/en_es/spain/cataluna/barcelona/paseo-de-gracia,-82"
       ],
       "busqueda": "Passeig de Gràcia 82 Barcelona",
+      "telefono": "+34 938 00 26 30",
       "coordenadas": {
-        "lat": 41.39439,
-        "lon": 2.16263
+        "lat": 41.39444,
+        "lon": 2.1627
       },
-      "geo_fuente": "82, Passeig de Gràcia (lateral Besòs), la Dreta de l'Eixample, l'Eixample, Barcelona, Barc"
+      "geo_fuente": "stores.cartier.com"
     },
     {
       "id": "rolex-madrid-castellana",
@@ -610,26 +621,6 @@
         "lon": -5.99511
       },
       "geo_fuente": "Plaza Nueva, El Arenal, Casco Antiguo, Sevilla, Andalucía, España"
-    },
-    {
-      "id": "lv-bilbao-gran-via",
-      "marca": "Louis Vuitton",
-      "ciudad": "Bilbao",
-      "nombre": "Louis Vuitton Bilbao Gran Vía",
-      "direccion": "Gran Vía de Don Diego López de Haro 42, 48011 Bilbao",
-      "estado": "por verificar: fuentes antiguas",
-      "fuentes": [
-        "https://www.mystore411.com/store/view/10283971/Spain/Louis-Vuitton-(LV)-Bilbao",
-        "https://fashionunited.es/v1/columns/louis-vuitton-en-bilbao/2008120511582"
-      ],
-      "busqueda": "Gran Vía 42, Bilbao",
-      "telefono": "+34 944 356 122",
-      "notas": "Las fuentes son antiguas y un directorio no la lista; conviene confirmarla antes de ir.",
-      "coordenadas": {
-        "lat": 43.26353,
-        "lon": -2.93661
-      },
-      "geo_fuente": "42, On Diego Lopez Haroko kale nagusia, Abando, Bilbao, Bizkaia, Euskadi, 48011, España"
     },
     {
       "id": "rolex-sevilla-cronometro",
@@ -1529,6 +1520,101 @@
         "lon": -3.70046
       },
       "geo_fuente": "aproximada: Galería Canalejas (la tienda da a la calle de Sevilla)"
+    },
+    {
+      "id": "cartier-palma-cort",
+      "marca": "Cartier",
+      "ciudad": "Palma",
+      "nombre": "Cartier Palma",
+      "direccion": "Plaça de Cort 12, 07001 Palma",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Cartier",
+      "fuentes": [
+        "https://stores.cartier.com/en_es/spain/balearic-islands/palma-de-mallorca/placa-de-cort,-12"
+      ],
+      "busqueda": "Plaça de Cort 12 Palma",
+      "telefono": "+34 971 71 56 55",
+      "coordenadas": {
+        "lat": 39.56976,
+        "lon": 2.65008
+      },
+      "geo_fuente": "stores.cartier.com"
+    },
+    {
+      "id": "lv-madrid-eci-castellana",
+      "marca": "Louis Vuitton",
+      "ciudad": "Madrid",
+      "nombre": "Louis Vuitton El Corte Inglés Castellana",
+      "direccion": "El Corte Inglés, Calle Raimundo Fernández Villaverde 65, planta baja, 28003 Madrid",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "En El Corte Inglés",
+      "fuentes": [
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-madrid-el-corte-ingles-castellana"
+      ],
+      "busqueda": "El Corte Inglés Madrid",
+      "telefono": "+34 913 75 30 70",
+      "coordenadas": {
+        "lat": 40.44662,
+        "lon": -3.69332
+      },
+      "geo_fuente": "louisvuitton.com"
+    },
+    {
+      "id": "lv-barcelona-eci-diagonal",
+      "marca": "Louis Vuitton",
+      "ciudad": "Barcelona",
+      "nombre": "Louis Vuitton El Corte Inglés Diagonal",
+      "direccion": "El Corte Inglés, Avinguda Diagonal 617, 08028 Barcelona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "En El Corte Inglés",
+      "fuentes": [
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-barcelona-el-corte-ingles"
+      ],
+      "busqueda": "El Corte Inglés Barcelona",
+      "telefono": "+34 913 75 30 70",
+      "coordenadas": {
+        "lat": 41.38782,
+        "lon": 2.12808
+      },
+      "geo_fuente": "louisvuitton.com"
+    },
+    {
+      "id": "lv-marbella-club",
+      "marca": "Louis Vuitton",
+      "ciudad": "Marbella",
+      "nombre": "Louis Vuitton Marbella Club",
+      "direccion": "Bulevar Príncipe Alfonso de Hohenlohe s/n, 29602 Marbella",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Louis Vuitton",
+      "fuentes": [
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-marbella-club"
+      ],
+      "busqueda": "Bulevar Príncipe Alfonso de Hohenlohe s/n Marbella",
+      "telefono": "+34 913 75 30 70",
+      "coordenadas": {
+        "lat": 36.508,
+        "lon": -4.916
+      },
+      "geo_fuente": "louisvuitton.com"
+    },
+    {
+      "id": "lv-ibiza-marina",
+      "marca": "Louis Vuitton",
+      "ciudad": "Ibiza",
+      "nombre": "Louis Vuitton Ibiza",
+      "direccion": "Marina Ibiza, Paseo Juan Carlos I 20, 07800 Ibiza",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Louis Vuitton",
+      "fuentes": [
+        "https://uk.louisvuitton.com/eng-gb/point-of-sale/spain/louis-vuitton-ibiza"
+      ],
+      "busqueda": "Marina Ibiza Ibiza",
+      "telefono": "+34 913 75 30 70",
+      "coordenadas": {
+        "lat": 38.91472,
+        "lon": 1.44356
+      },
+      "geo_fuente": "louisvuitton.com"
     }
   ]
 }
