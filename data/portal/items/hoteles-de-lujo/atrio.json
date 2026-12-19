@@ -170,5 +170,47 @@
         "https://www.elespanol.com/viajes/hoteles/20251212/gran-habitacion-atrio-hotel-estrellas-michelin-caceres-palacio-obras-goya-piano-wagner/1003744039349_0.html"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para una escapada gastronómica de una noche en pareja: dormir y cenar en el restaurante de tres estrellas Michelin de Toño Pérez, dentro de la parte antigua de Cáceres."
+      },
+      "diferencia": {
+        "es": "Es el único hotel de España con tres Llaves y tres estrellas Michelin a la vez. Es muy pequeño, 14 habitaciones más 11 en el Palacio Paredes Saavedra, y su bodega es conocida por las añadas antiguas de vinos europeos."
+      },
+      "no_ideal": [
+        {
+          "es": "Para vacaciones de varios días con piscina: las de la azotea son pequeñas."
+        },
+        {
+          "es": "Si no se va a cenar en el restaurante, que es la razón principal del viaje."
+        },
+        {
+          "es": "Si se quiere aparcar en la puerta: el casco antiguo es empinado y conviene dejar el coche al aparcacoches."
+        }
+      ],
+      "epoca": {
+        "es": "El restaurante abre todos los días, de 13:30 a 15:00 y de 20:30 a 22:00, sin días de cierre publicados. El plan es la cena: conviene reservar mesa a la vez que la habitación."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/abadia-retuerta-ledomaine",
+          "motivo": {
+            "es": "La misma combinación de mesa y vino con más actividades y spa, para dos o tres noches; tres Llaves."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/molino-de-alcuneza",
+          "motivo": {
+            "es": "Otra casa pequeña a la que se va sobre todo a comer: restaurante con una estrella Michelin en 2026 y 17 habitaciones, con precio mucho más bajo."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://guide.michelin.com/es/es/extremadura/caceres/restaurante/atrio"
+      ]
+    }
   ]
 }

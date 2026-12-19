@@ -187,5 +187,41 @@
         "https://hotelsforkings.com/best/top-20-madrid-hotels/mandarin-oriental-ritz-madrid"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para una celebración o un viaje cultural en Madrid: está frente al Museo del Prado y la vida social del hotel (el té del Palm Court, el Jardín, Deessa) forma parte de la estancia."
+      },
+      "diferencia": {
+        "es": "Es el hotel de Madrid con tres Llaves Michelin del ranking: el Ritz que impulsó Alfonso XIII en 1910, restaurado y reabierto en 2021 con 153 habitaciones. Frente al Four Seasons, a unos 700 metros en línea recta, es más clásico y ceremonioso; el Four Seasons tiene más spa y más ambiente de azotea."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca un ambiente relajado e informal."
+        },
+        {
+          "es": "Si se reserva la categoría de entrada esperando amplitud: es pequeña para su precio, desde 2.100 € la noche en mayo de 2027."
+        },
+        {
+          "es": "Si el plan depende del Jardín: algún evento privado lo cierra sin mucho aviso."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/four-seasons-madrid",
+          "motivo": {
+            "es": "Más moderno, con el spa urbano más grande que anuncia el propio hotel y terraza en la azotea; dos Llaves."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/hotel-orfila",
+          "motivo": {
+            "es": "Un palacete del siglo XIX en el centro, mucho más pequeño y tranquilo, con jardín propio."
+          }
+        }
+      ]
+    }
   ]
 }

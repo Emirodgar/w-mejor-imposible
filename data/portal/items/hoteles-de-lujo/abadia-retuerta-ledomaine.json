@@ -229,5 +229,48 @@
         "https://culturviajes.org/tour/escapada-abadia-retuerta-ledomaine/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para una escapada de vino, gastronomía y bienestar de dos o tres noches, o una ocasión especial. También para viajar con perro, en algunas habitaciones."
+      },
+      "diferencia": {
+        "es": "Un monasterio del siglo XII con 30 habitaciones entre viñedos junto al Duero, tres Llaves Michelin, mayordomía las 24 horas, helipuerto propio y la posibilidad de reservarlo entero. Es el único hotel del ranking con helipuerto confirmado."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se mira mucho el precio: desde 790 € la noche en mayo de 2027, y las catas y visitas privadas se pagan aparte."
+        },
+        {
+          "es": "Para una sola noche: las actividades piden al menos dos."
+        },
+        {
+          "es": "Si se quiere ciudad a pie: Valladolid queda a unos 30 minutos en coche."
+        }
+      ],
+      "epoca": {
+        "es": "Cierra del 13 de diciembre de 2026 al 10 de febrero de 2027. La vendimia, que en 2026 empezó a mediados de agosto, es cuando la bodega tiene más vida, con visitas con cata y tratamientos de spa ligados a la uva. El bar Calicata solo abre en verano."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/terra-dominicata",
+          "motivo": {
+            "es": "Hotel con bodega propia en el Priorat, solo para adultos y con un precio de entrada mucho más bajo; tres Llaves."
+          }
+        },
+        {
+          "ref": "hoteles-de-lujo/torre-del-marques",
+          "motivo": {
+            "es": "Finca con olivos, viñedos y spa en el Matarraña, más pequeña y aislada; tres Llaves."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://abadia-retuerta.com/",
+        "https://www.vinetur.com/20260818105746/abadia-retuerta-arranca-la-vendimia-bajo-el-impulso-de-su-30-aniversario.html"
+      ]
+    }
   ]
 }

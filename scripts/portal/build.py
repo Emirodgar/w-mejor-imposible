@@ -532,6 +532,50 @@ def atr_block(it, ld_obj):
     return html_, qa
 
 
+ED = load('editorial.json')  # bloque «¿Es para ti?» de las fichas (solo en español)
+
+
+def ed_block(it):
+    """Sección «¿Es para ti?»: para quién, qué lo diferencia, cuándo no, mejor época y alternativas.
+    Lista acumulativa de lecturas fechadas en `editorial`; se publica la más reciente. Solo en español.
+    Devuelve (html, [(pregunta, respuesta)], fuentes)."""
+    grupo = ATR['categorias'].get(it['categoria'])
+    if LANG != 'es' or not grupo or grupo not in ED['grupos'] or not it.get('editorial'):
+        return '', [], []
+    ed, q, name = max(it['editorial'], key=lambda x: x['revisado']), ED['grupos'][grupo], it['nombre']
+    html_, qa = '', []
+    for k in ('para_quien', 'diferencia', 'no_ideal', 'epoca', 'alternativas'):
+        v = ed.get(k)
+        if not v:
+            continue
+        pregunta = q[k].format(n=name)
+        if k == 'no_ideal':
+            lis = ''.join(f'\n            <li>{e(t(x))}</li>' for x in v)
+            cuerpo, resp = f'\n        <ul class="guia-lista">{lis}\n        </ul>', ' '.join(t(x) for x in v)
+        elif k == 'alternativas':
+            alts = [(ITEMS[a['ref']], t(a['motivo'])) for a in v if a['ref'] in ITEMS]
+            lis = ''.join(f'\n            <li><a href="{item_url(x["id"])}">{e(x["nombre"])}</a> ({e(x["lugar"])}). {e(m)}</li>' for x, m in alts)
+            cuerpo = f'\n        <ul class="guia-lista">{lis}\n        </ul>'
+            resp = ' '.join(f'{x["nombre"]} ({x["lugar"]}): {m}' for x, m in alts)
+        else:
+            cuerpo, resp = f'\n        <p>{e(t(v))}</p>', t(v)
+        html_ += f'\n        <h3>{e(pregunta)}</h3>{cuerpo}'
+        qa.append((pregunta, resp))
+    if not html_:
+        return '', [], []
+    fuentes = ed.get('fuentes', [])
+    pie = e(ED['revisado'].format(f=fmt_fecha(ed['revisado'])))
+    por_dominio = {}  # cada dominio una vez, con la primera URL citada
+    for f_ in fuentes:
+        por_dominio.setdefault(dominio_corto(f_), f_)
+    if por_dominio:
+        pie = (e(ED['fuentes']) + ' ' + ', '.join(f'<a href="{e(x)}" rel="noopener">{e(d_)}</a>'
+                                                  for d_, x in por_dominio.items()) + '. ' + pie)
+    html_ = (f'\n    <section class="wrap prose ed" id="eleccion">\n        <h2>{e(ED["titulo"])}</h2>{html_}'
+             f'\n        <p class="dat-src">{pie}</p>\n    </section>')
+    return html_, qa, fuentes
+
+
 LISTAS = load('listas.json')
 ES_ONLY = set()  # rutas que solo existen en español (sin hreflang ni sitemap en otros idiomas)
 
@@ -1638,7 +1682,9 @@ def build_item(ref):
         if op.get('fuentes'):
             op_src = (f'\n        <p class="op-src">{e(ui("op.sources"))} ' + ', '.join(
                 f'<a href="{e(x)}" rel="noopener">{e(dominio_corto(x))}</a>' for x in op['fuentes']) + '</p>')
-        para = f'\n        <h3>{e(ui("op.who"))}</h3>\n        <p>{e(t(op["para_quien"]))}</p>' if op.get('para_quien') else ''
+        # si la ficha tiene «¿Es para ti?» (en español), el «para quién» va allí y no se repite aquí
+        ed_quien = LANG == 'es' and any(x.get('para_quien') for x in it.get('editorial', []))
+        para = f'\n        <h3>{e(ui("op.who"))}</h3>\n        <p>{e(t(op["para_quien"]))}</p>' if op.get('para_quien') and not ed_quien else ''
         op_block = (f'\n    <section class="wrap prose op" id="opiniones">\n        <h2>{e(ui("op.title"))}</h2>'
                     f'\n        <p class="op-meta">{e(meta)}</p>\n        <p>{e(t(op["resumen"]))}</p>'
                     f'{op_list("op.highlights", op.get("destacan"))}{op_list("op.tips", op.get("consejos"))}'
@@ -1656,6 +1702,13 @@ def build_item(ref):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a + ''.join(' ' + (h if h.startswith('http') else SITE + h) for _, h in links)}}
             for q, a, links in qa]
         page_node["citation"] = list(dict.fromkeys((it.get('fuentes') or []) + op.get('fuentes', [])))
+    # «¿Es para ti?»: sus preguntas van al FAQPage (el texto ya está visible en el bloque, no se repite abajo)
+    ed_html, ed_qa, ed_src = ed_block(it)
+    if ed_qa:
+        faq_ld["mainEntity"] = [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}}
+                                for q_, a_ in ed_qa] + faq_ld["mainEntity"]
+        if ed_src:
+            page_node["citation"] = list(dict.fromkeys(page_node.get("citation", []) + ed_src))
     ctx_block = ''
     if it.get('contexto'):
         paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in it['contexto'])
@@ -1670,7 +1723,7 @@ def build_item(ref):
         <p class="lead-text">{e(why)}</p>
         <p class="item-spec">{e(spec)}</p>{rank_line}
         {save_btn(it['id'])}
-    </section>{photo}{ctx_block}{dat_block}{op_block}
+    </section>{photo}{ctx_block}{ed_html}{dat_block}{op_block}
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>

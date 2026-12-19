@@ -197,5 +197,49 @@
         "https://www.aspiretravelclub.co.uk/reviews/review-belmond-la-residencia"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas, aniversarios y amantes del arte y del senderismo por la sierra de Tramuntana."
+      },
+      "diferencia": {
+        "es": "Una villa de los siglos XVI y XVII en la ladera de la Tramuntana, sobre Deià, con 67 habitaciones, una villa y una suite con piscina privada. Tiene spa con piscina interior y exterior y club infantil para niños de 4 a 12 años."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quiere playa a pie: la Cala de Deià está a unos diez minutos en coche."
+        },
+        {
+          "es": "Con movilidad reducida: hay muchas cuestas y escaleras."
+        },
+        {
+          "es": "Si se necesita atención en español al reservar: algunos clientes cuentan que solo les atendieron en inglés."
+        }
+      ],
+      "epoca": {
+        "es": "Cierra en invierno y reabre el 16 de marzo de 2027. Con niños, mejor de mayo a septiembre: es cuando funciona el club infantil, de 4 a 12 años. Para el verano de 2027 el hotel anuncia una cala privada con acceso al mar."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/four-seasons-formentor",
+          "motivo": {
+            "es": "En el norte de Mallorca, con playa delante y club infantil gratuito: mejor para familias."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/mas-de-torrent",
+          "motivo": {
+            "es": "Masía del siglo XVIII en el Empordà, pensada para amantes del arte, con spa de unos 600 m² y habitaciones con piscina privada."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://belmond.com/hotels/europe/mallorca/deia/belmond-la-residencia",
+        "https://www.belmond.com/hotels/europe/mallorca/deia/belmond-la-residencia/about",
+        "https://www.hospitalitynet.org/news/4135988/belmond-unveils-its-2027-vision-for-slow-luxury-setting-the-standard-for-how-legends-are-reimagined"
+      ]
+    }
   ]
 }

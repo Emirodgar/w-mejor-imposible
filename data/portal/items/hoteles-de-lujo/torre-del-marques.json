@@ -187,5 +187,47 @@
         "https://www.thehotelguru.com/hotel/torre-del-marques-aragon"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas que buscan naturaleza, spa y una escapada tranquila en el Matarraña turolense."
+      },
+      "diferencia": {
+        "es": "Una casa del siglo XVIII con 18 habitaciones en una finca de unas 130 hectáreas de olivos, almendros y viñedos, con bodega y un spa que se puede reservar en privado. Las habitaciones no tienen televisión."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca ocio o vida nocturna."
+        },
+        {
+          "es": "Para varios días con niños pequeños: hay pocas actividades infantiles y el spa es para mayores de 16 años, salvo en horario reservado."
+        },
+        {
+          "es": "Sin coche: está a unas tres horas de Barcelona y de Valencia y el último tramo es una pista forestal."
+        }
+      ],
+      "epoca": {
+        "es": "Hace una pausa en Navidad y vuelve a abrir el 26 de diciembre de 2026, a tiempo para Nochevieja. La web no anuncia otros cierres y la piscina exterior está climatizada."
+      },
+      "alternativas": [
+        {
+          "ref": "alojamientos-historicos/la-torre-del-visco",
+          "motivo": {
+            "es": "Casa del siglo XV en el mismo Matarraña, con finca ecológica, 16 habitaciones y precio más bajo; admite mascotas."
+          }
+        },
+        {
+          "ref": "hoteles-de-lujo/terra-dominicata",
+          "motivo": {
+            "es": "Hotel con bodega en el Priorat, solo para adultos y con spa al aire libre; tres Llaves."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.hoteltorredelmarques.com/"
+      ]
+    }
   ]
 }

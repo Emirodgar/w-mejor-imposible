@@ -124,8 +124,37 @@ def check_atributos():
     return out
 
 
+def check_editorial():
+    """Valida el bloque "editorial" («¿Es para ti?») de las fichas."""
+    out = []
+    es = lambda x: isinstance(x, dict) and bool(x.get('es'))
+    for ref, it in build.ITEMS.items():
+        for n, ed in enumerate(it.get('editorial', [])):
+            tag = f'{ref}.editorial[{n}]'
+            if build.ATR['categorias'].get(it['categoria']) not in build.ED['grupos']:
+                out.append(f'{tag}: la categoría {it["categoria"]} no tiene textos en editorial.json')
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(ed.get('revisado', ''))):
+                out.append(f'{tag}: revisado {ed.get("revisado")!r} (AAAA-MM-DD)')
+            for k in ('para_quien', 'diferencia', 'epoca'):
+                if k in ed and not es(ed[k]):
+                    out.append(f'{tag}.{k}: debe ser {{"es": ...}}')
+            if 'no_ideal' in ed and not (isinstance(ed['no_ideal'], list) and all(es(x) for x in ed['no_ideal'])):
+                out.append(f'{tag}.no_ideal: debe ser una lista de {{"es": ...}}')
+            for a in ed.get('alternativas', []):
+                if a.get('ref') not in build.ITEMS or a.get('ref') == ref:
+                    out.append(f'{tag}.alternativas: ref {a.get("ref")!r} no existe o es la propia ficha')
+                if not es(a.get('motivo')):
+                    out.append(f'{tag}.alternativas: falta motivo en {a.get("ref")!r}')
+            if not all(str(x).startswith('http') for x in ed.get('fuentes', [])):
+                out.append(f'{tag}.fuentes: deben ser URL')
+            extra = set(ed) - {'revisado', 'para_quien', 'diferencia', 'no_ideal', 'epoca', 'alternativas', 'fuentes'}
+            if extra:
+                out.append(f'{tag}: campos desconocidos {sorted(extra)}')
+    return out
+
+
 def main():
-    problems = check_atributos()
+    problems = check_atributos() + check_editorial()
     pages = {}
     for lang in build.PUBLISHED:
         for path in build.PAGE_PATHS:

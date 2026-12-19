@@ -192,5 +192,48 @@
         "https://www.countryandtownhouse.com/travel/hotel-review-mandarin-oriental-barcelona"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas que buscan ciudad, compras y gastronomía en el Passeig de Gràcia. También para viajar con mascota."
+      },
+      "diferencia": {
+        "es": "Cinco estrellas Forbes Travel Guide en 2026, el único hotel con spa de Barcelona con esa categoría según esa guía. Interiores de Patricia Urquiola, spa con piscina cubierta de 12 metros y traslado privado desde El Prat si se pide con antelación."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quiere piscina de resort: la de la azotea es pequeña."
+        },
+        {
+          "es": "Si se reserva la categoría más básica: varios huéspedes la encuentran oscura y pequeña."
+        },
+        {
+          "es": "Si se busca un spa silencioso: hay quejas por niños en la zona de aguas."
+        }
+      ],
+      "epoca": {
+        "es": "La terraza Terrat y la piscina de la azotea son de temporada y cierran en invierno: quien quiera usarlas debe ir entre la primavera y el principio del otoño y confirmar las fechas con el hotel, que no las publica. El resto del hotel funciona igual todo el año."
+      },
+      "alternativas": [
+        {
+          "ref": "alojamientos-historicos/hotel-neri",
+          "motivo": {
+            "es": "Palacios de los siglos XII y XVIII en el Barrio Gótico, con 22 habitaciones y piscina en la azotea; precio más bajo."
+          }
+        },
+        {
+          "ref": "hoteles-de-lujo/mandarin-oriental-ritz-madrid",
+          "motivo": {
+            "es": "Lo mismo en Madrid con la misma cadena: hotel urbano histórico frente al Prado, con tres Llaves."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://therooftopguide.com/rooftop-bars-in-barcelona/mandarin-oriental-barcelona.html",
+        "https://www.therooftopguide.com/rooftop-pools/best-rooftop-pools-at-hotels-in-barcelona.html"
+      ]
+    }
   ]
 }

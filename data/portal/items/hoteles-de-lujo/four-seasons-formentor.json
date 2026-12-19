@@ -186,5 +186,48 @@
         "https://tillytravels.com/resorts/four-seasons-mallorca-formentor/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para familias y parejas que quieren un resort de playa en un paisaje excepcional con servicio de gran cadena."
+      },
+      "diferencia": {
+        "es": "Es un hotel de 1929 en la península de Formentor, con playa delante y muelle privado, renovado y reabierto en 2024 por Four Seasons. Hay habitaciones con piscina de inmersión en la terraza y un club infantil gratuito de 10:00 a 17:00."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca la atmósfera histórica del antiguo Formentor."
+        },
+        {
+          "es": "Si se quiere una playa tranquila en verano: es pública y se llena de visitantes."
+        },
+        {
+          "es": "Con un presupuesto ajustado: desde 1.840 € la noche en mayo de 2027, y comidas, spa y traslados pueden cobrarse aparte."
+        }
+      ],
+      "epoca": {
+        "es": "Abre por temporada: en 2026 reabrió el 18 de marzo, y las fechas de 2027 conviene confirmarlas con el hotel. El restaurante de playa abre a mediodía desde el 1 de mayo y por la noche desde el 15. De mediados de mayo a mediados de octubre la carretera de la península tiene restricciones de tráfico de día y en verano la playa se llena: los huéspedes recomiendan sobre todo mayo y septiembre."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/marbella-club-hotel",
+          "motivo": {
+            "es": "El otro gran resort de playa del ranking, con villas con piscina propia y club infantil diario."
+          }
+        },
+        {
+          "ref": "hoteles-de-lujo/la-residencia-deia",
+          "motivo": {
+            "es": "También en Mallorca, en la sierra de Tramuntana: más íntimo y con arte, pero sin playa a pie."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.majorcadailybulletin.com/holiday/hotels/2026/02/23/140431/four-seasons-resort-mallorca-set-reopen-march-with-major-wellness-upgrade-and-new-dining-experiences.html",
+        "https://www.breakingtravelnews.com/news/article/four-seasons-resort-mallorca-at-formentor-brings-new-highlights-in-its-2026/"
+      ]
+    }
   ]
 }

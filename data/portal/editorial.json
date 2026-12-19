@@ -1,0 +1,22 @@
+{
+  "_doc": "Bloque «¿Es para ti?» de las fichas (solo en español). Cada ficha lleva el campo `editorial`: lista acumulativa de lecturas fechadas; se publica la más reciente y las anteriores no se borran. Campos de una lectura: revisado (AAAA-MM-DD), para_quien, diferencia, no_ideal (lista), epoca, alternativas (lista de {ref, motivo}), fuentes (URL). Textos en {\"es\": ...}. Las respuestas se apoyan en datos publicados en el portal o en las fuentes citadas: nada de servicios «típicos» supuestos.",
+  "titulo": "¿Es para ti?",
+  "fuentes": "Fuentes de las fechas y condiciones:",
+  "revisado": "Revisado el {f}.",
+  "grupos": {
+    "alojamiento": {
+      "para_quien": "¿Para quién es especialmente recomendable {n}?",
+      "diferencia": "¿Qué diferencia a {n} de otros hoteles de lujo?",
+      "no_ideal": "¿Cuándo no es {n} la mejor elección?",
+      "epoca": "¿Cuál es la mejor época para alojarse en {n}?",
+      "alternativas": "¿Qué alternativas parecidas hay a {n}?"
+    },
+    "restaurante": {
+      "para_quien": "¿Para quién es especialmente recomendable {n}?",
+      "diferencia": "¿Qué diferencia a {n} de otros restaurantes de alta cocina?",
+      "no_ideal": "¿Cuándo no es {n} la mejor elección?",
+      "epoca": "¿Cuál es la mejor época para ir a {n}?",
+      "alternativas": "¿Qué alternativas parecidas hay a {n}?"
+    }
+  }
+}

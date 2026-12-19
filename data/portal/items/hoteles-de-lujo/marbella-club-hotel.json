@@ -211,5 +211,49 @@
         "https://www.mrandmrssmith.com/luxury-hotels/marbella-club"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para familias con niños y para quien busca el glamour clásico de la Costa del Sol con playa delante."
+      },
+      "diferencia": {
+        "es": "Bungalós y villas dentro del hotel, algunas de hasta 620 m² y con piscina propia, junto a la playa de la Milla de Oro. Tiene club infantil todos los días (de 4 a 12 años) y un Thalasso Spa con piscina de agua de mar."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quiere calma absoluta: en algunas habitaciones se oyen fiestas y eventos."
+        },
+        {
+          "es": "Con movilidad reducida: caminos irregulares y un recinto laberíntico."
+        },
+        {
+          "es": "Para una escapada corta en julio o agosto: suele pedir un mínimo de tres noches."
+        }
+      ],
+      "epoca": {
+        "es": "Funciona fuera del verano: el restaurante de playa abre todo el año, el club infantil todos los días y las piscinas están climatizadas a 27-29 °C. Julio y agosto son temporada alta, con estancias mínimas más largas; en otoño el hotel celebra una fiesta de la vendimia (el 17 de octubre en 2026)."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/four-seasons-formentor",
+          "motivo": {
+            "es": "Resort de playa en Mallorca con club infantil gratuito y habitaciones con piscina de inmersión."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/la-fonda-heritage-hotel",
+          "motivo": {
+            "es": "Si se prefiere el casco antiguo de Marbella a la playa: 20 habitaciones en edificios del siglo XVI y precio mucho más bajo."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.marbellaclub.com/faq",
+        "https://www.marbellaclub.com/",
+        "https://www.marbellaclub.com/media-centre/summer-happenings-2026-a-season-of-culture-craft-and-coastal-living"
+      ]
+    }
   ]
 }

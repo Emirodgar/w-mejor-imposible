@@ -177,5 +177,41 @@
         "https://www.countryandtownhouse.com/travel/four-seasons-madrid-review/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para una escapada urbana con gastronomía, spa y compras en el centro de Madrid, también con niños: ofrece cuidado infantil."
+      },
+      "diferencia": {
+        "es": "El spa: más de 1.450 m² en cuatro plantas con piscina interior de 14 metros. Ocupa siete edificios históricos del complejo Canalejas, con 200 habitaciones, conexión directa con la Galería Canalejas y la Dani Brasserie en la azotea."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quieren vistas desde la habitación: muchas no tienen vistas ni balcón."
+        },
+        {
+          "es": "Con un presupuesto ajustado: es el más caro de los hoteles del ranking con precio publicado, desde 2.945 € la noche en mayo de 2027."
+        },
+        {
+          "es": "Si se buscan zonas comunes tranquilas: la azotea y los salones atraen a muchos visitantes que no se alojan."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/mandarin-oriental-ritz-madrid",
+          "motivo": {
+            "es": "El clásico de Madrid frente al Prado, con tres Llaves y un ambiente más ceremonioso."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/hotel-orfila",
+          "motivo": {
+            "es": "Un palacete del siglo XIX con jardín, mucho más pequeño y discreto, en el centro de Madrid."
+          }
+        }
+      ]
+    }
   ]
 }

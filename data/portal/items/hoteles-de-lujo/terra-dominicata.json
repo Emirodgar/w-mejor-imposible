@@ -205,5 +205,47 @@
         "https://wanderlog.com/place/details/2501205/terra-dominicata-hotel--winery"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas que buscan desconexión y vino en el Priorat. Es solo para adultos: no admite menores de 14 años."
+      },
+      "diferencia": {
+        "es": "Tres Llaves Michelin con el precio más bajo de los hoteles del ranking que lo publican: desde 340 € la noche con desayuno en mayo de 2027. Tiene bodega propia, 26 habitaciones en dos edificios históricos y un spa al aire libre entre olivos que se reserva en privado por parejas."
+      },
+      "no_ideal": [
+        {
+          "es": "Para familias con niños menores de 14 años o para viajar con mascota: no se admiten."
+        },
+        {
+          "es": "Para estancias largas buscando variedad en la mesa: la carta es corta."
+        },
+        {
+          "es": "Sin coche: la carretera es estrecha y con curvas, y no hay otra forma práctica de llegar."
+        }
+      ],
+      "epoca": {
+        "es": "La web no anuncia cierres de temporada. La terraza del restaurante solo se usa cuando el tiempo lo permite y en verano varios huéspedes se quejan de moscas y avispas en la terraza y la piscina, así que primavera y otoño son mejores para disfrutar del exterior."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/abadia-retuerta-ledomaine",
+          "motivo": {
+            "es": "Vino y monasterio junto al Duero, con más servicios (mayordomía, helipuerto) y precio más alto; admite perros en algunas habitaciones."
+          }
+        },
+        {
+          "ref": "hoteles-de-lujo/torre-del-marques",
+          "motivo": {
+            "es": "Finca con viñedos y spa en el Matarraña, a unas tres horas de Barcelona; tres Llaves."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.terradominicata.com/"
+      ]
+    }
   ]
 }
