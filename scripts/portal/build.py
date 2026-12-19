@@ -35,6 +35,7 @@ DATA = os.path.join(ROOT, 'data', 'portal')
 SITE = 'https://mejorimposible.es'
 HOME = '/'                 # la portada del portal vive en la raíz; la guía Porsche está en /porsche/
 NOINDEX = False            # True mantiene el portal como borrador (noindex)
+NOINDEX_PATHS = {'/buscar/', '/mi-viaje/'}  # herramientas sin contenido propio: noindex, follow y fuera del sitemap
 LANGS = [('es', 'ES'), ('en', 'EN'), ('fr', 'FR'), ('de', 'DE'), ('pt', 'PT'), ('it', 'IT')]
 PUBLISHED = ['es', 'en', 'fr', 'de', 'pt', 'it']   # idiomas que se generan y aparecen en el selector
 LANG = 'es'
@@ -355,12 +356,13 @@ def ld(*objs):
 
 def page(path, title, desc, lds, body):
     """path: ruta de la página en español (con barra inicial); sirve para canonical, hreflang y selector de idioma."""
-    if path not in PAGES:
+    if path not in PAGES and path not in NOINDEX_PATHS:
         PAGES.append(path)
     if len(title) > 65:  # los títulos largos pierden la marca para no cortarse en los resultados
         title = title.replace(' · Mejor Imposible', '')
     robots = ('    <!-- Borrador del nuevo portal: no indexar hasta sustituir a index.html -->\n'
-              '    <meta name="robots" content="noindex, nofollow">') if NOINDEX else ''
+              '    <meta name="robots" content="noindex, nofollow">') if NOINDEX else (
+        '    <meta name="robots" content="noindex, follow">' if path in NOINDEX_PATHS else '')
     rep = {'@@L@@': LANG, '@@TITLE@@': e(title), '@@DESC@@': e(desc), '@@ROBOTS@@': robots, '@@LINKS@@': head_links(path),
            '@@LD@@': ld(*lds, *entity_nodes()), '@@HOME@@': u(HOME), '@@DEST@@': u('/destinos/'), '@@SEARCH@@': u('/buscar/'), '@@TRIP@@': u('/mi-viaje/'), '@@N_TRIP@@': e(ui('nav.trip')), '@@N_SEARCH@@': e(ui('nav.search')), '@@METHOD@@': u('/metodologia/'), '@@CHANGES@@': u('/novedades/'), '@@EVENTS@@': u('/eventos/'), '@@N_EVENTS@@': e(ui('nav.events')), '@@GUIDES@@': u('/guias/'), '@@N_GUIDES@@': e(ui('nav.guides')), '@@N_CHANGES@@': e(ui('nav.changes')),
            '@@ARIA_MAIN@@': e(ui('aria.main')), '@@ARIA_LANG@@': e(ui('aria.lang')), '@@ARIA_FOOT@@': e(ui('aria.footer')),
@@ -522,6 +524,9 @@ def atr_block(it, ld_obj):
     if en_listas:
         lks = ', '.join(f'<a href="{u("/listas/" + x["slug"] + "/")}">{e(x["corto"].lower())}</a>' for x in en_listas)
         lst = f'\n        <p>{e(LISTAS["textos"]["en_ficha"])}: {lks}.</p>'
+    # precio comprobado (menú o noche): se compara con el índice de precios del observatorio
+    if any(isinstance((it['atributos'].get(k) or {}).get('valor'), dict) for k in ('precio_menu', 'precio_noche')):
+        lst += f'\n        <p>{e(tx["indice_txt"])} <a href="/observatorio/indice-de-precios/">{e(OBS["indice"]["titulo"])}</a>.</p>'
     html_ = (f'\n    <section class="wrap prose dat" id="datos">\n        <h2>{e(tx["titulo"])}</h2>'
              f'\n        <div class="guia-tabla dat-tabla">\n            <table>\n                <tbody>{rows}'
              f'\n                </tbody>\n            </table>\n        </div>'
@@ -718,7 +723,7 @@ def build_listas_home():
     items_ld = {"@type": "ItemList", "name": T['titulo'], "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "url": SITE + u('/listas/' + x['slug'] + '/'), "name": x['titulo']} for i, x in enumerate(LISTAS_PUB)]}
     lds = [webpage('CollectionPage', path, T['titulo'], trim(T['lead'])), items_ld, bc_ld(crumb)]
-    write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(T['lead']), lds, body))
+    write(path + 'index.html', page(path, f'{T.get("titulo_seo") or T["titulo"]} · Mejor Imposible', trim(T['lead']), lds, body))
 
 
 # ---------------- Observatorio, datos abiertos y prensa (solo en español) ----------------
@@ -1464,7 +1469,7 @@ def build_rank(slug):
         <h2 id="rest-h">{e(ui('rank.rest_h', last=len(entries)))}</h2>
         <ol class="compact-list">{restli}
         </ol>
-    </section>
+    </section>{guias_block(guias_rel(cat=slug, limite=6))}
 {others_html(slug)}
     <section class="wrap prose ev-faq" id="preguntas">
         <h2>{e(ui("ev.page.faq"))}</h2>{faq_html}
@@ -1481,7 +1486,7 @@ def build_rank(slug):
 </main>
 '''
     write(f'/ranking/{slug}/index.html', page(
-        f'/ranking/{slug}/', f'{h1} · Mejor Imposible', ui('rank.desc', h1=h1), [itemlist, faq_ld, bc_ld(crumb)], body))
+        f'/ranking/{slug}/', f'{(c.get("titulo_seo") or {}).get(LANG) or h1} · Mejor Imposible', ui('rank.desc', h1=h1), [itemlist, faq_ld, bc_ld(crumb)], body))
 
 
 # ---------------- Planes ----------------
@@ -1930,7 +1935,7 @@ def build_item(ref):
         <p class="lead-text">{e(why)}</p>
         <p class="item-spec">{e(spec)}</p>{rank_line}
         {save_btn(it['id'])}
-    </section>{photo}{ctx_block}{ed_html}{dat_block}{op_block}
+    </section>{photo}{ctx_block}{ed_html}{dat_block}{op_block}{guias_block(guias_rel(cat=cat, ref=ref))}
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>
@@ -2099,7 +2104,7 @@ def build_tiendas():
         <p class="lead-text">{e(ui('shop.lead'))}</p>
         <div class="chips left" role="group" aria-label="{e(ui('dir.filter_aria'))}">{chips}</div>
     </section>
-{sections}
+{sections}{guias_block(guias_rel(cat='compras-de-lujo', limite=1))}
     <section class="wrap method">
         <div class="box">
             <div>
@@ -2221,6 +2226,7 @@ def build_marca(m):
         <p>{e(m['nota'])}</p>
         <p class="dat-src">{pie}</p>
     </section>
+{guias_block(guias_rel(cat='compras-de-lujo', limite=1))}
     <section class="wrap prose ev-faq" id="preguntas">
         <h2>{e(MT['faq'])}</h2>{faq_html}
     </section>
@@ -2517,6 +2523,16 @@ def build_dest(d):
         links += f'\n            <a href="{u("/motor/marcas/")}?ciudad={d["concesionarios"]}">{e(ui("dest.guide.dealers"))}</a>'
     if links:
         extra += f'\n        <p class="label">{e(ui("dest.guide.more"))}</p>\n        <nav class="chips" aria-label="{e(ui("dest.guide.more"))}">{links}\n        </nav>'
+    # próximos eventos del destino y guías prácticas que lo citan (enlazado interno hacia eventos y guías)
+    hoy = datetime.date.today().isoformat()
+    evs_d = sorted((x for x in load('eventos.json')['eventos'] if x.get('publicar') and x.get('destino') == d['slug'] and fin_evento(x) >= hoy),
+                   key=lambda x: x.get('inicio') or x.get('mes_aprox') or '')
+    ev_html = ''
+    if evs_d:
+        li = ''.join(f'\n            <li><a href="{u("/eventos/" + x["id"] + "/")}">{e(x["nombre"])}</a> <span class="muted">{e(fechas_evento(x))} · {e(tr(x["lugar"]))}</span></li>' for x in evs_d[:8])
+        ev_html = (f'\n    <section class="wrap prose" id="eventos">\n        <h2>{e(ui("dest.guide.events", n=name))}</h2>\n        <ul class="guia-lista">{li}\n        </ul>'
+                   f'\n        <p><a href="{u("/eventos/")}">{e(ui("nav.events"))} <span aria-hidden="true">→</span></a></p>\n    </section>')
+    sections += ev_html + guias_block(guias_rel(dest=d['slug'], limite=8))
     mp = (f'<div class="map live" id="plan-map" role="region" aria-label="{e(ui("dest.guide.map_aria", n=name))}" '
           f'data-points="{e(json.dumps(pts, ensure_ascii=False))}"></div>') if pts else ''
     about = ''
@@ -2528,6 +2544,8 @@ def build_dest(d):
     path = f'/destinos/{d["slug"]}/'
     crumb = [(ui('crumb.home'), u(HOME)), (ui('dest.h1'), u('/destinos/')), (name, None)]
     title = ui('dest.guide.title', n=name)
+    if len(title) > 65:  # destinos de nombre largo («Marbella y la Costa del Sol»): versión corta
+        title = ui('dest.guide.title_short', n=name)
     desc = ui('dest.guide.desc', n=name)
     body = f'''
 {crumbs(crumb)}
@@ -3117,7 +3135,7 @@ def build_evento(x):
         <h2>{e(ui("ev.page.facts"))}</h2>
         <dl class="ev-facts">{facts}
         </dl>{guide}
-    </section>{about}{book}
+    </section>{about}{book}{guias_block(guias_rel(evento=x['id']))}
     <section class="wrap prose ev-faq" id="preguntas">
         <h2>{e(ui("ev.page.faq"))}</h2>{faq_html}
     </section>
@@ -3151,6 +3169,33 @@ def cargar_guias():
     return [g for g in gs if g.get('publicar', True) and (LANG == 'es' or not g.get('solo_es'))]
 
 
+_GUIAS_CACHE = {}
+
+
+def guias_rel(cat=None, ref=None, dest=None, evento=None, limite=3):
+    """Guías que declaran esta ficha, categoría, destino o evento en sus «relacionados» (enlazado inverso).
+    Primero las que nombran la ficha, luego categoría/evento y por último destino; dentro, en el orden de las guías."""
+    if LANG not in _GUIAS_CACHE:
+        _GUIAS_CACHE[LANG] = cargar_guias()
+    out = []
+    for g in _GUIAS_CACHE[LANG]:
+        r = g.get('relacionados', {})
+        s = ((4 if ref and ref in r.get('fichas', []) else 0) + (2 if cat and cat in r.get('rankings', []) else 0)
+             + (2 if evento and evento in r.get('eventos', []) else 0) + (1 if dest and dest in r.get('destinos', []) else 0))
+        if s:
+            out.append((-s, g))
+    out.sort(key=lambda x: x[0])
+    return [g for _, g in out][:limite]
+
+
+def guias_block(gs, ident='guias'):
+    """Sección con enlaces a guías prácticas: título de la guía como ancla y su resumen como contexto."""
+    if not gs:
+        return ''
+    li = ''.join(f'\n            <li><a href="{u("/guias/" + g["slug"] + "/")}">{e(tr(g["titulo"]))}</a>: {e(trim(tr(g["resumen"]), 160))}</li>' for g in gs)
+    return f'\n    <section class="wrap prose" id="{ident}">\n        <h2>{e(ui("guide.rel_h"))}</h2>\n        <ul class="guia-lista">{li}\n        </ul>\n    </section>'
+
+
 def build_guias():
     gs = cargar_guias()
     cards = ''.join(
@@ -3175,7 +3220,7 @@ def build_guias():
 '''
     lds = [webpage('CollectionPage', path, ui('guide.h1'), ui('guide.lead')), {"@type": "ItemList", "name": ui('guide.h1'), "numberOfItems": len(gs),
            "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + u('/guias/' + g['slug'] + '/'), "name": tr(g['titulo'])} for i, g in enumerate(gs)]}, bc_ld(crumb)]
-    write(path + 'index.html', page(path, f'{ui("guide.h1")} · Mejor Imposible', ui('guide.lead'), lds, body))
+    write(path + 'index.html', page(path, f'{ui("guide.title")} · Mejor Imposible', ui('guide.lead'), lds, body))
 
 
 def build_guia(g):
@@ -3190,6 +3235,9 @@ def build_guia(g):
     # precios
     filas = g.get('precios', {}).get('filas', [])
     precios = ''
+    idx_link = ''
+    if LANG == 'es' and set(g.get('relacionados', {}).get('rankings', [])) & {'restaurantes', 'hoteles-de-lujo', 'alojamientos-historicos'}:
+        idx_link = f'\n        <p>{e(OBS["indice"]["guia_txt"])} <a href="/observatorio/indice-de-precios/">{e(OBS["indice"]["titulo"])}</a>.</p>'
     if filas:
         rows = ''
         for f in filas:
@@ -3210,7 +3258,7 @@ def build_guia(g):
                 </tbody>
             </table>
         </div>{nota}
-        <p class="muted">{e(ui("guide.disclaimer"))}</p>
+        <p class="muted">{e(ui("guide.disclaimer"))}</p>{idx_link}
     </section>'''
 
     # pasos

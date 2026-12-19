@@ -19,7 +19,8 @@
   "q": "¿Qué servicios tiene {n}?",
   "a": "{l}",
   "precio_uno": "{d} €",
-  "precio_rango": "De {d} a {h} €"
+  "precio_rango": "De {d} a {h} €",
+  "indice_txt": "Para situar este precio frente al de otros restaurantes y hoteles con tarifa oficial comprobada, consulta el"
  },
  "categorias": {
   "hoteles-de-lujo": "alojamiento",

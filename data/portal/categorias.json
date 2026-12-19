@@ -101,6 +101,9 @@
     "titulo": {
       "es": "Las 10 mejores mesas de España"
     },
+    "titulo_seo": {
+      "es": "Los mejores restaurantes de lujo y alta cocina de España"
+    },
     "nombre_placeholder": {
       "es": "[Nombre del restaurante]"
     },
@@ -495,6 +498,9 @@
     },
     "titulo": {
       "es": "Los 12 mejores clubes de España"
+    },
+    "titulo_seo": {
+      "es": "Los mejores clubes nocturnos y discotecas exclusivas de España"
     },
     "nombre_placeholder": {
       "es": "[Nombre del club]"

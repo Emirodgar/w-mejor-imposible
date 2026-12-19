@@ -186,7 +186,7 @@ def main():
                 json.loads(raw)
             except ValueError as ex:
                 problems.append(f'{name}: JSON-LD inválido ({ex})')
-        if build.NOINDEX != ('noindex' in p.robots):
+        if (build.NOINDEX or path in build.NOINDEX_PATHS) != ('noindex' in p.robots):
             problems.append(f'{name}: robots={p.robots!r} no coincide con NOINDEX={build.NOINDEX}')
         want = {c: SITE + build.prefix(c) + path for c in build.PUBLISHED}
         want['x-default'] = SITE + path

@@ -680,12 +680,12 @@
   "it": "Elenco dei concessionari ufficiali Ferrari, Lamborghini, Aston Martin, Bentley, Rolls-Royce e McLaren in Spagna, per città."
  },
  "home.title": {
-  "es": "Mejor Imposible · Solo lo mejor de España en lujo",
-  "en": "Mejor Imposible · Only the best of Spain in luxury",
-  "fr": "Mejor Imposible · Le meilleur de l'Espagne, rien d'autre",
-  "de": "Mejor Imposible · Nur das Beste Spaniens im Luxus",
-  "pt": "Mejor Imposible · Só o melhor de Espanha em luxo",
-  "it": "Mejor Imposible · Solo il meglio della Spagna nel lusso"
+  "es": "Lujo en España: hoteles, restaurantes y experiencias exclusivas",
+  "en": "Luxury in Spain: hotels, restaurants and exclusive experiences",
+  "fr": "Luxe en Espagne : hôtels, restaurants et expériences exclusives",
+  "de": "Luxus in Spanien: Hotels, Restaurants und exklusive Erlebnisse",
+  "pt": "Luxo em Espanha: hotéis, restaurantes e experiências exclusivas",
+  "it": "Lusso in Spagna: hotel, ristoranti ed esperienze esclusive"
  },
  "home.desc": {
   "es": "Rankings de los mejores hoteles, campos de golf, restaurantes, casas, bodegas, spas, yates y motor de España. Pocos, elegidos y ordenados.",
@@ -1216,12 +1216,20 @@
   "it": "Guida alla destinazione"
  },
  "dest.guide.title": {
-  "es": "{n}: lo mejor del lujo",
-  "en": "{n}: the best of luxury",
-  "fr": "{n} : le meilleur du luxe",
-  "de": "{n}: das Beste an Luxus",
-  "pt": "{n}: o melhor do luxo",
-  "it": "{n}: il meglio del lusso"
+  "es": "{n} de lujo: hoteles, restaurantes, compras y experiencias",
+  "en": "Luxury {n}: hotels, restaurants, shopping and experiences",
+  "fr": "{n} de luxe : hôtels, restaurants, shopping et expériences",
+  "de": "Luxus in {n}: Hotels, Restaurants, Shopping und Erlebnisse",
+  "pt": "{n} de luxo: hotéis, restaurantes, compras e experiências",
+  "it": "{n} di lusso: hotel, ristoranti, shopping ed esperienze"
+ },
+ "dest.guide.title_short": {
+  "es": "{n} de lujo: hoteles, restaurantes y compras",
+  "en": "Luxury {n}: hotels, dining and shopping",
+  "fr": "{n} de luxe : hôtels, restaurants et shopping",
+  "de": "Luxus in {n}: Hotels, Restaurants, Shopping",
+  "pt": "{n} de luxo: hotéis, restaurantes e compras",
+  "it": "{n} di lusso: hotel, ristoranti e shopping"
  },
  "dest.guide.desc": {
   "es": "Los mejores hoteles, restaurantes, golf, spas y más en {n}, según nuestros rankings.",
@@ -2142,6 +2150,30 @@
   "de": "Was wir noch nicht prüfen konnten",
   "pt": "O que ainda não conseguimos verificar",
   "it": "Ciò che non abbiamo ancora potuto verificare"
+ },
+ "guide.title": {
+  "es": "Guías de lujo en España: precios, reservas y experiencias",
+  "en": "How to book and what it costs",
+  "fr": "Comment réserver et combien ça coûte",
+  "de": "Buchen und was es kostet",
+  "pt": "Como reservar e quanto custa",
+  "it": "Come prenotare e quanto costa"
+ },
+ "guide.rel_h": {
+  "es": "Guías para prepararlo",
+  "en": "Guides to plan it",
+  "fr": "Guides pour le préparer",
+  "de": "Ratgeber zur Planung",
+  "pt": "Guias para o preparar",
+  "it": "Guide per organizzarlo"
+ },
+ "dest.guide.events": {
+  "es": "Próximos eventos en {n}",
+  "en": "Upcoming events in {n}",
+  "fr": "Prochains événements à {n}",
+  "de": "Kommende Veranstaltungen in {n}",
+  "pt": "Próximos eventos em {n}",
+  "it": "Prossimi eventi a {n}"
  },
  "guide.related": {
   "es": "Más en el portal",
