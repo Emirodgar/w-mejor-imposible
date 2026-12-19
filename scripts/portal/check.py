@@ -181,8 +181,39 @@ def check_voces():
     return out
 
 
+def check_agencias():
+    """Valida el bloque "agencias" («Quién vende aquí») de las fichas."""
+    out = []
+    fecha = lambda x: bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(x or '')))
+    es = lambda x: isinstance(x, dict) and bool(x.get('es'))
+    for ref, it in build.ITEMS.items():
+        for n, a in enumerate(it.get('agencias', [])):
+            tag = f'{ref}.agencias[{n}]'
+            if not fecha(a.get('alta')):
+                out.append(f'{tag}: alta {a.get("alta")!r} (AAAA-MM-DD)')
+            if not str(a.get('nombre', '')).strip():
+                out.append(f'{tag}: falta nombre')
+            if a.get('tipo') not in build.AG['tipos']:
+                out.append(f'{tag}.tipo: {a.get("tipo")!r} ({" | ".join(build.AG["tipos"])})')
+            if not str(a.get('web', '')).startswith('https://'):
+                out.append(f'{tag}.web: debe ser una url https')
+            for k in ('oficina', 'nota'):
+                if not es(a.get(k)):
+                    out.append(f'{tag}.{k}: debe ser {{"es": ...}}')
+            if 'desde' in a and not (isinstance(a['desde'], int) and 1800 < a['desde'] < 2100):
+                out.append(f'{tag}.desde: {a["desde"]!r} (año)')
+            if not a.get('fuentes'):
+                out.append(f'{tag}: faltan fuentes')
+            if 'baja' in a and (not fecha(a['baja']) or not es(a.get('motivo_baja'))):
+                out.append(f'{tag}: una baja necesita fecha AAAA-MM-DD y motivo_baja {{"es": ...}}')
+            extra = set(a) - {'alta', 'nombre', 'tipo', 'web', 'oficina', 'desde', 'nota', 'fuentes', 'baja', 'motivo_baja'}
+            if extra:
+                out.append(f'{tag}: campos desconocidos {sorted(extra)}')
+    return out
+
+
 def main():
-    problems = check_atributos() + check_editorial() + check_voces()
+    problems = check_atributos() + check_editorial() + check_voces() + check_agencias()
     pages = {}
     for lang in build.PUBLISHED:
         for path in build.PAGE_PATHS:

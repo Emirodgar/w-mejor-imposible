@@ -611,6 +611,38 @@ def voces_block(it):
     return html_, (VO['pregunta'].format(n=it['nombre']), ' '.join(resp))
 
 
+
+AG = load('agencias.json')  # bloque «Quién vende aquí» de las fichas de casas de lujo (solo en español)
+
+
+def agencias_block(it):
+    """Sección «Quién vende aquí»: agencias, consultoras y asesores del comprador comprobados en la zona.
+    Lista acumulativa `agencias`; se publican las que no tienen `baja`, por tipo y orden alfabético. Solo en español.
+    Devuelve (html, (pregunta, respuesta) o None)."""
+    if LANG != 'es' or not it.get('agencias'):
+        return '', None
+    vivas = [a for a in it['agencias'] if not a.get('baja')]
+    if not vivas:
+        return '', None
+    html_, resp = '', []
+    for tipo, titulo in AG['tipos'].items():
+        grupo = sorted((a for a in vivas if a['tipo'] == tipo), key=lambda a: a['nombre'].lower())
+        if not grupo:
+            continue
+        nota_t = AG['tipo_nota'].get(tipo)
+        lis = ''
+        for a in grupo:
+            meta = ' · '.join(x for x in (t(a['oficina']), AG['desde'].format(a=a['desde']) if a.get('desde') else '') if x)
+            lis += (f'\n            <li><a href="{e(a["web"])}" rel="noopener nofollow">{e(a["nombre"])}</a>. {e(t(a["nota"]))}'
+                    f'\n                <span class="ag-meta">{e(meta)}</span></li>')
+            resp.append(f'{a["nombre"]}: {t(a["nota"])}')
+        html_ += (f'\n        <h3>{e(titulo)}</h3>' + (f'\n        <p class="ag-nota">{e(nota_t)}</p>' if nota_t else '')
+                  + f'\n        <ul class="guia-lista ag-lista">{lis}\n        </ul>')
+    ult = max(a['alta'] for a in vivas)
+    html_ = (f'\n    <section class="wrap prose agencias" id="agencias">\n        <h2>{e(AG["titulo"])}</h2>'
+             f'\n        <p class="ag-intro">{e(AG["intro"])} {e(AG["comprobado"].format(f=fmt_fecha(ult)))}</p>{html_}\n    </section>')
+    return html_, (AG['pregunta'].format(n=it['nombre']), ' '.join(resp))
+
 LISTAS = load('listas.json')
 ES_ONLY = set()  # rutas que solo existen en español (sin hreflang ni sitemap en otros idiomas)
 
@@ -1962,6 +1994,13 @@ def build_item(ref):
         faq_ld["mainEntity"] = faq_ld["mainEntity"][:len(ed_qa)] + [
             {"@type": "Question", "name": vo_qa[0], "acceptedAnswer": {"@type": "Answer", "text": vo_qa[1]}}
         ] + faq_ld["mainEntity"][len(ed_qa):]
+    # «Quién vende aquí»: su pregunta va al FAQPage, detrás de la de las voces
+    ag_html, ag_qa = agencias_block(it)
+    if ag_qa:
+        n_ = len(ed_qa) + (1 if vo_qa else 0)
+        faq_ld["mainEntity"] = faq_ld["mainEntity"][:n_] + [
+            {"@type": "Question", "name": ag_qa[0], "acceptedAnswer": {"@type": "Answer", "text": ag_qa[1]}}
+        ] + faq_ld["mainEntity"][n_:]
     ctx_block = ''
     if it.get('contexto'):
         paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in it['contexto'])
@@ -1976,7 +2015,7 @@ def build_item(ref):
         <p class="lead-text">{e(why)}</p>
         <p class="item-spec">{e(spec)}</p>{rank_line}
         {save_btn(it['id'])}
-    </section>{photo}{ctx_block}{ed_html}{vo_html}{dat_block}{op_block}{guias_block(guias_rel(cat=cat, ref=ref))}
+    </section>{photo}{ctx_block}{ed_html}{vo_html}{ag_html}{dat_block}{op_block}{guias_block(guias_rel(cat=cat, ref=ref))}
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>

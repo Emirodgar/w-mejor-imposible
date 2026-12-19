@@ -52,5 +52,54 @@
     {
       "es": "Datos del ranking de idealista de las 10 casas más caras a la venta (agosto de 2026), que recoge ofertas y no operaciones cerradas."
     }
+  ],
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "Balearic Properties",
+      "tipo": "local",
+      "web": "https://www.balearic-properties.com/mallorca/son-vida/villas-for-sale.html",
+      "oficina": {
+        "es": "Sin oficina en Son Vida; oficina en Pollença"
+      },
+      "nota": {
+        "es": "Agencia balear con una página de villas en venta en Son Vida y una guía de la zona."
+      },
+      "fuentes": [
+        "https://www.balearic-properties.com/mallorca/son-vida/villas-for-sale.html",
+        "https://www.balearic-properties.com/areas-palma-son-vida"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Kunze & Partner Immobilien",
+      "tipo": "local",
+      "web": "https://www.kunze-partner.com/",
+      "oficina": {
+        "es": "Avenida Jaime III 8, Palma"
+      },
+      "nota": {
+        "es": "Agencia de Palma, con web en alemán, que tiene un apartado de compra en Son Vida."
+      },
+      "fuentes": [
+        "https://www.kunze-partner.com/",
+        "https://www.mallorca.com/en/directory/business/kunze-partner-immobilien-auf-ganz-mallorca-palma"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Engel & Völkers Son Vida & Palma Surroundings",
+      "tipo": "red",
+      "web": "https://www.engelvoelkers.com/es/en/shops/son-vida-palma-surroundings",
+      "oficina": {
+        "es": "Camí de Son Vida 38, Golf Son Quint, Palma"
+      },
+      "nota": {
+        "es": "Tienda situada en Son Vida que cubre también Establiments, Palmanyola, Esporles, Puigpunyent y Galilea."
+      },
+      "fuentes": [
+        "https://www.engelvoelkers.com/es/en/shops/son-vida-palma-surroundings"
+      ]
+    }
   ]
 }

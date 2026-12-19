@@ -51,5 +51,85 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Boutique_Carrera_y_Carrera_Calle_Serrano_Madrid.jpg",
     "titulo": "File:Boutique Carrera y Carrera Calle Serrano Madrid.jpg"
-  }
+  },
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "Promora",
+      "tipo": "local",
+      "web": "https://www.promora.com/es/comprar/casas-lujo/barrio-salamanca",
+      "oficina": {
+        "es": "C/ Velázquez 27, Madrid"
+      },
+      "desde": 1975,
+      "nota": {
+        "es": "Inmobiliaria madrileña con cuatro oficinas (La Moraleja, Aravaca, Madrid Centro y Madrid Norte) y página propia de pisos en venta en el barrio de Salamanca."
+      },
+      "fuentes": [
+        "https://www.promora.com/",
+        "https://www.promora.com/es/contacto"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "aProperties",
+      "tipo": "red",
+      "web": "https://www.aproperties.es/en/properties-for-sale-in-salamanca-madrid",
+      "oficina": {
+        "es": "Calle Serrano 60, Madrid"
+      },
+      "nota": {
+        "es": "Agencia de origen barcelonés con oficina en Serrano y página propia de viviendas en venta en Salamanca."
+      },
+      "fuentes": [
+        "https://www.aproperties.es/en/properties-for-sale-in-salamanca-madrid"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Barnes",
+      "tipo": "red",
+      "web": "https://www.barnes-international.com/en/offices/barnes-madrid.html",
+      "oficina": {
+        "es": "C/ Velázquez 15, Madrid"
+      },
+      "nota": {
+        "es": "Oficina madrileña de la red francesa; trabaja Salamanca, Almagro, Chamberí, Recoletos, El Viso, La Moraleja y Pozuelo."
+      },
+      "fuentes": [
+        "https://www.barnes-international.com/en/offices/barnes-madrid.html"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Dils Lucas Fox",
+      "tipo": "red",
+      "web": "https://www.lucasfox.es/comprar-vivienda/espana/madrid/madrid-ciudad/salamanca.html",
+      "oficina": {
+        "es": "Calle Serrano 8, Madrid"
+      },
+      "nota": {
+        "es": "Red de vivienda prime integrada en Dils, con página propia de viviendas en Salamanca y un servicio de asesoría al comprador («personal shopper»)."
+      },
+      "fuentes": [
+        "https://www.lucasfox.es/oficinas/mad.html",
+        "https://www.lucasfox.com/news-and-press/articles/personal-shopper-inmobiliario"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Spain Sotheby's International Realty",
+      "tipo": "red",
+      "web": "https://www.spain-sothebysrealty.com/madrid",
+      "oficina": {
+        "es": "Calle Lagasca 28, Madrid"
+      },
+      "nota": {
+        "es": "Oficina principal en Madrid de la franquicia española de Sotheby's International Realty."
+      },
+      "fuentes": [
+        "https://www.spain-sothebysrealty.com/madrid"
+      ]
+    }
+  ]
 }

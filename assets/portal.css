@@ -580,3 +580,9 @@ ul.dat-src { padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; 
 .voces figcaption { margin-top: 10px; font-size: 14px; }
 .voces .voz-rel, .voces .voz-pie { color: var(--muted); }
 .voces .voz-pie { display: block; font-size: 13px; }
+
+/* Fichas de casas de lujo: «Quién vende aquí» (agencias comprobadas) */
+.agencias .ag-intro, .agencias .ag-nota { font-size: 14px; color: var(--muted); }
+.agencias h3 { margin: 26px 0 10px; font-family: var(--serif); font-weight: 500; font-size: 24px; line-height: 1.25; }
+.agencias .ag-lista a { text-decoration: underline; text-decoration-color: var(--accent-light); text-underline-offset: 3px; }
+.agencias .ag-meta { display: block; font-size: 14px; color: var(--muted); }

@@ -51,5 +51,91 @@
     "origen": "propia",
     "fuente": "https://www.lazagaleta.com/"
   },
-  "web_oficial": "https://www.lazagaleta.com/"
+  "web_oficial": "https://www.lazagaleta.com/",
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "Panorama",
+      "tipo": "local",
+      "web": "https://www.panoramamarbella.com/properties/benahavis/la-zagaleta",
+      "oficina": {
+        "es": "Sin oficina en La Zagaleta; oficinas en la Milla de Oro de Marbella (Hotel Puente Romano, local 23)"
+      },
+      "desde": 1970,
+      "nota": {
+        "es": "Agencia familiar de Marbella regulada por RICS, con una página propia de villas y parcelas en La Zagaleta."
+      },
+      "fuentes": [
+        "https://www.panoramamarbella.com/",
+        "https://www.panoramamarbella.com/about/panorama-offices",
+        "https://andalucia.com/marbella/property/real-estate-agents?page=4"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Diana Morales Properties",
+      "tipo": "local",
+      "web": "https://www.dmproperties.com/property/benahavis-la+zagaleta-property.html",
+      "oficina": {
+        "es": "Sin oficina en La Zagaleta; oficina en Av. Cánovas del Castillo 4, Marbella"
+      },
+      "desde": 1989,
+      "nota": {
+        "es": "Agencia familiar de Marbella, Benahavís y Estepona, asociada de Knight Frank desde 2015; presentó su informe de mercado 2026 en una villa de La Zagaleta."
+      },
+      "fuentes": [
+        "https://www.dmproperties.com/about-us/company",
+        "https://www.dmproperties.com/49312-diana-morales-properties-presenta-su-marbella-real-estate-market-report-2026-en-la-zagaleta"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Drumelia Real Estate",
+      "tipo": "local",
+      "web": "https://drumelia.com/properties/la-zagaleta/villas",
+      "oficina": {
+        "es": "Sin oficina en La Zagaleta; oficina en Puerta de Banús, Marbella"
+      },
+      "desde": 2003,
+      "nota": {
+        "es": "Agencia de Marbella con anuncios de villas, parcelas y proyectos en La Zagaleta y un informe de mercado propio."
+      },
+      "fuentes": [
+        "https://www.drumelia.com/about/history",
+        "https://www.drumelia.com/about/office"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Marbella Hills Homes",
+      "tipo": "local",
+      "web": "https://www.marbella-hills-homes.com/properties/benahavis/la-zagaleta",
+      "oficina": {
+        "es": "Sin oficina en La Zagaleta; oficina en Camino de Camoján 7, Marbella"
+      },
+      "desde": 2009,
+      "nota": {
+        "es": "Asesoría inmobiliaria independiente, miembro de Leading Property Agents of Spain, que también trabaja con inmuebles fuera de mercado."
+      },
+      "fuentes": [
+        "https://www.marbella-hills-homes.com/"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Engel & Völkers Marbella Golden Mile",
+      "tipo": "red",
+      "web": "https://engelvoelkers.com/en-es/marbella/la-zagaleta",
+      "oficina": {
+        "es": "Sin oficina en La Zagaleta; oficina en C.C. La Poveda, Milla de Oro, Marbella"
+      },
+      "nota": {
+        "es": "Franquicia de la red alemana que lleva la página de La Zagaleta de la marca."
+      },
+      "fuentes": [
+        "https://engelvoelkers.com/en-es/marbella/la-zagaleta",
+        "https://marbella-ev.com/offices/marbella-golden-mile"
+      ]
+    }
+  ]
 }

@@ -50,5 +50,72 @@
     "licencia": "Imagen de terceros",
     "fuente": "https://theavenue.realestate/",
     "origen": "propia"
-  }
+  },
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "GILMAR",
+      "tipo": "local",
+      "web": "https://www.gilmar.es/oficinas/agencia-inmobiliaria-pozuelo-aravaca/",
+      "oficina": {
+        "es": "Avda. de Europa 14, Pozuelo de Alarcón"
+      },
+      "desde": 1983,
+      "nota": {
+        "es": "Inmobiliaria madrileña cuya oficina de Pozuelo vende chalets y áticos en La Finca y Somosaguas."
+      },
+      "fuentes": [
+        "https://www.gilmar.es/oficinas/agencia-inmobiliaria-pozuelo-aravaca/",
+        "https://www.gilmar.es/"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Promora",
+      "tipo": "local",
+      "web": "https://www.promora.com/es/comprar/casas-lujo/pozuelo/z:la-finca",
+      "oficina": {
+        "es": "Sin oficina en La Finca; la más cercana, en Blanca de Castilla 11, Valdemarín"
+      },
+      "desde": 1975,
+      "nota": {
+        "es": "Inmobiliaria madrileña con una página propia de chalets y casas en venta en La Finca."
+      },
+      "fuentes": [
+        "https://www.promora.com/es/comprar/casas-lujo/pozuelo/z:la-finca",
+        "https://www.promora.com/es/contacto"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "aProperties",
+      "tipo": "red",
+      "web": "https://www.aproperties.es/en/properties-for-sale-in-la-finca-pozuelo",
+      "oficina": {
+        "es": "Sin oficina en La Finca; la más cercana, en Camino de la Zarzuela 19, Valdemarín"
+      },
+      "nota": {
+        "es": "Agencia de origen barcelonés con una página propia de viviendas en venta en La Finca."
+      },
+      "fuentes": [
+        "https://www.aproperties.es/en/properties-for-sale-in-la-finca-pozuelo"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Dils Lucas Fox",
+      "tipo": "red",
+      "web": "https://www.lucasfox.es/oficinas/poz.html",
+      "oficina": {
+        "es": "Avda. de Europa 38, Pozuelo de Alarcón"
+      },
+      "nota": {
+        "es": "Oficina de Pozuelo de la red, con villas en La Finca en su listado."
+      },
+      "fuentes": [
+        "https://www.lucasfox.es/oficinas/poz.html",
+        "https://www.lucasfox.es/comprar-vivienda/espana/madrid/pozuelo.html"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "_doc": "Bloque «Quién vende aquí» de las fichas de casas de lujo (solo en español). Cada ficha puede llevar el campo `agencias`: lista acumulativa de agencias, consultoras y buyer's agents con oficina o actividad comprobada en la zona. No se borra nada: para retirar una agencia se añade `baja` (AAAA-MM-DD) y `motivo_baja` {es}, y deja de publicarse. Campos: alta (AAAA-MM-DD, cuándo se comprobó), nombre, tipo (local | red | comprador), web (página de la agencia, mejor la de la zona), oficina {es} (dirección o «sin oficina en la zona»), desde (año de fundación, solo si una fuente lo dice), nota {es} (una frase de hechos, sin adjetivos comerciales), fuentes [urls]. Se publican por tipo (primero las locales) y por orden alfabético. Nadie paga por aparecer; no son Review ni ranking en el JSON-LD.",
+  "titulo": "Quién vende aquí",
+  "intro": "Agencias y asesores con oficina o actividad comprobada en la zona, ordenados por tipo y por orden alfabético. Ninguna paga por aparecer y esta lista no es un ranking.",
+  "tipos": {
+    "local": "Agencias de la zona",
+    "red": "Redes y consultoras",
+    "comprador": "Asesores del comprador"
+  },
+  "tipo_nota": {
+    "comprador": "Buscan, comparan y negocian por cuenta de quien compra, a cambio de unos honorarios. Si además venden inmuebles propios, lo indicamos."
+  },
+  "desde": "Desde {a}",
+  "comprobado": "Comprobado el {f}.",
+  "pregunta": "¿Qué agencias venden casas de lujo en {n}?"
+}

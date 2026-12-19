@@ -51,5 +51,87 @@
     {
       "es": "Datos del ranking de idealista de las 10 casas más caras a la venta (agosto de 2026), que recoge ofertas y no operaciones cerradas."
     }
+  ],
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "Panorama",
+      "tipo": "local",
+      "web": "https://www.panoramamarbella.com/properties/marbella",
+      "oficina": {
+        "es": "Dos oficinas en la Milla de Oro: Hotel Puente Romano (local 23) y Centro Expo (local 30)"
+      },
+      "desde": 1970,
+      "nota": {
+        "es": "Según su web, abrió en 1970 la primera oficina inmobiliaria internacional de Marbella."
+      },
+      "fuentes": [
+        "https://www.panoramamarbella.com/about/panorama-offices",
+        "https://www.panoramamarbella.com/about/over-50-years-in-marbella"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Diana Morales Properties",
+      "tipo": "local",
+      "web": "https://www.dmproperties.com/about-us/company",
+      "oficina": {
+        "es": "Av. Cánovas del Castillo 4, 1.ª planta, Marbella"
+      },
+      "desde": 1989,
+      "nota": {
+        "es": "Asociada de Knight Frank en Marbella desde 2015; publica un informe anual del mercado de Marbella."
+      },
+      "fuentes": [
+        "https://www.dmproperties.com/about-us/company",
+        "https://www.dmproperties.com/8294-knight-frank-marbella-spain"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Kristina Szekely International Realty",
+      "tipo": "local",
+      "web": "https://www.ksmarbella.com/",
+      "oficina": {
+        "es": "Calle Muelle Ribera, Casa G, local 39, Puerto Banús"
+      },
+      "nota": {
+        "es": "Agencia de Puerto Banús que trabaja en la Milla de Oro, Nueva Andalucía, Benahavís y Estepona."
+      },
+      "fuentes": [
+        "https://www.ksmarbella.com/",
+        "https://www.theolivepress.es/spain-news/2022/08/13/leading-from-the-front-kristina-szekely-at-the-helm-of-the-new-marbella"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Spain Sotheby's International Realty",
+      "tipo": "red",
+      "web": "https://www.spain-sothebysrealty.com/marbella",
+      "oficina": {
+        "es": "La Poveda, Bulevar Príncipe Alfonso de Hohenlohe 1, Marbella"
+      },
+      "nota": {
+        "es": "Oficina en Marbella de la red Sotheby's International Realty en España."
+      },
+      "fuentes": [
+        "https://www.spain-sothebysrealty.com/marbella"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Costas & Casas",
+      "tipo": "comprador",
+      "web": "https://www.costas-casas.com/buyers-agent-marbella-costa-del-sol",
+      "oficina": {
+        "es": "Oasis Business Center, Ctra. de Cádiz km 183, Marbella"
+      },
+      "nota": {
+        "es": "Ofrece en Marbella y la Costa del Sol un servicio de agente del comprador; también vende inmuebles, así que no trabaja solo para compradores."
+      },
+      "fuentes": [
+        "https://www.costas-casas.com/buyers-agent-marbella-costa-del-sol"
+      ]
+    }
   ]
 }

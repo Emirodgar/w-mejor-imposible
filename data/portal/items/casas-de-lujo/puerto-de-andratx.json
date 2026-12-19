@@ -52,5 +52,72 @@
     {
       "es": "Datos del ranking de idealista de las 10 casas más caras a la venta (agosto de 2026), que recoge ofertas y no operaciones cerradas."
     }
+  ],
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "First Mallorca",
+      "tipo": "local",
+      "web": "https://firstmallorca.com/en/our-offices/puerto-andratx",
+      "oficina": {
+        "es": "Oficina de ventas en Port d'Andratx; sede en Costa d'en Blanes"
+      },
+      "nota": {
+        "es": "Agencia mallorquina con siete oficinas en la isla, una de ellas en el puerto de Andratx."
+      },
+      "fuentes": [
+        "https://firstmallorca.com/en/our-offices/puerto-andratx",
+        "https://www.mallorca.com/en/directory/business/first-mallorca-puerto-andratx-port-dandratx"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Luxury Estates Mallorca",
+      "tipo": "local",
+      "web": "https://www.luxury-estates-mallorca.com/",
+      "oficina": {
+        "es": "Ctra. des Port 118, local 3, Port d'Andratx"
+      },
+      "desde": 2012,
+      "nota": {
+        "es": "Agencia fundada en Port d'Andratx, donde tiene su sede, y representante de Christie's International Real Estate en Mallorca desde 2021."
+      },
+      "fuentes": [
+        "https://www.luxury-estates-mallorca.com/",
+        "https://www.mallorca.com/en/directory/business/luxury-estates-mallorca-r-christies-international-real-estate-port-dandratx"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Porta Mallorquina",
+      "tipo": "local",
+      "web": "https://www.portamallorquina.com/",
+      "oficina": {
+        "es": "Oficina en Port d'Andratx"
+      },
+      "nota": {
+        "es": "Red de oficinas propias en Mallorca (Puerto de Andratx, Palma, Santa Ponsa, Santanyí, Pollença y otras), con marcas hermanas en Menorca e Ibiza."
+      },
+      "fuentes": [
+        "https://www.portamallorquina.com/",
+        "https://www.mallorca.com/en/directory/business/porta-mallorquina-real-estate-puerto-andratx-port-dandratx"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Engel & Völkers Port Andratx",
+      "tipo": "red",
+      "web": "https://www.engelvoelkers.com/es/en/shops/puerto-andratx",
+      "oficina": {
+        "es": "Calle Isaac Peral 50, Port d'Andratx"
+      },
+      "desde": 1999,
+      "nota": {
+        "es": "Tienda que cubre Andratx, Sant Elm y Camp de Mar; según su página, fue en 1999 la primera franquicia de la red fuera de Alemania."
+      },
+      "fuentes": [
+        "https://www.engelvoelkers.com/es/en/shops/puerto-andratx"
+      ]
+    }
   ]
 }

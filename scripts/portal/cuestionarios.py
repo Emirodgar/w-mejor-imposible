@@ -6,6 +6,10 @@ No envía nada: escribe un Markdown con un borrador por ficha.
 
 Uso: python -X utf8 scripts/portal/cuestionarios.py [salida.md] [--cat restaurantes] [--top 10]
 Las respuestas se pasan a mano a `atributos` con verificacion "establecimiento" y la fecha de la respuesta.
+
+Con --agencias escribe en cambio un borrador por agencia de las fichas de casas de lujo (campo `agencias`):
+confirma sus datos y le hace las preguntas sobre la zona. Las respuestas van a `voces` de la ficha con
+relacion "externa" y organizacion = la agencia; las correcciones, a la entrada de `agencias` (nueva fecha de alta).
 """
 import os
 import sys
@@ -105,8 +109,67 @@ def borrador(it):
     return '\n'.join(out)
 
 
+PREGUNTAS_AGENCIA = [
+    '¿Qué no sale en los anuncios de {zona} y conviene saber antes de comprar (cuotas de comunidad, accesos, servicios, normas)?',
+    '¿Qué tipo de comprador busca hoy en {zona} y qué presupuesto mínimo es realista para una vivienda en buen estado?',
+    '¿Cuál es el error más habitual del comprador que llega de fuera?',
+    '¿Cuánto se tarda de media desde la primera visita hasta la firma, y qué lo suele alargar?',
+    '¿Qué parte de las operaciones en {zona} se hace fuera de mercado (off-market), sin anuncio público?',
+]
+
+ABRE_AG = '''> Hola:
+>
+> Soy [nombre], de Mejor Imposible (mejorimposible.es), una guía independiente del lujo en España. En nuestra ficha
+> de {zona} incluimos a {agencia} entre las agencias con actividad comprobada en la zona:
+> {url}
+>
+> Nadie paga por aparecer y responder no cambia nada de lo publicado. Nos gustaría, primero, que confirme que estos
+> datos son correctos:'''
+
+CIERRA_AG = '''>
+> Y, si le parece, unas preguntas sobre la zona. Publicaríamos sus respuestas con su nombre y cargo en el apartado
+> «Lo cuenta quien lo conoce» de la ficha; usted corrige los datos, pero el texto final es nuestro. Responda solo a las
+> que quiera:
+{preguntas}
+>
+> Nos viene bien su respuesta antes del [fecha]. Gracias y un saludo,
+> [nombre] · Mejor Imposible'''
+
+
+def borradores_agencias():
+    partes = []
+    for it in sorted(build.ITEMS.values(), key=lambda x: x['nombre']):
+        if it['categoria'] != 'casas-de-lujo':
+            continue
+        url = build.SITE + build.item_url(it['id'])
+        for a in sorted((a for a in it.get('agencias', []) if not a.get('baja')), key=lambda a: a['nombre']):
+            datos = [f'Oficina: {build.t(a["oficina"])}', f'Web: {a["web"]}', f'Descripción: {build.t(a["nota"])}']
+            if a.get('desde'):
+                datos.append(f'Año de fundación: {a["desde"]}')
+            preg = '\n'.join(f'> {i}. {p.format(zona=it["nombre"])}' for i, p in enumerate(PREGUNTAS_AGENCIA, len(datos) + 1))
+            partes += [f'## {a["nombre"]} · {it["nombre"]}', f'Ficha: `{it["id"]}`', '',
+                       f'Asunto: {it["nombre"]} en Mejor Imposible', '',
+                       ABRE_AG.format(zona=it['nombre'], agencia=a['nombre'], url=url), '>']
+            partes += [f'> {i}. {d}' for i, d in enumerate(datos, 1)]
+            partes += [CIERRA_AG.format(preguntas=preg), '']
+    return partes
+
+
+def main_agencias(salida):
+    partes = borradores_agencias()
+    n = sum(1 for p in partes if p.startswith('## '))
+    cab = ['# Cuestionarios para agencias inmobiliarias (borradores, sin enviar)', '',
+           'Generado con scripts/portal/cuestionarios.py --agencias. Antes de enviar: correo de contacto de cada agencia, '
+           'tu nombre y la fecha límite.', '']
+    with open(salida, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(cab + partes))
+    print(f'{n} borradores en {salida}')
+
+
 def main():
     args = sys.argv[1:]
+    if '--agencias' in args:
+        return main_agencias(next((x for x in args if x.endswith('.md')), os.path.join('..', 'cuestionarios-agencias.md')))
     salida = next((x for x in args if x.endswith('.md')), os.path.join('..', 'cuestionarios-pendientes.md'))
     cat = args[args.index('--cat') + 1] if '--cat' in args else None
     top = int(args[args.index('--top') + 1]) if '--top' in args else None

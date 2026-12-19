@@ -51,5 +51,70 @@
     {
       "es": "Datos del ranking de idealista de las 10 casas más caras a la venta (agosto de 2026), que recoge ofertas y no operaciones cerradas."
     }
+  ],
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "aProperties",
+      "tipo": "local",
+      "web": "https://www.aproperties.es/barcelona/pedralbes",
+      "oficina": {
+        "es": "Sin oficina en Pedralbes; oficina en Paseo de Gracia 85, Barcelona"
+      },
+      "nota": {
+        "es": "Agencia barcelonesa con una página propia de casas, pisos y áticos en venta y alquiler en Pedralbes."
+      },
+      "fuentes": [
+        "https://www.aproperties.es/barcelona/pedralbes"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "BCN Advisors",
+      "tipo": "local",
+      "web": "https://www.bcn-advisors.com/en/real-estate-agency-in-pedralbes",
+      "oficina": {
+        "es": "Sin oficina en Pedralbes; oficina en Ronda de la Universitat 33, Barcelona"
+      },
+      "desde": 2005,
+      "nota": {
+        "es": "Agencia de Barcelona con una página dedicada a Pedralbes; compra, vende y alquila viviendas de alto standing."
+      },
+      "fuentes": [
+        "https://www.bcn-advisors.com/en/real-estate-agency-in-pedralbes"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Engel & Völkers Barcelona Alta Diagonal",
+      "tipo": "red",
+      "web": "https://engelvoelkers.com/es/en/shops/barcelona-alta-diagonal",
+      "oficina": {
+        "es": "Avda. Diagonal 640, 6.ª planta, Barcelona"
+      },
+      "nota": {
+        "es": "Tienda de la zona alta de Barcelona que incluye Pedralbes entre sus barrios."
+      },
+      "fuentes": [
+        "https://engelvoelkers.com/es/en/shops/barcelona-alta-diagonal",
+        "https://www.engelvoelkers.com/es/en/properties/res/sale/house/catalonia/barcelona/pedralbes"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Lucas Fox",
+      "tipo": "red",
+      "web": "https://www.lucasfox.com/property/spain/barcelona/bcn-city/zona-alta/pedralbes.html",
+      "oficina": {
+        "es": "Oficina Turó Park, Pau Casals 9-11, Barcelona"
+      },
+      "nota": {
+        "es": "Tiene páginas de pisos y casas en venta en Pedralbes y ha comercializado allí villas de obra nueva como Pearson Gardens."
+      },
+      "fuentes": [
+        "https://lucasfox.com/offices/tup.html",
+        "https://pdf.lucasfox.com/overview/en/pearson-gardens.pdf"
+      ]
+    }
   ]
 }

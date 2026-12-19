@@ -52,5 +52,86 @@
     {
       "es": "Datos del ranking de idealista de las 10 casas más caras a la venta (agosto de 2026), que recoge ofertas y no operaciones cerradas."
     }
+  ],
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "GILMAR",
+      "tipo": "local",
+      "web": "https://www.gilmar.es/oficinas/agencia-inmobiliaria-la-moraleja/",
+      "oficina": {
+        "es": "Plaza de la Moraleja s/n, Alcobendas"
+      },
+      "desde": 1983,
+      "nota": {
+        "es": "Oficina en La Moraleja de esta inmobiliaria madrileña con varias oficinas."
+      },
+      "fuentes": [
+        "https://www.gilmar.es/oficinas/agencia-inmobiliaria-la-moraleja/",
+        "https://www.gilmar.es/"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Promora",
+      "tipo": "local",
+      "web": "https://www.promora.com/es/comprar/casas-lujo/moraleja",
+      "oficina": {
+        "es": "Plaza de la Moraleja s/n, Alcobendas"
+      },
+      "desde": 1975,
+      "nota": {
+        "es": "Según su web, abrió la primera inmobiliaria de La Moraleja; tiene página propia de casas en venta en la urbanización."
+      },
+      "fuentes": [
+        "https://www.promora.com/",
+        "https://www.promora.com/es/contacto"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Dils Lucas Fox",
+      "tipo": "red",
+      "web": "https://www.lucasfox.es/comprar-vivienda/espana/madrid/la-moraleja.html",
+      "oficina": {
+        "es": "Plaza de la Moraleja, edificio 2, local 3"
+      },
+      "nota": {
+        "es": "Oficina de la red en el centro comercial de La Moraleja, con página propia de casas en venta en la urbanización."
+      },
+      "fuentes": [
+        "https://www.lucasfox.es/oficinas/mor.html"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Engel & Völkers Madrid La Moraleja",
+      "tipo": "red",
+      "web": "https://www.engelvoelkers.com/es/en/shops/madrid-la-moraleja",
+      "oficina": {
+        "es": "Calle de la Azalea 1, Miniparc I, Alcobendas"
+      },
+      "nota": {
+        "es": "Oficina de la red alemana que cubre La Moraleja, Alcobendas, Las Tablas, Sanchinarro, Valdebebas y San Sebastián de los Reyes."
+      },
+      "fuentes": [
+        "https://www.engelvoelkers.com/es/en/shops/madrid-la-moraleja"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Spain Sotheby's International Realty",
+      "tipo": "red",
+      "web": "https://www.spain-sothebysrealty.com/madrid",
+      "oficina": {
+        "es": "Plaza de la Moraleja, portal 3, local 10-3, Alcobendas"
+      },
+      "nota": {
+        "es": "Segunda oficina madrileña de la franquicia española de Sotheby's International Realty."
+      },
+      "fuentes": [
+        "https://www.spain-sothebysrealty.com/journal/living-in-la-moraleja-new-office-spain-sothebys-international-realty"
+      ]
+    }
   ]
 }

@@ -43,5 +43,84 @@
     {
       "es": "El INE contaba 2.743 habitantes en 2020; en verano la cifra puede llegar a unos 12.500."
     }
+  ],
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "Holmes Property Sales",
+      "tipo": "local",
+      "web": "https://www.holmesotogrande.com/",
+      "oficina": {
+        "es": "Galerías Paniagua, local 21, Sotogrande"
+      },
+      "nota": {
+        "es": "Agencia de Sotogrande que vende villas, apartamentos, parcelas y amarres; la dirige Ben Bateman."
+      },
+      "fuentes": [
+        "https://www.holmesotogrande.com/",
+        "https://theolivepress.es/spain-news/2016/08/10/ben-bateman-shares-the-secrets-behind-sotograndes-property-market"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Sotogrande S.A.",
+      "tipo": "local",
+      "web": "https://sotogrande.com/real-estate-sotogrande/",
+      "oficina": {
+        "es": "Sin dirección de oficina en su web"
+      },
+      "nota": {
+        "es": "Promotora de la urbanización, que desarrolla desde 1962 según su web; vende directamente villas, parcelas y apartamentos, entre ellos los de La Reserva."
+      },
+      "fuentes": [
+        "https://www.sotogrande.com/"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Panorama",
+      "tipo": "local",
+      "web": "https://www.panoramamarbella.com/properties/sotogrande",
+      "oficina": {
+        "es": "Sin oficina en Sotogrande; oficinas en la Milla de Oro de Marbella"
+      },
+      "desde": 1970,
+      "nota": {
+        "es": "Agencia de Marbella con un equipo de ventas para Sotogrande (La Reserva, Sotogrande Alto, Costa y Playa)."
+      },
+      "fuentes": [
+        "https://www.panoramamarbella.com/properties/sotogrande"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Engel & Völkers Sotogrande",
+      "tipo": "red",
+      "web": "https://www.engelvoelkers.com/en-es/sotogrande/",
+      "oficina": {
+        "es": "Puerto Deportivo de Sotogrande, edificio D, local 5"
+      },
+      "nota": {
+        "es": "Franquicia de la red Engel & Völkers con oficina en el puerto deportivo."
+      },
+      "fuentes": [
+        "https://www.engelvoelkers.com/en-es/sotogrande/"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Spain Sotheby's International Realty",
+      "tipo": "red",
+      "web": "https://www.spain-sothebysrealty.com/sotogrande",
+      "oficina": {
+        "es": "Galerías Paniagua, local 25, Sotogrande"
+      },
+      "nota": {
+        "es": "Oficina en Sotogrande de la red Sotheby's International Realty en España, coordinada con la de Marbella."
+      },
+      "fuentes": [
+        "https://www.spain-sothebysrealty.com/sotogrande"
+      ]
+    }
   ]
 }

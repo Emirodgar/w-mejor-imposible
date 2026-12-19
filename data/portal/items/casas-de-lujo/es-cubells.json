@@ -44,5 +44,72 @@
     {
       "es": "El informe de Hiscox de 2023 recoge para Es Cubells un precio medio de 7.454 euros por metro cuadrado y un máximo de 12 millones de euros por vivienda, entre las zonas más caras de Baleares."
     }
+  ],
+  "agencias": [
+    {
+      "alta": "2026-12-19",
+      "nombre": "everything Ibiza Properties",
+      "tipo": "local",
+      "web": "https://www.everythingibiza.com/",
+      "oficina": {
+        "es": "Calle Pere Escanellas 19, Sant Josep de sa Talaia (mismo municipio que Es Cubells)"
+      },
+      "desde": 1999,
+      "nota": {
+        "es": "Agencia de Sant Josep que vende villas en el suroeste de Ibiza y ha comercializado villas de obra nueva en Es Cubells."
+      },
+      "fuentes": [
+        "https://www.everythingibiza.com/",
+        "https://www.luxuryestate.com/a12213753-everything-ibiza-properties"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Engel & Völkers Ibiza",
+      "tipo": "red",
+      "web": "https://www.engelvoelkers.com/es/en/properties/res/sale/house/ibiza/es-cubells",
+      "oficina": {
+        "es": "Sin oficina en Es Cubells; tiendas en Ibiza ciudad (Av. Santa Eulalia 17) y Santa Eulària"
+      },
+      "nota": {
+        "es": "Red alemana con una página de casas en venta en Es Cubells y alrededores."
+      },
+      "fuentes": [
+        "https://www.engelvoelkers.com/es/en/properties/res/sale/house/ibiza/es-cubells",
+        "https://www.engelvoelkers.com/es/en/real-estate-agent/ibiza"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Lucas Fox",
+      "tipo": "red",
+      "web": "https://www.lucasfox.com/offices/ibz.html",
+      "oficina": {
+        "es": "Sin oficina en Es Cubells; oficina en Av. Sant Josep de sa Talaia 66, Ibiza"
+      },
+      "nota": {
+        "es": "Red con sede en Barcelona cuya oficina de Ibiza vende villas en Es Cubells."
+      },
+      "fuentes": [
+        "https://www.lucasfox.com/offices/ibz.html",
+        "https://www.idealista.com/pro/lucas-fox-ibiza/venta-viviendas/balears-illes/"
+      ]
+    },
+    {
+      "alta": "2026-12-19",
+      "nombre": "Spain Sotheby's International Realty",
+      "tipo": "red",
+      "web": "https://www.spain-sothebysrealty.com/ibiza",
+      "oficina": {
+        "es": "Sin oficina en Es Cubells; oficina en Passeig Joan Carles I 9, Eivissa"
+      },
+      "nota": {
+        "es": "Su página de Ibiza cita Es Cubells entre las zonas donde comercializa viviendas contemporáneas."
+      },
+      "fuentes": [
+        "https://www.spain-sothebysrealty.com/ibiza",
+        "https://www.spain-sothebysrealty.com/property/estate-in-es-cubells-ibiza-with-views-of-the-mediterranean-324110"
+      ]
+    }
   ]
 }
