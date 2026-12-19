@@ -25,6 +25,24 @@
     <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
   </entry>
   <entry>
+    <title>Palma International Boat Show</title>
+    <link href="https://mejorimposible.es/eventos/palma-boat-show/"/>
+    <id>https://mejorimposible.es/eventos/palma-boat-show/</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>El Palma International Boat Show es una feria náutica internacional que se celebra del 28 de abril al 1 de mayo de 2027 en el Moll Vell y Marina Port de Mallorca, en Palma.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
+  <entry>
+    <title>Longines Global Champions Tour de Madrid</title>
+    <link href="https://mejorimposible.es/eventos/longines-global-champions-tour-madrid/"/>
+    <id>https://mejorimposible.es/eventos/longines-global-champions-tour-madrid/</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>El Longines Global Champions Tour de Madrid es una competición hípica de saltos que se celebrará a mediados de mayo de 2027 en el Club de Campo Villa de Madrid.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
+  <entry>
     <title>Lujo con privacidad en España: hoteles que se reservan enteros, villas, piscinas privadas y helipuerto</title>
     <link href="https://mejorimposible.es/guias/lujo-con-privacidad/"/>
     <id>https://mejorimposible.es/guias/lujo-con-privacidad/</id>
@@ -259,21 +277,21 @@
     <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
   </entry>
   <entry>
-    <title>Porsche Macan de segunda mano: qué mirar, precios y versiones que compensan</title>
-    <link href="https://mejorimposible.es/porsche/porsche-macan-segunda-mano"/>
-    <id>https://mejorimposible.es/porsche/porsche-macan-segunda-mano</id>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="Porsche"/>
-    <summary>Guía para comprar un Porsche Macan de segunda mano en España - precios por año, versiones y motores, averías conocidas con su coste, qué revisar antes de firmar y qué Macan elegir según tu presupuesto.</summary>
-    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
-  </entry>
-  <entry>
     <title>Porsche Macan: guía de compra, versiones, precio y fiabilidad (2026)</title>
     <link href="https://mejorimposible.es/porsche/porsche-macan"/>
     <id>https://mejorimposible.es/porsche/porsche-macan</id>
     <updated>2026-09-29T00:00:00Z</updated>
     <category term="Porsche"/>
     <summary>Guía del Porsche Macan en España: versiones (Macan, 4, 4S, GTS, Turbo, S), precio, fiabilidad, problemas conocidos, costes de mantenimiento y qué año o versión comprar.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
+  <entry>
+    <title>Porsche Macan de segunda mano: qué mirar, precios y versiones que compensan</title>
+    <link href="https://mejorimposible.es/porsche/porsche-macan-segunda-mano"/>
+    <id>https://mejorimposible.es/porsche/porsche-macan-segunda-mano</id>
+    <updated>2026-09-29T00:00:00Z</updated>
+    <category term="Porsche"/>
+    <summary>Guía para comprar un Porsche Macan de segunda mano en España - precios por año, versiones y motores, averías conocidas con su coste, qué revisar antes de firmar y qué Macan elegir según tu presupuesto.</summary>
     <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
   </entry>
   <entry>
@@ -331,15 +349,6 @@
     <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
   </entry>
   <entry>
-    <title>¿Podrá Porsche esquivar la tormenta del mercado automovilístico europeo?</title>
-    <link href="https://mejorimposible.es/porsche/podra-porsche-esquivar-la-tormenta-del-mercado-automovilistico-europeo"/>
-    <id>https://mejorimposible.es/porsche/podra-porsche-esquivar-la-tormenta-del-mercado-automovilistico-europeo</id>
-    <updated>2025-10-09T00:00:00Z</updated>
-    <category term="Porsche"/>
-    <summary>Entre la electrificación y la presión de las marcas chinas, la industria del motor atraviesa un momento delicado. Analizamos cómo podría afectar este escenario a Porsche y su estrategia de futuro.</summary>
-    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
-  </entry>
-  <entry>
     <title>El futuro ya está aquí con el nuevo Porsche Cayenne Electric</title>
     <link href="https://mejorimposible.es/porsche/el-futuro-ya-esta-aqui-con-el-nuevo-porsche-cayenne-electric"/>
     <id>https://mejorimposible.es/porsche/el-futuro-ya-esta-aqui-con-el-nuevo-porsche-cayenne-electric</id>
@@ -355,6 +364,15 @@
     <updated>2025-10-09T00:00:00Z</updated>
     <category term="Porsche"/>
     <summary>Porsche refuerza su apuesta por la innovación uniendo la experiencia de Porsche Engineering y Porsche Digital para crear soluciones tecnológicas y digitales integradas.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
+  <entry>
+    <title>¿Podrá Porsche esquivar la tormenta del mercado automovilístico europeo?</title>
+    <link href="https://mejorimposible.es/porsche/podra-porsche-esquivar-la-tormenta-del-mercado-automovilistico-europeo"/>
+    <id>https://mejorimposible.es/porsche/podra-porsche-esquivar-la-tormenta-del-mercado-automovilistico-europeo</id>
+    <updated>2025-10-09T00:00:00Z</updated>
+    <category term="Porsche"/>
+    <summary>Entre la electrificación y la presión de las marcas chinas, la industria del motor atraviesa un momento delicado. Analizamos cómo podría afectar este escenario a Porsche y su estrategia de futuro.</summary>
     <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
   </entry>
   <entry>
