@@ -20,24 +20,16 @@
    "slug": "privadas",
    "nombre": {"es": "Experiencias privadas", "en": "Private experiences", "fr": "Expériences privées", "de": "Private Erlebnisse", "pt": "Experiências privadas", "it": "Esperienze private"},
    "lead": {
-    "es": "Museos y monumentos fuera del horario habitual, con guía propio o con el edificio entero para tu grupo, vuelos en globo con la cesta solo para vosotros y alojamientos que se reservan completos.",
-    "en": "Museums and monuments outside regular opening hours, with your own guide or the whole building for your group, hot-air balloon flights with the basket to yourselves, and places to stay that can be booked in full.",
-    "fr": "Musées et monuments en dehors des horaires habituels, avec un guide dédié ou le bâtiment entier pour votre groupe, vols en montgolfière avec la nacelle rien que pour vous, et des hébergements qui se réservent en totalité.",
-    "de": "Museen und Monumente außerhalb der regulären Öffnungszeiten, mit eigenem Guide oder dem ganzen Gebäude für Ihre Gruppe, Ballonfahrten mit dem Korb nur für Sie und Unterkünfte, die man komplett buchen kann.",
-    "pt": "Museus e monumentos fora do horário habitual, com guia próprio ou o edifício inteiro para o seu grupo, voos de balão com o cesto só para vocês e alojamentos que se reservam por inteiro.",
-    "it": "Musei e monumenti fuori dall'orario abituale, con guida dedicata o l'intero edificio per il vostro gruppo, voli in mongolfiera con la cesta solo per voi e strutture che si prenotano per intero."
+    "es": "Museos y monumentos fuera del horario habitual, con guía propio o con el edificio entero para tu grupo, vuelos en globo con la cesta solo para vosotros, chefs privados en casa y alojamientos que se reservan completos.",
+    "en": "Museums and monuments outside regular opening hours, with your own guide or the whole building for your group, hot-air balloon flights with the basket to yourselves, private chefs at home, and places to stay that can be booked in full.",
+    "fr": "Musées et monuments en dehors des horaires habituels, avec un guide dédié ou le bâtiment entier pour votre groupe, vols en montgolfière avec la nacelle rien que pour vous, chefs privés à domicile et des hébergements qui se réservent en totalité.",
+    "de": "Museen und Monumente außerhalb der regulären Öffnungszeiten, mit eigenem Guide oder dem ganzen Gebäude für Ihre Gruppe, Ballonfahrten mit dem Korb nur für Sie, Privatköche im eigenen Haus und Unterkünfte, die man komplett buchen kann.",
+    "pt": "Museus e monumentos fora do horário habitual, com guia próprio ou o edifício inteiro para o seu grupo, voos de balão com o cesto só para vocês, chefs privados em casa e alojamentos que se reservam por inteiro.",
+    "it": "Musei e monumenti fuori dall'orario abituale, con guida dedicata o l'intero edificio per il vostro gruppo, voli in mongolfiera con la cesta solo per voi, chef privati a domicilio e strutture che si prenotano per intero."
    },
-   "guias": ["museos-visitas-privadas", "vuelos-en-globo", "lujo-con-privacidad"],
+   "guias": ["museos-visitas-privadas", "vuelos-en-globo", "chef-privado", "lujo-con-privacidad"],
    "rankings": ["museos"],
-   "planes": [],
-   "sin_guia": {
-    "es": "Chefs privados",
-    "en": "Private chefs",
-    "fr": "Chefs privés",
-    "de": "Privatköche",
-    "pt": "Chefs privados",
-    "it": "Chef privati"
-   }
+   "planes": []
   },
   {
    "slug": "nauticas",

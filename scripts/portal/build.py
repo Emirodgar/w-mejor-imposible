@@ -1960,7 +1960,7 @@ DIR_SCRIPT = '''
 def build_directory():
     data = load('concesionarios/lujo.json')
     rows = data['concesionarios']
-    cities = sorted({r['ciudad'] for r in rows}, key=lambda c: list(CITY_SLUG).index(c) if c in CITY_SLUG else 99)
+    cities = sorted({r['ciudad'] for r in rows}, key=lambda c: (list(CITY_SLUG).index(c) if c in CITY_SLUG else 99, c))
     chips = f'<button type="button" data-ciudad="todas" aria-pressed="true">{e(ui("zone.todas"))}</button>' + ''.join(
         f'<button type="button" data-ciudad="{CITY_SLUG.get(c, c.lower())}" aria-pressed="false">{e(c)}</button>'
         for c in cities)
@@ -2042,7 +2042,7 @@ SHOP_CITIES = {'Madrid': 'madrid', 'Barcelona': 'barcelona', 'Marbella': 'marbel
 def build_tiendas():
     data = load('tiendas/lujo.json')
     rows = data['tiendas']
-    cities = sorted({r['ciudad'] for r in rows}, key=lambda c: list(SHOP_CITIES).index(c) if c in SHOP_CITIES else 99)
+    cities = sorted({r['ciudad'] for r in rows}, key=lambda c: (list(SHOP_CITIES).index(c) if c in SHOP_CITIES else 99, c))
     chips = f'<button type="button" data-ciudad="todas" aria-pressed="true">{e(ui("zone.todas"))}</button>' + ''.join(
         f'<button type="button" data-ciudad="{SHOP_CITIES.get(c, c.lower())}" aria-pressed="false">{e(c)}</button>' for c in cities)
     sections = ''
