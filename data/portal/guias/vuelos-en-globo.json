@@ -1,0 +1,230 @@
+{
+ "slug": "vuelos-en-globo",
+ "titulo": "Cómo reservar un vuelo en globo privado en España y cuánto cuesta",
+ "resumen": "Un globo solo para dos personas cuesta en España de 690 € (Ballooning, en Osona) a 1.560 € (Vol de Coloms, en la Garrotxa en fin de semana), según las webs oficiales consultadas el 19-12-2026. Compartiendo cesta con otros pasajeros, el adulto paga desde 195 €. Ballooning, Glovento Sur, Vol de Coloms, Globos Arcoiris y Viajar en Globo (Siempre en las Nubes) figuran en el listado de operadores de globo de AESA.",
+ "pasos": [
+  {
+   "titulo": "Elige entre vuelo compartido y vuelo privado",
+   "texto": "En el compartido viajas con otros pasajeros y pagas por persona. En el privado la cesta es solo vuestra y el precio es por vuelo: Ballooning cobra 690 € por dos personas y 890 € por cuatro. Para una celebración, el privado es la opción que tiene sentido."
+  },
+  {
+   "titulo": "Comprueba que el operador está declarado ante AESA",
+   "texto": "Desde el 8 de abril de 2019, quien vende vuelos en globo con pasajeros debe presentar una declaración ante la Agencia Estatal de Seguridad Aérea (Reglamento (UE) 2018/395). AESA publica la lista de operadores declarados. Busca en ella la razón social de la empresa, que no siempre coincide con su nombre comercial: Siempre en las Nubes figura como Viajar en Globo, S.L."
+  },
+  {
+   "titulo": "Elige la zona y el día de la semana",
+   "texto": "El paisaje cambia el precio. Vol de Coloms vuela sobre los volcanes de la Garrotxa y cobra 980 € entre semana y 1.560 € en fin de semana por el vuelo exclusivo en pareja. Glovento Sur vuela sobre el geoparque de Guadix y Siempre en las Nubes, sobre Segovia y otros cinco destinos."
+  },
+  {
+   "titulo": "Reserva con fecha flexible",
+   "texto": "Los globos solo despegan al amanecer y con viento suave. Si el piloto cancela por el tiempo, el vuelo se cambia de fecha. Reserva cuando tengas margen de varios días y no lo dejes para el último día del viaje."
+  },
+  {
+   "titulo": "Lee la política de cancelación antes de pagar",
+   "texto": "Un aplazamiento por el tiempo no da derecho a reembolso en Ballooning ni en Glovento Sur. Si anulas tú, Ballooning devuelve el importe completo hasta 72 horas antes. Revisa también la validez del billete: un año en Siempre en las Nubes y Glovento Sur, 12 meses en el billete regalo de Ballooning."
+  },
+  {
+   "titulo": "Prepara la mañana del vuelo",
+   "texto": "La actividad dura unas tres horas, de las que una se pasa en el aire. Hay que estar en el punto de encuentro antes de que salga el sol. Lleva calzado cerrado y ropa de abrigo para el amanecer."
+  }
+ ],
+ "precios": {
+  "nota": "Importes tomados de la web oficial de cada operador, consultada el 19-12-2026. Cada fila indica su URL. Solo se dice si el precio incluye IVA cuando la web lo indica. Lo que no aparece publicado figura en huecos.",
+  "filas": [
+   {
+    "concepto": "Ballooning (Osona y Montseny, Barcelona) – vuelo exclusivo para 2 pasajeros",
+    "importe": "690 €",
+    "unidad": "precio total del vuelo privado con piloto; 790 € con 3 pasajeros y 890 € con 4; 5 o más, presupuesto",
+    "temporada": "Todo el año; tarifa en vigor desde el 24-04-2026",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://www.ballooning.es/es/vuelo-en-globo/vuelo-exclusivo.php",
+    "fuente": "Web oficial de Ballooning (Vuelo exclusivo)"
+   },
+   {
+    "concepto": "Glovento Sur (geoparque de Granada, Guadix) – vuelo privado",
+    "importe": "1.275,00 €",
+    "unidad": "globo en exclusiva para 1 o 2 personas; precio con un 15 % de descuento por reservar en la web sobre 1.500,00 €; traslado desde Granada, 30 € por persona",
+    "temporada": "Al amanecer; la fecha la confirma su equipo de vuelo en un máximo de 72 horas",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://www.gloventosur.com/ticket/vuelo-privado-guadix/",
+    "fuente": "Web oficial de Glovento Sur (Vuelo privado Guadix)"
+   },
+   {
+    "concepto": "Vol de Coloms (Garrotxa, Girona) – vuelo exclusivo en pareja, entre semana",
+    "importe": "Desde 980 €",
+    "unidad": "para dos personas; IVA incluido según sus preguntas frecuentes",
+    "temporada": "Lunes a viernes",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://voldecoloms.cat/producte/vol-en-globus-exclusiu-en-parella-a-la-garrotxa/",
+    "fuente": "Web oficial de Vol de Coloms (Vol en globus exclusiu en parella)"
+   },
+   {
+    "concepto": "Vol de Coloms (Garrotxa, Girona) – vuelo exclusivo en pareja, fin de semana",
+    "importe": "Desde 1.560 €",
+    "unidad": "para dos personas; IVA incluido según sus preguntas frecuentes",
+    "temporada": "Sábados y domingos",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://voldecoloms.cat/producte/vol-en-globus-exclusiu-en-parella-a-la-garrotxa/",
+    "fuente": "Web oficial de Vol de Coloms (Vol en globus exclusiu en parella)"
+   },
+   {
+    "concepto": "Globos Arcoiris (La Rioja) – vuelo en globo para dos",
+    "importe": "500 €",
+    "unidad": "por persona",
+    "temporada": "No indicada en la página",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://www.globosarcoiris.com/volar-en-globo/vuelos-en-globo-para-dos/",
+    "fuente": "Web oficial de Globos Arcoiris (Vuelos en globo para dos)"
+   },
+   {
+    "concepto": "Globus Kon-Tiki (Cataluña) – vuelo para 2 personas, adulto",
+    "importe": "170,00 €",
+    "unidad": "por adulto mayor de 15 años; 150,00 € de 11 a 14 años y 110,00 € de 5 a 10 años; impuestos incluidos; la opción de convertirlo en vuelo exclusivo no muestra precio",
+    "temporada": "No indicada en la página",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://www.globuskontiki.com/ca/vols-exclusius/2-persones.html",
+    "fuente": "Web oficial de Globus Kon-Tiki (Vols exclusius, 2 persones)"
+   },
+   {
+    "concepto": "Vol de Coloms (Garrotxa, Girona) – vuelo compartido sobre los volcanes",
+    "importe": "Desde 195 € (entre semana) y desde 225 € (fin de semana)",
+    "unidad": "por persona; IVA incluido según sus preguntas frecuentes",
+    "temporada": "Todo el año",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://voldecoloms.cat/producte/volar-en-globus-a-la-garrotxa-i-per-sobre-els-volcans/",
+    "fuente": "Web oficial de Vol de Coloms (Volar en globus a la Garrotxa)"
+   },
+   {
+    "concepto": "Glovento Sur (geoparque de Granada, Guadix) – vuelo compartido",
+    "importe": "195,00 €",
+    "unidad": "por persona; precio con un 15 % de descuento por reservar en la web sobre 230,00 €; niños hasta 12 años, 40 € de descuento",
+    "temporada": "Al amanecer",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://www.gloventosur.com/ticket/vuelo-en-globo-geoparque-granada-guadix/",
+    "fuente": "Web oficial de Glovento Sur (Vuelo en globo Geoparque de Granada)"
+   },
+   {
+    "concepto": "Siempre en las Nubes (Segovia, Toledo, Aranjuez, Salamanca, Valladolid, Mérida y Madrid) – vuelo en globo",
+    "importe": "Desde 205 €",
+    "unidad": "por persona; 215 € en Salamanca; menores de 12 años, 165 €; el vuelo privado (de 2 a 8 personas) no tiene precio publicado",
+    "temporada": "En Segovia casi a diario; en los demás destinos, fechas concretas",
+    "fecha_dato": "consultada el 19-12-2026",
+    "fuente_url": "https://www.siempreenlasnubes.com/globo-empresa/vuelo-en-globo-resumen/",
+    "fuente": "Web oficial de Siempre en las Nubes (Viajar en Globo, S.L.)"
+   }
+  ]
+ },
+ "reservas": [
+  {
+   "concepto": "Ballooning",
+   "como": "Reserva en su web.",
+   "antelacion": "No publicada.",
+   "politica": "Anulación o cambio con reembolso completo hasta 72 horas antes; después no se devuelve. Si se aplaza por el tiempo, se busca otra fecha sin coste y no se reembolsa, salvo acuerdo en la reserva. Billete regalo válido 12 meses, no reembolsable pero transferible."
+  },
+  {
+   "concepto": "Glovento Sur",
+   "como": "Compra en su web; su equipo de vuelo confirma la fecha en un máximo de 72 horas.",
+   "antelacion": "No publicada.",
+   "politica": "La página del vuelo dice que, si no puedes volar en la fecha elegida, puedes pedir la devolución total o cambiar la fecha. Sus términos y condiciones dicen que no está obligada a reembolsar «bajo ningún concepto» y que el aplazamiento por el tiempo no da derecho a compensación. Billete válido un año, transferible."
+  },
+  {
+   "concepto": "Vol de Coloms",
+   "como": "Compra en su web.",
+   "antelacion": "No publicada.",
+   "politica": "Si el tiempo no permite volar, el vuelo no se pierde: se busca otra fecha. El regalo no caduca, pero pasado un año puede tener suplemento si han subido los precios."
+  },
+  {
+   "concepto": "Siempre en las Nubes",
+   "como": "Compra en su web.",
+   "antelacion": "No publicada.",
+   "politica": "Si se cancela o aplaza por mal tiempo, se puede volver a programar sin coste dentro de la validez del billete, que es de un año."
+  }
+ ],
+ "consejos": [
+  "Pide el nombre de la empresa que figura en la factura y búscalo en el listado de AESA. El nombre comercial puede ser distinto.",
+  "Si es un regalo, mira la validez del billete. Va de un año (Siempre en las Nubes, Glovento Sur) a no caducar nunca (Vol de Coloms).",
+  "Entre semana suele ser más barato: en Vol de Coloms, el vuelo exclusivo en pareja baja de 1.560 € a 980 €.",
+  "Pregunta qué incluye el precio. Vol de Coloms suma cava, desayuno y diploma; Siempre en las Nubes, picnic, vídeo y fotos; Ballooning, cava y certificado, pero no desayuno."
+ ],
+ "errores_comunes": [
+  "Reservar el último día del viaje. Si el tiempo cancela el vuelo, no queda margen para cambiar la fecha.",
+  "Comparar un precio por persona con uno por vuelo. Globos Arcoiris cobra 500 € por persona; Ballooning, 690 € por el vuelo de dos.",
+  "Dar por hecho que hay reembolso si no se vuela. Ballooning y Glovento Sur cambian la fecha, pero no devuelven el dinero por mal tiempo.",
+  "Llevar niños pequeños sin mirar la edad mínima: 5 años en Glovento Sur; Ballooning da 5 o 6 años según la página."
+ ],
+ "faq": [
+  {
+   "p": "¿Cuánto cuesta un vuelo en globo privado para dos en España?",
+   "r": "Según las webs oficiales consultadas el 19-12-2026: 690 € en Ballooning (Osona y Montseny), 1.275 € en Glovento Sur (Guadix), y desde 980 € entre semana o desde 1.560 € en fin de semana en Vol de Coloms (Garrotxa)."
+  },
+  {
+   "p": "¿Qué pasa si hace mal tiempo el día del vuelo?",
+   "r": "El piloto decide y el vuelo se cambia de fecha. Ballooning, Siempre en las Nubes y Vol de Coloms buscan otra fecha sin coste. Ballooning y Glovento Sur no devuelven el dinero por este motivo."
+  },
+  {
+   "p": "¿Cómo sé si una empresa de globos es legal?",
+   "r": "Desde 2019, los operadores de vuelos en globo con pasajeros deben presentar una declaración ante AESA. AESA publica un listado con su razón social y la fecha de la primera declaración. La versión consultada se generó el 07-12-2026."
+  },
+  {
+   "p": "¿Cuánto dura un vuelo en globo?",
+   "r": "Alrededor de una hora en el aire y unas tres horas en total, contando el inflado, el aterrizaje y el regreso al punto de salida. En Vol de Coloms el vuelo es de una hora a una hora y media."
+  },
+  {
+   "p": "¿A qué hora se vuela en globo?",
+   "r": "Al amanecer. Es cuando el aire está más tranquilo. Vol de Coloms sale entre las 6:30 y las 7:30, y Ballooning hace un único vuelo al día después del amanecer."
+  }
+ ],
+ "fuentes": [
+  {
+   "url": "https://www.seguridadaerea.gob.es/sites/default/files/listado_operadores_globos.pdf",
+   "nombre": "AESA – Listado de operadores de globos (generado el 07-12-2026)"
+  },
+  {
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/operaciones-aereas/operaciones-de-trabajos-aereos/operaciones-comerciales-con-globos-reg-2018-395",
+   "nombre": "AESA – Operaciones comerciales con globos (Reglamento (UE) 2018/395)"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2020/357/oj",
+   "nombre": "Reglamento de Ejecución (UE) 2020/357 (licencias de piloto de globo, Parte BFCL)"
+  },
+  {
+   "url": "https://www.ballooning.es/es/ballooning/condiciones-generales.php",
+   "nombre": "Condiciones generales de Ballooning"
+  },
+  {
+   "url": "https://www.gloventosur.com/terminos-y-condiciones/",
+   "nombre": "Términos y condiciones de Glovento Sur"
+  },
+  {
+   "url": "https://voldecoloms.cat/faqs/",
+   "nombre": "Preguntas frecuentes de Vol de Coloms"
+  },
+  {
+   "url": "https://www.siempreenlasnubes.com/volar-globo-faqs/globo-aerostaticos-faqs/",
+   "nombre": "Preguntas frecuentes de Siempre en las Nubes"
+  }
+ ],
+ "huecos": [
+  "Siempre en las Nubes, Mallorca Balloons y Totglobo ofrecen vuelo privado pero no publican su precio. Globus Kon-Tiki tampoco muestra el precio de convertir el vuelo en exclusivo.",
+  "Globus Kon-Tiki no da su razón social en la web. En el listado de AESA figura Globus Grial, S.L., con domicilio en el hangar Kon-Tiki de Òdena; no hemos confirmado que sea la misma empresa.",
+  "Globus Empordà (Colomers) y Azulair Globos (La Rioja y Burgos) publican precios, pero no hemos podido asociarlos a ninguna razón social del listado de AESA. Por eso no están en la tabla.",
+  "Ballooning se contradice en la edad mínima: 5 años en la página del vuelo exclusivo y 6 años en sus condiciones generales.",
+  "Glovento Sur se contradice sobre el reembolso: lo ofrece en la página del vuelo y lo excluye en sus términos y condiciones.",
+  "Solo Ballooning (en sus condiciones), Vol de Coloms y Kon-Tiki dicen que el precio incluye IVA o impuestos. Las demás webs no lo indican.",
+  "Ningún operador ni AESA publica un límite de viento en cifras para volar."
+ ],
+ "relacionados": {
+  "rankings": [],
+  "destinos": [
+   "barcelona",
+   "girona",
+   "la-rioja",
+   "madrid",
+   "mallorca",
+   "valencia"
+  ]
+ },
+ "publicar": true,
+ "actualizado": "2026-12-19",
+ "publicado": "2026-12-19"
+}
