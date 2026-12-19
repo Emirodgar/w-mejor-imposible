@@ -96,5 +96,39 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "diferencia": {
+        "es": "Cocina andalusí que cambia de época histórica cada temporada (la de 2025-2026, el siglo XIX), con tres menús de 195 a 305 €: uno de los tres estrellas más asequibles de España."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños: no admite menores de 8 años."
+        },
+        {
+          "es": "Para veganos: adapta platos, pero no puede hacerlo para dietas veganas."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "restaurantes/aponiente",
+          "motivo": {
+            "es": "Otro tres estrellas andaluz, en El Puerto de Santa María, con el mar de la bahía de Cádiz como producto; 400 € en 2026."
+          }
+        },
+        {
+          "ref": "restaurantes/quique-dacosta",
+          "motivo": {
+            "es": "Tres estrellas mediterráneo en Dénia, desde 315 €, que admite niños."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://noorrestaurant.es/",
+        "https://noorrestaurant.es/Menu_ESP.pdf"
+      ]
+    }
+  ]
 }

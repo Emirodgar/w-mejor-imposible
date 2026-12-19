@@ -47,13 +47,15 @@
   "web_oficial": "https://www.aponiente.com/",
   "atributos": {
     "precio_menu": {
-      "valor": "sin_confirmar",
-      "detalle": {
-        "es": "El precio de 2027 se hace oficial al empezar la temporada, a mediados de marzo."
+      "valor": {
+        "desde": 400
       },
-      "fuente": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+      "detalle": {
+        "es": "Menú degustación de la temporada 2026, IVA incluido. Maridajes de 180 a 350 €; el menú con bioluminiscencia y arroz de plancton cuesta 550 €. El precio de 2027 se publica al empezar la temporada, a mediados de marzo."
+      },
+      "fuente": "https://www.aponiente.com/wp-content/uploads/2026/06/APONIENTE-MENU-2026.pdf",
       "verificacion": "publica",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-19"
     },
     "reservado": {
       "valor": "sin_confirmar",

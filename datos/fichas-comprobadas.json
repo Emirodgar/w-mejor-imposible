@@ -2,7 +2,7 @@
  "titulo": "Datos abiertos: lo que publican los hoteles y restaurantes de lujo",
  "licencia": "https://creativecommons.org/licenses/by/4.0/deed.es",
  "fuente": "https://mejorimposible.es/datos/",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-19",
  "filas": [
   {
    "ficha": "hoteles-de-lujo/abadia-retuerta-ledomaine",
@@ -523,13 +523,13 @@
    "atributo": "traslado_privado",
    "etiqueta": "Traslado privado desde el aeropuerto",
    "tipo": "si_no",
-   "valor": "sin_confirmar",
+   "valor": "si",
    "precio_desde": "",
    "precio_hasta": "",
-   "detalle": "La web ofrece «reserva de transporte» y alquiler de coches, sin mencionar el aeropuerto. Tiene muelle privado.",
-   "fuente": "https://www.fourseasons.com/es-es/mallorca/services-and-amenities/",
+   "detalle": "Limusina desde el aeropuerto de Palma, a unos 60 minutos, con recibimiento de cortesía a la llegada. También se puede llegar por mar, en barco privado desde Puerto Pollença.",
+   "fuente": "https://www.fourseasons.com/es-es/mallorca/getting-here/",
    "verificacion": "publica",
-   "fecha": "2026-12-09"
+   "fecha": "2026-12-19"
   },
   {
    "ficha": "hoteles-de-lujo/four-seasons-formentor",
@@ -676,13 +676,13 @@
    "atributo": "traslado_privado",
    "etiqueta": "Traslado privado desde el aeropuerto",
    "tipo": "si_no",
-   "valor": "sin_confirmar",
+   "valor": "si",
    "precio_desde": "",
    "precio_hasta": "",
-   "detalle": "La web ofrece «reserva de transporte» y alquiler de coches, sin mencionar el aeropuerto.",
-   "fuente": "https://www.fourseasons.com/es-es/madrid/services-and-amenities/",
+   "detalle": "Limusina desde el aeropuerto de Barajas, a unos 25 minutos, con recibimiento de cortesía a la llegada.",
+   "fuente": "https://www.fourseasons.com/es-es/madrid/getting-here/",
    "verificacion": "publica",
-   "fecha": "2026-12-09"
+   "fecha": "2026-12-19"
   },
   {
    "ficha": "hoteles-de-lujo/four-seasons-madrid",
@@ -3226,13 +3226,13 @@
    "atributo": "precio_menu",
    "etiqueta": "Precio del menú degustación",
    "tipo": "precio",
-   "valor": "sin_confirmar",
-   "precio_desde": "",
+   "valor": "400",
+   "precio_desde": 400,
    "precio_hasta": "",
-   "detalle": "El precio de 2027 se hace oficial al empezar la temporada, a mediados de marzo.",
-   "fuente": "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf",
+   "detalle": "Menú degustación de la temporada 2026, IVA incluido. Maridajes de 180 a 350 €; el menú con bioluminiscencia y arroz de plancton cuesta 550 €. El precio de 2027 se publica al empezar la temporada, a mediados de marzo.",
+   "fuente": "https://www.aponiente.com/wp-content/uploads/2026/06/APONIENTE-MENU-2026.pdf",
    "verificacion": "publica",
-   "fecha": "2026-12-09"
+   "fecha": "2026-12-19"
   },
   {
    "ficha": "restaurantes/aponiente",

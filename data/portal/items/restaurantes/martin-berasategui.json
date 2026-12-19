@@ -105,5 +105,42 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "diferencia": {
+        "es": "Tres estrellas desde la guía de 2002 en la casa del chef en Lasarte-Oria, con dos propuestas al mismo precio, menú degustación o menú a la carta, que se adaptan a restricciones alimentarias."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños pequeños: no admite bebés ni menores de 7 años."
+        },
+        {
+          "es": "Si se mira el precio: 395 € el menú, de los más caros entre los tres estrellas, más 210 € del maridaje."
+        }
+      ],
+      "epoca": {
+        "es": "Cierra del 13 de diciembre de 2026 al 9 de marzo de 2027."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/akelarre",
+          "motivo": {
+            "es": "Tres estrellas en el monte Igueldo, en San Sebastián, con el Cantábrico de fondo y el mismo precio de 395 €."
+          }
+        },
+        {
+          "ref": "restaurantes/arzak",
+          "motivo": {
+            "es": "Tres estrellas en San Sebastián, con Elena Arzak al frente; desde 315 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.martinberasategui.com/es/menus",
+        "https://www.martinberasategui.com/es/reservar"
+      ]
+    }
+  ]
 }

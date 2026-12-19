@@ -87,13 +87,13 @@
       "fecha": "2026-12-09"
     },
     "traslado_privado": {
-      "valor": "sin_confirmar",
+      "valor": "si",
       "detalle": {
-        "es": "La web ofrece «reserva de transporte» y alquiler de coches, sin mencionar el aeropuerto. Tiene muelle privado."
+        "es": "Limusina desde el aeropuerto de Palma, a unos 60 minutos, con recibimiento de cortesía a la llegada. También se puede llegar por mar, en barco privado desde Puerto Pollença."
       },
-      "fuente": "https://www.fourseasons.com/es-es/mallorca/services-and-amenities/",
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/getting-here/",
       "verificacion": "publica",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-19"
     },
     "spa": {
       "valor": "si",

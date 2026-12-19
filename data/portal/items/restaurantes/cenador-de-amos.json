@@ -98,5 +98,39 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "diferencia": {
+        "es": "Una casona-palacio de 1756, Bien de Interés Cultural, en un pueblo de Cantabria, con un único menú de unos 14 pases dedicado al Cantábrico. Cuesta 297 €, menos que la mayoría de los tres estrellas de España."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños pequeños: no recomienda reservar con menores de 8 años."
+        },
+        {
+          "es": "Si se busca menú vegetariano: no lo tiene, aunque adapta el menú a alergias si se avisa al reservar."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "restaurantes/casa-marcial",
+          "motivo": {
+            "es": "Tres estrellas en otra casa familiar del Cantábrico, en Asturias, desde 270 €; no admite niños."
+          }
+        },
+        {
+          "ref": "restaurantes/azurmendi",
+          "motivo": {
+            "es": "Tres estrellas a las puertas de Bilbao, con reservado para 12 personas; desde 350 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://cenadordeamos.com/el-restaurante-la-carta/",
+        "https://cenadordeamos.com/reservas/"
+      ]
+    }
+  ]
 }

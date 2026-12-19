@@ -112,5 +112,39 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "diferencia": {
+        "es": "Un único menú degustación de Jordi Cruz, con los aperitivos en la propia cocina, en lo alto de Barcelona y dentro del hotel ABaC, y un Petit Salon privado para grupos de 14 a 20 personas."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca menú vegetariano: no lo tiene, aunque atiende alergias e intolerancias."
+        },
+        {
+          "es": "Si se va por ver al chef: Jordi Cruz dirige otros tres restaurantes en Barcelona y no siempre está en el servicio."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "restaurantes/cocina-hermanos-torres",
+          "motivo": {
+            "es": "Otro tres estrellas de Barcelona, con la cocina en medio de la sala; menú desde 330 €."
+          }
+        },
+        {
+          "ref": "restaurantes/lasarte",
+          "motivo": {
+            "es": "Tres estrellas en el Eixample con Il Milione, un espacio sobre la cocina para 2 a 8 personas; desde 345 €, pero sin menores de 7 años."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://abacrestaurant.com/es/gastronomia",
+        "https://abacrestaurant.com/es/espacio"
+      ]
+    }
+  ]
 }

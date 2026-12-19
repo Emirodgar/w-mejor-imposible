@@ -117,5 +117,39 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "diferencia": {
+        "es": "El primer tres estrellas de Barcelona, desde 2017, con la cocina de Martín Berasategui interpretada por Paolo Casagrande, y Il Milione: un espacio sobre la cocina, para 2 a 8 personas, con menú propio."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños pequeños: pide no acudir con bebés ni menores de 7 años."
+        },
+        {
+          "es": "Si se quiere ir informal: exige pantalón largo y calzado cerrado, aunque no chaqueta."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "restaurantes/martin-berasategui",
+          "motivo": {
+            "es": "La casa del chef en Lasarte-Oria (Gipuzkoa), con tres estrellas desde 2002; desde 395 €."
+          }
+        },
+        {
+          "ref": "restaurantes/abac",
+          "motivo": {
+            "es": "Otro tres estrellas de Barcelona, con un solo menú y aperitivos en la cocina; desde 315 € y admite niños."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.restaurantlasarte.com/es/reserva",
+        "https://www.restaurantlasarte.com/es/il-milione-1"
+      ]
+    }
+  ]
 }
