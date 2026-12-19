@@ -176,5 +176,50 @@
         "https://madridsecreto.co/en/dabiz-munoz-revolutionizes-diverxo-with-his-latest-e900-menu-we-wanted-it-to-be-a-roller-coaster/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para quien busca espectáculo y cocina de autor arriesgada, y para celebraciones en Madrid."
+      },
+      "diferencia": {
+        "es": "Es el único tres estrellas de Madrid y noveno del mundo en The World's 50 Best 2026. La cocina de Dabiz Muñoz es la más teatral de la capital y el menú, el más caro del TOP10: 450 € por persona, que se pagan al reservar."
+      },
+      "no_ideal": [
+        {
+          "es": "Para paladares clásicos o quien quiere cocina de confort."
+        },
+        {
+          "es": "Para vegetarianos o con alergias graves: no tiene menú vegetariano y no siempre puede adaptarse."
+        },
+        {
+          "es": "Con menores de 10 años: no lo recomienda."
+        },
+        {
+          "es": "Con un presupuesto ajustado: el maridaje empieza en 300 € más."
+        }
+      ],
+      "epoca": {
+        "es": "Abre de martes a viernes, a mediodía y por la noche, y cada día se abre una fecha nueva a 90 días. La web no anuncia cierres anuales: conviene conseguir la reserva antes de organizar el viaje."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/disfrutar",
+          "motivo": {
+            "es": "Cocina creativa y lúdica en Barcelona, número uno del mundo en 2024, con menú más barato."
+          }
+        },
+        {
+          "ref": "restaurantes/mugaritz",
+          "motivo": {
+            "es": "Otra experiencia que rompe con el menú clásico, en un caserío cerca de San Sebastián."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.diverxo.com/es/reservar"
+      ]
+    }
   ]
 }

@@ -170,5 +170,50 @@
         "https://joinpearl.co/blogs/inside-asador-etxebarri-booking-the-visit-thats-worth-it"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para amantes del producto y de la brasa de leña que quieren comer en el número uno del mundo de 2026 sin un menú de vanguardia."
+      },
+      "diferencia": {
+        "es": "Es una parrilla rural, no un restaurante de técnica: Bittor Arginzoniz cocina producto a la brasa de leña, como la chuleta madurada o su chorizo. Tiene una estrella Michelin y es el primero del mundo en The World's 50 Best 2026. Con 300 € es el menú más barato del TOP10 entre los que publican precio."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca técnica de vanguardia o una experiencia con relato."
+        },
+        {
+          "es": "Para cenar: solo abre a mediodía."
+        },
+        {
+          "es": "Sin coche o taxi: Axpe está a unos 45 minutos de Bilbao."
+        },
+        {
+          "es": "Para vegetarianos: no tiene menú vegetariano ni vegano."
+        }
+      ],
+      "epoca": {
+        "es": "Solo abre a mediodía, de miércoles a domingo: cierra los lunes y martes, del 24 de diciembre al 10 de enero y todo agosto. Como casi todas las mesas salen por cancelaciones, conviene tener flexibilidad de fechas."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/elkano",
+          "motivo": {
+            "es": "La otra gran brasa vasca, de pescado, en Getaria; puesto 33 en The World's 50 Best 2026."
+          }
+        },
+        {
+          "ref": "restaurantes/casa-marcial",
+          "motivo": {
+            "es": "Producto del Cantábrico en una casa familiar del campo asturiano, con tres estrellas y menú desde 270 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.asadoretxebarri.com/"
+      ]
+    }
   ]
 }

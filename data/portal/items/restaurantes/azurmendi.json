@@ -165,5 +165,47 @@
         "https://voyag.art/review-azurmendi-bilbao/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para una ocasión especial combinada con una escapada a Bilbao, y para quien valora la arquitectura y la sostenibilidad tanto como el plato."
+      },
+      "diferencia": {
+        "es": "Ocupa desde 2012 un edificio bioclimático propio y en 2020 recibió la estrella verde Michelin por su compromiso con la sostenibilidad. La comida empieza con un recorrido por las instalaciones y hay un comedor reservado, la Mesa Dom Pérignon, para grupos de 6 a 12 personas."
+      },
+      "no_ideal": [
+        {
+          "es": "Con menores de 10 años: no los admite."
+        },
+        {
+          "es": "Si incomoda que se ofrezcan extras: algunos clientes de 2026 se sintieron presionados para pedir el menú largo o champán."
+        },
+        {
+          "es": "Sin coche o taxi: está a unos 20 minutos de Bilbao."
+        }
+      ],
+      "epoca": {
+        "es": "Cierra domingos y lunes. Da comidas de martes a sábado y cenas solo viernes y sábados, así que para cenar hay que ir en fin de semana. La web no anuncia cierres anuales."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/etxebarri",
+          "motivo": {
+            "es": "También en Bizkaia, pero en el extremo opuesto: brasa de leña y producto sin vanguardia."
+          }
+        },
+        {
+          "ref": "restaurantes/mugaritz",
+          "motivo": {
+            "es": "Otro restaurante de experiencia en un caserío, cerca de San Sebastián, con cocina de investigación."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://azurmendi.restaurant/reservar/"
+      ]
+    }
   ]
 }

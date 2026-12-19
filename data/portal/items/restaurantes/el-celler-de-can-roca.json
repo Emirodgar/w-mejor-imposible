@@ -161,5 +161,47 @@
         "https://mundobirruno.blogspot.com/2019/12/el-celler-de-can-roca-girona.html"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para celebraciones y aniversarios, y para quien da al vino tanta importancia como a la cocina."
+      },
+      "diferencia": {
+        "es": "Tres hermanos se reparten cocina (Joan), bodega (Josep) y postres (Jordi) en una misma mesa. Tiene tres estrellas desde 2009, fue número uno del mundo en 2013 y 2015 y su bodega guarda unas 60.000 botellas."
+      },
+      "no_ideal": [
+        {
+          "es": "Si el viaje se decide con poca antelación: las reservas se abren 11 meses antes y hay que reconfirmar 10 días antes."
+        },
+        {
+          "es": "Si se quiere saber el precio de antemano: la web no publica el del menú."
+        },
+        {
+          "es": "Si no se piensa beber: el maridaje es lo que más recomiendan los comensales."
+        }
+      ],
+      "epoca": {
+        "es": "Abre de martes a sábado, a mediodía y por la noche. Cierra en Navidad (del 20 de diciembre al 12 de enero de 2027), en Semana Santa (del 21 al 29 de marzo de 2027) y en verano (del 15 de agosto al 2 de septiembre de 2027)."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/disfrutar",
+          "motivo": {
+            "es": "Otro número uno del mundo, en Barcelona, más lúdico y técnico; reservas con hasta 12 meses."
+          }
+        },
+        {
+          "ref": "restaurantes/arzak",
+          "motivo": {
+            "es": "Otra saga familiar de la alta cocina, en San Sebastián, con un clásico de la cocina vasca."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://cellercanroca.com/informacion-sobre-las-reservas/"
+      ]
+    }
   ]
 }

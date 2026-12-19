@@ -157,5 +157,48 @@
         "https://adictaalacarta.com/voro/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas y celebraciones, y para quien se aloja en el resort Cap Vermell de Canyamel."
+      },
+      "diferencia": {
+        "es": "Es el tres estrellas más reciente del TOP10, desde la guía 2027, y el único de Mallorca en el ranking. Álvaro Salazar sirve un único menú, Devoro, en tres momentos que evocan el sol, en un edificio propio dentro del resort."
+      },
+      "no_ideal": [
+        {
+          "es": "Para vegetarianos o con algunas alergias graves: no tiene menú vegetariano ni puede adaptarse a todas."
+        },
+        {
+          "es": "Con menores de 16 años: es solo para adultos."
+        },
+        {
+          "es": "Si se prefiere elegir platos: hay un único menú y no suelen admitir cambios."
+        }
+      ],
+      "epoca": {
+        "es": "Solo da cenas y abre por temporada: su web anuncia la reapertura el 25 de marzo. En marzo, abril, mayo y octubre abre de martes a sábado; de junio a septiembre, de lunes a viernes. La fecha de cierre de la temporada no está publicada."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/quique-dacosta",
+          "motivo": {
+            "es": "Mediterráneo de producto en Dénia, con tres estrellas y un menú que cambia cada año."
+          }
+        },
+        {
+          "ref": "restaurantes/aponiente",
+          "motivo": {
+            "es": "Cocina del mar con tres estrellas en un molino de mareas de Cádiz."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://vororestaurant.com/condiciones-de-reserva/",
+        "https://vororestaurant.com/reservar/"
+      ]
+    }
   ]
 }

@@ -173,5 +173,48 @@
         "https://ministryoffoodies.com/disfrutar/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para quien busca cocina técnica, lúdica y sorprendente, y quiere probar el restaurante que fue número uno del mundo en 2024."
+      },
+      "diferencia": {
+        "es": "Lo llevan tres cocineros que trabajaron juntos en elBulli. Tiene tres estrellas, dos menús al mismo precio (Clásico, con los platos de su historia, y Festival) y una mesa dentro de su cocina de investigación. Admite reservas con hasta 12 meses de antelación."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca intimidad o un comedor con encanto: las mesas están juntas y hay ruido."
+        },
+        {
+          "es": "Con niños menores de 8 años: no lo recomienda por la duración de la comida."
+        },
+        {
+          "es": "Si cansan los menús muy largos: se calculan cuatro o cinco horas."
+        }
+      ],
+      "epoca": {
+        "es": "Sirve comidas y cenas, y admite reservas con hasta 12 meses de antelación. Los dos menús mantienen el mismo precio hasta el 7 de agosto de 2027."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/enigma",
+          "motivo": {
+            "es": "Albert Adrià, también de la familia de elBulli, con un único menú de unos 25 pases; dos estrellas."
+          }
+        },
+        {
+          "ref": "restaurantes/cocina-hermanos-torres",
+          "motivo": {
+            "es": "Tres estrellas en Barcelona con la cocina en medio de la sala, para quien quiere ver cocinar de cerca."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.disfrutarbarcelona.com/calendario",
+        "https://www.disfrutarbarcelona.com/bookings"
+      ]
+    }
   ]
 }

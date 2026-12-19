@@ -161,5 +161,47 @@
         "https://foodle.pro/restaurants/astigarraga/mugaritz-1"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para quien busca una experiencia intelectual y sorprendente, más que un menú de sabores reconocibles."
+      },
+      "diferencia": {
+        "es": "Andoni Luis Aduriz plantea una cocina de investigación sin un orden clásico de platos, muchos para comer con las manos. Está en el caserío Otzazulueta, entre Errenteria y San Sebastián, con dos estrellas desde 2006. Personaliza el menú según alergias o gustos y se puede privatizar para hasta 170 personas."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca producto y sabor clásico: muchos comensales encuentran platos sin sabor o desagradables, sobre todo los fermentados."
+        },
+        {
+          "es": "Si incomoda comer con las manos."
+        },
+        {
+          "es": "Si se teme salir con hambre: hay quien lo cuenta."
+        }
+      ],
+      "epoca": {
+        "es": "Abre solo por temporada: la de 2026 fue del 1 de mayo al 25 de octubre y las fechas de 2027 aún no están en su web. Sirve comidas y cenas."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/azurmendi",
+          "motivo": {
+            "es": "Otra experiencia con recorrido y discurso propio, en un edificio bioclimático cerca de Bilbao; tres estrellas."
+          }
+        },
+        {
+          "ref": "restaurantes/enigma",
+          "motivo": {
+            "es": "Un único menú de unos 25 pases de Albert Adrià en Barcelona, también pensado para sorprender."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.mugaritz.com/preguntas-frecuentes/"
+      ]
+    }
   ]
 }

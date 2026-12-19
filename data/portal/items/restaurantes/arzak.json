@@ -116,5 +116,44 @@
         "https://www.restaurantguru.com/Arzak-San-Sebastian"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para quien busca un clásico de la cocina vasca con trato familiar, y para celebraciones en familia."
+      },
+      "diferencia": {
+        "es": "Una casa familiar de más de un siglo, con estrella Michelin desde 1974 y Elena Arzak en la cocina. Tiene un laboratorio propio con un banco de más de mil sabores y una carta de vinos de más de 3.000 referencias, y la reserva se hace directamente con la casa."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca la vanguardia más arriesgada."
+        },
+        {
+          "es": "Si importa un comedor amplio: es pequeño y algunas mesas están juntas o en zona de paso."
+        }
+      ],
+      "epoca": {
+        "es": "Sirve comidas y cenas y cierra domingos y lunes. Los cierres anunciados son del 31 de enero al 8 de febrero de 2027, del 20 de junio al 7 de julio de 2027 y del 7 de noviembre al 1 de diciembre de 2027. Entre semana a mediodía es más fácil conseguir mesa."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/akelarre",
+          "motivo": {
+            "es": "En San Sebastián, en el monte Igueldo y con el Cantábrico de fondo: la casa de Pedro Subijana, tres estrellas desde 2007."
+          }
+        },
+        {
+          "ref": "restaurantes/martin-berasategui",
+          "motivo": {
+            "es": "Tres estrellas desde 2002 en Lasarte-Oria, a las afueras de San Sebastián, con dos menús al mismo precio."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.arzak.es/es/reserva"
+      ]
+    }
   ]
 }

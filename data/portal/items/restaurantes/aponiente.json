@@ -172,5 +172,47 @@
         "https://yendoporlavida.com/aponiente-chef-del-mar-el-puerto-de-santa-maria/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para curiosos de la cocina del mar y de la sostenibilidad, y para celebraciones."
+      },
+      "diferencia": {
+        "es": "Funciona en un molino de mareas del siglo XIX rodeado de marismas. Antes del menú se pasea por los esteros y se recoge algún ingrediente, y Ángel León cocina especies poco habituales, como pescados de descarte, plancton o algas."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se buscan raciones generosas o marisco clásico."
+        },
+        {
+          "es": "Para vegetarianos: no tiene menú vegetariano y no se compromete a modificar el menú."
+        },
+        {
+          "es": "Si no gusta el sabor marino intenso del plancton y las algas."
+        }
+      ],
+      "epoca": {
+        "es": "Abre por temporada, normalmente de mediados de marzo a finales de octubre o principios de noviembre; las fechas exactas de 2027 se anuncian al empezar. La visita empieza al aire libre en la marisma si el tiempo lo permite: en primavera y otoño hace falta manga larga y en algunas épocas hay mosquitos."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/quique-dacosta",
+          "motivo": {
+            "es": "Producto del Mediterráneo en Dénia, con un menú que cambia casi entero cada año."
+          }
+        },
+        {
+          "ref": "restaurantes/noor",
+          "motivo": {
+            "es": "Tres estrellas en Córdoba con cocina andalusí y menús desde 195 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf"
+      ]
+    }
   ]
 }

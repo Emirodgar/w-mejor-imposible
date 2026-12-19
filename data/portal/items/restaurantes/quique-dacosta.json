@@ -161,5 +161,48 @@
         "https://www.elespanol.com/cocinillas/restaurantes/20260424/menu-euros-quique-dacosta-pesa-kilo-marisco-caro-mundo-pan-sabe-jamon/1003744172308_0.html"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para amantes del producto mediterráneo con puesta en escena, para celebraciones y para quien repite: el menú cambia casi entero cada año."
+      },
+      "diferencia": {
+        "es": "Tres estrellas en Dénia, en lo que fue El Poblet, el restaurante familiar que el chef asumió en 1999. Su menú se renueva casi por completo cada temporada y Michelin le dio en 2026 el premio al Chef Mentor."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se va pensando en arroces: la ración es mínima."
+        },
+        {
+          "es": "Si se prefiere el producto sin elaboración: hay espumas y técnica."
+        },
+        {
+          "es": "Con menores de 10 años: el restaurante recomienda no venir con ellos."
+        }
+      ],
+      "epoca": {
+        "es": "Trabaja por temporada: la de 2026 terminó el 20 de diciembre y la de 2027 empieza el 11 de febrero. Cierra lunes y martes, salvo en julio y agosto, que solo cierra los lunes. Con buen tiempo, los aperitivos se toman en la terraza."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/aponiente",
+          "motivo": {
+            "es": "Cocina del mar con tres estrellas en un molino de mareas de El Puerto de Santa María."
+          }
+        },
+        {
+          "ref": "restaurantes/voro",
+          "motivo": {
+            "es": "Mediterráneo moderno con tres estrellas en el levante de Mallorca, solo para adultos."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://quiquedacosta.es/reserva/",
+        "https://quiquedacosta.es/contacto/"
+      ]
+    }
   ]
 }
