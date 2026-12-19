@@ -1,0 +1,470 @@
+{
+ "_doc": "Bases fijas de operaciones (FBO) de aviación privada en aeropuertos españoles, por operador. Criterio: cuenta cada aeropuerto que la red oficial del operador presenta como FBO o base propia; no cuentan las estaciones de handling, la supervisión ni los socios (tipo solo_servicio). Operadores: los que la CNMC identifica como FBO de Aena (expediente S/0014/25) más ExecuJet y Jetex. Coordenadas: las de aeropuertos.json por IATA, salvo Torrejón. Revisar en cada corte; Universal Aviation anuncia el cambio de nombre a Affinity Aviation.",
+ "fecha": "2026-12-19",
+ "operadores": [
+  {
+   "operador": "Sky Valet",
+   "red": "https://www.skyvalet.com/fbo-network/spain",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/madrid-barajas"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/barcelona"
+    },
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/palma-de-mallorca"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/ibiza"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/malaga"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/valencia"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/gerona"
+    },
+    {
+     "iata": "SCQ",
+     "aeropuerto": "Santiago de Compostela",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/santiago-de-compostela"
+    },
+    {
+     "iata": "LCG",
+     "aeropuerto": "A Coruña",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/la-coruna"
+    }
+   ]
+  },
+  {
+   "operador": "AviaVIP (Aviapartner)",
+   "red": "https://aviavip.com/network/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/madrid-fbo/"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/barcelona-fbo/"
+    },
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/palma-de-mallorca-fbo"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/ibiza-fbo"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/malaga-fbo"
+    },
+    {
+     "iata": "TFS",
+     "aeropuerto": "Tenerife Sur",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/tenerife-south-fbo"
+    },
+    {
+     "iata": "MAH",
+     "aeropuerto": "Menorca",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/menorca-fbo"
+    },
+    {
+     "iata": "ALC",
+     "aeropuerto": "Alicante-Elche",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/alicante-fbo"
+    },
+    {
+     "iata": "OVD",
+     "aeropuerto": "Asturias",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/asturias-fbo/"
+    },
+    {
+     "iata": "BJZ",
+     "aeropuerto": "Badajoz",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/badajoz-fbo/"
+    },
+    {
+     "iata": "BIO",
+     "aeropuerto": "Bilbao",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/bilbao-fbo/"
+    },
+    {
+     "iata": "FUE",
+     "aeropuerto": "Fuerteventura",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/fuerteventura-fbo"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/girona-fbo"
+    },
+    {
+     "iata": "GRX",
+     "aeropuerto": "Granada-Jaén",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/granada-fbo/"
+    },
+    {
+     "iata": "LPA",
+     "aeropuerto": "Gran Canaria",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/gran-canaria-fbo/"
+    },
+    {
+     "iata": "XRY",
+     "aeropuerto": "Jerez",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/jerez-fbo"
+    },
+    {
+     "iata": "ACE",
+     "aeropuerto": "Lanzarote",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/lanzarote-fbo"
+    },
+    {
+     "iata": "PNA",
+     "aeropuerto": "Pamplona",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/pamplona-fbo/"
+    },
+    {
+     "iata": "EAS",
+     "aeropuerto": "San Sebastián",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/san-sebastian-fbo/"
+    },
+    {
+     "iata": "SCQ",
+     "aeropuerto": "Santiago de Compostela",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/santiago-fbo/"
+    },
+    {
+     "iata": "SVQ",
+     "aeropuerto": "Sevilla",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/seville-fbo/"
+    },
+    {
+     "iata": "TFN",
+     "aeropuerto": "Tenerife Norte",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/tenerife-north-fbo/"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/valencia-fbo"
+    },
+    {
+     "iata": "VIT",
+     "aeropuerto": "Vitoria",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/vitoria-fbo/"
+    },
+    {
+     "iata": "TOJ",
+     "aeropuerto": "Madrid-Torrejón",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/torrejon-a-b-fbo/",
+     "coordenadas": {
+      "lat": 40.4967,
+      "lon": -3.4458
+     }
+    }
+   ]
+  },
+  {
+   "operador": "Jetex",
+   "red": "https://www.jetex.com/network/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/madrid-spain/"
+    },
+    {
+     "iata": "TOJ",
+     "aeropuerto": "Madrid-Torrejón",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/madrid-torrejon-spain/",
+     "coordenadas": {
+      "lat": 40.4967,
+      "lon": -3.4458
+     }
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/barcelona-spain/"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/ibiza-spain/"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/malaga-spain/"
+    },
+    {
+     "iata": "SVQ",
+     "aeropuerto": "Sevilla",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/seville-spain/"
+    },
+    {
+     "iata": "REU",
+     "aeropuerto": "Reus",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/reus-catalonia-spain/"
+    }
+   ]
+  },
+  {
+   "operador": "United Aviation",
+   "red": "https://unitedaviation.es/network",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.unitedaviation.es/blog-posts/united-aviation-wins-tender-to-operate-the-executive-terminals-at-madrid-and-barcelona-airports"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.unitedaviation.es/blog-posts/united-aviation-new-fbo-in-barcelona"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://unitedaviation.es/aeropuerto-malaga"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://unitedaviation.es/stations/ibiza"
+    }
+   ]
+  },
+  {
+   "operador": "Mallorcair (United Aviation)",
+   "red": "https://www.unitedaviation.es/blog-posts/united-aviation-acquires-mallorcair-strengthening-its-presence-in-the-balearic-islands",
+   "fbo": [
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://www.unitedaviation.es/blog-posts/united-aviation-acquires-mallorcair-strengthening-its-presence-in-the-balearic-islands"
+    }
+   ]
+  },
+  {
+   "operador": "Universal Aviation",
+   "red": "https://www.universalaviation.aero/country/spain/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/madrid-lemd/"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/barcelona-lebl/"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/malaga-lemg/"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/girona-lege/"
+    },
+    {
+     "iata": "MAH",
+     "aeropuerto": "Menorca",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/menorca-lemh/"
+    },
+    {
+     "iata": "SVQ",
+     "aeropuerto": "Sevilla",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/seville-lezl/"
+    },
+    {
+     "iata": "GRX",
+     "aeropuerto": "Granada-Jaén",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/granada-legr/"
+    }
+   ]
+  },
+  {
+   "operador": "General Aviation Services",
+   "red": "https://generalaviation.es/fbo-spain-general-aviation-service-locations/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/madrid/"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/barcelona/"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/malaga/"
+    },
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/palma-de-mallorca/"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/ibiza-2/"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/valencia/"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/gerona/"
+    },
+    {
+     "iata": "ALC",
+     "aeropuerto": "Alicante-Elche",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/alicante/"
+    },
+    {
+     "iata": "GRX",
+     "aeropuerto": "Granada-Jaén",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/granada/"
+    },
+    {
+     "iata": "REU",
+     "aeropuerto": "Reus",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/reus/"
+    }
+   ]
+  },
+  {
+   "operador": "ExecuJet",
+   "red": "https://www.execujet.com/locations/",
+   "fbo": [
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.execujet.com/locations/barcelona-fbo-lebl/"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://www.execujet.com/locations/gerona-fbo-lege/"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://www.execujet.com/locations/valencia-fbo-levc/"
+    }
+   ]
+  },
+  {
+   "operador": "Air Taxis Handling",
+   "red": "https://www.airtaxishandling.com/",
+   "fbo": [
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "http://airtaxishandling.com/handling-services.php"
+    }
+   ]
+  }
+ ]
+}

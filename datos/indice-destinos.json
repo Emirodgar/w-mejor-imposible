@@ -6,277 +6,324 @@
  "metodo": [
   "Cada destino es un círculo con centro y radio fijos, los mismos que usamos en las guías de destino. Un restaurante, hotel o tienda cuenta si está dentro del círculo; si cae dentro de dos, cuenta solo en el destino de centro más cercano.",
   "Alta cocina y hotelería suman distinciones de la Guía MICHELIN, que publica su lista completa cada año. Marcas de lujo cuenta cuántas de estas 10 marcas tienen boutique propia en el destino: Louis Vuitton, Hermès, Chanel, Dior, Gucci, Prada, Loewe, Cartier, Tiffany & Co. y Bulgari. No cuentan los distribuidores multimarca, los mostradores de perfumería ni los outlets.",
-  "Cada dimensión se puntúa de 0 a 100 en proporción al destino con el valor más alto, y el total es la media simple de las tres, sin pesos ocultos. Con los ficheros de descarga se puede repetir el cálculo."
+  "Aviación privada cuenta las bases fijas de operaciones (FBO), las terminales donde se atiende a pasajeros y tripulaciones de jets privados, que hay en los aeropuertos del destino. Cada una figura en la web oficial de su operador; un aeropuerto con dos operadores suma dos. Los operadores son los que gestionan las terminales de aviación de negocios de los aeropuertos de Aena, identificados por la CNMC en su expediente S/0014/25.",
+  "Cada dimensión se puntúa de 0 a 100 en proporción al destino con el valor más alto, y el total es la media simple de las cuatro, sin pesos ocultos. Con los ficheros de descarga se puede repetir el cálculo.",
+  "Versión 1, del 19 de diciembre de 2026: añade la aviación privada a las tres dimensiones de la primera versión, publicada ese mismo día."
  ],
  "destinos": [
   {
    "puesto": 1,
-   "destino": "Barcelona",
-   "slug": "barcelona",
-   "indice": 85.6,
-   "cocina_puntos": 95.5,
-   "hotel_puntos": 61.3,
-   "marcas_puntos": 100.0,
-   "cocina_valor": 42,
-   "hotel_valor": 19,
-   "marcas_valor": 10,
-   "estrellas_guia_anterior": 44,
-   "restaurantes_con_estrella": 29,
-   "hoteles_con_llave": 18,
-   "tiendas": 15,
-   "marcas": "Bulgari; Cartier; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton; Prada; Tiffany & Co.",
-   "radio_km": 40
-  },
-  {
-   "puesto": 2,
    "destino": "Madrid",
    "slug": "madrid",
-   "indice": 84.9,
+   "indice": 88.7,
    "cocina_puntos": 100.0,
    "hotel_puntos": 54.8,
    "marcas_puntos": 100.0,
+   "aviacion_puntos": 100.0,
    "cocina_valor": 44,
    "hotel_valor": 17,
    "marcas_valor": 10,
+   "aviacion_valor": 8,
    "estrellas_guia_anterior": 44,
    "restaurantes_con_estrella": 35,
    "hoteles_con_llave": 13,
    "tiendas": 23,
    "marcas": "Bulgari; Cartier; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton; Prada; Tiffany & Co.",
+   "fbo": "AviaVIP (Aviapartner) (MAD); AviaVIP (Aviapartner) (TOJ); General Aviation Services (MAD); Jetex (MAD); Jetex (TOJ); Sky Valet (MAD); United Aviation (MAD); Universal Aviation (MAD)",
+   "radio_km": 40
+  },
+  {
+   "puesto": 2,
+   "destino": "Barcelona",
+   "slug": "barcelona",
+   "indice": 86.1,
+   "cocina_puntos": 95.5,
+   "hotel_puntos": 61.3,
+   "marcas_puntos": 100.0,
+   "aviacion_puntos": 87.5,
+   "cocina_valor": 42,
+   "hotel_valor": 19,
+   "marcas_valor": 10,
+   "aviacion_valor": 7,
+   "estrellas_guia_anterior": 44,
+   "restaurantes_con_estrella": 29,
+   "hoteles_con_llave": 18,
+   "tiendas": 15,
+   "marcas": "Bulgari; Cartier; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton; Prada; Tiffany & Co.",
+   "fbo": "AviaVIP (Aviapartner) (BCN); ExecuJet (BCN); General Aviation Services (BCN); Jetex (BCN); Sky Valet (BCN); United Aviation (BCN); Universal Aviation (BCN)",
    "radio_km": 40
   },
   {
    "puesto": 3,
-   "destino": "Mallorca",
-   "slug": "mallorca",
-   "indice": 55.8,
-   "cocina_puntos": 27.3,
-   "hotel_puntos": 100.0,
-   "marcas_puntos": 40.0,
-   "cocina_valor": 12,
-   "hotel_valor": 31,
-   "marcas_valor": 4,
-   "estrellas_guia_anterior": 11,
-   "restaurantes_con_estrella": 10,
-   "hoteles_con_llave": 24,
-   "tiendas": 4,
-   "marcas": "Bulgari; Cartier; Loewe; Louis Vuitton",
-   "radio_km": 85
-  },
-  {
-   "puesto": 4,
    "destino": "Marbella y la Costa del Sol",
    "slug": "costa-del-sol",
-   "indice": 43.6,
+   "indice": 54.6,
    "cocina_puntos": 31.8,
    "hotel_puntos": 29.0,
    "marcas_puntos": 70.0,
+   "aviacion_puntos": 87.5,
    "cocina_valor": 14,
    "hotel_valor": 9,
    "marcas_valor": 7,
+   "aviacion_valor": 7,
    "estrellas_guia_anterior": 13,
    "restaurantes_con_estrella": 12,
    "hoteles_con_llave": 8,
    "tiendas": 10,
    "marcas": "Bulgari; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton",
+   "fbo": "Air Taxis Handling (AGP); AviaVIP (Aviapartner) (AGP); General Aviation Services (AGP); Jetex (AGP); Sky Valet (AGP); United Aviation (AGP); Universal Aviation (AGP)",
    "radio_km": 70
+  },
+  {
+   "puesto": 4,
+   "destino": "Mallorca",
+   "slug": "mallorca",
+   "indice": 54.3,
+   "cocina_puntos": 27.3,
+   "hotel_puntos": 100.0,
+   "marcas_puntos": 40.0,
+   "aviacion_puntos": 50.0,
+   "cocina_valor": 12,
+   "hotel_valor": 31,
+   "marcas_valor": 4,
+   "aviacion_valor": 4,
+   "estrellas_guia_anterior": 11,
+   "restaurantes_con_estrella": 10,
+   "hoteles_con_llave": 24,
+   "tiendas": 4,
+   "marcas": "Bulgari; Cartier; Loewe; Louis Vuitton",
+   "fbo": "AviaVIP (Aviapartner) (PMI); General Aviation Services (PMI); Mallorcair (United Aviation) (PMI); Sky Valet (PMI)",
+   "radio_km": 85
   },
   {
    "puesto": 5,
    "destino": "Girona y la Costa Brava",
    "slug": "girona",
-   "indice": 22.4,
+   "indice": 32.4,
    "cocina_puntos": 47.7,
    "hotel_puntos": 19.4,
    "marcas_puntos": 0.0,
+   "aviacion_puntos": 62.5,
    "cocina_valor": 21,
    "hotel_valor": 6,
    "marcas_valor": 0,
+   "aviacion_valor": 5,
    "estrellas_guia_anterior": 20,
    "restaurantes_con_estrella": 16,
    "hoteles_con_llave": 5,
    "tiendas": 0,
    "marcas": "",
+   "fbo": "AviaVIP (Aviapartner) (GRO); ExecuJet (GRO); General Aviation Services (GRO); Sky Valet (GRO); Universal Aviation (GRO)",
    "radio_km": 55
   },
   {
    "puesto": 6,
-   "destino": "San Sebastián",
-   "slug": "san-sebastian",
-   "indice": 20.5,
-   "cocina_puntos": 45.5,
-   "hotel_puntos": 16.1,
-   "marcas_puntos": 0.0,
-   "cocina_valor": 20,
-   "hotel_valor": 5,
-   "marcas_valor": 0,
-   "estrellas_guia_anterior": 19,
-   "restaurantes_con_estrella": 12,
-   "hoteles_con_llave": 4,
-   "tiendas": 0,
-   "marcas": "",
-   "radio_km": 45
-  },
-  {
-   "puesto": 7,
-   "destino": "Valencia",
-   "slug": "valencia",
-   "indice": 20.1,
-   "cocina_puntos": 34.1,
-   "hotel_puntos": 16.1,
-   "marcas_puntos": 10.0,
-   "cocina_valor": 15,
-   "hotel_valor": 5,
-   "marcas_valor": 1,
-   "estrellas_guia_anterior": 15,
-   "restaurantes_con_estrella": 12,
-   "hoteles_con_llave": 4,
-   "tiendas": 1,
-   "marcas": "Loewe",
-   "radio_km": 40
-  },
-  {
-   "puesto": 8,
    "destino": "Ibiza",
    "slug": "ibiza",
-   "indice": 19.3,
+   "indice": 30.1,
    "cocina_puntos": 11.4,
    "hotel_puntos": 6.5,
    "marcas_puntos": 40.0,
+   "aviacion_puntos": 62.5,
    "cocina_valor": 5,
    "hotel_valor": 2,
    "marcas_valor": 4,
+   "aviacion_valor": 5,
    "estrellas_guia_anterior": 4,
    "restaurantes_con_estrella": 5,
    "hoteles_con_llave": 2,
    "tiendas": 4,
    "marcas": "Bulgari; Dior; Gucci; Louis Vuitton",
+   "fbo": "AviaVIP (Aviapartner) (IBZ); General Aviation Services (IBZ); Jetex (IBZ); Sky Valet (IBZ); United Aviation (IBZ)",
    "radio_km": 30
   },
   {
-   "puesto": 9,
-   "destino": "Alicante y la Costa Blanca",
-   "slug": "alicante",
-   "indice": 13.9,
-   "cocina_puntos": 38.6,
-   "hotel_puntos": 3.2,
-   "marcas_puntos": 0.0,
-   "cocina_valor": 17,
-   "hotel_valor": 1,
-   "marcas_valor": 0,
-   "estrellas_guia_anterior": 16,
-   "restaurantes_con_estrella": 13,
-   "hoteles_con_llave": 1,
-   "tiendas": 0,
-   "marcas": "",
-   "radio_km": 60
+   "puesto": 7,
+   "destino": "Valencia",
+   "slug": "valencia",
+   "indice": 27.6,
+   "cocina_puntos": 34.1,
+   "hotel_puntos": 16.1,
+   "marcas_puntos": 10.0,
+   "aviacion_puntos": 50.0,
+   "cocina_valor": 15,
+   "hotel_valor": 5,
+   "marcas_valor": 1,
+   "aviacion_valor": 4,
+   "estrellas_guia_anterior": 15,
+   "restaurantes_con_estrella": 12,
+   "hoteles_con_llave": 4,
+   "tiendas": 1,
+   "marcas": "Loewe",
+   "fbo": "AviaVIP (Aviapartner) (VLC); ExecuJet (VLC); General Aviation Services (VLC); Sky Valet (VLC)",
+   "radio_km": 40
   },
   {
-   "puesto": 10,
-   "destino": "Bilbao",
-   "slug": "bilbao",
-   "indice": 13.2,
-   "cocina_puntos": 36.4,
-   "hotel_puntos": 3.2,
+   "puesto": 8,
+   "destino": "San Sebastián",
+   "slug": "san-sebastian",
+   "indice": 18.5,
+   "cocina_puntos": 45.5,
+   "hotel_puntos": 16.1,
    "marcas_puntos": 0.0,
-   "cocina_valor": 16,
-   "hotel_valor": 1,
+   "aviacion_puntos": 12.5,
+   "cocina_valor": 20,
+   "hotel_valor": 5,
    "marcas_valor": 0,
-   "estrellas_guia_anterior": 16,
-   "restaurantes_con_estrella": 14,
-   "hoteles_con_llave": 1,
+   "aviacion_valor": 1,
+   "estrellas_guia_anterior": 19,
+   "restaurantes_con_estrella": 12,
+   "hoteles_con_llave": 4,
    "tiendas": 0,
    "marcas": "",
-   "radio_km": 35
-  },
-  {
-   "puesto": 11,
-   "destino": "Tenerife",
-   "slug": "tenerife",
-   "indice": 12.0,
-   "cocina_puntos": 29.5,
-   "hotel_puntos": 6.5,
-   "marcas_puntos": 0.0,
-   "cocina_valor": 13,
-   "hotel_valor": 2,
-   "marcas_valor": 0,
-   "estrellas_guia_anterior": 11,
-   "restaurantes_con_estrella": 11,
-   "hoteles_con_llave": 2,
-   "tiendas": 0,
-   "marcas": "",
+   "fbo": "AviaVIP (Aviapartner) (EAS)",
    "radio_km": 45
   },
   {
-   "puesto": 12,
-   "destino": "La Rioja",
-   "slug": "la-rioja",
-   "indice": 11.6,
-   "cocina_puntos": 25.0,
-   "hotel_puntos": 9.7,
-   "marcas_puntos": 0.0,
-   "cocina_valor": 11,
-   "hotel_valor": 3,
-   "marcas_valor": 0,
-   "estrellas_guia_anterior": 11,
-   "restaurantes_con_estrella": 9,
-   "hoteles_con_llave": 3,
-   "tiendas": 0,
-   "marcas": "",
-   "radio_km": 55
-  },
-  {
-   "puesto": 13,
+   "puesto": 9,
    "destino": "Sevilla",
    "slug": "sevilla",
-   "indice": 10.2,
+   "indice": 17.0,
    "cocina_puntos": 4.5,
    "hotel_puntos": 16.1,
    "marcas_puntos": 10.0,
+   "aviacion_puntos": 37.5,
    "cocina_valor": 2,
    "hotel_valor": 5,
    "marcas_valor": 1,
+   "aviacion_valor": 3,
    "estrellas_guia_anterior": 2,
    "restaurantes_con_estrella": 2,
    "hoteles_con_llave": 5,
    "tiendas": 1,
    "marcas": "Loewe",
+   "fbo": "AviaVIP (Aviapartner) (SVQ); Jetex (SVQ); Universal Aviation (SVQ)",
    "radio_km": 40
+  },
+  {
+   "puesto": 10,
+   "destino": "Alicante y la Costa Blanca",
+   "slug": "alicante",
+   "indice": 16.7,
+   "cocina_puntos": 38.6,
+   "hotel_puntos": 3.2,
+   "marcas_puntos": 0.0,
+   "aviacion_puntos": 25.0,
+   "cocina_valor": 17,
+   "hotel_valor": 1,
+   "marcas_valor": 0,
+   "aviacion_valor": 2,
+   "estrellas_guia_anterior": 16,
+   "restaurantes_con_estrella": 13,
+   "hoteles_con_llave": 1,
+   "tiendas": 0,
+   "marcas": "",
+   "fbo": "AviaVIP (Aviapartner) (ALC); General Aviation Services (ALC)",
+   "radio_km": 60
+  },
+  {
+   "puesto": 11,
+   "destino": "Tenerife",
+   "slug": "tenerife",
+   "indice": 15.2,
+   "cocina_puntos": 29.5,
+   "hotel_puntos": 6.5,
+   "marcas_puntos": 0.0,
+   "aviacion_puntos": 25.0,
+   "cocina_valor": 13,
+   "hotel_valor": 2,
+   "marcas_valor": 0,
+   "aviacion_valor": 2,
+   "estrellas_guia_anterior": 11,
+   "restaurantes_con_estrella": 11,
+   "hoteles_con_llave": 2,
+   "tiendas": 0,
+   "marcas": "",
+   "fbo": "AviaVIP (Aviapartner) (TFN); AviaVIP (Aviapartner) (TFS)",
+   "radio_km": 45
+  },
+  {
+   "puesto": 12,
+   "destino": "Bilbao",
+   "slug": "bilbao",
+   "indice": 13.0,
+   "cocina_puntos": 36.4,
+   "hotel_puntos": 3.2,
+   "marcas_puntos": 0.0,
+   "aviacion_puntos": 12.5,
+   "cocina_valor": 16,
+   "hotel_valor": 1,
+   "marcas_valor": 0,
+   "aviacion_valor": 1,
+   "estrellas_guia_anterior": 16,
+   "restaurantes_con_estrella": 14,
+   "hoteles_con_llave": 1,
+   "tiendas": 0,
+   "marcas": "",
+   "fbo": "AviaVIP (Aviapartner) (BIO)",
+   "radio_km": 35
+  },
+  {
+   "puesto": 13,
+   "destino": "La Rioja",
+   "slug": "la-rioja",
+   "indice": 11.8,
+   "cocina_puntos": 25.0,
+   "hotel_puntos": 9.7,
+   "marcas_puntos": 0.0,
+   "aviacion_puntos": 12.5,
+   "cocina_valor": 11,
+   "hotel_valor": 3,
+   "marcas_valor": 0,
+   "aviacion_valor": 1,
+   "estrellas_guia_anterior": 11,
+   "restaurantes_con_estrella": 9,
+   "hoteles_con_llave": 3,
+   "tiendas": 0,
+   "marcas": "",
+   "fbo": "AviaVIP (Aviapartner) (VIT)",
+   "radio_km": 55
   },
   {
    "puesto": 14,
    "destino": "Jerez y Cádiz",
    "slug": "jerez-cadiz",
-   "indice": 7.6,
+   "indice": 8.8,
    "cocina_puntos": 22.7,
    "hotel_puntos": 0.0,
    "marcas_puntos": 0.0,
+   "aviacion_puntos": 12.5,
    "cocina_valor": 10,
    "hotel_valor": 0,
    "marcas_valor": 0,
+   "aviacion_valor": 1,
    "estrellas_guia_anterior": 10,
    "restaurantes_con_estrella": 6,
    "hoteles_con_llave": 0,
    "tiendas": 0,
    "marcas": "",
+   "fbo": "AviaVIP (Aviapartner) (XRY)",
    "radio_km": 40
   },
   {
    "puesto": 15,
    "destino": "Ribera del Duero",
    "slug": "ribera-del-duero",
-   "indice": 6.3,
+   "indice": 4.7,
    "cocina_puntos": 9.1,
    "hotel_puntos": 9.7,
    "marcas_puntos": 0.0,
+   "aviacion_puntos": 0.0,
    "cocina_valor": 4,
    "hotel_valor": 3,
    "marcas_valor": 0,
+   "aviacion_valor": 0,
    "estrellas_guia_anterior": 4,
    "restaurantes_con_estrella": 4,
    "hoteles_con_llave": 1,
    "tiendas": 0,
    "marcas": "",
+   "fbo": "",
    "radio_km": 40
   }
  ],
@@ -1056,6 +1103,472 @@
       "lon": 1.4329
      },
      "geo_precision": "localidad"
+    }
+   ]
+  }
+ ],
+ "fbo": [
+  {
+   "operador": "Sky Valet",
+   "red": "https://www.skyvalet.com/fbo-network/spain",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/madrid-barajas"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/barcelona"
+    },
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/palma-de-mallorca"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/ibiza"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/malaga"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/valencia"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/gerona"
+    },
+    {
+     "iata": "SCQ",
+     "aeropuerto": "Santiago de Compostela",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/santiago-de-compostela"
+    },
+    {
+     "iata": "LCG",
+     "aeropuerto": "A Coruña",
+     "tipo": "fbo",
+     "fuente": "https://www.skyvalet.com/fbo-network/spain/la-coruna"
+    }
+   ]
+  },
+  {
+   "operador": "AviaVIP (Aviapartner)",
+   "red": "https://aviavip.com/network/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/madrid-fbo/"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/barcelona-fbo/"
+    },
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/palma-de-mallorca-fbo"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/ibiza-fbo"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/malaga-fbo"
+    },
+    {
+     "iata": "TFS",
+     "aeropuerto": "Tenerife Sur",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/tenerife-south-fbo"
+    },
+    {
+     "iata": "MAH",
+     "aeropuerto": "Menorca",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/menorca-fbo"
+    },
+    {
+     "iata": "ALC",
+     "aeropuerto": "Alicante-Elche",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/alicante-fbo"
+    },
+    {
+     "iata": "OVD",
+     "aeropuerto": "Asturias",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/asturias-fbo/"
+    },
+    {
+     "iata": "BJZ",
+     "aeropuerto": "Badajoz",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/badajoz-fbo/"
+    },
+    {
+     "iata": "BIO",
+     "aeropuerto": "Bilbao",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/bilbao-fbo/"
+    },
+    {
+     "iata": "FUE",
+     "aeropuerto": "Fuerteventura",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/fuerteventura-fbo"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/girona-fbo"
+    },
+    {
+     "iata": "GRX",
+     "aeropuerto": "Granada-Jaén",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/granada-fbo/"
+    },
+    {
+     "iata": "LPA",
+     "aeropuerto": "Gran Canaria",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/gran-canaria-fbo/"
+    },
+    {
+     "iata": "XRY",
+     "aeropuerto": "Jerez",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/jerez-fbo"
+    },
+    {
+     "iata": "ACE",
+     "aeropuerto": "Lanzarote",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/lanzarote-fbo"
+    },
+    {
+     "iata": "PNA",
+     "aeropuerto": "Pamplona",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/pamplona-fbo/"
+    },
+    {
+     "iata": "EAS",
+     "aeropuerto": "San Sebastián",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/san-sebastian-fbo/"
+    },
+    {
+     "iata": "SCQ",
+     "aeropuerto": "Santiago de Compostela",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/santiago-fbo/"
+    },
+    {
+     "iata": "SVQ",
+     "aeropuerto": "Sevilla",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/seville-fbo/"
+    },
+    {
+     "iata": "TFN",
+     "aeropuerto": "Tenerife Norte",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/tenerife-north-fbo/"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/valencia-fbo"
+    },
+    {
+     "iata": "VIT",
+     "aeropuerto": "Vitoria",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/vitoria-fbo/"
+    },
+    {
+     "iata": "TOJ",
+     "aeropuerto": "Madrid-Torrejón",
+     "tipo": "fbo",
+     "fuente": "https://aviavip.com/network/torrejon-a-b-fbo/",
+     "coordenadas": {
+      "lat": 40.4967,
+      "lon": -3.4458
+     }
+    }
+   ]
+  },
+  {
+   "operador": "Jetex",
+   "red": "https://www.jetex.com/network/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/madrid-spain/"
+    },
+    {
+     "iata": "TOJ",
+     "aeropuerto": "Madrid-Torrejón",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/madrid-torrejon-spain/",
+     "coordenadas": {
+      "lat": 40.4967,
+      "lon": -3.4458
+     }
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/barcelona-spain/"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/ibiza-spain/"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/malaga-spain/"
+    },
+    {
+     "iata": "SVQ",
+     "aeropuerto": "Sevilla",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/seville-spain/"
+    },
+    {
+     "iata": "REU",
+     "aeropuerto": "Reus",
+     "tipo": "fbo",
+     "fuente": "https://www.jetex.com/network/reus-catalonia-spain/"
+    }
+   ]
+  },
+  {
+   "operador": "United Aviation",
+   "red": "https://unitedaviation.es/network",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.unitedaviation.es/blog-posts/united-aviation-wins-tender-to-operate-the-executive-terminals-at-madrid-and-barcelona-airports"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.unitedaviation.es/blog-posts/united-aviation-new-fbo-in-barcelona"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://unitedaviation.es/aeropuerto-malaga"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://unitedaviation.es/stations/ibiza"
+    }
+   ]
+  },
+  {
+   "operador": "Mallorcair (United Aviation)",
+   "red": "https://www.unitedaviation.es/blog-posts/united-aviation-acquires-mallorcair-strengthening-its-presence-in-the-balearic-islands",
+   "fbo": [
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://www.unitedaviation.es/blog-posts/united-aviation-acquires-mallorcair-strengthening-its-presence-in-the-balearic-islands"
+    }
+   ]
+  },
+  {
+   "operador": "Universal Aviation",
+   "red": "https://www.universalaviation.aero/country/spain/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/madrid-lemd/"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/barcelona-lebl/"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/malaga-lemg/"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/girona-lege/"
+    },
+    {
+     "iata": "MAH",
+     "aeropuerto": "Menorca",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/menorca-lemh/"
+    },
+    {
+     "iata": "SVQ",
+     "aeropuerto": "Sevilla",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/seville-lezl/"
+    },
+    {
+     "iata": "GRX",
+     "aeropuerto": "Granada-Jaén",
+     "tipo": "fbo",
+     "fuente": "https://www.universalaviation.aero/locations/spain/granada-legr/"
+    }
+   ]
+  },
+  {
+   "operador": "General Aviation Services",
+   "red": "https://generalaviation.es/fbo-spain-general-aviation-service-locations/",
+   "fbo": [
+    {
+     "iata": "MAD",
+     "aeropuerto": "Madrid-Barajas",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/madrid/"
+    },
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/barcelona/"
+    },
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/malaga/"
+    },
+    {
+     "iata": "PMI",
+     "aeropuerto": "Palma de Mallorca",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/palma-de-mallorca/"
+    },
+    {
+     "iata": "IBZ",
+     "aeropuerto": "Ibiza",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/ibiza-2/"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/valencia/"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/gerona/"
+    },
+    {
+     "iata": "ALC",
+     "aeropuerto": "Alicante-Elche",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/alicante/"
+    },
+    {
+     "iata": "GRX",
+     "aeropuerto": "Granada-Jaén",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/granada/"
+    },
+    {
+     "iata": "REU",
+     "aeropuerto": "Reus",
+     "tipo": "fbo",
+     "fuente": "https://generalaviation.es/reus/"
+    }
+   ]
+  },
+  {
+   "operador": "ExecuJet",
+   "red": "https://www.execujet.com/locations/",
+   "fbo": [
+    {
+     "iata": "BCN",
+     "aeropuerto": "Barcelona-El Prat",
+     "tipo": "fbo",
+     "fuente": "https://www.execujet.com/locations/barcelona-fbo-lebl/"
+    },
+    {
+     "iata": "GRO",
+     "aeropuerto": "Girona-Costa Brava",
+     "tipo": "fbo",
+     "fuente": "https://www.execujet.com/locations/gerona-fbo-lege/"
+    },
+    {
+     "iata": "VLC",
+     "aeropuerto": "Valencia",
+     "tipo": "fbo",
+     "fuente": "https://www.execujet.com/locations/valencia-fbo-levc/"
+    }
+   ]
+  },
+  {
+   "operador": "Air Taxis Handling",
+   "red": "https://www.airtaxishandling.com/",
+   "fbo": [
+    {
+     "iata": "AGP",
+     "aeropuerto": "Málaga-Costa del Sol",
+     "tipo": "fbo",
+     "fuente": "http://airtaxishandling.com/handling-services.php"
     }
    ]
   }

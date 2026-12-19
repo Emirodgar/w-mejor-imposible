@@ -1041,15 +1041,20 @@ def idx_calcula():
     lla = idx_asigna(load('michelin/llaves-2026.json')['hoteles'], DESTS)
     tiendas = [dict(t, marca=m['marca']) for m in load('indice/marcas.json')['marcas'] for t in m['tiendas']]
     tie = idx_asigna(tiendas, DESTS)
+    apt = {a['iata']: a for a in AIRPORTS}
+    fbos = [dict(f, operador=o['operador'], coordenadas=f.get('coordenadas') or apt[f['iata']]['coordenadas'])
+            for o in load('indice/aviacion.json')['operadores'] for f in o['fbo'] if f['tipo'] != 'solo_servicio']
+    fbo = idx_asigna(fbos, DESTS)
     filas = []
     for d in DESTS:
         s = d['slug']
         filas.append({"slug": s, "nombre": d['nombre'],
                       "v": {"cocina": sum(r['estrellas'] for r in est[s]), "hotel": sum(r['llaves'] for r in lla[s]),
-                            "marcas": len({t['marca'] for t in tie[s]})},
+                            "marcas": len({t['marca'] for t in tie[s]}), "aviacion": len(fbo[s])},
                       "estrellas_prev": sum(r['estrellas'] for r in est0[s]),
                       "restaurantes": len(est[s]), "hoteles": len(lla[s]), "tiendas": len(tie[s]),
-                      "lista_marcas": sorted({t['marca'] for t in tie[s]})})
+                      "lista_marcas": sorted({t['marca'] for t in tie[s]}),
+                      "lista_fbo": sorted(f'{x["operador"]} ({x["iata"]})' for x in fbo[s])})
     dims = [x['id'] for x in IDX['dimensiones']]
     mx = {k: max(f['v'][k] for f in filas) or 1 for k in dims}
     for f in filas:
@@ -1120,9 +1125,10 @@ def build_indice_destinos():
     metodo = ''.join(f'\n        <p>{e(p.format(marcas=nombres_marcas))}</p>' for p in T['metodo'])
     radios = ''.join(f'\n                <tr><th scope="row">{e(d["nombre"])}</th><td>{d["centro"][0]:.2f}, {d["centro"][1]:.2f}</td><td>{IDX["radios"].get(d["slug"], d["radio"])} km</td></tr>' for d in DESTS)
     fuentes = ''.join(f'<li>{e(m["marca"])}: <a href="{e(m["localizador"])}" rel="noopener">{e(dominio_corto(m["localizador"]))}</a></li>' for m in marcas['marcas'])
+    fuentes += ''.join(f'<li>{e(o["operador"])}: <a href="{e(o["red"])}" rel="noopener">{e(dominio_corto(o["red"]))}</a></li>' for o in load('indice/aviacion.json')['operadores'])
     ctx = {"f": fmt_fecha(fecha), "primero": top[0]['nombre'], "total": obs_num(top[0]['total']), "segundo": top[1]['nombre'], "t2": obs_num(top[1]['total']),
            "tercero": top[2]['nombre'], "t3": obs_num(top[2]['total']), "guia": g1}
-    for k in ('cocina', 'hotel'):
+    for k in ('cocina', 'hotel', 'aviacion'):
         b = max(filas, key=lambda f: f['v'][k])
         ctx[k + '_d'], ctx[k + '_v'] = b['nombre'], b['v'][k]
     faq = [{"p": q['p'], "r": q['r'].format(**ctx)} for q in T['faq']]
@@ -1190,12 +1196,12 @@ def build_indice_destinos():
 """
     # ficheros de descarga
     import csv, io
-    campos = ['puesto', 'destino', 'slug', 'indice'] + [f'{x["id"]}_puntos' for x in dims] + [f'{x["id"]}_valor' for x in dims] + ['estrellas_guia_anterior', 'restaurantes_con_estrella', 'hoteles_con_llave', 'tiendas', 'marcas', 'radio_km']
+    campos = ['puesto', 'destino', 'slug', 'indice'] + [f'{x["id"]}_puntos' for x in dims] + [f'{x["id"]}_valor' for x in dims] + ['estrellas_guia_anterior', 'restaurantes_con_estrella', 'hoteles_con_llave', 'tiendas', 'marcas', 'fbo', 'radio_km']
     radio = {d['slug']: IDX['radios'].get(d['slug'], d['radio']) for d in DESTS}
     csv_rows = [{"puesto": f['pos'], "destino": f['nombre'], "slug": f['slug'], "indice": f['total'],
                  **{f'{k}_puntos': f['p'][k] for k in f['p']}, **{f'{k}_valor': f['v'][k] for k in f['v']},
                  "estrellas_guia_anterior": f['estrellas_prev'], "restaurantes_con_estrella": f['restaurantes'], "hoteles_con_llave": f['hoteles'],
-                 "tiendas": f['tiendas'], "marcas": '; '.join(f['lista_marcas']), "radio_km": radio[f['slug']]} for f in filas]
+                 "tiendas": f['tiendas'], "marcas": '; '.join(f['lista_marcas']), "fbo": '; '.join(f['lista_fbo']), "radio_km": radio[f['slug']]} for f in filas]
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=campos, lineterminator='\n')
     w.writeheader()
@@ -1203,14 +1209,14 @@ def build_indice_destinos():
     write('/datos/indice-destinos.csv', buf.getvalue())
     write('/datos/indice-destinos.json', json.dumps({"titulo": T['titulo'], "licencia": lic['url'], "fuente": SITE + path, "actualizado": fecha,
                                                      "metodo": [p.format(marcas=nombres_marcas) for p in T['metodo']], "destinos": csv_rows,
-                                                     "tiendas": marcas['marcas']}, ensure_ascii=False, indent=1) + '\n')
+                                                     "tiendas": marcas['marcas'], "fbo": load('indice/aviacion.json')['operadores']}, ensure_ascii=False, indent=1) + '\n')
     url = SITE + path
     ds = {"@type": "Dataset", "@id": url + '#indice', "name": T['titulo'], "description": lead, "url": url, "inLanguage": 'es',
           "isAccessibleForFree": True, "license": lic['url'], "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "author": {"@id": PERSON_ID},
           "dateModified": fecha, "temporalCoverage": fecha[:4], "spatialCoverage": {"@type": "Country", "name": "España"},
           "variableMeasured": [{"@type": "PropertyValue", "name": x['nombre'], "description": x['medida'], "unitText": x['unidad']} for x in dims],
           "measurementTechnique": ' '.join(p.format(marcas=nombres_marcas) for p in T['metodo']),
-          "isBasedOn": [g1, g0, 'Guía MICHELIN España (Llaves)'] + [m['localizador'] for m in marcas['marcas']],
+          "isBasedOn": [g1, g0, 'Guía MICHELIN España (Llaves)'] + [m['localizador'] for m in marcas['marcas']] + [o['red'] for o in load('indice/aviacion.json')['operadores']],
           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + '/datos/indice-destinos.csv'},
                            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + '/datos/indice-destinos.json'}]}
     faq_ld = {"@type": "FAQPage", "@id": url + '#faq', "mainEntity": [{"@type": "Question", "name": q['p'], "acceptedAnswer": {"@type": "Answer", "text": q['r']}} for q in faq]}

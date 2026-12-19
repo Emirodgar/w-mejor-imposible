@@ -1,24 +1,25 @@
 {
- "_doc": "Índice Mejor Imposible de destinos de lujo. build.py (build_indice_destinos) calcula las cifras en cada build con la Guía MICHELIN (estrellas y Llaves) y con las tiendas de data/portal/indice/marcas.json. Cada destino es el círculo de destinos.json (centro y radio); «radios» corrige el radio solo para el índice. Un establecimiento dentro de dos círculos cuenta solo en el destino de centro más cercano. Puntuación de cada dimensión = 100 × valor del destino / valor más alto; total = media de las dimensiones. En «cortes» se guarda a mano el total de cada destino en cada publicación, para el histórico.",
+ "_doc": "Índice Mejor Imposible de destinos de lujo. build.py (build_indice_destinos) calcula las cifras en cada build con la Guía MICHELIN (estrellas y Llaves) y con las tiendas de data/portal/indice/marcas.json. Cada destino es el círculo de destinos.json (centro y radio); «radios» corrige el radio solo para el índice. Un establecimiento dentro de dos círculos cuenta solo en el destino de centro más cercano. Puntuación de cada dimensión = 100 × valor del destino / valor más alto; total = media de las dimensiones. Aviación: data/portal/indice/aviacion.json (FBO por operador; tipo solo_servicio no cuenta). En «cortes» se guarda a mano (con su versión de la fórmula) el total de cada destino en cada publicación, para el histórico.",
  "path": "/observatorio/indice-mejor-imposible/",
  "titulo": "Índice Mejor Imposible de destinos de lujo",
  "titulo_corto": "Índice de destinos de lujo",
  "eyebrow": "Observatorio · Índice de destinos",
- "lead": "Qué destino de España reúne más lujo, medido con datos públicos que cualquiera puede comprobar: estrellas Michelin, Llaves Michelin y boutiques de las grandes marcas. {primero} encabeza el índice con {total} puntos sobre 100.",
+ "lead": "Qué destino de España reúne más lujo, medido con datos públicos que cualquiera puede comprobar: estrellas Michelin, Llaves Michelin, boutiques de las grandes marcas y terminales de aviación privada. {primero} encabeza el índice con {total} puntos sobre 100.",
  "dimensiones": [
   {"id": "cocina", "nombre": "Alta cocina", "unidad": "estrellas", "unidad1": "estrella", "medida": "Suma de estrellas Michelin de los restaurantes del destino (uno con tres estrellas suma 3).", "fuente": "Guía MICHELIN España"},
   {"id": "hotel", "nombre": "Hotelería de alta gama", "unidad": "Llaves", "unidad1": "Llave", "medida": "Suma de Llaves Michelin de los hoteles del destino (uno con tres Llaves suma 3).", "fuente": "Guía MICHELIN España (Llaves)"},
-  {"id": "marcas", "nombre": "Marcas de lujo", "unidad": "marcas", "unidad1": "marca", "medida": "Cuántas de las 10 marcas de referencia tienen boutique propia en el destino, según su localizador oficial de tiendas.", "fuente": "Localizadores oficiales de tiendas de cada marca"}
+  {"id": "marcas", "nombre": "Marcas de lujo", "unidad": "marcas", "unidad1": "marca", "medida": "Cuántas de las 10 marcas de referencia tienen boutique propia en el destino, según su localizador oficial de tiendas.", "fuente": "Localizadores oficiales de tiendas de cada marca"},
+  {"id": "aviacion", "nombre": "Aviación privada", "unidad": "FBO", "unidad1": "FBO", "medida": "Cuántas terminales de aviación privada (FBO) hay en los aeropuertos del destino, según la web oficial de cada operador.", "fuente": "Webs oficiales de los operadores de FBO"}
  ],
  "radios": {"bilbao": 35},
  "h_ranking": "Clasificación",
- "ranking_lead": "Puntuación de 0 a 100 en cada dimensión: 100 es el destino con el valor más alto y los demás, su proporción. El total es la media de las tres.",
+ "ranking_lead": "Puntuación de 0 a 100 en cada dimensión: 100 es el destino con el valor más alto y los demás, su proporción. El total es la media de las cuatro.",
  "col_pos": "Puesto",
  "col_destino": "Destino",
  "col_total": "Índice",
  "h_porque": "Por qué destaca cada destino",
  "porque": "{d}: {total} puntos. Su punto fuerte es {fuerte} ({vf}); el más flojo, {debil} ({vd}).",
- "porque_igual": "{d}: {total} puntos, con un perfil equilibrado entre las tres dimensiones.",
+ "porque_igual": "{d}: {total} puntos, con un perfil equilibrado entre sus dimensiones.",
  "h_evolucion": "Evolución de la alta cocina",
  "evolucion_lead": "Estrellas Michelin de cada destino en la {g0} y en la {g1}.",
  "col_cambio": "Cambio",
@@ -28,20 +29,23 @@
  "metodo": [
   "Cada destino es un círculo con centro y radio fijos, los mismos que usamos en las guías de destino. Un restaurante, hotel o tienda cuenta si está dentro del círculo; si cae dentro de dos, cuenta solo en el destino de centro más cercano.",
   "Alta cocina y hotelería suman distinciones de la Guía MICHELIN, que publica su lista completa cada año. Marcas de lujo cuenta cuántas de estas 10 marcas tienen boutique propia en el destino: {marcas}. No cuentan los distribuidores multimarca, los mostradores de perfumería ni los outlets.",
-  "Cada dimensión se puntúa de 0 a 100 en proporción al destino con el valor más alto, y el total es la media simple de las tres, sin pesos ocultos. Con los ficheros de descarga se puede repetir el cálculo."
+  "Aviación privada cuenta las bases fijas de operaciones (FBO), las terminales donde se atiende a pasajeros y tripulaciones de jets privados, que hay en los aeropuertos del destino. Cada una figura en la web oficial de su operador; un aeropuerto con dos operadores suma dos. Los operadores son los que gestionan las terminales de aviación de negocios de los aeropuertos de Aena, identificados por la CNMC en su expediente S/0014/25.",
+  "Cada dimensión se puntúa de 0 a 100 en proporción al destino con el valor más alto, y el total es la media simple de las cuatro, sin pesos ocultos. Con los ficheros de descarga se puede repetir el cálculo.",
+  "Versión 1, del 19 de diciembre de 2026: añade la aviación privada a las tres dimensiones de la primera versión, publicada ese mismo día."
  ],
  "h_radios": "Destinos y radios",
  "col_centro": "Centro",
  "col_radio": "Radio",
- "limites": "Qué no mide todavía: conectividad en aviación privada, oferta náutica, golf y precio de la vivienda de lujo. Las incorporaremos cuando haya una fuente pública y completa para todos los destinos. El precio de la vivienda no entrará en la puntuación, porque mide lo caro que es un sitio y no lo que ofrece.",
+ "limites": "Qué no mide todavía: helipuertos, oferta náutica, golf y precio de la vivienda de lujo. Las incorporaremos cuando haya una fuente pública y completa para todos los destinos. El precio de la vivienda no entrará en la puntuación, porque mide lo caro que es un sitio y no lo que ofrece.",
  "h_descarga": "Datos del índice",
- "descarga": "Puntuaciones y valores de cada destino, y la lista de tiendas con su fuente. Licencia:",
+ "descarga": "Puntuaciones y valores de cada destino, y la lista de tiendas y terminales de aviación privada con su fuente. Licencia:",
  "faq": [
   {"p": "¿Cuál es el destino de lujo más completo de España?", "r": "Según el Índice Mejor Imposible ({f}), {primero}, con {total} puntos sobre 100, seguido de {segundo} ({t2}) y {tercero} ({t3})."},
   {"p": "¿Qué destino de España tiene más estrellas Michelin?", "r": "{cocina_d}, con {cocina_v} estrellas Michelin dentro de su radio en la {guia}."},
-  {"p": "¿Qué destino de España tiene más hoteles con Llave Michelin?", "r": "{hotel_d}, con {hotel_v} Llaves Michelin en total."}
+  {"p": "¿Qué destino de España tiene más hoteles con Llave Michelin?", "r": "{hotel_d}, con {hotel_v} Llaves Michelin en total."},
+  {"p": "¿Qué destino de España está mejor preparado para la aviación privada?", "r": "{aviacion_d}, con {aviacion_v} terminales de aviación privada (FBO) en sus aeropuertos."}
  ],
  "cortes": [
-  {"fecha": "2026-12-19", "guia": "Guía MICHELIN España 2027", "totales": {"barcelona": 85.6, "madrid": 84.9, "mallorca": 55.8, "costa-del-sol": 43.6, "girona": 22.4, "san-sebastian": 20.5, "valencia": 20.1, "ibiza": 19.3, "alicante": 13.9, "bilbao": 13.2, "tenerife": 12, "la-rioja": 11.6, "sevilla": 10.2, "jerez-cadiz": 7.6, "ribera-del-duero": 6.3}}
+  {"fecha": "2026-12-19", "version": "1", "guia": "Guía MICHELIN España 2027", "totales": {"madrid": 88.7, "barcelona": 86.1, "costa-del-sol": 54.6, "mallorca": 54.3, "girona": 32.4, "ibiza": 30.1, "valencia": 27.6, "san-sebastian": 18.5, "sevilla": 17, "alicante": 16.7, "tenerife": 15.2, "bilbao": 13, "la-rioja": 11.8, "jerez-cadiz": 8.8, "ribera-del-duero": 4.7}}
  ]
 }
