@@ -810,7 +810,7 @@ def build_datos_abiertos(filas, c):
             </table>
         </div>
         <p>{e(T['metodo'])} <a href="{u('/metodologia/')}#datos">{e(T['metodo_link'])}</a></p>
-        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a></p>
+        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/observatorio/indice-mejor-imposible/">{e(IDX['titulo_corto'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a></p>
     </section>
 </main>
 """
@@ -886,7 +886,7 @@ def build_observatorio(filas, c):
         <h2>{e(T['h_metodo'])}</h2>
         <p>{e(T['metodo'])}</p>
         <p>{e(T['limites'])}</p>
-        <p><a href="/observatorio/indice-de-precios/">{e(OBS['indice']['titulo'])}</a> · <a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a> · <a href="{u('/metodologia/')}#datos">{e(OBS['datos']['metodo_link'])}</a></p>
+        <p><a href="/observatorio/indice-mejor-imposible/">{e(IDX['titulo_corto'])}</a> · <a href="/observatorio/indice-de-precios/">{e(OBS['indice']['titulo'])}</a> · <a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="/listas/">{e(LISTAS['textos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a> · <a href="{u('/metodologia/')}#datos">{e(OBS['datos']['metodo_link'])}</a></p>
     </section>
 </main>
 """
@@ -923,7 +923,7 @@ def build_prensa(c):
         <p>{e(T['cifras_lead'].format(f=fmt_fecha(c['fecha'])))}</p>
         <ul class="guia-lista">{cifras}
         </ul>
-        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a></p>
+        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/observatorio/indice-mejor-imposible/">{e(IDX['titulo_corto'])}</a></p>
     </section>
     <section class="wrap prose" id="citar">
         <h2>{e(T['h_citar'])}</h2>
@@ -1004,7 +1004,7 @@ def build_indice_precios():
             </table>
         </div>
         <p>{e(T['metodo'])}</p>
-        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="{u('/mi-viaje/')}">{e(T['viaje_link'])}</a></p>
+        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="/observatorio/indice-mejor-imposible/">{e(IDX['titulo_corto'])}</a> · <a href="{u('/mi-viaje/')}">{e(T['viaje_link'])}</a></p>
     </section>
 </main>
 """
@@ -1015,6 +1015,207 @@ def build_indice_precios():
           "isBasedOn": {"@id": SITE + '/datos/#dataset'}}
     lds = [webpage('WebPage', path, T['titulo'], trim(' '.join(lead_bits)), mainEntity={"@id": url + '#indice'}), ds, bc_ld(crumb)]
     write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(' '.join(lead_bits)), lds, body))
+
+
+IDX = load('indice-destinos.json')
+
+
+def idx_asigna(puntos, destinos):
+    """{slug: [puntos]}: cada punto (dict con coordenadas) va al destino de centro más cercano cuyo radio lo contiene."""
+    out = {d['slug']: [] for d in destinos}
+    for p in puntos:
+        c = coords(p)
+        if not c:
+            continue
+        dentro = [(haversine_km(tuple(d['centro']), c), d['slug']) for d in destinos
+                  if haversine_km(tuple(d['centro']), c) <= IDX['radios'].get(d['slug'], d['radio'])]
+        if dentro:
+            out[min(dentro)[1]].append(p)
+    return out
+
+
+def idx_calcula():
+    """Valores, puntuaciones y total de cada destino, ordenados de mayor a menor total."""
+    est = idx_asigna(load('michelin/guia-2027.json')['restaurantes'], DESTS)
+    est0 = idx_asigna(load('michelin/guia-2026.json')['restaurantes'], DESTS)
+    lla = idx_asigna(load('michelin/llaves-2026.json')['hoteles'], DESTS)
+    tiendas = [dict(t, marca=m['marca']) for m in load('indice/marcas.json')['marcas'] for t in m['tiendas']]
+    tie = idx_asigna(tiendas, DESTS)
+    filas = []
+    for d in DESTS:
+        s = d['slug']
+        filas.append({"slug": s, "nombre": d['nombre'],
+                      "v": {"cocina": sum(r['estrellas'] for r in est[s]), "hotel": sum(r['llaves'] for r in lla[s]),
+                            "marcas": len({t['marca'] for t in tie[s]})},
+                      "estrellas_prev": sum(r['estrellas'] for r in est0[s]),
+                      "restaurantes": len(est[s]), "hoteles": len(lla[s]), "tiendas": len(tie[s]),
+                      "lista_marcas": sorted({t['marca'] for t in tie[s]})})
+    dims = [x['id'] for x in IDX['dimensiones']]
+    mx = {k: max(f['v'][k] for f in filas) or 1 for k in dims}
+    for f in filas:
+        f['p'] = {k: round(100 * f['v'][k] / mx[k], 1) for k in dims}
+        f['total'] = round(sum(f['p'].values()) / len(dims), 1)
+    filas.sort(key=lambda f: (-f['total'], f['nombre']))
+    for i, f in enumerate(filas):
+        f['pos'] = i + 1
+    return filas
+
+
+def build_indice_destinos():
+    T = IDX
+    path = T['path']
+    ES_ONLY.add(path)
+    filas = idx_calcula()
+    dims = T['dimensiones']
+    g1 = load('michelin/guia-2027.json')['guia']
+    g0 = load('michelin/guia-2026.json').get('guia', 'Guía MICHELIN España 2026')
+    marcas = load('indice/marcas.json')
+    fecha = marcas['fecha']
+    top = filas[:3]
+    lead = T['lead'].format(primero=top[0]['nombre'], total=obs_num(top[0]['total']))
+    dname = {x['id']: x['nombre'].lower() for x in dims}
+    unidad = {x['id']: x['unidad'] for x in dims}
+
+    def cant(n, k):
+        x = next(d for d in dims if d['id'] == k)
+        return f'{n} {x["unidad1"] if n == 1 else x["unidad"]}'
+
+    def barra(p):
+        return f'<span class="idx-bar" aria-hidden="true"><span style="width:{p:.0f}%"></span></span>'
+
+    rows = ''.join(
+        f'\n                <tr><td>{f["pos"]}</td><th scope="row"><a href="{u("/destinos/" + f["slug"] + "/")}">{e(f["nombre"])}</a></th>'
+        f'<td><strong>{obs_num(f["total"])}</strong>{barra(f["total"])}</td>'
+        + ''.join(f'<td>{obs_num(f["p"][x["id"]])}<span class="dat-det">{e(cant(f["v"][x["id"]], x["id"]))}</span></td>' for x in dims) + '</tr>'
+        for f in filas)
+    porque = []
+    for f in filas:
+        orden = sorted(dims, key=lambda x: -f['p'][x['id']])
+        fu, de = orden[0]['id'], orden[-1]['id']
+        if f['p'][fu] - f['p'][de] < 15:
+            porque.append(T['porque_igual'].format(d=f['nombre'], total=obs_num(f['total'])))
+        else:
+            porque.append(T['porque'].format(d=f['nombre'], total=obs_num(f['total']), fuerte=dname[fu], vf=cant(f['v'][fu], fu),
+                                             debil=dname[de], vd=cant(f['v'][de], de)))
+    lis = ''.join(f'\n            <li>{e(p)}</li>' for p in porque)
+    evo = sorted(filas, key=lambda f: (-f['v']['cocina'], f['nombre']))
+    evo_rows = ''.join(f'\n                <tr><th scope="row">{e(f["nombre"])}</th><td>{f["estrellas_prev"]}</td><td>{f["v"]["cocina"]}</td>'
+                       f'<td>{("+" if f["v"]["cocina"] > f["estrellas_prev"] else "") + str(f["v"]["cocina"] - f["estrellas_prev"]) if f["v"]["cocina"] != f["estrellas_prev"] else "="}</td></tr>' for f in evo)
+    cortes = ''
+    if len(T['cortes']) >= 2:
+        cortes = f"""
+    <section class="wrap prose dat" id="cortes">
+        <h2>{e(T['h_cortes'])}</h2>
+        <p>{e(T['cortes_lead'])}</p>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_destino'])}</th>{''.join(f'<th scope="col">{e(fmt_fecha(c["fecha"]))}</th>' for c in T['cortes'])}</tr></thead>
+                <tbody>{''.join(f'<tr><th scope="row">{e(f["nombre"])}</th>' + ''.join(f'<td>{obs_num(c["totales"][f["slug"]]) if f["slug"] in c["totales"] else "—"}</td>' for c in T['cortes']) + '</tr>' for f in filas)}
+                </tbody>
+            </table>
+        </div>
+    </section>"""
+    nm = [m['marca'] for m in marcas['marcas']]
+    nombres_marcas = ', '.join(nm[:-1]) + ' y ' + nm[-1]
+    metodo = ''.join(f'\n        <p>{e(p.format(marcas=nombres_marcas))}</p>' for p in T['metodo'])
+    radios = ''.join(f'\n                <tr><th scope="row">{e(d["nombre"])}</th><td>{d["centro"][0]:.2f}, {d["centro"][1]:.2f}</td><td>{IDX["radios"].get(d["slug"], d["radio"])} km</td></tr>' for d in DESTS)
+    fuentes = ''.join(f'<li>{e(m["marca"])}: <a href="{e(m["localizador"])}" rel="noopener">{e(dominio_corto(m["localizador"]))}</a></li>' for m in marcas['marcas'])
+    ctx = {"f": fmt_fecha(fecha), "primero": top[0]['nombre'], "total": obs_num(top[0]['total']), "segundo": top[1]['nombre'], "t2": obs_num(top[1]['total']),
+           "tercero": top[2]['nombre'], "t3": obs_num(top[2]['total']), "guia": g1}
+    for k in ('cocina', 'hotel'):
+        b = max(filas, key=lambda f: f['v'][k])
+        ctx[k + '_d'], ctx[k + '_v'] = b['nombre'], b['v'][k]
+    faq = [{"p": q['p'], "r": q['r'].format(**ctx)} for q in T['faq']]
+    faq_html = ''.join(f'\n        <h3>{e(q["p"])}</h3>\n        <p>{e(q["r"])}</p>' for q in faq)
+    lic = OBS['licencia']
+    crumb = [(ui('crumb.home'), u(HOME)), (OBS['observatorio']['titulo'], '/observatorio/'), (T['titulo_corto'], None)]
+    body = f"""
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'])} · {e(fmt_fecha(fecha))}</p>
+        <h1>{e(T['titulo'])}</h1>
+        <p class="lead-text">{e(lead)}</p>
+    </section>
+    <section class="wrap prose dat" id="clasificacion">
+        <h2>{e(T['h_ranking'])}</h2>
+        <p>{e(T['ranking_lead'])}</p>
+        <div class="guia-tabla dat-tabla idx-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_pos'])}</th><th scope="col">{e(T['col_destino'])}</th><th scope="col">{e(T['col_total'])}</th>{''.join(f'<th scope="col">{e(x["nombre"])}</th>' for x in dims)}</tr></thead>
+                <tbody>{rows}
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section class="wrap prose" id="por-que">
+        <h2>{e(T['h_porque'])}</h2>
+        <ol class="guia-lista">{lis}
+        </ol>
+    </section>
+    <section class="wrap prose dat" id="evolucion">
+        <h2>{e(T['h_evolucion'])}</h2>
+        <p>{e(T['evolucion_lead'].format(g0=g0, g1=g1))}</p>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_destino'])}</th><th scope="col">{e(g0[-4:])}</th><th scope="col">{e(g1[-4:])}</th><th scope="col">{e(T['col_cambio'])}</th></tr></thead>
+                <tbody>{evo_rows}
+                </tbody>
+            </table>
+        </div>
+    </section>{cortes}
+    <section class="wrap prose" id="faq">{faq_html}
+    </section>
+    <section class="wrap prose dat" id="metodo">
+        <h2>{e(T['h_metodo'])}</h2>{metodo}
+        <p>{e(T['limites'])}</p>
+        <h3>{e(T['h_radios'])}</h3>
+        <div class="guia-tabla dat-tabla">
+            <table>
+                <thead><tr><th scope="col">{e(T['col_destino'])}</th><th scope="col">{e(T['col_centro'])}</th><th scope="col">{e(T['col_radio'])}</th></tr></thead>
+                <tbody>{radios}
+                </tbody>
+            </table>
+        </div>
+        <ul class="dat-src">{fuentes}</ul>
+    </section>
+    <section class="wrap prose" id="descarga">
+        <h2>{e(T['h_descarga'])}</h2>
+        <p class="ev-actions"><a class="ev-btn ev-btn-solid" href="/datos/indice-destinos.csv" download>CSV <span aria-hidden="true">↓</span></a> <a class="ev-btn" href="/datos/indice-destinos.json" download>JSON <span aria-hidden="true">↓</span></a></p>
+        <p>{e(T['descarga'])} <a href="{e(lic['url'])}" rel="noopener license">{e(lic['nombre'])}</a>.</p>
+        <p><a href="/observatorio/">{e(OBS['observatorio']['titulo'])}</a> · <a href="/observatorio/indice-de-precios/">{e(OBS['indice']['titulo'])}</a> · <a href="/datos/">{e(OBS['datos']['titulo'])}</a> · <a href="/prensa/">{e(OBS['prensa']['titulo'])}</a></p>
+    </section>
+</main>
+"""
+    # ficheros de descarga
+    import csv, io
+    campos = ['puesto', 'destino', 'slug', 'indice'] + [f'{x["id"]}_puntos' for x in dims] + [f'{x["id"]}_valor' for x in dims] + ['estrellas_guia_anterior', 'restaurantes_con_estrella', 'hoteles_con_llave', 'tiendas', 'marcas', 'radio_km']
+    radio = {d['slug']: IDX['radios'].get(d['slug'], d['radio']) for d in DESTS}
+    csv_rows = [{"puesto": f['pos'], "destino": f['nombre'], "slug": f['slug'], "indice": f['total'],
+                 **{f'{k}_puntos': f['p'][k] for k in f['p']}, **{f'{k}_valor': f['v'][k] for k in f['v']},
+                 "estrellas_guia_anterior": f['estrellas_prev'], "restaurantes_con_estrella": f['restaurantes'], "hoteles_con_llave": f['hoteles'],
+                 "tiendas": f['tiendas'], "marcas": '; '.join(f['lista_marcas']), "radio_km": radio[f['slug']]} for f in filas]
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=campos, lineterminator='\n')
+    w.writeheader()
+    w.writerows(csv_rows)
+    write('/datos/indice-destinos.csv', buf.getvalue())
+    write('/datos/indice-destinos.json', json.dumps({"titulo": T['titulo'], "licencia": lic['url'], "fuente": SITE + path, "actualizado": fecha,
+                                                     "metodo": [p.format(marcas=nombres_marcas) for p in T['metodo']], "destinos": csv_rows,
+                                                     "tiendas": marcas['marcas']}, ensure_ascii=False, indent=1) + '\n')
+    url = SITE + path
+    ds = {"@type": "Dataset", "@id": url + '#indice', "name": T['titulo'], "description": lead, "url": url, "inLanguage": 'es',
+          "isAccessibleForFree": True, "license": lic['url'], "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "author": {"@id": PERSON_ID},
+          "dateModified": fecha, "temporalCoverage": fecha[:4], "spatialCoverage": {"@type": "Country", "name": "España"},
+          "variableMeasured": [{"@type": "PropertyValue", "name": x['nombre'], "description": x['medida'], "unitText": x['unidad']} for x in dims],
+          "measurementTechnique": ' '.join(p.format(marcas=nombres_marcas) for p in T['metodo']),
+          "isBasedOn": [g1, g0, 'Guía MICHELIN España (Llaves)'] + [m['localizador'] for m in marcas['marcas']],
+          "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + '/datos/indice-destinos.csv'},
+                           {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + '/datos/indice-destinos.json'}]}
+    faq_ld = {"@type": "FAQPage", "@id": url + '#faq', "mainEntity": [{"@type": "Question", "name": q['p'], "acceptedAnswer": {"@type": "Answer", "text": q['r']}} for q in faq]}
+    lds = [webpage('WebPage', path, T['titulo'], trim(lead), mainEntity={"@id": url + '#indice'}), ds, faq_ld, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{T["titulo"]} · Mejor Imposible', trim(lead), lds, body))
 
 
 def viaje_datos(it):
@@ -3160,6 +3361,7 @@ if __name__ == '__main__':
             build_observatorio(_filas, _c)
             build_prensa(_c)
             build_indice_precios()
+            build_indice_destinos()
     build_sitemap()
     bad = False
     for lang in PUBLISHED:

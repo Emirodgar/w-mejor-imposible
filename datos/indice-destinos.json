@@ -1,0 +1,1063 @@
+{
+ "titulo": "Índice Mejor Imposible de destinos de lujo",
+ "licencia": "https://creativecommons.org/licenses/by/4.0/deed.es",
+ "fuente": "https://mejorimposible.es/observatorio/indice-mejor-imposible/",
+ "actualizado": "2026-12-19",
+ "metodo": [
+  "Cada destino es un círculo con centro y radio fijos, los mismos que usamos en las guías de destino. Un restaurante, hotel o tienda cuenta si está dentro del círculo; si cae dentro de dos, cuenta solo en el destino de centro más cercano.",
+  "Alta cocina y hotelería suman distinciones de la Guía MICHELIN, que publica su lista completa cada año. Marcas de lujo cuenta cuántas de estas 10 marcas tienen boutique propia en el destino: Louis Vuitton, Hermès, Chanel, Dior, Gucci, Prada, Loewe, Cartier, Tiffany & Co. y Bulgari. No cuentan los distribuidores multimarca, los mostradores de perfumería ni los outlets.",
+  "Cada dimensión se puntúa de 0 a 100 en proporción al destino con el valor más alto, y el total es la media simple de las tres, sin pesos ocultos. Con los ficheros de descarga se puede repetir el cálculo."
+ ],
+ "destinos": [
+  {
+   "puesto": 1,
+   "destino": "Barcelona",
+   "slug": "barcelona",
+   "indice": 85.6,
+   "cocina_puntos": 95.5,
+   "hotel_puntos": 61.3,
+   "marcas_puntos": 100.0,
+   "cocina_valor": 42,
+   "hotel_valor": 19,
+   "marcas_valor": 10,
+   "estrellas_guia_anterior": 44,
+   "restaurantes_con_estrella": 29,
+   "hoteles_con_llave": 18,
+   "tiendas": 15,
+   "marcas": "Bulgari; Cartier; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton; Prada; Tiffany & Co.",
+   "radio_km": 40
+  },
+  {
+   "puesto": 2,
+   "destino": "Madrid",
+   "slug": "madrid",
+   "indice": 84.9,
+   "cocina_puntos": 100.0,
+   "hotel_puntos": 54.8,
+   "marcas_puntos": 100.0,
+   "cocina_valor": 44,
+   "hotel_valor": 17,
+   "marcas_valor": 10,
+   "estrellas_guia_anterior": 44,
+   "restaurantes_con_estrella": 35,
+   "hoteles_con_llave": 13,
+   "tiendas": 23,
+   "marcas": "Bulgari; Cartier; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton; Prada; Tiffany & Co.",
+   "radio_km": 40
+  },
+  {
+   "puesto": 3,
+   "destino": "Mallorca",
+   "slug": "mallorca",
+   "indice": 55.8,
+   "cocina_puntos": 27.3,
+   "hotel_puntos": 100.0,
+   "marcas_puntos": 40.0,
+   "cocina_valor": 12,
+   "hotel_valor": 31,
+   "marcas_valor": 4,
+   "estrellas_guia_anterior": 11,
+   "restaurantes_con_estrella": 10,
+   "hoteles_con_llave": 24,
+   "tiendas": 4,
+   "marcas": "Bulgari; Cartier; Loewe; Louis Vuitton",
+   "radio_km": 85
+  },
+  {
+   "puesto": 4,
+   "destino": "Marbella y la Costa del Sol",
+   "slug": "costa-del-sol",
+   "indice": 43.6,
+   "cocina_puntos": 31.8,
+   "hotel_puntos": 29.0,
+   "marcas_puntos": 70.0,
+   "cocina_valor": 14,
+   "hotel_valor": 9,
+   "marcas_valor": 7,
+   "estrellas_guia_anterior": 13,
+   "restaurantes_con_estrella": 12,
+   "hoteles_con_llave": 8,
+   "tiendas": 10,
+   "marcas": "Bulgari; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton",
+   "radio_km": 70
+  },
+  {
+   "puesto": 5,
+   "destino": "Girona y la Costa Brava",
+   "slug": "girona",
+   "indice": 22.4,
+   "cocina_puntos": 47.7,
+   "hotel_puntos": 19.4,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 21,
+   "hotel_valor": 6,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 20,
+   "restaurantes_con_estrella": 16,
+   "hoteles_con_llave": 5,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 55
+  },
+  {
+   "puesto": 6,
+   "destino": "San Sebastián",
+   "slug": "san-sebastian",
+   "indice": 20.5,
+   "cocina_puntos": 45.5,
+   "hotel_puntos": 16.1,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 20,
+   "hotel_valor": 5,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 19,
+   "restaurantes_con_estrella": 12,
+   "hoteles_con_llave": 4,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 45
+  },
+  {
+   "puesto": 7,
+   "destino": "Valencia",
+   "slug": "valencia",
+   "indice": 20.1,
+   "cocina_puntos": 34.1,
+   "hotel_puntos": 16.1,
+   "marcas_puntos": 10.0,
+   "cocina_valor": 15,
+   "hotel_valor": 5,
+   "marcas_valor": 1,
+   "estrellas_guia_anterior": 15,
+   "restaurantes_con_estrella": 12,
+   "hoteles_con_llave": 4,
+   "tiendas": 1,
+   "marcas": "Loewe",
+   "radio_km": 40
+  },
+  {
+   "puesto": 8,
+   "destino": "Ibiza",
+   "slug": "ibiza",
+   "indice": 19.3,
+   "cocina_puntos": 11.4,
+   "hotel_puntos": 6.5,
+   "marcas_puntos": 40.0,
+   "cocina_valor": 5,
+   "hotel_valor": 2,
+   "marcas_valor": 4,
+   "estrellas_guia_anterior": 4,
+   "restaurantes_con_estrella": 5,
+   "hoteles_con_llave": 2,
+   "tiendas": 4,
+   "marcas": "Bulgari; Dior; Gucci; Louis Vuitton",
+   "radio_km": 30
+  },
+  {
+   "puesto": 9,
+   "destino": "Alicante y la Costa Blanca",
+   "slug": "alicante",
+   "indice": 13.9,
+   "cocina_puntos": 38.6,
+   "hotel_puntos": 3.2,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 17,
+   "hotel_valor": 1,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 16,
+   "restaurantes_con_estrella": 13,
+   "hoteles_con_llave": 1,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 60
+  },
+  {
+   "puesto": 10,
+   "destino": "Bilbao",
+   "slug": "bilbao",
+   "indice": 13.2,
+   "cocina_puntos": 36.4,
+   "hotel_puntos": 3.2,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 16,
+   "hotel_valor": 1,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 16,
+   "restaurantes_con_estrella": 14,
+   "hoteles_con_llave": 1,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 35
+  },
+  {
+   "puesto": 11,
+   "destino": "Tenerife",
+   "slug": "tenerife",
+   "indice": 12.0,
+   "cocina_puntos": 29.5,
+   "hotel_puntos": 6.5,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 13,
+   "hotel_valor": 2,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 11,
+   "restaurantes_con_estrella": 11,
+   "hoteles_con_llave": 2,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 45
+  },
+  {
+   "puesto": 12,
+   "destino": "La Rioja",
+   "slug": "la-rioja",
+   "indice": 11.6,
+   "cocina_puntos": 25.0,
+   "hotel_puntos": 9.7,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 11,
+   "hotel_valor": 3,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 11,
+   "restaurantes_con_estrella": 9,
+   "hoteles_con_llave": 3,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 55
+  },
+  {
+   "puesto": 13,
+   "destino": "Sevilla",
+   "slug": "sevilla",
+   "indice": 10.2,
+   "cocina_puntos": 4.5,
+   "hotel_puntos": 16.1,
+   "marcas_puntos": 10.0,
+   "cocina_valor": 2,
+   "hotel_valor": 5,
+   "marcas_valor": 1,
+   "estrellas_guia_anterior": 2,
+   "restaurantes_con_estrella": 2,
+   "hoteles_con_llave": 5,
+   "tiendas": 1,
+   "marcas": "Loewe",
+   "radio_km": 40
+  },
+  {
+   "puesto": 14,
+   "destino": "Jerez y Cádiz",
+   "slug": "jerez-cadiz",
+   "indice": 7.6,
+   "cocina_puntos": 22.7,
+   "hotel_puntos": 0.0,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 10,
+   "hotel_valor": 0,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 10,
+   "restaurantes_con_estrella": 6,
+   "hoteles_con_llave": 0,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 40
+  },
+  {
+   "puesto": 15,
+   "destino": "Ribera del Duero",
+   "slug": "ribera-del-duero",
+   "indice": 6.3,
+   "cocina_puntos": 9.1,
+   "hotel_puntos": 9.7,
+   "marcas_puntos": 0.0,
+   "cocina_valor": 4,
+   "hotel_valor": 3,
+   "marcas_valor": 0,
+   "estrellas_guia_anterior": 4,
+   "restaurantes_con_estrella": 4,
+   "hoteles_con_llave": 1,
+   "tiendas": 0,
+   "marcas": "",
+   "radio_km": 40
+  }
+ ],
+ "tiendas": [
+  {
+   "marca": "Louis Vuitton",
+   "localizador": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Louis Vuitton Canalejas",
+     "ciudad": "Madrid",
+     "direccion": "Plaza de Canalejas, 1",
+     "tipo": "boutique",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton Madrid Serrano",
+     "ciudad": "Madrid",
+     "direccion": "Calle de Serrano, 66",
+     "tipo": "boutique",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton El Corte Inglés Castellana",
+     "ciudad": "Madrid",
+     "direccion": "Raimundo Fernández Villaverde, 65",
+     "tipo": "gran_almacen",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton Barcelona Paseo de Gracia",
+     "ciudad": "Barcelona",
+     "direccion": "Passeig de Gràcia, 71",
+     "tipo": "boutique",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton Barcelona El Corte Inglés",
+     "ciudad": "Barcelona",
+     "direccion": "Avinguda Diagonal, 617",
+     "tipo": "gran_almacen",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton Puerto Banús",
+     "ciudad": "Marbella",
+     "direccion": "Muelle Ribera, Casa N",
+     "tipo": "boutique",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 36.487,
+      "lon": -4.952
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton Marbella Club",
+     "ciudad": "Marbella",
+     "direccion": "Av. Bulevar Príncipe Alfonso de Hohenlohe, s/n",
+     "tipo": "temporada",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 36.5101,
+      "lon": -4.8825
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton Palma de Mallorca",
+     "ciudad": "Palma",
+     "direccion": "Passeig del Born, 19",
+     "tipo": "boutique",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 39.5696,
+      "lon": 2.6502
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Louis Vuitton Ibiza",
+     "ciudad": "Ibiza",
+     "direccion": "Marina Ibiza",
+     "tipo": "temporada",
+     "fuente": "https://uk.louisvuitton.com/eng-gb/stores/spain",
+     "coordenadas": {
+      "lat": 38.9089,
+      "lon": 1.4329
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Hermès",
+   "localizador": "https://www.hermes.com/es/es/find-store/",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Hermès Paseo de Gracia 81",
+     "ciudad": "Barcelona",
+     "direccion": "Paseo de Gracia, 81",
+     "tipo": "boutique",
+     "fuente": "https://www.hermes.com/es/es/find-store/espana/barcelona/hermes-paseo-de-gracia-81-8KAYAI43/",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Hermès Canalejas",
+     "ciudad": "Madrid",
+     "direccion": "C/ Sevilla, 5",
+     "tipo": "boutique",
+     "fuente": "https://www.hermes.com/es/es/find-store/espana/madrid/hermes-canalejas-SIQ4A5JM/",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Hermès José Ortega y Gasset",
+     "ciudad": "Madrid",
+     "direccion": "C/ José Ortega y Gasset, 12",
+     "tipo": "boutique",
+     "fuente": "https://www.hermes.com/es/es/find-store/espana/madrid/hermes-jose-ortega-y-gasset-IAENQ6HR/",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Hermès Marbella",
+     "ciudad": "Marbella",
+     "direccion": "Calle Ribera 11, Puerto Banús",
+     "tipo": "boutique",
+     "fuente": "https://www.hermes.com/es/es/find-store/espana/marbella/hermes-marbella-E5VXEZMJ/",
+     "coordenadas": {
+      "lat": 36.487,
+      "lon": -4.952
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Hermès Marbella Pop Up",
+     "ciudad": "Marbella",
+     "direccion": "Calle Ribera 18",
+     "tipo": "temporada",
+     "fuente": "https://www.hermes.com/es/es/find-store/espana/marbella/hermes-marbella-pop-up-HFVJ2LSO/",
+     "coordenadas": {
+      "lat": 36.487,
+      "lon": -4.952
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Chanel",
+   "localizador": "https://www.chanel.com/es/storelocator/",
+   "comprobacion": "tienda_a_tienda",
+   "tiendas": [
+    {
+     "nombre": "Chanel Madrid",
+     "ciudad": "Madrid",
+     "direccion": "Calle de José Ortega y Gasset, 16",
+     "tipo": "boutique",
+     "fuente": "https://www.chanel.com/es/storelocator/store/chanel-madrid-132678/",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Chanel Barcelona",
+     "ciudad": "Barcelona",
+     "direccion": "Passeig de Gràcia, 70",
+     "tipo": "boutique",
+     "fuente": "https://www.chanel.com/us/storelocator/store/chanel-barcelona-138/",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Chanel Marbella (Marbella Club)",
+     "ciudad": "Marbella",
+     "direccion": "Bulevar Príncipe Alfonso de Hohenlohe",
+     "tipo": "temporada",
+     "fuente": "https://www.chanel.com/us/storelocator/store/chanel-marbella-112610/",
+     "coordenadas": {
+      "lat": 36.5101,
+      "lon": -4.8825
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Dior",
+   "localizador": "https://www.dior.com/fashion/stores/en_us/spain",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Dior Galería Canalejas",
+     "ciudad": "Madrid",
+     "direccion": "Plaza Canalejas, 1",
+     "tipo": "boutique",
+     "fuente": "https://www.dior.com/fashion/stores/en_us/spain/madrid/plaza-canalejas-1",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Dior Ortega y Gasset",
+     "ciudad": "Madrid",
+     "direccion": "Calle Ortega y Gasset, 6",
+     "tipo": "boutique",
+     "fuente": "https://www.dior.com/fashion/stores/en_us/spain/madrid/calle-ortega-y-gasset-6",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Dior El Corte Inglés Castellana",
+     "ciudad": "Madrid",
+     "direccion": "Av. Raimundo Fernández Villaverde, 79",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.dior.com/fashion/stores/en_us/spain/madrid/corte-ingles-castellana-ave-raimondo-fdez.-de-villaverde-79",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Dior Passeig de Gràcia",
+     "ciudad": "Barcelona",
+     "direccion": "Passeig de Gràcia, 74",
+     "tipo": "boutique",
+     "fuente": "https://www.dior.com/fashion/stores/en_us/spain/barcelona/passeig-de-gracia-74",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Dior El Corte Inglés Diagonal",
+     "ciudad": "Barcelona",
+     "direccion": "Avinguda Diagonal, 617",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.dior.com/fashion/stores/en_us/spain/barcelona/el-corte-ingles-avinguda-diagonal-617",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Dior Puerto Banús",
+     "ciudad": "Marbella",
+     "direccion": "Calle Ribera 15F, Local B",
+     "tipo": "boutique",
+     "fuente": "https://www.dior.com/fashion/stores/en_us/spain/puerto-banus/calle-ribera-15f-local-b",
+     "coordenadas": {
+      "lat": 36.487,
+      "lon": -4.952
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Dior Ibiza",
+     "ciudad": "Ibiza",
+     "direccion": "Marina Ibiza, Paseo Juan Carlos I, 20",
+     "tipo": "temporada",
+     "fuente": "https://www.dior.com/fashion/stores/en_us/spain/ibiza/paseo-juan-carlos-i-20",
+     "coordenadas": {
+      "lat": 38.9089,
+      "lon": 1.4329
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Gucci",
+   "localizador": "https://www.gucci.com/es/es/store",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Gucci Madrid Serrano",
+     "ciudad": "Madrid",
+     "direccion": "Calle de Serrano, 49",
+     "tipo": "boutique",
+     "fuente": "https://www.gucci.com/es/es/store/calle-de-serrano-49",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Gucci El Corte Inglés Castellana",
+     "ciudad": "Madrid",
+     "direccion": "Raimundo Fernández Villaverde, 79",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.gucci.com/es/es/store/calle-de-raimundo-fernandez-villaverde-79",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Gucci Barcelona",
+     "ciudad": "Barcelona",
+     "direccion": "Passeig de Gràcia, 76",
+     "tipo": "boutique",
+     "fuente": "https://www.gucci.com/es/es/store/paseo-de-gracia-76",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Gucci Marbella",
+     "ciudad": "Marbella",
+     "direccion": "Muelle Ribera 15/16, Puerto Banús",
+     "tipo": "boutique",
+     "fuente": "https://www.gucci.com/es/es/store/muelle-ribera-puerto-banus-15-16",
+     "coordenadas": {
+      "lat": 36.487,
+      "lon": -4.952
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Gucci Ibiza",
+     "ciudad": "Ibiza",
+     "direccion": "Passeig Joan Carles I, 20",
+     "tipo": "temporada",
+     "fuente": "https://www.gucci.com/es/es/store/ibiza-marina",
+     "coordenadas": {
+      "lat": 38.9089,
+      "lon": 1.4329
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Gucci Formentera",
+     "ciudad": "Formentera",
+     "direccion": "Carrer de Ramon Llull, 10, Sant Francesc",
+     "tipo": "temporada",
+     "fuente": "https://www.gucci.com/es/es/store/gucci-formentera",
+     "coordenadas": {
+      "lat": 38.705,
+      "lon": 1.43
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Prada",
+   "localizador": "https://www.prada.com/es/es/store-locator/spain.html",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Prada Madrid Donna",
+     "ciudad": "Madrid",
+     "direccion": "Calle de Serrano, 26",
+     "tipo": "boutique",
+     "fuente": "https://www.prada.com/es/es/store-locator/spain.html",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Prada Madrid Uomo",
+     "ciudad": "Madrid",
+     "direccion": "Calle de Goya, 4",
+     "tipo": "boutique",
+     "fuente": "https://www.prada.com/es/es/store-locator/spain.html",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Prada El Corte Inglés Castellana",
+     "ciudad": "Madrid",
+     "direccion": "Raimundo Fernández Villaverde, 79",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.prada.com/es/es/store-locator/spain.html",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Prada Barcelona",
+     "ciudad": "Barcelona",
+     "direccion": "Passeig de Gràcia, 88",
+     "tipo": "boutique",
+     "fuente": "https://www.prada.com/es/es/store-locator/spain.html",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Prada El Corte Inglés Diagonal",
+     "ciudad": "Barcelona",
+     "direccion": "Avinguda Diagonal, 617",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.prada.com/es/es/store-locator/spain.html",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Loewe",
+   "localizador": "https://www.loewe.com/eur/es/Tiendas",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Casa Loewe Madrid",
+     "ciudad": "Madrid",
+     "direccion": "Serrano, 34",
+     "tipo": "boutique",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe El Corte Inglés Serrano",
+     "ciudad": "Madrid",
+     "direccion": "Serrano, 47",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe El Corte Inglés Castellana",
+     "ciudad": "Madrid",
+     "direccion": "Raimundo Fernández Villaverde, 79",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Casa Loewe Barcelona",
+     "ciudad": "Barcelona",
+     "direccion": "Paseo de Gracia, 35",
+     "tipo": "boutique",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe El Corte Inglés Diagonal",
+     "ciudad": "Barcelona",
+     "direccion": "Diagonal, 617",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe Plaza de la Reina",
+     "ciudad": "Valencia",
+     "direccion": "Plaza de la Reina, 5",
+     "tipo": "boutique",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 39.4699,
+      "lon": -0.3763
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe Plaza Nueva",
+     "ciudad": "Sevilla",
+     "direccion": "Plaza Nueva, 12",
+     "tipo": "boutique",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 37.3891,
+      "lon": -5.9845
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe Paseo del Borne",
+     "ciudad": "Palma",
+     "direccion": "Paseo del Borne, 17",
+     "tipo": "boutique",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 39.5696,
+      "lon": 2.6502
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe Puerto Banús",
+     "ciudad": "Marbella",
+     "direccion": "Calle Ribera, Casa F",
+     "tipo": "boutique",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 36.487,
+      "lon": -4.952
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Loewe Marbella Club",
+     "ciudad": "Marbella",
+     "direccion": "Av. Bulevar Príncipe Alfonso de Hohenlohe, s/n",
+     "tipo": "boutique",
+     "fuente": "https://www.loewe.com/eur/es/Tiendas",
+     "coordenadas": {
+      "lat": 36.5101,
+      "lon": -4.8825
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Cartier",
+   "localizador": "https://stores.cartier.com/en_es/spain",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Boutique Cartier Serrano",
+     "ciudad": "Madrid",
+     "direccion": "C/ Serrano, 74",
+     "tipo": "boutique",
+     "fuente": "https://stores.cartier.com/en_es/spain/madrid/madrid/c/-serrano,-74",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Boutique Cartier Galería Canalejas",
+     "ciudad": "Madrid",
+     "direccion": "Plaza Canalejas, 1",
+     "tipo": "boutique",
+     "fuente": "https://stores.cartier.com/en_es/spain/madrid/madrid/plaza-canalejas,-1",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Boutique Cartier Barcelona",
+     "ciudad": "Barcelona",
+     "direccion": "Paseo de Gracia, 82",
+     "tipo": "boutique",
+     "fuente": "https://stores.cartier.com/en_es/spain/cataluna/barcelona/paseo-de-gracia,-82",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Boutique Cartier Palma",
+     "ciudad": "Palma",
+     "direccion": "Plaça de Cort, 12",
+     "tipo": "boutique",
+     "fuente": "https://stores.cartier.com/en_es/spain/balearic-islands/palma-de-mallorca/placa-de-cort,-12",
+     "coordenadas": {
+      "lat": 39.5696,
+      "lon": 2.6502
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Tiffany & Co.",
+   "localizador": "https://www.tiffany.com/stores/directory/spain",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Tiffany & Co. Madrid Serrano",
+     "ciudad": "Madrid",
+     "direccion": "C/ Serrano, 72",
+     "tipo": "boutique",
+     "fuente": "https://www.tiffany.com/stores/directory/spain",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Tiffany & Co. El Corte Inglés Castellana",
+     "ciudad": "Madrid",
+     "direccion": "Raimundo Fernández Villaverde, 79",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.tiffany.com/stores/directory/spain",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Tiffany & Co. Barcelona Paseo de Gràcia",
+     "ciudad": "Barcelona",
+     "direccion": "Paseo de Gràcia, 61",
+     "tipo": "boutique",
+     "fuente": "https://www.tiffany.com/stores/directory/spain",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  },
+  {
+   "marca": "Bulgari",
+   "localizador": "https://www.bulgari.com/es-es/storelocator/spain",
+   "comprobacion": "listado_pais",
+   "tiendas": [
+    {
+     "nombre": "Bvlgari Madrid Ortega y Gasset",
+     "ciudad": "Madrid",
+     "direccion": "Calle de José Ortega y Gasset, 17",
+     "tipo": "boutique",
+     "fuente": "https://www.bulgari.com/es-es/storelocator/spain",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Bvlgari Madrid El Corte Inglés",
+     "ciudad": "Madrid",
+     "direccion": "Calle de Raimundo Fernández Villaverde, 79",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.bulgari.com/es-es/storelocator/spain",
+     "coordenadas": {
+      "lat": 40.4168,
+      "lon": -3.7038
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Bvlgari Barcelona Paseo de Gràcia",
+     "ciudad": "Barcelona",
+     "direccion": "Paseo de Gracia, 74",
+     "tipo": "boutique",
+     "fuente": "https://www.bulgari.com/es-es/storelocator/spain",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Bvlgari Barcelona El Corte Inglés",
+     "ciudad": "Barcelona",
+     "direccion": "Avinguda Diagonal, 617-619",
+     "tipo": "gran_almacen",
+     "fuente": "https://www.bulgari.com/es-es/storelocator/spain",
+     "coordenadas": {
+      "lat": 41.3874,
+      "lon": 2.1686
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Bvlgari Marbella",
+     "ciudad": "Marbella",
+     "direccion": "Calle Muelle Ribera, Casa E, Puerto Banús",
+     "tipo": "boutique",
+     "fuente": "https://www.bulgari.com/es-es/storelocator/spain",
+     "coordenadas": {
+      "lat": 36.487,
+      "lon": -4.952
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Bvlgari Palma",
+     "ciudad": "Palma",
+     "direccion": "Paseo del Borne, 16",
+     "tipo": "boutique",
+     "fuente": "https://www.bulgari.com/es-es/storelocator/spain",
+     "coordenadas": {
+      "lat": 39.5696,
+      "lon": 2.6502
+     },
+     "geo_precision": "localidad"
+    },
+    {
+     "nombre": "Bvlgari Ibiza",
+     "ciudad": "Ibiza",
+     "direccion": "Marina Ibiza, Edificio 13-B",
+     "tipo": "temporada",
+     "fuente": "https://www.bulgari.com/es-es/storelocator/spain",
+     "coordenadas": {
+      "lat": 38.9089,
+      "lon": 1.4329
+     },
+     "geo_precision": "localidad"
+    }
+   ]
+  }
+ ]
+}

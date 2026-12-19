@@ -557,6 +557,10 @@ table.cal tbody th { font-weight: 500; }
 .dat > p a { text-decoration: underline; text-decoration-color: var(--accent-light); text-underline-offset: 3px; }
 .dat .dat-src { margin-top: 12px; font-size: 13px; color: var(--muted); }
 .dat .dat-src a { color: inherit; text-decoration-color: currentColor; }
+ul.dat-src { padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.idx-bar { display: block; height: 4px; margin-top: 6px; background: var(--line); }
+.idx-bar span { display: block; height: 100%; background: var(--accent); }
+.idx-tabla td:first-child { color: var(--muted); }
 
 /* Mi viaje: presupuesto y perfil */
 .trip-form { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 8px 0 20px; }
