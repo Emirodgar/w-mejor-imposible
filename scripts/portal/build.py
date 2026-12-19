@@ -28,6 +28,7 @@ import json
 import math
 import os
 import re
+import unicodedata
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 DATA = os.path.join(ROOT, 'data', 'portal')
@@ -1760,7 +1761,7 @@ def build_directory():
 
 
 # ---------------- Directorio de tiendas insignia (compras) ----------------
-SHOP_BRANDS = ['Louis Vuitton', 'Hermès', 'Chanel', 'Cartier', 'Rolex', 'Gucci', 'Dior', 'Loewe', 'Prada', 'Bulgari', 'Tiffany & Co.']
+SHOP_BRANDS = ['Louis Vuitton', 'Hermès', 'Chanel', 'Cartier', 'Rolex', 'Patek Philippe', 'Gucci', 'Dior', 'Loewe', 'Prada', 'Bulgari', 'Tiffany & Co.']
 SHOP_CITIES = {'Madrid': 'madrid', 'Barcelona': 'barcelona', 'Marbella': 'marbella', 'Palma': 'palma', 'Sevilla': 'sevilla', 'Bilbao': 'bilbao'}
 
 
@@ -1795,7 +1796,8 @@ def build_tiendas():
                       f'\n                {"".join(lines)}\n            </li>')
         sections += (f'\n    <section class="wrap dir-brand" aria-labelledby="m-{bid}">'
                      f'\n        <h2 id="m-{bid}">{e(brand)}</h2>'
-                     f'\n        <ul class="dealers">{cards}\n        </ul>\n    </section>')
+                     + (f'\n        <p><a href="{u("/marcas/" + MARCA_SLUG[brand] + "/")}">{e(MARCAS["textos"]["ver_marca"].format(m=brand))}</a></p>' if LANG == 'es' and brand in MARCA_SLUG else '')
+                     + f'\n        <ul class="dealers">{cards}\n        </ul>\n    </section>')
     crumb = [(ui('crumb.home'), u(HOME)), (t(CATS['compras-de-lujo']['corto']), u('/ranking/compras-de-lujo/')), (ui('shop.crumb'), None)]
     ld_items = []
     for n, r in enumerate(rows, 1):
@@ -1832,6 +1834,174 @@ def build_tiendas():
     path = '/ranking/compras-de-lujo/tiendas/'
     html_page = page(path, f'{ui("shop.title")} · Mejor Imposible', ui('shop.desc'), [itemlist, bc_ld(crumb)], body)
     write(path + 'index.html', html_page.replace('</body>', DIR_SCRIPT + '\n</body>'))
+
+
+# ---------------- Páginas de marca (solo español) ----------------
+MARCAS = load('marcas.json')
+MARCA_SLUG = {m['marca']: m['slug'] for m in MARCAS['marcas']}
+
+
+def slug_ciudad(c):
+    s = unicodedata.normalize('NFKD', c).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def tienda_card(r, MT, destacado):
+    lines = [f'<p class="addr">{e(r["direccion"])}</p>']
+    if r.get('telefono'):
+        digits = re.sub(r'[^+0-9]', '', r['telefono'])
+        lines.append(f'<p class="tel"><a href="tel:{digits}">{e(r["telefono"])}</a></p>')
+    if r.get('vende'):
+        lines.append(f'<p class="muted">{e(MT["vende"].format(v=r["vende"][:1].lower() + r["vende"][1:]))}</p>')
+    if r.get('horario'):
+        lines.append(f'<p class="muted">{e(r["horario"])}</p>')
+    if r.get('cpo'):
+        lines.append(f'<p class="muted">{e(MT["cpo"])}</p>')
+    if r.get('notas'):
+        lines.append(f'<p class="muted">{e(r["notas"])}</p>')
+    ok = r['estado'].startswith(('verificado', 'contrastado'))
+    tipo = r.get('tipo', '')
+    badge = (f' <span class="badge ok">{e(tipo)}</span>' if destacado else (f' <span class="badge">{e(tipo)}</span>' if tipo else ''))
+    if not ok:
+        badge += f' <span class="badge">{e(MT["sin_verificar"])}</span>'
+    return (f'\n            <li class="dealer" id="{r["id"]}" data-c="{slug_ciudad(r["ciudad"])}">'
+            f'\n                <p class="city">{e(r["ciudad"])}{badge}</p>'
+            f'\n                <h3>{e(r["nombre"])}</h3>'
+            f'\n                {"".join(lines)}\n            </li>')
+
+
+def tienda_ld(r):
+    item = {"@type": "Store", "name": r['nombre'], "brand": {"@type": "Brand", "name": r['marca']},
+            "address": {"@type": "PostalAddress", "streetAddress": r['direccion'].rsplit(',', 1)[0],
+                        "addressLocality": r['ciudad'], "addressCountry": "ES"}}
+    cp = re.search(r'\b(\d{5})\b', r['direccion'])
+    if cp:
+        item["address"]["postalCode"] = cp.group(1)
+    if r.get('telefono'):
+        item["telephone"] = r['telefono']
+    if coords(r):
+        item["geo"] = {"@type": "GeoCoordinates", "latitude": r['coordenadas']['lat'], "longitude": r['coordenadas']['lon']}
+    return item
+
+
+def build_marca(m):
+    MT = MARCAS['textos']
+    rows = [r for r in load('tiendas/lujo.json')['tiendas'] if r['marca'] == m['marca']]
+    path = f'/marcas/{m["slug"]}/'
+    ES_ONLY.add(path)
+    destacado = lambda r: r.get('tipo', '').startswith('Boutique')
+    por_ciudad = {}
+    for r in rows:
+        por_ciudad.setdefault(r['ciudad'], []).append(r)
+    ciudades = sorted(por_ciudad, key=lambda c: (-sum(destacado(r) for r in por_ciudad[c]), -len(por_ciudad[c]), c))
+    n, nc = len(rows), len(ciudades)
+    chips = f'<button type="button" data-ciudad="todas" aria-pressed="true">{e(MT["todas"])}</button>' + ''.join(
+        f'<button type="button" data-ciudad="{slug_ciudad(c)}" aria-pressed="false">{e(c)}</button>' for c in ciudades)
+    sections = ''
+    for c in ciudades:
+        rs = sorted(por_ciudad[c], key=lambda r: (not destacado(r), r['nombre']))
+        cards = ''.join(tienda_card(r, MT, destacado(r)) for r in rs)
+        sid = 'c-' + slug_ciudad(c)
+        sections += (f'\n    <section class="wrap dir-brand" aria-labelledby="{sid}">'
+                     f'\n        <h2 id="{sid}">{e(MT["en_ciudad"].format(m=m["marca"], c=c))}</h2>'
+                     f'\n        <ul class="dealers">{cards}\n        </ul>\n    </section>')
+    # preguntas frecuentes, a partir de los datos
+    bout = [r for r in rows if destacado(r)]
+    qa = [(f'¿{"Cuántas" if m["termino"].startswith("tiendas") else "Cuántos"} {m["termino"]} hay en España?',
+           f'{n} en {nc} ciudades: ' + '; '.join(f'{c} ({len(por_ciudad[c])})' for c in ciudades) + '.')]
+    if bout and len(bout) < n:
+        qa.append((f'¿Dónde hay {m["tipo_plural"]} en España?',
+                   '; '.join(f'{r["nombre"]}, {r["direccion"]}' for r in bout) + '.'))
+    for c in ciudades[:3]:
+        qa.append((f'¿Dónde comprar {m["marca"]} en {c}?',
+                   '; '.join(f'{r["nombre"]} ({r["direccion"].rsplit(",", 1)[0]})' for r in sorted(por_ciudad[c], key=lambda r: (not destacado(r), r['nombre']))) + '.'))
+    if any(r.get('cpo') for r in rows):
+        cpo = [r for r in rows if r.get('cpo')]
+        qa.append(('¿Dónde comprar un Rolex de segunda mano certificado (Certified Pre-Owned)?',
+                   'En los distribuidores oficiales adheridos al programa: ' + '; '.join(f'{r["nombre"]} ({r["ciudad"]})' for r in cpo) + '.'))
+    faq_html = ''.join(f'\n        <h3>{e(q)}</h3>\n        <p>{e(a)}</p>' for q, a in qa)
+    fecha = fmt_fecha(m['consultado'])
+    pie = MT['fuente'].format(l=f'<a href="{e(m["fuente"]["url"])}" rel="noopener">{e(m["fuente"]["nombre"])}</a>', f=e(fecha))
+    otras = ''.join(f'\n            <a href="{u("/marcas/" + x["slug"] + "/")}">{e(x["marca"])}</a>' for x in MARCAS['marcas'] if x is not m)
+    crumb = [(ui('crumb.home'), u(HOME)), (MT['hub_crumb'], u('/marcas/')), (m['marca'], None)]
+    resumen = f'{n} tiendas en {nc} ciudades' + (f'; {len(bout)} son {m["tipo_plural"]}' if bout and len(bout) < n else '') + '.'
+    body = f'''
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(m['eyebrow'])}</p>
+        <h1>{e(m['h1'])}</h1>
+        <p class="lead-text">{e(m['lead'])}</p>
+        <p><strong>{e(resumen)}</strong></p>
+        <div class="chips left" role="group" aria-label="{e(MT['filtro_aria'])}">{chips}</div>
+    </section>
+{sections}
+    <section class="wrap prose">
+        <p>{e(m['nota'])}</p>
+        <p class="dat-src">{pie}</p>
+    </section>
+    <section class="wrap prose ev-faq" id="preguntas">
+        <h2>{e(MT['faq'])}</h2>{faq_html}
+    </section>
+    <section class="wrap dir-brand">
+        <nav class="chips left" aria-label="{e(MT['otras'])}">
+            <a href="{u('/marcas/')}">{e(MT['otras'])}</a>{otras}
+            <a href="{u('/ranking/compras-de-lujo/tiendas/')}">{e(MT['todas_tiendas'])}</a>
+        </nav>
+    </section>
+</main>
+'''
+    page_url = SITE + u(path)
+    items_ld = {"@type": "ItemList", "@id": page_url + '#tiendas', "name": m['h1'], "numberOfItems": n, "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "item": tienda_ld(r)} for i, r in enumerate(
+            r for c in ciudades for r in sorted(por_ciudad[c], key=lambda r: (not destacado(r), r['nombre'])))]}
+    faq_ld = {"@type": "FAQPage", "@id": page_url + '#faq', "inLanguage": 'es', "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+    desc = trim(m['desc'].format(n=n))
+    lds = [webpage('CollectionPage', path, m['titulo'], desc, about={"@type": "Brand", "name": m['marca']},
+                   mainEntity={"@id": page_url + '#tiendas'}), items_ld, faq_ld, bc_ld(crumb)]
+    html_page = page(path, f'{m["titulo"]} · Mejor Imposible', desc, lds, body)
+    write(path + 'index.html', html_page.replace('</body>', DIR_SCRIPT + '\n</body>'))
+
+
+def build_marcas_home():
+    MT = MARCAS['textos']
+    path = '/marcas/'
+    ES_ONLY.add(path)
+    tiendas = load('tiendas/lujo.json')['tiendas']
+    cards = ''
+    for m in MARCAS['marcas']:
+        rs = [r for r in tiendas if r['marca'] == m['marca']]
+        cards += (f'\n            <li class="dealer">\n                <p class="city">{e(MT["n_tiendas"].format(n=len(rs), c=len({r["ciudad"] for r in rs})))}</p>'
+                  f'\n                <h3><a href="{u("/marcas/" + m["slug"] + "/")}">{e(m["h1"])}</a></h3>'
+                  f'\n                <p>{e(m["lead"])}</p>\n            </li>')
+    crumb = [(ui('crumb.home'), u(HOME)), (MT['hub_crumb'], None)]
+    body = f'''
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(MT['hub_eyebrow'])}</p>
+        <h1>{e(MT['hub_titulo'])}</h1>
+        <p class="lead-text">{e(MT['hub_lead'])}</p>
+    </section>
+    <section class="wrap dir-brand">
+        <ul class="dealers">{cards}
+        </ul>
+    </section>
+    <section class="wrap dir-brand">
+        <nav class="chips left" aria-label="{e(MT['todas_tiendas'])}">
+            <a href="{u('/ranking/compras-de-lujo/tiendas/')}">{e(MT['todas_tiendas'])}</a>
+            <a href="{u('/ranking/compras-de-lujo/')}">{e(t(CATS['compras-de-lujo']['corto']))}</a>
+        </nav>
+    </section>
+</main>
+'''
+    items_ld = {"@type": "ItemList", "name": MT['hub_titulo'], "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "url": SITE + u('/marcas/' + m['slug'] + '/'), "name": m['h1']} for i, m in enumerate(MARCAS['marcas'])]}
+    lds = [webpage('CollectionPage', path, MT['hub_titulo'], MT['hub_desc']), items_ld, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{MT["hub_titulo"]} · Mejor Imposible', MT['hub_desc'], lds, body))
 
 
 # ---------------- Home ----------------
@@ -2887,6 +3057,9 @@ if __name__ == '__main__':
         build_experiencias()
         if LANG == 'es':  # listas transversales: solo en español mientras los datos comprobados no estén traducidos
             build_listas_home()
+            build_marcas_home()
+            for _m in MARCAS['marcas']:
+                build_marca(_m)
             for _x in LISTAS_PUB:
                 build_lista(_x)
             _filas = filas_dataset()

@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-05",
-  "nota": "Boutiques de grandes marcas en Madrid, Barcelona, Marbella, Palma, Sevilla y Bilbao. Datos de webs oficiales, prensa y guías.",
+  "actualizado": "2026-12-19",
+  "nota": "Boutiques y distribuidores oficiales de grandes marcas en España. Rolex, Patek Philippe y Chanel, según sus localizadores oficiales (19-dic-2026); el resto, de webs oficiales, prensa y guías.",
   "tiendas": [
     {
       "id": "lv-madrid-serrano",
@@ -99,7 +99,7 @@
       "direccion": "Calle José Ortega y Gasset 12, 28006 Madrid",
       "estado": "verificado en la web oficial de la marca",
       "fuentes": [
-        "https://www.hermes.cn/es/es/find-store/espana/madrid/hermes-jose-ortega-y-gasset-IAENQ6HR"
+        "https://www.hermes.com/es/es/find-store/espana/madrid/hermes-jose-ortega-y-gasset-IAENQ6HR/"
       ],
       "busqueda": "Calle de José Ortega y Gasset 12 Madrid",
       "horario": "Lunes a sábado, 11:00-19:00; domingo cerrado",
@@ -107,7 +107,9 @@
         "lat": 40.43024,
         "lon": -3.68544
       },
-      "geo_fuente": "12, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 280"
+      "geo_fuente": "12, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Madrid, 280",
+      "tipo": "Boutique Hermès",
+      "telefono": "+34 915 78 30 41"
     },
     {
       "id": "hermes-barcelona-pg",
@@ -117,7 +119,7 @@
       "direccion": "Passeig de Gràcia 81, 08008 Barcelona",
       "estado": "verificado en la web oficial de la marca",
       "fuentes": [
-        "https://www.hermes.com/mx/es/find-store/espana/barcelona/"
+        "https://www.hermes.com/es/es/find-store/espana/barcelona/hermes-paseo-de-gracia-81-8KAYAI43/"
       ],
       "busqueda": "Passeig de Gràcia 81 Barcelona",
       "telefono": "+34 934 88 05 40",
@@ -125,7 +127,9 @@
         "lat": 41.39419,
         "lon": 2.1619
       },
-      "geo_fuente": "81, Passeig de Gràcia (lateral Llobregat), la Dreta de l'Eixample, l'Eixample, Barcelona, "
+      "geo_fuente": "81, Passeig de Gràcia (lateral Llobregat), la Dreta de l'Eixample, l'Eixample, Barcelona, ",
+      "tipo": "Boutique Hermès",
+      "horario": "Lunes a sábado, 12:00-18:45; domingo cerrado"
     },
     {
       "id": "hermes-marbella",
@@ -144,62 +148,67 @@
         "lat": 36.4889,
         "lon": -4.95295
       },
-      "geo_fuente": "Puerto Banús, Calle José Saramago, Nueva Andalucía, San Pedro Alcántara, Marbella, Costa d"
+      "geo_fuente": "Puerto Banús, Calle José Saramago, Nueva Andalucía, San Pedro Alcántara, Marbella, Costa d",
+      "tipo": "Boutique Hermès (pop-up)"
     },
     {
       "id": "chanel-madrid-ortega",
       "marca": "Chanel",
       "ciudad": "Madrid",
-      "nombre": "Chanel José Ortega y Gasset",
-      "direccion": "Calle José Ortega y Gasset 16, 28006 Madrid",
-      "estado": "contrastado en varias fuentes (guía de terceros y OpenStreetMap)",
+      "nombre": "Chanel Madrid",
+      "direccion": "Calle de Lagasca 73, 28001 Madrid",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Chanel",
       "fuentes": [
-        "https://www.chanel.com/es/boutiques/"
+        "https://www.chanel.com/es/storelocator/store/chanel-madrid-132678/"
       ],
-      "busqueda": "Chanel Calle de José Ortega y Gasset 16 Madrid",
-      "telefono": "+34 914 313 036",
+      "busqueda": "Calle de Lagasca 73 Madrid",
       "coordenadas": {
-        "lat": 40.43017,
-        "lon": -3.68465
+        "lat": 40.42979,
+        "lon": -3.68502
       },
-      "geo_fuente": "Chanel, 16, Calle de José Ortega y Gasset, Castellana, Salamanca, Madrid, Comunidad de Mad"
+      "geo_fuente": "chanel.com",
+      "vende": "Moda y bolsos, relojería y joyería, perfumes y belleza, gafas"
     },
     {
       "id": "chanel-barcelona-pg",
       "marca": "Chanel",
       "ciudad": "Barcelona",
-      "nombre": "Chanel Passeig de Gràcia",
+      "nombre": "Chanel Barcelona",
       "direccion": "Passeig de Gràcia 70, 08007 Barcelona",
-      "estado": "contrastado en varias fuentes (guía de terceros y OpenStreetMap)",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Chanel",
       "fuentes": [
-        "https://www.chanel.com/es/boutiques/"
+        "https://www.chanel.com/es/storelocator/"
       ],
-      "busqueda": "Passeig de Gràcia 68 Barcelona",
+      "busqueda": "Passeig de Gràcia 70 Barcelona",
       "coordenadas": {
-        "lat": 41.39528,
-        "lon": 2.16106
+        "lat": 41.39357,
+        "lon": 2.16384
       },
-      "geo_fuente": "Passeig de Gràcia, la Dreta de l'Eixample, l'Eixample, Barcelona, Barcelonès, Barcelona, C"
+      "geo_fuente": "chanel.com",
+      "vende": "Moda y bolsos, relojería y joyería, perfumes y belleza, gafas"
     },
     {
       "id": "chanel-marbella-club",
       "marca": "Chanel",
       "ciudad": "Marbella",
-      "nombre": "Chanel Marbella Club (estacional)",
+      "nombre": "Chanel Marbella (Marbella Club, de temporada)",
       "direccion": "Hotel Marbella Club, Bulevar Príncipe Alfonso de Hohenlohe s/n, 29602 Marbella",
-      "estado": "contrastado en varias fuentes (localizador oficial de Chanel y prensa)",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Chanel",
       "fuentes": [
-        "https://www.chanel.com/ch-fr/storelocator/store/chanel-marbella-112610/",
-        "https://www.neo2.com/chanel-marbella-club-boutique-temporal/"
+        "https://www.chanel.com/es/storelocator/store/chanel-marbella-112610/"
       ],
-      "busqueda": "Marbella Club Hotel Marbella",
-      "telefono": "+34 952 86 74 14",
-      "notas": "Boutique estacional; en 2023 abrió del 11 de abril al 31 de octubre.",
+      "busqueda": "Hotel Marbella Club Marbella",
       "coordenadas": {
-        "lat": 36.50652,
-        "lon": -4.91922
+        "lat": 36.50671,
+        "lon": -4.91915
       },
-      "geo_fuente": "Marbella Club Hotel, Bulevar del Príncipe Alfonso de Hohenlohe, Marbella Real, El Vicario,"
+      "geo_fuente": "chanel.com",
+      "vende": "Moda y bolsos, relojería y joyería, perfumes y belleza",
+      "telefono": "+34 952 86 74 14",
+      "notas": "Boutique de temporada (primavera a otoño)."
     },
     {
       "id": "cartier-madrid-serrano",
@@ -257,13 +266,15 @@
       "id": "rolex-madrid-castellana",
       "marca": "Rolex",
       "ciudad": "Madrid",
-      "nombre": "Boutique Rolex Castellana",
+      "nombre": "Boutique Rolex Tous Castellana",
       "direccion": "Calle Raimundo Fernández Villaverde 79, 28003 Madrid",
-      "estado": "verificado en la web oficial de la marca (localizador de Rolex)",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
       "fuentes": [
-        "https://www.rolex.com/en-sg/rolex-dealers/rswi_122118-madrid-spain"
+        "https://www.rolex.com/es/store-locator/spain"
       ],
-      "busqueda": "Calle de Raimundo Fernández Villaverde 79 Madrid",
+      "busqueda": "Calle Raimundo Fernández Villaverde 79 Madrid",
+      "telefono": "+34 689 81 17 91",
       "coordenadas": {
         "lat": 40.4477,
         "lon": -3.6939
@@ -274,14 +285,15 @@
       "id": "rolex-madrid-canalejas",
       "marca": "Rolex",
       "ciudad": "Madrid",
-      "nombre": "Boutique Rolex Canalejas",
+      "nombre": "Boutique Rolex Grassy Canalejas",
       "direccion": "Plaza de Canalejas 1, 28014 Madrid",
-      "estado": "verificado en la web oficial de la marca (localizador de Rolex)",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
       "fuentes": [
-        "https://www.rolex.com/es/rolex-dealers/joyeriagrassy-968/rswi_133216-madrid-spain",
-        "https://www.rolex.com/en-sg/rolex-dealers/joyeriagrassy-968/rswi_2438-madrid-spain"
+        "https://www.rolex.com/es/store-locator/spain"
       ],
       "busqueda": "Plaza de Canalejas 1 Madrid",
+      "telefono": "+34 919 89 19 79",
       "coordenadas": {
         "lat": 40.41662,
         "lon": -3.70046
@@ -292,14 +304,15 @@
       "id": "rolex-madrid-ortega",
       "marca": "Rolex",
       "ciudad": "Madrid",
-      "nombre": "Boutique Rolex José Ortega y Gasset",
+      "nombre": "Boutique Rolex Grassy José Ortega y Gasset",
       "direccion": "Calle José Ortega y Gasset 17, 28006 Madrid",
-      "estado": "verificado en la web oficial de la marca (localizador de Rolex)",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
       "fuentes": [
-        "https://www.rolex.com/es/rolex-dealers/joyeriagrassy-968/rswi_133216-madrid-spain",
-        "https://www.rolex.com/en-sg/rolex-dealers/joyeriagrassy-968/rswi_2438-madrid-spain"
+        "https://www.rolex.com/es/store-locator/spain"
       ],
-      "busqueda": "Calle de José Ortega y Gasset 17 Madrid",
+      "busqueda": "Calle José Ortega y Gasset 17 Madrid",
+      "telefono": "+34 915 77 94 35",
       "coordenadas": {
         "lat": 40.43054,
         "lon": -3.6855
@@ -310,14 +323,15 @@
       "id": "rolex-barcelona-pg",
       "marca": "Rolex",
       "ciudad": "Barcelona",
-      "nombre": "Boutique Rolex Passeig de Gràcia",
+      "nombre": "Boutique Rolex Tous Passeig de Gràcia",
       "direccion": "Passeig de Gràcia 75, 08008 Barcelona",
-      "estado": "verificado en la web oficial de la marca (localizador de Rolex)",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
       "fuentes": [
-        "https://www.rolex.com/en-my/rolex-dealers/rswi_106113-barcelona-spain",
-        "https://www.rolex.com/nl/rolex-dealers/tous-296/rswi_17315-barcelona-spain"
+        "https://www.rolex.com/es/store-locator/spain"
       ],
       "busqueda": "Passeig de Gràcia 75 Barcelona",
+      "telefono": "+34 681 09 35 15",
       "coordenadas": {
         "lat": 41.39376,
         "lon": 2.16224
@@ -328,19 +342,20 @@
       "id": "rolex-palma-born",
       "marca": "Rolex",
       "ciudad": "Palma",
-      "nombre": "Boutique Rolex Palma (Can Alomar)",
-      "direccion": "Can Alomar, Passeig des Born, Palma",
-      "estado": "contrastado en varias fuentes (prensa local)",
+      "nombre": "Boutique Rolex Relojería Alemana Born",
+      "direccion": "Passeig des Born 19, 07012 Palma",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
       "fuentes": [
-        "https://amp.majorcadailybulletin.com/news/local/2026/09/05/145533/first-rolex-boutique-mallorca-now-open.html"
+        "https://www.rolex.com/es/store-locator/spain"
       ],
-      "busqueda": "Passeig des Born Palma",
-      "notas": "Primera boutique Rolex de Mallorca, abierta en septiembre de 2026.",
+      "busqueda": "Passeig des Born 19 Palma",
+      "telefono": "+34 971 71 67 12",
       "coordenadas": {
-        "lat": 39.57036,
-        "lon": 2.64671
+        "lat": 39.56983,
+        "lon": 2.64622
       },
-      "geo_fuente": "Passeig des Born, Canavall, Districte Centre, Palma, Illes Balears, España"
+      "geo_fuente": "19, Passeig des Born, La Llotja - Born, Canamunt, Districte Centre, Palma, Illes Balears, "
     },
     {
       "id": "gucci-madrid-serrano",
@@ -615,6 +630,905 @@
         "lon": -2.93661
       },
       "geo_fuente": "42, On Diego Lopez Haroko kale nagusia, Abando, Bilbao, Bizkaia, Euskadi, 48011, España"
+    },
+    {
+      "id": "rolex-sevilla-cronometro",
+      "marca": "Rolex",
+      "ciudad": "Sevilla",
+      "nombre": "El Cronómetro",
+      "direccion": "Calle Sierpes 21, 41004 Sevilla",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle Sierpes 21 Sevilla",
+      "telefono": "+34 954 22 50 28",
+      "cpo": true,
+      "coordenadas": {
+        "lat": 37.39188,
+        "lon": -5.99476
+      },
+      "geo_fuente": "21, Calle Sierpes, Alfalfa, Casco Antiguo, Sevilla, Andalucía, 41001, España"
+    },
+    {
+      "id": "rolex-madrid-granvia",
+      "marca": "Rolex",
+      "ciudad": "Madrid",
+      "nombre": "Grassy Gran Vía",
+      "direccion": "Gran Vía 1, 28013 Madrid",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Gran Vía 1 Madrid",
+      "telefono": "+34 915 32 10 07",
+      "coordenadas": {
+        "lat": 40.4192,
+        "lon": -3.69825
+      },
+      "geo_fuente": "Sushi Store, 1, Gran Vía, Barrio de las Letras, Cortes, Centro, Madrid, Comunidad de Madri"
+    },
+    {
+      "id": "rolex-barcelona-grau",
+      "marca": "Rolex",
+      "ciudad": "Barcelona",
+      "nombre": "Joieria Grau",
+      "direccion": "Avenida Diagonal 538, 08006 Barcelona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Avenida Diagonal 538 Barcelona",
+      "telefono": "+34 935 19 33 03",
+      "coordenadas": {
+        "lat": 41.39475,
+        "lon": 2.15141
+      },
+      "geo_fuente": "Grau Barcelona, 538, Avinguda Diagonal, Sant Gervasi - Galvany, Sarrià - Sant Gervasi, Bar"
+    },
+    {
+      "id": "rolex-cadiz-gordillo",
+      "marca": "Rolex",
+      "ciudad": "Cádiz",
+      "nombre": "Joyería Gordillo",
+      "direccion": "Calle San Francisco 33, 11005 Cádiz",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle San Francisco 33 Cádiz",
+      "telefono": "+34 956 28 12 40",
+      "coordenadas": {
+        "lat": 36.53121,
+        "lon": -6.29325
+      },
+      "geo_fuente": "33, Calle San Francisco, San Francisco, Cádiz, Bahía de Cádiz, Cádiz, Andalucía, 11004, Es"
+    },
+    {
+      "id": "rolex-coruna-jael",
+      "marca": "Rolex",
+      "ciudad": "A Coruña",
+      "nombre": "Joyería Jael",
+      "direccion": "Calle Compostela 8, 15004 A Coruña",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle Compostela 8 A Coruña",
+      "telefono": "+34 981 90 90 29",
+      "cpo": true,
+      "coordenadas": {
+        "lat": 43.36598,
+        "lon": -8.40578
+      },
+      "geo_fuente": "8, Rúa Compostela, O Ensanche, A Coruña, Galicia, 15004, España"
+    },
+    {
+      "id": "rolex-santiago-jael",
+      "marca": "Rolex",
+      "ciudad": "Santiago de Compostela",
+      "nombre": "Joyería Jael",
+      "direccion": "Calle General Pardiñas 7, 15701 Santiago de Compostela",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle General Pardiñas 7 Santiago de Compostela",
+      "telefono": "+34 981 57 68 95",
+      "coordenadas": {
+        "lat": 42.8756,
+        "lon": -8.54603
+      },
+      "geo_fuente": "7, Rúa do Xeneral Pardiñas, A Rosaleda, O Ensanche, Santiago de Compostela, Santiago, A Co"
+    },
+    {
+      "id": "rolex-malaga-marcos",
+      "marca": "Rolex",
+      "ciudad": "Málaga",
+      "nombre": "Joyería Marcos",
+      "direccion": "Calle Marqués de Larios 2, 29005 Málaga",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle Marqués de Larios 2 Málaga",
+      "telefono": "+34 657 66 22 01",
+      "coordenadas": {
+        "lat": 36.72066,
+        "lon": -4.42186
+      },
+      "geo_fuente": "Room Mate Larios Hotel, 2, Calle Marqués de Larios, Centro Histórico, Málaga, Málaga-Costa"
+    },
+    {
+      "id": "rolex-donostia-olazabal",
+      "marca": "Rolex",
+      "ciudad": "San Sebastián",
+      "nombre": "Joyería Olazábal",
+      "direccion": "Calle Garibay 2, 20004 San Sebastián",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle Garibay 2 San Sebastián",
+      "telefono": "+34 943 42 71 87",
+      "coordenadas": {
+        "lat": 43.32174,
+        "lon": -1.98429
+      },
+      "geo_fuente": "Almacenes Garibay, 2, Garibai kalea, Erdialdea, Gune Erromantikoa, Erdialdea, Centro, Dono"
+    },
+    {
+      "id": "rolex-cordoba-luque",
+      "marca": "Rolex",
+      "ciudad": "Córdoba",
+      "nombre": "Luque Joyeros",
+      "direccion": "Calle José Cruz Conde 18, 14003 Córdoba",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle José Cruz Conde 18 Córdoba",
+      "telefono": "+34 957 47 21 25",
+      "coordenadas": {
+        "lat": 37.88673,
+        "lon": -4.78053
+      },
+      "geo_fuente": "18, Calle Cruz Conde, Centro Comercial, Distrito Centro, Córdoba, Andalucía, 14008, España"
+    },
+    {
+      "id": "rolex-murcia-olivares",
+      "marca": "Rolex",
+      "ciudad": "Murcia",
+      "nombre": "Pedro Luis Olivares Joyero",
+      "direccion": "Avenida de la Constitución 4, 30008 Murcia",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Avenida de la Constitución 4 Murcia",
+      "telefono": "+34 968 27 10 55",
+      "coordenadas": {
+        "lat": 37.99167,
+        "lon": -1.13094
+      },
+      "geo_fuente": "Avenida de la Constitución, San Miguel, Murcia, La Arboleja, Murcia, Área Metropolitana de"
+    },
+    {
+      "id": "rolex-bilbao-perodri",
+      "marca": "Rolex",
+      "ciudad": "Bilbao",
+      "nombre": "Perodri Joyeros",
+      "direccion": "Gran Vía de Don Diego López de Haro 33, 48009 Bilbao",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Gran Vía de Don Diego López de Haro 33 Bilbao",
+      "telefono": "+34 944 16 14 11",
+      "coordenadas": {
+        "lat": 43.26251,
+        "lon": -2.9334
+      },
+      "geo_fuente": "33, On Diego Lopez Haroko kale nagusia, Abando, Bilbao, Bizkaia, Euskadi, 48009, España"
+    },
+    {
+      "id": "rolex-madrid-perodri",
+      "marca": "Rolex",
+      "ciudad": "Madrid",
+      "nombre": "Perodri Joyeros",
+      "direccion": "Calle de Serrano 17, 28001 Madrid",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle de Serrano 17 Madrid",
+      "telefono": "+34 915 78 31 40",
+      "cpo": true,
+      "coordenadas": {
+        "lat": 40.42569,
+        "lon": -3.68801
+      },
+      "geo_fuente": "Kenzo, 17, Calle de Serrano, Recoletos, Salamanca, Madrid, Comunidad de Madrid, 28001, Esp"
+    },
+    {
+      "id": "rolex-alicante-quera",
+      "marca": "Rolex",
+      "ciudad": "Alicante",
+      "nombre": "Quera",
+      "direccion": "Avenida Doctor Gadea 24, 03001 Alicante",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Avenida Doctor Gadea 24 Alicante",
+      "telefono": "+34 965 23 01 67",
+      "coordenadas": {
+        "lat": 38.34304,
+        "lon": -0.48812
+      },
+      "geo_fuente": "24, Avinguda del Doctor Gadea, Nostra Senyora de Gràcia, Alacant / Alicante, l'Alacantí, A"
+    },
+    {
+      "id": "rolex-girona-quera",
+      "marca": "Rolex",
+      "ciudad": "Girona",
+      "nombre": "Quera",
+      "direccion": "Carrer de l'Argenteria 22, 17004 Girona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Carrer de l'Argenteria 22 Girona",
+      "telefono": "+34 972 20 46 90",
+      "cpo": true,
+      "coordenadas": {
+        "lat": 41.9851,
+        "lon": 2.8247
+      },
+      "geo_fuente": "22, Carrer de l'Argenteria, Barri Vell, Girona, Gironès, Girona, Catalunya, 17004, España"
+    },
+    {
+      "id": "rolex-donostia-quera",
+      "marca": "Rolex",
+      "ciudad": "San Sebastián",
+      "nombre": "Quera",
+      "direccion": "Calle Getaria 13, 20005 San Sebastián",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle Getaria 13 San Sebastián",
+      "telefono": "+34 943 93 44 00",
+      "coordenadas": {
+        "lat": 43.31863,
+        "lon": -1.98093
+      },
+      "geo_fuente": "Getaria kalea, Erdialdea, Gune Erromantikoa, Erdialdea, Centro, Donostia / San Sebastián, "
+    },
+    {
+      "id": "rolex-barcelona-rabat",
+      "marca": "Rolex",
+      "ciudad": "Barcelona",
+      "nombre": "Rabat Casa Codina",
+      "direccion": "Passeig de Gràcia 94, 08008 Barcelona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Passeig de Gràcia 94 Barcelona",
+      "telefono": "+34 933 84 41 11",
+      "cpo": true,
+      "coordenadas": {
+        "lat": 41.39535,
+        "lon": 2.16145
+      },
+      "geo_fuente": "94, Passeig de Gràcia (lateral Besòs), Quadrat d'Or, la Dreta de l'Eixample, l'Eixample, B"
+    },
+    {
+      "id": "rolex-madrid-rabat",
+      "marca": "Rolex",
+      "ciudad": "Madrid",
+      "nombre": "Rabat",
+      "direccion": "Calle de Serrano 26, 28001 Madrid",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle de Serrano 26 Madrid",
+      "telefono": "+34 914 31 93 33",
+      "cpo": true,
+      "coordenadas": {
+        "lat": 40.42409,
+        "lon": -3.68784
+      },
+      "geo_fuente": "Embajada de Noruega, 26, Calle de Serrano, Recoletos, Salamanca, Madrid, Comunidad de Madr"
+    },
+    {
+      "id": "rolex-tarragona-rabat",
+      "marca": "Rolex",
+      "ciudad": "Tarragona",
+      "nombre": "Rabat Zaida",
+      "direccion": "Rambla Nova 35, 43003 Tarragona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Rambla Nova 35 Tarragona",
+      "telefono": "+34 977 23 69 30",
+      "coordenadas": {
+        "lat": 41.11491,
+        "lon": 1.25472
+      },
+      "geo_fuente": "35, Rambla Nova, Eixample, Tarragona, Tarragonès, Tarragona, Catalunya, 43003, España"
+    },
+    {
+      "id": "rolex-valencia-rabat",
+      "marca": "Rolex",
+      "ciudad": "Valencia",
+      "nombre": "Rabat",
+      "direccion": "Calle de Colón 39, 46004 Valencia",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle de Colón 39 Valencia",
+      "telefono": "+34 963 52 76 78",
+      "coordenadas": {
+        "lat": 39.47085,
+        "lon": -0.37015
+      },
+      "geo_fuente": "39, Carrer de Colón, Sant Francesc, Ciutat Vella, València, Comarca de València, València "
+    },
+    {
+      "id": "rolex-palma-colon",
+      "marca": "Rolex",
+      "ciudad": "Palma",
+      "nombre": "Relojería Alemana Colón",
+      "direccion": "Carrer de Colom 14, 07001 Palma",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Carrer de Colom 14 Palma",
+      "telefono": "+34 971 71 29 17",
+      "cpo": true,
+      "coordenadas": {
+        "lat": 39.57022,
+        "lon": 2.65092
+      },
+      "geo_fuente": "14, Carrer de Colom, Cort, Canamunt, Districte Centre, Palma, Illes Balears, 07001, España"
+    },
+    {
+      "id": "rolex-vigo-roberto",
+      "marca": "Rolex",
+      "ciudad": "Vigo",
+      "nombre": "Roberto Joyero",
+      "direccion": "Calle Velázquez Moreno 32-34, 36202 Vigo",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle Velázquez Moreno 32-34 Vigo",
+      "telefono": "+34 986 43 84 11",
+      "coordenadas": {
+        "lat": 42.23625,
+        "lon": -8.72211
+      },
+      "geo_fuente": "misma ubicación que patek-vigo-roberto"
+    },
+    {
+      "id": "rolex-marbella-banus",
+      "marca": "Rolex",
+      "ciudad": "Marbella",
+      "nombre": "Boutique Rolex Ideal Puerto Banús",
+      "direccion": "Muelle Ribera, local M-27, 29660 Puerto Banús, Marbella",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Muelle Ribera Marbella",
+      "telefono": "+34 952 18 18 18",
+      "coordenadas": {
+        "lat": 36.4889,
+        "lon": -4.95295
+      },
+      "geo_fuente": "misma ubicación que lv-marbella-banus"
+    },
+    {
+      "id": "rolex-ibiza-vinets",
+      "marca": "Rolex",
+      "ciudad": "Ibiza",
+      "nombre": "Boutique Rolex Rabat Viñets",
+      "direccion": "Paseo Vara de Rey 2, 07800 Ibiza",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Paseo Vara de Rey 2 Ibiza",
+      "telefono": "+34 971 31 05 41",
+      "coordenadas": {
+        "lat": 38.90994,
+        "lon": 1.43454
+      },
+      "geo_fuente": "misma ubicación que chanel-ibiza-rabat"
+    },
+    {
+      "id": "rolex-barcelona-paucasals",
+      "marca": "Rolex",
+      "ciudad": "Barcelona",
+      "nombre": "Boutique Rolex Tous Pau Casals",
+      "direccion": "Avinguda de Pau Casals 18, 08021 Barcelona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Rolex",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Avinguda de Pau Casals 18 Barcelona",
+      "telefono": "+34 638 58 22 85",
+      "coordenadas": {
+        "lat": 41.39408,
+        "lon": 2.14265
+      },
+      "geo_fuente": "Stars, 18, Avinguda de Pau Casals, Galvany, Sant Gervasi - Galvany, Sarrià - Sant Gervasi,"
+    },
+    {
+      "id": "rolex-zaragoza-tarin",
+      "marca": "Rolex",
+      "ciudad": "Zaragoza",
+      "nombre": "Tarín Joyeros",
+      "direccion": "Paseo de la Constitución 21, 50001 Zaragoza",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Paseo de la Constitución 21 Zaragoza",
+      "telefono": "+34 976 23 30 88",
+      "coordenadas": {
+        "lat": 41.64837,
+        "lon": -0.88177
+      },
+      "geo_fuente": "21, Paseo de la Constitución, Centro, Zaragoza, Aragón, 50001, España"
+    },
+    {
+      "id": "rolex-salamanca-torrico",
+      "marca": "Rolex",
+      "ciudad": "Salamanca",
+      "nombre": "Torrico Joyero",
+      "direccion": "Plaza Mayor 44, 37002 Salamanca",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Plaza Mayor 44 Salamanca",
+      "telefono": "+34 923 28 13 80",
+      "coordenadas": {
+        "lat": 40.96548,
+        "lon": -5.6645
+      },
+      "geo_fuente": "43,44, Plaza Mayor, Centro, Salamanca, Castilla y León, 37002, España"
+    },
+    {
+      "id": "rolex-oviedo-ulibarri",
+      "marca": "Rolex",
+      "ciudad": "Oviedo",
+      "nombre": "Ulibarri Joyeros",
+      "direccion": "Calle Marqués de Teverga 4, 33005 Oviedo",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.rolex.com/es/store-locator/spain"
+      ],
+      "busqueda": "Calle Marqués de Teverga 4 Oviedo",
+      "telefono": "+34 985 25 79 36",
+      "coordenadas": {
+        "lat": 43.36247,
+        "lon": -5.85517
+      },
+      "geo_fuente": "4, Calle Marqués de Teverga, Llamaquique, Centro Oeste, Oviedo / Uviéu, Oviedo, Asturias /"
+    },
+    {
+      "id": "patek-santander-bannatyne",
+      "marca": "Patek Philippe",
+      "ciudad": "Santander",
+      "nombre": "Bannatyne Joyeros",
+      "direccion": "Paseo de Pereda 7, 39004 Santander",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/santander/bannatyne-joyeros"
+      ],
+      "busqueda": "Paseo de Pereda 7 Santander",
+      "coordenadas": {
+        "lat": 43.46191,
+        "lon": -3.80426
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-granada-munoz",
+      "marca": "Patek Philippe",
+      "ciudad": "Granada",
+      "nombre": "Miguel Muñoz Joyeros",
+      "direccion": "Calle Zacatín 23, 18001 Granada",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/granada/miguel-munoz-joyeros"
+      ],
+      "busqueda": "Calle Zacatín 23 Granada",
+      "coordenadas": {
+        "lat": 37.17585,
+        "lon": -3.59812
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-barcelona-boutique",
+      "marca": "Patek Philippe",
+      "ciudad": "Barcelona",
+      "nombre": "Boutique Patek Philippe Barcelona (Unión Suiza)",
+      "direccion": "Passeig de Gràcia 111, 08008 Barcelona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Patek Philippe",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/barcelona/patek-philippe-boutique-barcelona-by-union-suiza"
+      ],
+      "busqueda": "Passeig de Gràcia 111 Barcelona",
+      "coordenadas": {
+        "lat": 41.39687,
+        "lon": 2.15864
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-madrid-boutique",
+      "marca": "Patek Philippe",
+      "ciudad": "Madrid",
+      "nombre": "Boutique Patek Philippe Madrid (Suárez)",
+      "direccion": "Calle de Serrano 62, 28001 Madrid",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Patek Philippe",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/madrid/patek-philippe-boutique-madrid-by-suarez"
+      ],
+      "busqueda": "Calle de Serrano 62 Madrid",
+      "coordenadas": {
+        "lat": 40.42904,
+        "lon": -3.687
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-alicante-quera",
+      "marca": "Patek Philippe",
+      "ciudad": "Alicante",
+      "nombre": "Quera",
+      "direccion": "Avenida Doctor Gadea 24, 03001 Alicante",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/alicante/quera"
+      ],
+      "busqueda": "Avenida Doctor Gadea 24 Alicante",
+      "coordenadas": {
+        "lat": 38.34303,
+        "lon": -0.48828
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-girona-quera",
+      "marca": "Patek Philippe",
+      "ciudad": "Girona",
+      "nombre": "Quera",
+      "direccion": "Carrer de l'Argenteria 22, 17004 Girona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/girona/quera"
+      ],
+      "busqueda": "Carrer de l'Argenteria 22 Girona",
+      "coordenadas": {
+        "lat": 41.98527,
+        "lon": 2.8249
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-palma-alemana",
+      "marca": "Patek Philippe",
+      "ciudad": "Palma",
+      "nombre": "Relojería Alemana",
+      "direccion": "Carrer de Colom 14, 07001 Palma",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/palma-de-mallorca/relojeria-alemana"
+      ],
+      "busqueda": "Carrer de Colom 14 Palma",
+      "coordenadas": {
+        "lat": 39.57024,
+        "lon": 2.65097
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-vigo-roberto",
+      "marca": "Patek Philippe",
+      "ciudad": "Vigo",
+      "nombre": "Roberto Joyero",
+      "direccion": "Calle Velázquez Moreno 32, 36202 Vigo",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/vigo/roberto-joyero"
+      ],
+      "busqueda": "Calle Velázquez Moreno 32 Vigo",
+      "coordenadas": {
+        "lat": 42.23625,
+        "lon": -8.72211
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "patek-bilbao-suarez",
+      "marca": "Patek Philippe",
+      "ciudad": "Bilbao",
+      "nombre": "Suárez",
+      "direccion": "Gran Vía 43, 48011 Bilbao",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Distribuidor oficial",
+      "fuentes": [
+        "https://www.patek.com/en/points-of-sale/europe/spain/bilbao/suarez"
+      ],
+      "busqueda": "Gran Vía 43 Bilbao",
+      "coordenadas": {
+        "lat": 43.26324,
+        "lon": -2.93673
+      },
+      "geo_fuente": "patek.com"
+    },
+    {
+      "id": "chanel-barcelona-rabat",
+      "marca": "Chanel",
+      "ciudad": "Barcelona",
+      "nombre": "Rabat Casa Codina",
+      "direccion": "Passeig de Gràcia 94, 08008 Barcelona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Passeig de Gràcia 94 Barcelona",
+      "coordenadas": {
+        "lat": 41.39535,
+        "lon": 2.16146
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-girona-quera",
+      "marca": "Chanel",
+      "ciudad": "Girona",
+      "nombre": "Quera 1887",
+      "direccion": "Carrer de l'Argenteria 22, 17004 Girona",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Carrer de l'Argenteria 22 Girona",
+      "coordenadas": {
+        "lat": 41.98509,
+        "lon": 2.82469
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-reus-solanes",
+      "marca": "Chanel",
+      "ciudad": "Reus",
+      "nombre": "Solanes Joier",
+      "direccion": "Carrer de Monterols 33, 43201 Reus",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Carrer de Monterols 33 Reus",
+      "coordenadas": {
+        "lat": 41.15589,
+        "lon": 1.10759
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-malaga-quera",
+      "marca": "Chanel",
+      "ciudad": "Málaga",
+      "nombre": "Quera 1887",
+      "direccion": "Calle Marqués de Larios 4, 29005 Málaga",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Calle Marqués de Larios 4 Málaga",
+      "coordenadas": {
+        "lat": 36.72014,
+        "lon": -4.42149
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-ceuta-chocron",
+      "marca": "Chanel",
+      "ciudad": "Ceuta",
+      "nombre": "Chocrón Joyeros",
+      "direccion": "Calle González de la Vega 3, 51001 Ceuta",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Calle González de la Vega 3 Ceuta",
+      "coordenadas": {
+        "lat": 35.88714,
+        "lon": -5.30939
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-palma-colon",
+      "marca": "Chanel",
+      "ciudad": "Palma",
+      "nombre": "Relojería Alemana Colón",
+      "direccion": "Carrer de Colom 14, 07001 Palma",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Carrer de Colom 14 Palma",
+      "coordenadas": {
+        "lat": 39.57036,
+        "lon": 2.65082
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-palma-born",
+      "marca": "Chanel",
+      "ciudad": "Palma",
+      "nombre": "Relojería Alemana Born",
+      "direccion": "Passeig des Born 19, 07012 Palma",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Passeig des Born 19 Palma",
+      "coordenadas": {
+        "lat": 39.57567,
+        "lon": 2.64368
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-ibiza-rabat",
+      "marca": "Chanel",
+      "ciudad": "Ibiza",
+      "nombre": "Rabat Ibiza",
+      "direccion": "Paseo Vara de Rey 2, 07800 Ibiza",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Paseo Vara de Rey 2 Ibiza",
+      "coordenadas": {
+        "lat": 38.90994,
+        "lon": 1.43454
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-donostia-quera",
+      "marca": "Chanel",
+      "ciudad": "San Sebastián",
+      "nombre": "Quera 1887",
+      "direccion": "Calle Getaria 13, 20005 San Sebastián",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Calle Getaria 13 San Sebastián",
+      "coordenadas": {
+        "lat": 43.31846,
+        "lon": -1.9807
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-sevilla-cronometro",
+      "marca": "Chanel",
+      "ciudad": "Sevilla",
+      "nombre": "El Cronómetro",
+      "direccion": "Calle Sierpes 23, 41004 Sevilla",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Calle Sierpes 23 Sevilla",
+      "coordenadas": {
+        "lat": 37.3919,
+        "lon": -5.99468
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "chanel-granada-munoz",
+      "marca": "Chanel",
+      "ciudad": "Granada",
+      "nombre": "Miguel Muñoz Joyeros",
+      "direccion": "Calle Zacatín 23, 18001 Granada",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Joyería: relojería y joyería de Chanel",
+      "fuentes": [
+        "https://www.chanel.com/es/storelocator/"
+      ],
+      "busqueda": "Calle Zacatín 23 Granada",
+      "coordenadas": {
+        "lat": 37.17588,
+        "lon": -3.59817
+      },
+      "geo_fuente": "chanel.com"
+    },
+    {
+      "id": "hermes-madrid-canalejas",
+      "marca": "Hermès",
+      "ciudad": "Madrid",
+      "nombre": "Hermès Canalejas",
+      "direccion": "Calle de Sevilla 5, 28014 Madrid",
+      "estado": "verificado en la web oficial de la marca",
+      "tipo": "Boutique Hermès",
+      "fuentes": [
+        "https://www.hermes.com/es/es/find-store/espana/madrid/"
+      ],
+      "busqueda": "Calle de Sevilla 5 Madrid",
+      "telefono": "+34 917 87 26 00",
+      "coordenadas": {
+        "lat": 40.41662,
+        "lon": -3.70046
+      },
+      "geo_fuente": "aproximada: Galería Canalejas (la tienda da a la calle de Sevilla)"
     }
   ]
 }
