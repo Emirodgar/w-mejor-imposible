@@ -2502,5 +2502,37 @@
   "de": "Was kritisieren Gäste an {n}?",
   "pt": "O que criticam os clientes de {n}?",
   "it": "Cosa criticano i clienti di {n}?"
+ },
+ "exp.short": {
+  "es": "Experiencias",
+  "en": "Experiences",
+  "fr": "Expériences",
+  "de": "Erlebnisse",
+  "pt": "Experiências",
+  "it": "Esperienze"
+ },
+ "exp.eyebrow": {
+  "es": "Experiencias de lujo",
+  "en": "Luxury experiences",
+  "fr": "Expériences de luxe",
+  "de": "Luxuserlebnisse",
+  "pt": "Experiências de luxo",
+  "it": "Esperienze di lusso"
+ },
+ "exp.pending": {
+  "es": "Todavía sin guía propia: {x}. La publicaremos cuando tengamos precios de fuentes oficiales.",
+  "en": "No guide of its own yet: {x}. We will publish one once we have prices from official sources.",
+  "fr": "Pas encore de guide dédié : {x}. Nous le publierons dès que nous aurons des prix issus de sources officielles.",
+  "de": "Noch ohne eigenen Leitfaden: {x}. Wir veröffentlichen ihn, sobald wir Preise aus offiziellen Quellen haben.",
+  "pt": "Ainda sem guia próprio: {x}. Publicá-lo-emos quando tivermos preços de fontes oficiais.",
+  "it": "Ancora senza una guida dedicata: {x}. La pubblicheremo quando avremo prezzi da fonti ufficiali."
+ },
+ "exp.count": {
+  "es": "{g} guías · {q} planes",
+  "en": "{g} guides · {q} itineraries",
+  "fr": "{g} guides · {q} itinéraires",
+  "de": "{g} Leitfäden · {q} Reisepläne",
+  "pt": "{g} guias · {q} planos",
+  "it": "{g} guide · {q} itinerari"
  }
 }

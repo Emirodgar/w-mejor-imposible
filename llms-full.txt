@@ -31,13 +31,15 @@ Los tiempos son estimaciones en coche a partir de la distancia en línea recta, 
 
 ### Cómo comprobamos los datos de cada ficha
 
-Algunas fichas incluyen una tabla de «Datos comprobados»: si hay mayordomo, villas con piscina privada, helipuerto o reservado, si se puede reservar o privatizar el establecimiento entero, si admite mascotas o niños, y otros datos que suelen faltar en las webs de reservas.
+Algunas fichas incluyen una tabla «Antes de reservar»: si hay mayordomo, villas con piscina privada, helipuerto o reservado, si se puede reservar o privatizar el establecimiento entero, si admite mascotas o niños, y otros datos que suelen faltar en las webs de reservas.
 
-Cada dato lleva su fuente, la fecha en que lo comprobamos y cómo lo comprobamos: en una fuente pública (casi siempre la web oficial), confirmado por escrito por el propio establecimiento o comprobado en una visita.
+Debajo de la tabla citamos las fuentes y la fecha de consulta. Los datos salen de una fuente pública (casi siempre la web oficial), de una confirmación por escrito del propio establecimiento o de una visita.
 
 «No confirmado» quiere decir que lo hemos buscado y ninguna fuente fiable lo aclara. No damos por hecho un servicio porque sea habitual en hoteles o restaurantes de esa categoría.
 
-Los servicios cambian; por eso cada dato muestra la fecha en que lo comprobamos, y conviene confirmarlo con el establecimiento al reservar.
+Los servicios cambian; por eso la tabla indica la fecha de consulta, y conviene confirmarlo con el establecimiento al reservar.
+
+Los precios son orientativos: el del menú degustación es por persona y sin bebidas, y el de los hoteles, por noche en la habitación más sencilla. Los tomamos de la web oficial y suben cada temporada, así que valen como referencia y no como presupuesto.
 
 ### Límites y actualización
 
@@ -745,6 +747,139 @@ Importes copiados de cada web oficial el 20-11-2026. En helicópteros, las webs 
 - AESA · Certificado de operador aéreo (AOC): https://www.seguridadaerea.gob.es/es/ambitos/operaciones-aereas/transporte-aereo-comercial-cat/certificado-de-operador-aereo
 - Jetex · Madrid-Barajas: https://www.jetex.com/network/madrid-spain/
 
+### Lujo con privacidad en España: hoteles que se reservan enteros, villas, piscinas privadas y helipuerto
+URL: https://mejorimposible.es/guias/lujo-con-privacidad/
+Actualizada: 2026-12-09
+
+Tres hoteles de nuestros rankings se pueden reservar enteros: Abadía Retuerta, Terra Dominicata (26 habitaciones, mínimo dos noches) y La Torre del Visco. Cuatro tienen habitaciones o villas con piscina propia: Marbella Club, Four Seasons Formentor, La Residencia y Mas de Torrent. Abadía Retuerta tiene helipuerto propio y mayordomo las 24 horas, y a La Torre del Visco se puede llegar en helicóptero avisando antes.
+
+#### Pasos
+
+1. Para un grupo, reserva el hotel entero. Abadía Retuerta se puede reservar en exclusiva; para bodas pide un mínimo de dos noches. Terra Dominicata exige reservar sus 26 habitaciones, también dos noches como mínimo, para celebraciones privadas. La Torre del Visco alquila en exclusiva el hotel, el restaurante, los jardines y la finca, según disponibilidad y época.
+2. Si sois pocos, busca villa o piscina propia. Marbella Club tiene villas de dos a cuatro dormitorios con piscina propia. Four Seasons Formentor tiene habitaciones con piscina de inmersión en la terraza. En La Residencia, la Suite Matthew Williamson tiene piscina privada y jardín. Mas de Torrent tiene tres tipos de suite con piscina: Residence, Piscina y Natur.
+3. Casas aparte del hotel. La Fonda Heritage, en Marbella, alquila Casa Olivo (180 m², 6 personas) fuera del edificio del hotel. La Vella Farga tiene dos masías para grupos: Cirera d'Avall, a 800 metros y con spa, y L'Avellana, a media hora.
+4. Llegar sin pasar por la carretera. Abadía Retuerta tiene helipuerto propio. A La Torre del Visco se puede llegar en helicóptero si se avisa con antelación; el hotel facilita las coordenadas.
+5. Una mesa aparte en alta cocina. Azurmendi tiene la Mesa Dom Pérignon para 6 a 12 personas; ABaC, un Petit Salon para 14 a 20; Lasarte, Il Milione, para 2 a 8, sobre la cocina; Cocina Hermanos Torres, un reservado para 10 con entrada desde la calle. Mugaritz se puede privatizar para hasta 170 comensales.
+
+#### Condiciones de reserva por sitio
+
+- Abadía Retuerta LeDomaine. Cómo reservar: Reserva en exclusiva; helipuerto propio y mayordomo las 24 horas. Política: Para bodas, mínimo dos noches.
+- Terra Dominicata. Cómo reservar: Las celebraciones privadas exigen reservar el hotel entero, con sus 26 habitaciones. Política: Mínimo dos noches.
+- La Torre del Visco. Cómo reservar: Exclusiva de hotel, restaurante, jardines y finca; llegada en helicóptero avisando antes. Política: Según disponibilidad y época del año.
+- Restaurantes con reservado. Cómo reservar: Azurmendi (6 a 12), ABaC (14 a 20), Lasarte Il Milione (2 a 8), Cocina Hermanos Torres (10) y salones en El Cenador de Amós. Política: Il Milione se paga por adelantado; en el resto, condiciones del restaurante.
+
+#### Consejos
+
+- Pide por escrito qué incluye la exclusiva: en La Torre del Visco entra la finca entera, pero no todos los hoteles lo detallan.
+- Si buscas mayordomo, Abadía Retuerta lo ofrece en todo el hotel; en Mandarin Oriental Barcelona, la web solo lo menciona en la Grand Suite.
+- Para una cena privada en Barcelona hay tres opciones con espacio aparte: ABaC, Lasarte y Cocina Hermanos Torres.
+
+#### Errores comunes
+
+- Pensar que un hotel con salones para eventos se puede reservar entero: Hotel Neri, Helguera Palacio o A Quinta da Auga alquilan espacios, pero no dicen que se pueda cerrar el hotel.
+- Dar por hecho el helipuerto: de los 19 alojamientos revisados, solo dos lo confirman.
+
+#### Preguntas frecuentes
+
+- ¿Qué hoteles de lujo de España se pueden reservar enteros?
+  De los que hemos comprobado, Abadía Retuerta LeDomaine (Valladolid), Terra Dominicata (Priorat, 26 habitaciones, mínimo dos noches) y La Torre del Visco (Teruel).
+- ¿Qué hoteles tienen villas o suites con piscina privada?
+  Marbella Club (villas con piscina propia), Four Seasons Formentor (piscinas de inmersión en la terraza), La Residencia (Suite Matthew Williamson) y Mas de Torrent (Residence Suite, Suite Piscina y Natur Suite).
+- ¿A qué hoteles de lujo se puede llegar en helicóptero?
+  Abadía Retuerta LeDomaine tiene helipuerto propio, y a La Torre del Visco se puede llegar en helicóptero avisando con antelación.
+
+#### Qué no hemos podido comprobar
+
+- La mayoría de hoteles no publica si tiene registro en la habitación o llegada privada: ningún hotel del ranking lo confirma en su web.
+- Ocho de los diez hoteles de lujo no aclaran si se pueden reservar enteros.
+
+#### Fuentes
+
+- Abadía Retuerta LeDomaine, web oficial: https://abadia-retuerta.com/hotel/celebraciones/hotel-en-exclusiva/
+- Abadía Retuerta LeDomaine, web oficial: https://abadia-retuerta.com/hotel/servicios/
+- Terra Dominicata, web oficial: https://terradominicata.com/bodas/
+- La Torre del Visco, web oficial: https://torredelvisco.com/preguntas-frecuentes/
+- Marbella Club Hotel, web oficial: https://www.marbellaclub.com/faq
+- Four Seasons Resort Mallorca at Formentor, web oficial: https://www.fourseasons.com/es-es/mallorca/
+- La Residencia, A Belmond Hotel, Mallorca, web oficial: https://www.belmond.com/en/booking/select-accommodation?productId=LRS&filterRoomCategory=SSS%2CSV
+- Mas de Torrent Hotel & Spa, web oficial: https://www.unicohotels.com/es/hotel-mas-de-torrent/habitaciones-suites-lujo/
+- La Fonda Heritage Hotel, web oficial: https://lafondaheritage.com/la-fonda-collection/
+- La Vella Farga, web oficial: https://hotelvellafarga.com/mis-casas/
+- Mandarin Oriental Barcelona, web oficial: https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/stay
+- Azurmendi, web oficial: https://azurmendi.restaurant/experiencia-azurmendi-dom-perignon/
+- ABaC, web oficial: https://abacrestaurant.com/es/espacio
+- Lasarte, web oficial: https://www.restaurantlasarte.com/es/il-milione-1
+- Cocina Hermanos Torres, web oficial: https://cocinahermanostorres.com/es/descubrir/
+- Mugaritz, web oficial: https://www.mugaritz.com/preguntas-frecuentes/
+
+### Lujo en familia en España: hoteles con club infantil y restaurantes que admiten niños
+URL: https://mejorimposible.es/guias/lujo-en-familia/
+Actualizada: 2026-12-09
+
+Cinco hoteles de nuestro ranking tienen club infantil o servicio de canguro comprobado: Marbella Club, Four Seasons Formentor, La Residencia, Mandarin Oriental Ritz y Four Seasons Madrid. Dos alojamientos son solo para adultos: Terra Dominicata (desde 14 años) y Helguera Palacio. En alta cocina, seis restaurantes con estrellas no admiten menores de cierta edad, de los 7 años de Lasarte y Martín Berasategui a los 16 de VORO.
+
+#### Pasos
+
+1. Elige un hotel con club infantil de verdad. Marbella Club tiene Kids Club todos los días de 10:00 a 18:00, para niños de 4 a 12 años, y canguro bajo petición. Four Seasons Formentor ofrece el club gratuito Kids For All Seasons de 10:00 a 17:00, con espacio para adolescentes. La Residencia, en Deià, también tiene club infantil.
+2. En ciudad, pide canguro con antelación. En Madrid, el Mandarin Oriental Ritz ofrece canguro bajo petición y según disponibilidad, y tratamientos de spa para niños desde 6 años. El Four Seasons Madrid tiene servicio de cuidado de niños.
+3. Descarta los alojamientos solo para adultos. Terra Dominicata, en el Priorat, no admite menores de 14 años. Helguera Palacio, en Cantabria, es solo para adultos y su web no da la edad mínima. La Torre del Visco admite niños a partir de 6 años; para menores, hay que reservar directamente con el hotel.
+4. Mira la edad mínima del spa. Aunque el hotel admita niños, el spa puede no hacerlo: el MasSpa de Mas de Torrent es solo para mayores de 15 años y el circuito de A Quinta da Auga, para mayores de 16.
+5. Comprueba la edad antes de reservar en alta cocina. VORO no admite menores de 16 años; Azurmendi y Casa Marcial, de 10; Noor, de 8; Lasarte y Martín Berasategui, de 7. Mugaritz admite niños si se avisa al reservar, Aponiente tiene menú infantil si se consulta antes y ABaC lo deja a criterio de los padres.
+
+#### Condiciones de reserva por sitio
+
+- Marbella Club Hotel. Cómo reservar: Kids Club diario de 10:00 a 18:00, de 4 a 12 años; canguro bajo petición. Política: Según su web oficial, comprobada el 9 de diciembre de 2026.
+- Four Seasons Resort Mallorca at Formentor. Cómo reservar: Club infantil gratuito Kids For All Seasons, de 10:00 a 17:00, con espacio para adolescentes y cuidado de niños. Política: Según su web oficial, comprobada el 9 de diciembre de 2026.
+- Mandarin Oriental Ritz, Madrid. Cómo reservar: Canguro bajo petición, según disponibilidad; tratamientos de spa para niños desde 6 años. Política: Según su web oficial, comprobada el 9 de diciembre de 2026.
+- Restaurantes con edad mínima. Cómo reservar: VORO, 16 años; Azurmendi y Casa Marcial, 10; Noor, 8; Lasarte y Martín Berasategui, 7. Política: Disfrutar y El Cenador de Amós no lo recomiendan antes de los 8 años; DiverXO y Quique Dacosta, antes de los 10; Etxebarri, antes de los 12.
+
+#### Consejos
+
+- Si viajáis con niños pequeños, Marbella Club y Four Seasons Formentor son los dos hoteles del ranking con horario de club infantil publicado.
+- En los restaurantes que admiten niños, casi ninguno tiene tronas: DiverXO, Quique Dacosta y Aponiente lo dicen expresamente.
+- Aponiente prepara un menú infantil si se consulta antes; en el resto, el niño toma el mismo menú degustación que los adultos. Aponiente recomienda reservar unas cuatro horas para la visita.
+
+#### Errores comunes
+
+- Dar por hecho que un hotel familiar deja entrar a los niños al spa: Mas de Torrent y A Quinta da Auga fijan 15 y 16 años.
+- Confundir «no recomendado» con «no admitido»: Disfrutar, DiverXO o Etxebarri solo lo desaconsejan; VORO, Azurmendi o Noor lo prohíben por debajo de una edad.
+
+#### Preguntas frecuentes
+
+- ¿Qué hoteles de lujo de España tienen club infantil?
+  De los hoteles de nuestro ranking, Marbella Club (de 4 a 12 años, de 10:00 a 18:00), Four Seasons Formentor (Kids For All Seasons, gratuito, de 10:00 a 17:00) y La Residencia, en Deià. Mandarin Oriental Ritz y Four Seasons Madrid ofrecen canguro o cuidado de niños.
+- ¿Qué hoteles de lujo son solo para adultos?
+  Terra Dominicata, en Escaladei, no admite menores de 14 años, y Helguera Palacio, en Las Presillas (Cantabria), es solo para adultos.
+- ¿Se puede ir con niños a un restaurante tres estrellas Michelin?
+  Depende del restaurante. VORO no admite menores de 16 años, Azurmendi de 10, Noor de 8 y Lasarte y Martín Berasategui de 7. Mugaritz, Aponiente, ABaC, Disfrutar, DiverXO, Quique Dacosta, El Cenador de Amós y Etxebarri sí los admiten, aunque varios recomiendan una edad mínima.
+
+#### Qué no hemos podido comprobar
+
+- Cuatro alojamientos históricos y cuatro hoteles no aclaran en su web si tienen club infantil o canguro: los marcamos como «no confirmado» en cada ficha.
+- Ningún restaurante publica si tiene cambiador.
+
+#### Fuentes
+
+- Marbella Club Hotel, web oficial: https://www.marbellaclub.com/kids-club
+- Four Seasons Resort Mallorca at Formentor, web oficial: https://www.fourseasons.com/es-es/mallorca/services-and-amenities/
+- La Residencia, A Belmond Hotel, Mallorca, web oficial: https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca
+- Mandarin Oriental Ritz, Madrid, web oficial: https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/family
+- Four Seasons Hotel Madrid, web oficial: https://www.fourseasons.com/es-es/madrid/services-and-amenities/
+- Terra Dominicata, web oficial: https://terradominicata.com/faq/
+- Helguera Palacio Boutique & Antique, web oficial: https://palaciohelguera.com/es/
+- La Torre del Visco, web oficial: https://torredelvisco.com/preguntas-frecuentes/
+- Mas de Torrent Hotel & Spa, web oficial: https://www.unicohotels.com/es/hotel-mas-de-torrent/hotel-spa-costa-brava/
+- A Quinta da Auga Hotel & Spa, web oficial: https://www.aquintadaauga.com/spa-and-wellness
+- Voro, web oficial: https://vororestaurant.com/condiciones-de-reserva/
+- Azurmendi, web oficial: https://azurmendi.restaurant/reservar/
+- Casa Marcial, web oficial: https://casamarcial.es/reservas/
+- Noor, web oficial: https://noorrestaurant.es/
+- Lasarte, web oficial: https://www.restaurantlasarte.com/es/reserva
+- Martín Berasategui, web oficial: https://www.martinberasategui.com/es/reservar
+- Mugaritz, web oficial: https://www.mugaritz.com/preguntas-frecuentes/
+- Aponiente, web oficial: https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf
+- ABaC, web oficial: https://booking.abacrestaurant.com/abac/bookings_online/index.php?page=faqs&lang=es
+
 ### Cómo reservar una visita privada a museos y monumentos en España y cuánto cuesta
 URL: https://mejorimposible.es/guias/museos-visitas-privadas/
 Actualizada: 2026-11-20
@@ -1171,6 +1306,65 @@ Las cifras de la Orden HAP/2652/2012 y de la Orden HAC/748/2018 son importes MÍ
 - Aena: Devolución del IVA, Palma: https://www.aena.es/en/palma-de-mallorca/airport-services/categories/vat-refund.html
 - Aena: Devolución del IVA, Ibiza: https://www.aena.es/en/ibiza/airport-services/categories/vat-refund.html
 - Aena: Devolución del IVA, Málaga-Costa del Sol: https://www.aena.es/en/malaga-costa-del-sol/airport-services/categories/vat-refund.html
+
+### Cuándo ir: temporadas, cierres anuales y apertura de reservas de la alta cocina española
+URL: https://mejorimposible.es/guias/temporadas-y-cierres-alta-cocina/
+Actualizada: 2026-12-09
+
+Varios grandes restaurantes cierran en invierno: Martín Berasategui del 13 de diciembre de 2026 al 9 de marzo de 2027 y Akelarre del 19 de diciembre al 25 de febrero. Aponiente y Mugaritz trabajan por temporada, de primavera a otoño. Para reservar, Disfrutar abre hasta 12 meses antes, El Celler de Can Roca 11 meses y DiverXO 90 días.
+
+#### Pasos
+
+1. Evita el invierno en el País Vasco. Martín Berasategui cierra del 13 de diciembre de 2026 al 9 de marzo de 2027 y Akelarre, del 19 de diciembre al 25 de febrero. Etxebarri cierra del 24 de diciembre al 10 de enero, en agosto y los lunes y martes, y solo abre a mediodía.
+2. Aponiente y Mugaritz van por temporada. Aponiente abre normalmente de mediados de marzo a finales de octubre o principios de noviembre, y publica el precio al empezar cada temporada. Mugaritz anunció su temporada 2026 del 1 de mayo al 25 de octubre.
+3. Apunta cuándo se abren las reservas. Disfrutar admite reservas con hasta 12 meses de antelación. El Celler de Can Roca, con 11 meses: cada mes nuevo se abre el día 1 a las 00:00. DiverXO abre cada día a las 00:00 una fecha a 90 días.
+4. Combina mesa y hotel en la misma época. Abadía Retuerta LeDomaine cierra del 13 de diciembre de 2026 al 10 de febrero de 2027, así que una escapada a la Ribera del Duero en esas fechas tendrá que buscar otro alojamiento.
+
+#### Condiciones de reserva por sitio
+
+- Martín Berasategui. Cómo reservar: Cierre anual del 13 de diciembre de 2026 al 9 de marzo de 2027. Antelación: La web no fija plazo; la reserva vale cuando el restaurante la confirma.
+- Akelarre. Cómo reservar: Cierre anual del 19 de diciembre al 25 de febrero; descanso domingo noche, lunes y martes. Antelación: La web no fija plazo.
+- Etxebarri. Cómo reservar: Cierra del 24 de diciembre al 10 de enero, en agosto y los lunes y martes; solo mediodía. Antelación: Calendario que se abre poco a poco; responde en 7 días.
+- Aponiente. Cómo reservar: Temporada de mediados de marzo a finales de octubre o principios de noviembre. Antelación: Reservas que se abren de forma progresiva, con lista de espera.
+- Mugaritz. Cómo reservar: Temporada 2026 del 1 de mayo al 25 de octubre. Antelación: Depósito de 145 € por comensal.
+- Disfrutar, El Celler de Can Roca y DiverXO. Cómo reservar: Abren las reservas con 12 meses, 11 meses y 90 días de antelación. Antelación: El Celler abre cada mes el día 1 a las 00:00; DiverXO, cada día a las 00:00.
+
+#### Consejos
+
+- Mugaritz también descansa en invierno: su temporada 2026 terminó el 25 de octubre. De Arzak y Azurmendi no hemos confirmado el cierre anual, así que compruébalo en su web antes de organizar el viaje.
+- Para El Celler de Can Roca, pon una alarma a las 00:00 del día 1 del mes que se abre.
+
+#### Errores comunes
+
+- Planear un viaje gastronómico en enero o febrero contando con Martín Berasategui o Akelarre.
+- Buscar mesa en Aponiente en invierno: la temporada empieza a mediados de marzo.
+
+#### Preguntas frecuentes
+
+- ¿Cuándo cierra Martín Berasategui?
+  Según su web, del 13 de diciembre de 2026 al 9 de marzo de 2027.
+- ¿Cuándo cierra Akelarre?
+  Su web indica un cierre anual del 19 de diciembre al 25 de febrero.
+- ¿Cuándo abre Aponiente?
+  Su temporada va normalmente de mediados de marzo a finales de octubre o principios de noviembre; las fechas exactas se anuncian cada año.
+- ¿Con cuánta antelación hay que reservar El Celler de Can Roca?
+  Admite reservas con hasta 11 meses de antelación; cada mes nuevo se abre el día 1 a las 00:00.
+
+#### Qué no hemos podido comprobar
+
+- No hemos confirmado los cierres anuales de Arzak, Azurmendi, Quique Dacosta ni del resto de restaurantes y hoteles.
+
+#### Fuentes
+
+- Disfrutar, web oficial: https://www.disfrutarbarcelona.com/bookings
+- El Celler de Can Roca, web oficial: https://cellercanroca.com/faqs/
+- DiverXO, web oficial: https://diverxo.com/es/reservar
+- Aponiente, web oficial: https://www.aponiente.com/wp-content/uploads/2026/11/FAQ-2027.pdf
+- Asador Etxebarri, web oficial: https://www.asadoretxebarri.com/
+- Mugaritz, web oficial: https://www.mugaritz.com/preguntas-frecuentes/
+- Martín Berasategui, reservas y cierre anual: https://www.martinberasategui.com/es/reservar
+- Akelarre, horarios y cierres: https://akelarre.net/horarios-y-cierres/
+- Abadía Retuerta LeDomaine, web oficial: https://www.abadia-retuerta.com/
 
 ### Cómo alquilar una villa de lujo en España y cuánto cuesta
 URL: https://mejorimposible.es/guias/villas-de-lujo-alquiler/
@@ -1756,7 +1950,7 @@ Ficha: Chef: Andoni Luis Aduriz; Michelin: 2 estrellas
 
 Fuentes: https://guide.michelin.com/es/es/articulo/michelin-guide-ceremony/todos-los-restaurantes-con-estrellas-michelin-en-espana-2026, https://guide.michelin.com/us/en/pais-vasco/errenteria/restaurant/mugaritz, https://en.wikipedia.org/wiki/Mugaritz
 
-Otros lugares destacados fuera del top: Skina, Akelarre, Casa Marcial, ABaC, Cocina Hermanos Torres, Lasarte, Atrio, Noor, Martín Berasategui, Cenador de Amós, El Portal de Echaurren, Venta Moncalvillo, Elkano, BACK, Massana, Unic, La Gaia, Enigma
+Otros lugares destacados fuera del top: Skina, Akelarre, Casa Marcial, ABaC, Cocina Hermanos Torres, Lasarte, Atrio, Noor, Martín Berasategui, El Cenador de Amós, El Portal de Echaurren, Venta Moncalvillo, Elkano, BACK, Massana, Unic, La Gaia, Enigma
 
 ### Las 10 zonas residenciales más exclusivas de España
 URL: https://mejorimposible.es/ranking/casas-de-lujo/

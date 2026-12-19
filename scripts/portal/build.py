@@ -2345,6 +2345,7 @@ def interests_home():
         lugares, planes = interes_datos(x)
         cards += (f'\n            <a href="{u("/intereses/" + x["slug"] + "/")}"><span class="ititle">{e(t(x["nombre"]))}</span>'
                   f'<span class="itxt">{e(t(x["lead"]))}</span><span class="icount">{e(ui("int.count", p=len(lugares), q=len(planes)))}</span></a>')
+    cards += exp_home_card()
     return f'''
     <section class="wrap interests" aria-labelledby="intereses-h">
         <h2 id="intereses-h">{e(ui('home.interests_h'))}</h2>
@@ -2353,6 +2354,70 @@ def interests_home():
         </div>
     </section>
 '''
+
+
+EXP = load('experiencias.json')
+
+
+def exp_bloques():
+    """Bloques del hub de experiencias con sus guías, rankings y planes publicados en el idioma actual."""
+    gs = {g['slug']: g for g in cargar_guias()}
+    ps = {p['slug']: p for p in all_plans()}
+    out = []
+    for b in EXP['bloques']:
+        out.append((b, [gs[s] for s in b['guias'] if s in gs], [c for c in b['rankings'] if c in CATS], [ps[s] for s in b['planes'] if s in ps]))
+    return out
+
+
+def exp_home_card():
+    bl = exp_bloques()
+    n_g, n_p = sum(len(x[1]) for x in bl), sum(len(x[3]) for x in bl)
+    return (f'\n            <a href="{u("/experiencias/")}"><span class="ititle">{e(ui("exp.short"))}</span>'
+            f'<span class="itxt">{e(t(EXP["lead"]).split(":")[0].strip())}</span><span class="icount">{e(ui("exp.count", g=n_g, q=n_p))}</span></a>')
+
+
+def build_experiencias():
+    """Hub de experiencias: agrupa guías, rankings y planes ya publicados en cuatro bloques. No añade datos propios."""
+    path = '/experiencias/'
+    titulo, lead = t(EXP['titulo']), t(EXP['lead'])
+    secciones, ld_items = '', []
+    for b, guias, cats, planes in exp_bloques():
+        hid = 'exp-' + b['slug']
+        gcards = ''.join(
+            f'\n                <article class="ev">\n                    <p class="eyebrow">{e(ui("guide.eyebrow"))}</p>\n                    <h3><a href="{u("/guias/" + g["slug"] + "/")}">{e(tr(g["titulo"]))}</a></h3>'
+            f'\n                    <p>{e(tr(g["resumen"]))}</p>\n                </article>' for g in guias)
+        chips = ''.join(f'\n                <a href="{u(f"/ranking/{c}/")}">{e(ui("int.ranking", c=t(CATS[c]["corto"])))}</a>' for c in cats)
+        pcards = ''.join(
+            f'\n                <a href="{u("/planes/" + p["slug"] + "/")}">{ph_box(plan_cover(p), "t3")}<p class="meta">{e(t(p["meta_corta"]))}</p><p class="ptitle">{e(t(p["titulo"]))}</p></a>'
+            for p in planes)
+        pend = f'\n            <p class="muted">{e(ui("exp.pending", x=t(b["sin_guia"])))}</p>' if b.get('sin_guia') else ''
+        secciones += (f'\n    <section class="wrap dir-brand exp-block" aria-labelledby="{hid}">\n        <h2 id="{hid}">{e(t(b["nombre"]))}</h2>\n        <p class="lead">{e(t(b["lead"]))}</p>'
+                      + (f'\n        <div class="ev-list">{gcards}\n        </div>' if gcards else '')
+                      + (f'\n        <nav class="chips" aria-label="{e(t(b["nombre"]))}">{chips}\n        </nav>' if chips else '')
+                      + (f'\n        <div class="plan-grid">{pcards}\n        </div>' if pcards else '')
+                      + pend + '\n    </section>')
+        for g in guias:
+            ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "url": SITE + u('/guias/' + g['slug'] + '/'), "name": tr(g['titulo'])})
+        for c in cats:
+            ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "url": SITE + u(f'/ranking/{c}/'), "name": t(CATS[c]['titulo'])})
+        for p in planes:
+            ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "url": SITE + u('/planes/' + p['slug'] + '/'), "name": t(p['titulo'])})
+    crumb = [(ui('crumb.home'), u(HOME)), (ui('exp.short'), None)]
+    body = f'''
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(ui('exp.eyebrow'))}</p>
+        <h1>{e(titulo)}</h1>
+        <p class="lead-text">{e(lead)}</p>
+    </section>{secciones}
+    <section class="wrap dir-brand"><p><a href="{u('/guias/')}">{e(ui('guide.all'))}</a></p></section>
+</main>
+'''
+    desc = recorta(lead)
+    lds = [webpage('CollectionPage', path, titulo, desc), {"@type": "ItemList", "name": titulo, "numberOfItems": len(ld_items), "itemListElement": ld_items}, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{titulo} · Mejor Imposible', desc, lds, body))
 
 
 def fechas_evento(x):
@@ -2631,6 +2696,7 @@ def build_guias():
     <section class="wrap rank-hero">
         <h1>{e(ui('guide.h1'))}</h1>
         <p class="lead-text">{e(ui('guide.lead'))}</p>
+        <p><a href="{u('/experiencias/')}">{e(t(EXP['titulo']))} <span aria-hidden="true">→</span></a></p>
     </section>
     <section class="wrap ev-month">
         <div class="ev-list">{cards}
@@ -2771,7 +2837,7 @@ def build_guia(g):
 
 
 PAGE_PATHS = ([HOME] + [f'/ranking/{c}/' for c in CATS] + [f'/planes/{p["slug"]}/' for p in all_plans()]
-              + ['/motor/marcas/', '/metodologia/', '/destinos/', '/buscar/', '/mi-viaje/', '/novedades/', '/eventos/'] + [f'/intereses/{x["slug"]}/' for x in INTERESES] + [f'/destinos/{d["slug"]}/' for d in DESTS]
+              + ['/motor/marcas/', '/metodologia/', '/destinos/', '/buscar/', '/mi-viaje/', '/novedades/', '/eventos/', '/experiencias/'] + [f'/intereses/{x["slug"]}/' for x in INTERESES] + [f'/destinos/{d["slug"]}/' for d in DESTS]
               + ['/ranking/' + r + '/' for r in ITEMS] + ['/ranking/compras-de-lujo/tiendas/'])
 
 
@@ -2818,6 +2884,7 @@ if __name__ == '__main__':
                 build_evento(_ev)
         for _x in INTERESES:
             build_interes(_x)
+        build_experiencias()
         if LANG == 'es':  # listas transversales: solo en español mientras los datos comprobados no estén traducidos
             build_listas_home()
             for _x in LISTAS_PUB:

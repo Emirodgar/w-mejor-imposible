@@ -169,7 +169,8 @@ def _full_guias():
         if g.get('reservas'):
             out += ['#### Condiciones de reserva por sitio', '']
             for r in g['reservas']:
-                out.append(f"- {r['concepto']}. Cómo reservar: {r['como']} Antelación: {r['antelacion']} Política: {r['politica']}")
+                partes = [f"{et}: {r[k]}" for k, et in (('como', 'Cómo reservar'), ('antelacion', 'Antelación'), ('politica', 'Política')) if r.get(k)]
+                out.append(f"- {r['concepto']}. " + ' '.join(partes))
             out.append('')
         for key, title in (('consejos', 'Consejos'), ('errores_comunes', 'Errores comunes')):
             if g.get(key):

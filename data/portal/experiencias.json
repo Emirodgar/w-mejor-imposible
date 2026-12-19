@@ -1,0 +1,112 @@
+{
+ "titulo": {
+  "es": "Experiencias que el dinero puede comprar en España",
+  "en": "Experiences money can buy in Spain",
+  "fr": "Les expériences que l'argent peut acheter en Espagne",
+  "de": "Erlebnisse, die man in Spanien kaufen kann",
+  "pt": "Experiências que o dinheiro pode comprar em Espanha",
+  "it": "Esperienze che il denaro può comprare in Spagna"
+ },
+ "lead": {
+  "es": "Visitas privadas, barcos con tripulación, catas en las mejores bodegas y vuelos en helicóptero: cómo se reservan y cuánto cuestan, con precios tomados de fuentes oficiales y fechados. Solo informamos: no vendemos ni reservamos nada, y nadie paga por aparecer.",
+  "en": "Private visits, crewed boats, tastings at the best wineries and helicopter flights: how to book them and what they cost, with dated prices taken from official sources. We only inform: we do not sell or book anything, and nobody pays to appear.",
+  "fr": "Visites privées, bateaux avec équipage, dégustations dans les meilleures caves et vols en hélicoptère : comment les réserver et combien ils coûtent, avec des prix datés tirés de sources officielles. Nous informons seulement : nous ne vendons ni ne réservons rien, et personne ne paie pour apparaître.",
+  "de": "Private Führungen, Boote mit Crew, Verkostungen in den besten Weingütern und Hubschrauberflüge: wie man sie bucht und was sie kosten, mit datierten Preisen aus offiziellen Quellen. Wir informieren nur: Wir verkaufen und buchen nichts, und niemand zahlt für seine Aufnahme.",
+  "pt": "Visitas privadas, barcos com tripulação, provas nas melhores adegas e voos de helicóptero: como se reservam e quanto custam, com preços datados retirados de fontes oficiais. Apenas informamos: não vendemos nem reservamos nada, e ninguém paga para aparecer.",
+  "it": "Visite private, barche con equipaggio, degustazioni nelle migliori cantine e voli in elicottero: come si prenotano e quanto costano, con prezzi datati presi da fonti ufficiali. Ci limitiamo a informare: non vendiamo né prenotiamo nulla e nessuno paga per comparire."
+ },
+ "bloques": [
+  {
+   "slug": "privadas",
+   "nombre": {"es": "Experiencias privadas", "en": "Private experiences", "fr": "Expériences privées", "de": "Private Erlebnisse", "pt": "Experiências privadas", "it": "Esperienze private"},
+   "lead": {
+    "es": "Museos y monumentos fuera del horario habitual, con guía propio o con el edificio entero para tu grupo, y alojamientos que se reservan completos.",
+    "en": "Museums and monuments outside regular opening hours, with your own guide or the whole building for your group, and places to stay that can be booked in full.",
+    "fr": "Musées et monuments en dehors des horaires habituels, avec un guide dédié ou le bâtiment entier pour votre groupe, et des hébergements qui se réservent en totalité.",
+    "de": "Museen und Monumente außerhalb der regulären Öffnungszeiten, mit eigenem Guide oder dem ganzen Gebäude für Ihre Gruppe, und Unterkünfte, die man komplett buchen kann.",
+    "pt": "Museus e monumentos fora do horário habitual, com guia próprio ou o edifício inteiro para o seu grupo, e alojamentos que se reservam por inteiro.",
+    "it": "Musei e monumenti fuori dall'orario abituale, con guida dedicata o l'intero edificio per il vostro gruppo, e strutture che si prenotano per intero."
+   },
+   "guias": ["museos-visitas-privadas", "lujo-con-privacidad"],
+   "rankings": ["museos"],
+   "planes": [],
+   "sin_guia": {
+    "es": "Vuelos en globo y chefs privados",
+    "en": "Hot-air balloon flights and private chefs",
+    "fr": "Vols en montgolfière et chefs privés",
+    "de": "Ballonfahrten und Privatköche",
+    "pt": "Voos de balão e chefs privados",
+    "it": "Voli in mongolfiera e chef privati"
+   }
+  },
+  {
+   "slug": "nauticas",
+   "nombre": {"es": "Experiencias náuticas", "en": "Sailing and yachting", "fr": "Expériences nautiques", "de": "Erlebnisse auf dem Wasser", "pt": "Experiências náuticas", "it": "Esperienze nautiche"},
+   "lead": {
+    "es": "Yates con tripulación, amarres en los mejores puertos deportivos y travesías de varios días entre calas de Baleares.",
+    "en": "Crewed yachts, berths in the best marinas and multi-day trips between the coves of the Balearic Islands.",
+    "fr": "Yachts avec équipage, places dans les meilleurs ports de plaisance et croisières de plusieurs jours entre les criques des Baléares.",
+    "de": "Yachten mit Crew, Liegeplätze in den besten Jachthäfen und mehrtägige Touren zwischen den Buchten der Balearen.",
+    "pt": "Iates com tripulação, amarrações nos melhores portos desportivos e travessias de vários dias entre as enseadas das Baleares.",
+    "it": "Yacht con equipaggio, ormeggi nei migliori porti turistici e traversate di più giorni tra le calette delle Baleari."
+   },
+   "guias": ["amarres-y-yates"],
+   "rankings": ["yates-y-calas"],
+   "planes": ["ibiza-y-formentera-en-barco", "mallorca-mar-golf-y-spa"],
+   "sin_guia": {
+    "es": "Chárter de superyates",
+    "en": "Superyacht charter",
+    "fr": "Location de superyachts",
+    "de": "Superyacht-Charter",
+    "pt": "Fretamento de superiates",
+    "it": "Noleggio di superyacht"
+   }
+  },
+  {
+   "slug": "enologicas",
+   "nombre": {"es": "Experiencias enológicas", "en": "Wine experiences", "fr": "Expériences œnologiques", "de": "Weinerlebnisse", "pt": "Experiências enológicas", "it": "Esperienze enologiche"},
+   "lead": {
+    "es": "Visitas privadas y catas largas con maridaje en las mejores bodegas de España, y planes de varios días de bodega en bodega.",
+    "en": "Private visits and long tastings with food pairing at Spain's best wineries, and multi-day plans from winery to winery.",
+    "fr": "Visites privées et longues dégustations avec accords mets-vins dans les meilleures caves d'Espagne, et séjours de plusieurs jours de cave en cave.",
+    "de": "Private Führungen und ausführliche Verkostungen mit Speisebegleitung in den besten Weingütern Spaniens sowie mehrtägige Touren von Weingut zu Weingut.",
+    "pt": "Visitas privadas e provas longas com harmonização nas melhores adegas de Espanha, e planos de vários dias de adega em adega.",
+    "it": "Visite private e lunghe degustazioni con abbinamento nelle migliori cantine di Spagna, e itinerari di più giorni di cantina in cantina."
+   },
+   "guias": ["bodegas-visitas-y-catas"],
+   "rankings": ["bodegas"],
+   "planes": ["la-rioja-de-bodega-en-bodega", "ribera-del-duero-abadia-y-bodega", "jerez-y-cadiz-vino-motor-y-mesa"],
+   "sin_guia": {
+    "es": "Catas de añadas históricas",
+    "en": "Tastings of historic vintages",
+    "fr": "Dégustations de millésimes historiques",
+    "de": "Verkostungen historischer Jahrgänge",
+    "pt": "Provas de colheitas históricas",
+    "it": "Degustazioni di annate storiche"
+   }
+  },
+  {
+   "slug": "movilidad",
+   "nombre": {"es": "Movilidad premium", "en": "Premium travel", "fr": "Mobilité haut de gamme", "de": "Premium-Mobilität", "pt": "Mobilidade premium", "it": "Mobilità premium"},
+   "lead": {
+    "es": "Paseos y traslados en helicóptero con operadores certificados, jets privados y coches de lujo, dentro y fuera del circuito.",
+    "en": "Helicopter tours and transfers with certified operators, private jets and luxury cars, on and off the track.",
+    "fr": "Vols et transferts en hélicoptère avec des opérateurs certifiés, jets privés et voitures de luxe, sur circuit et ailleurs.",
+    "de": "Rundflüge und Transfers per Hubschrauber mit zertifizierten Betreibern, Privatjets und Luxusautos, auf der Rennstrecke und abseits davon.",
+    "pt": "Passeios e transferes de helicóptero com operadores certificados, jatos privados e carros de luxo, dentro e fora do circuito.",
+    "it": "Voli panoramici e trasferimenti in elicottero con operatori certificati, jet privati e auto di lusso, in pista e fuori."
+   },
+   "guias": ["helicopteros-y-jets", "coches-de-lujo-y-circuitos"],
+   "rankings": ["helicopteros", "motor"],
+   "planes": [],
+   "sin_guia": {
+    "es": "Chóferes de alta gama",
+    "en": "High-end chauffeur services",
+    "fr": "Chauffeurs haut de gamme",
+    "de": "Chauffeurdienste der Spitzenklasse",
+    "pt": "Motoristas de alta gama",
+    "it": "Autisti di alta gamma"
+   }
+  }
+ ]
+}

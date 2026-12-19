@@ -562,3 +562,7 @@ table.cal tbody th { font-weight: 500; }
 .trip-form { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 8px 0 20px; }
 .trip-form label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; }
 .trip-form input, .trip-form select { font: inherit; padding: 6px 8px; min-width: 7rem; border: 1px solid currentColor; background: transparent; color: inherit; }
+
+/* Hub de experiencias: aire entre guía, ranking, planes y nota */
+.exp-block > * + * { margin-top: 28px; }
+.exp-block > h2 + .lead { margin-top: 12px; }
