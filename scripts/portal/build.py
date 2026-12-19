@@ -33,7 +33,7 @@ import unicodedata
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 DATA = os.path.join(ROOT, 'data', 'portal')
 SITE = 'https://mejorimposible.es'
-HOME = '/'                 # la portada del portal vive en la raíz; la guía Porsche está en /porsche/
+HOME = '/'                 # la portada del portal vive en la raíz
 NOINDEX = False            # True mantiene el portal como borrador (noindex)
 NOINDEX_PATHS = {'/buscar/', '/mi-viaje/'}  # herramientas sin contenido propio: noindex, follow y fuera del sitemap
 LANGS = [('es', 'ES'), ('en', 'EN'), ('fr', 'FR'), ('de', 'DE'), ('pt', 'PT'), ('it', 'IT')]
@@ -99,7 +99,7 @@ def prefix(lang):
 
 
 def u(path):
-    """Enlace interno en el idioma actual. La guía Porsche (/porsche/, solo en español) y las anclas no cambian."""
+    """Enlace interno en el idioma actual. Las anclas no cambian."""
     if not path.startswith('/'):
         return path
     return prefix(LANG) + path
@@ -240,7 +240,6 @@ HEAD = '''<!DOCTYPE html>
         <a href="@@DEST@@">@@N_DEST@@</a>
         <a href="@@SEARCH@@">@@N_SEARCH@@</a>
         <a href="@@TRIP@@">@@N_TRIP@@<span class="trip-count" hidden></span></a>
-        <a href="/porsche/">@@N_PORSCHE@@</a>
     </nav>
     <div class="lang" aria-label="@@ARIA_LANG@@">
 @@LANG@@
@@ -253,7 +252,6 @@ FOOT = '''
     <div class="wrap">
         <a class="brand" href="@@HOME@@">mejor imposible</a>
         <nav class="footer-links" aria-label="@@ARIA_FOOT@@">
-            <a href="/porsche/">@@N_PORSCHE@@</a>
             <a href="@@METHOD@@">@@N_METHOD@@</a>
             <a href="@@EVENTS@@">@@N_EVENTS@@</a>
             <a href="@@GUIDES@@">@@N_GUIDES@@</a>
@@ -367,10 +365,8 @@ def page(path, title, desc, lds, body):
            '@@LD@@': ld(*lds, *entity_nodes()), '@@HOME@@': u(HOME), '@@DEST@@': u('/destinos/'), '@@SEARCH@@': u('/buscar/'), '@@TRIP@@': u('/mi-viaje/'), '@@N_TRIP@@': e(ui('nav.trip')), '@@N_SEARCH@@': e(ui('nav.search')), '@@METHOD@@': u('/metodologia/'), '@@CHANGES@@': u('/novedades/'), '@@EVENTS@@': u('/eventos/'), '@@N_EVENTS@@': e(ui('nav.events')), '@@GUIDES@@': u('/guias/'), '@@N_GUIDES@@': e(ui('nav.guides')), '@@N_CHANGES@@': e(ui('nav.changes')),
            '@@ARIA_MAIN@@': e(ui('aria.main')), '@@ARIA_LANG@@': e(ui('aria.lang')), '@@ARIA_FOOT@@': e(ui('aria.footer')),
            '@@N_RANK@@': e(ui('nav.rankings')), '@@N_PLANS@@': e(ui('nav.plans')), '@@N_DEST@@': e(ui('nav.destinations')),
-           '@@AUTHOR@@': ui('foot.author'), '@@N_PORSCHE@@': e(ui('nav.porsche')), '@@N_METHOD@@': e(ui('nav.method')), '@@LANG@@': lang_html(path)}
+           '@@AUTHOR@@': ui('foot.author'), '@@N_METHOD@@': e(ui('nav.method')), '@@LANG@@': lang_html(path)}
     h, f = HEAD, FOOT
-    if LANG != 'es':  # la guía Porsche solo existe en español: en el resto de idiomas no se enlaza
-        h, f = (x.replace('        <a href="/porsche/">@@N_PORSCHE@@</a>\n', '').replace('            <a href="/porsche/">@@N_PORSCHE@@</a>\n', '') for x in (h, f))
     for k, v in rep.items():
         h, f = h.replace(k, v), f.replace(k, v)
     f = f.replace('</footer>', credits_html() + '</footer>')  # los créditos de las fotos van dentro del pie

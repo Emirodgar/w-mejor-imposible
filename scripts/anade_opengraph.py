@@ -4,7 +4,7 @@ import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://mejorimposible.es'
 IMG = BASE + '/img/og-default.jpg'
-ALT = 'Mejor Imposible: Porsche, lujo y España'
+ALT = 'Mejor Imposible: lujo y España'
 LOCALE = {'es': 'es_ES', 'en': 'en_US', 'fr': 'fr_FR', 'de': 'de_DE', 'pt': 'pt_PT', 'it': 'it_IT'}
 SKIP_DIRS = {'.claude', '_layouts', '_includes', 'design', 'node_modules', '.git'}
 dry = '--dry' in sys.argv

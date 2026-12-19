@@ -42,7 +42,7 @@ def spaced(text, xy, font, fill, sp):
     return x
 
 kick = ImageFont.truetype(F + 'segoeuib.ttf', 22)
-spaced('PORSCHE  ·  LUJO  ·  ESPAÑA', (100, 290), kick, GOLD, 5)
+spaced('LUJO  ·  ESPAÑA', (100, 290), kick, GOLD, 5)
 
 title = ImageFont.truetype(F + 'georgiab.ttf', 96)
 d.text((98, 335), 'Mejor Imposible', font=title, fill=(247, 243, 236))

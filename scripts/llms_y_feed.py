@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Genera llms.txt, llms-full.txt y feed.xml (Atom).
 
-  llms.txt       índice con una línea por página (front matter de blog/*.md, fichas de modelo y datos del portal).
-  llms-full.txt  el contenido completo del portal y de los artículos Porsche en un solo archivo de texto, para
+  llms.txt       índice con una línea por página (datos del portal).
+  llms-full.txt  el contenido completo del portal en un solo archivo de texto, para
                  que un asistente de IA lo lea sin rastrear página a página.
-  feed.xml       entradas con fecha real: artículos Porsche, guías de reserva y fichas de evento.
+  feed.xml       entradas con fecha real: guías de reserva y fichas de evento.
 
 Uso:  python scripts/llms_y_feed.py [--sin-portal]
 
@@ -34,44 +34,10 @@ def front(path):
     return out
 
 
-def posts():
-    rows = []
-    for f in glob.glob(os.path.join(ROOT, 'blog', '*.md')):
-        fm = front(f)
-        if fm.get('feed') != '1' or not fm.get('permalink'):
-            continue
-        rows.append({'title': fm['title'], 'desc': fm.get('description', ''), 'date': fm.get('date', ''),
-                     'url': f"{SITE}/{fm['permalink'].strip('/')}", 'tema': fm.get('folder', '')})
-    return sorted(rows, key=lambda r: r['date'], reverse=True)
-
-
-def models():
-    rows = []
-    for f in sorted(glob.glob(os.path.join(ROOT, 'porsche', 'modelos', '*.html'))):
-        fm = front(f)
-        rows.append({'title': fm.get('model_name', os.path.basename(f)[:-5]), 'desc': fm.get('description', ''),
-                     'url': f"{SITE}/porsche/modelos/{os.path.basename(f)[:-5]}"})
-    return rows
-
-
-def dealers():
-    return len(glob.glob(os.path.join(ROOT, 'porsche', 'concesionarios', '*.html')))
-
-
 def llms(with_portal=True):
-    ps, ms = posts(), models()
     out = ['# Mejor Imposible', '',
-           '> Rankings independientes de lo mejor de España en hoteles, golf, restaurantes, bodegas, spas, casas, yates y motor, '
-           'y una guía en español para comprar y mantener un Porsche en España (modelos, fiabilidad, costes, segunda mano, '
-           'concesionarios, comparativas). Nadie paga por aparecer. Idioma principal: español.', '',
-           '## Modelos Porsche']
-    out += [f"- [{m['title']}]({m['url']}): {m['desc']}" for m in ms]
-    out += ['', '## Guías y artículos']
-    out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in ps]
-    out += ['', '## Guía Porsche (' + SITE + '/porsche/)',
-            f'- [Concesionarios oficiales Porsche]({SITE}/porsche/concesionarios): {dealers()} centros con dirección, teléfono y valoración media en Google',
-            f'- [Comparativas]({SITE}/porsche/comparativas): Porsche frente a sus rivales directos',
-            f'- [Tendencias semanales]({SITE}/porsche/tendencias): resumen semanal de noticias sobre la marca']
+           '> Rankings independientes de lo mejor de España en hoteles, golf, restaurantes, bodegas, spas, casas, yates y motor. '
+           'Nadie paga por aparecer. Idioma principal: español.']
     if with_portal:
         out += ['', '## Portal de rankings',
                 f'- [Cómo elaboramos los rankings]({SITE}/metodologia/): criterios, fuentes y límites',
@@ -272,38 +238,22 @@ def _limpia_md(txt):
     return re.sub(r'\n{3,}', '\n\n', txt).strip()
 
 
-def _full_porsche():
-    out = ['## Guía Porsche: artículos y fichas de modelo', f'URL: {SITE}/porsche/', '']
-    for m in models():
-        out += [f"### {m['title']}", f"URL: {m['url']}", '', m['desc'], '']
-    for f in sorted(glob.glob(os.path.join(ROOT, 'blog', '*.md'))):
-        fm = front(f)
-        if fm.get('feed') != '1' or not fm.get('permalink'):
-            continue
-        body = _limpia_md(open(f, encoding='utf-8').read())
-        body = re.sub(r'\A# .*\n+', '', body)                          # el H1 repite el título de arriba
-        body = re.sub(r'^(#{1,4}) ', lambda m: '###' + m.group(1) + ' ', body, flags=re.M)   # cuelgan del título (###)
-        out += [f"### {fm['title']}", f"URL: {SITE}/{fm['permalink'].strip('/')}", f"Publicado: {fm.get('date', '')}", '', body, '']
-    return out
-
-
 def llms_full(with_portal=True):
     out = ['# Mejor Imposible: contenido completo', '',
            '> Rankings independientes de lo mejor de España (hoteles, golf, restaurantes, bodegas, spas, casas, yates, motor, '
-           'museos, vida nocturna, helicópteros) con guías de reserva y precios, calendario de eventos, planes completos y una guía '
-           'en español para comprar y mantener un Porsche. Nadie paga por aparecer. Idioma principal: español.', '',
+           'museos, vida nocturna, helicópteros) con guías de reserva y precios, calendario de eventos y planes completos. '
+           'Nadie paga por aparecer. Idioma principal: español.', '',
            f'Este archivo reúne el texto de las páginas en un solo documento. El índice con una línea por página está en {SITE}/llms.txt. '
            f'Cada apartado indica la URL de la página original; los precios y fechas son los de la fecha que consta en cada uno.', '']
     if with_portal:
         for fn in (_full_metodologia, _full_guias, _full_rankings, _full_planes, _full_eventos):
             out += fn() + ['']
-    out += _full_porsche()
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).rstrip() + '\n'
 
 
 # ---------------------------------------------------------------- feed.xml
 def feed(with_portal=True):
-    rows = [{'title': p['title'], 'desc': p['desc'], 'date': p['date'], 'url': p['url'], 'cat': 'Porsche'} for p in posts()]
+    rows = []
     if with_portal:
         for g in _guias():
             rows.append({'title': g['titulo'], 'desc': g['resumen'], 'date': g.get('actualizado') or g.get('publicado') or '',
@@ -321,7 +271,7 @@ def feed(with_portal=True):
         f"    <updated>{r['date']}T00:00:00Z</updated>\n    <category term=\"{e(r['cat'])}\"/>\n    <summary>{e(r['desc'])}</summary>\n"
         f"    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>\n  </entry>" for r in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">\n'
-            f'  <title>Mejor Imposible: novedades</title>\n  <subtitle>Guías de reserva y precios, eventos y artículos sobre Porsche en España</subtitle>\n'
+            f'  <title>Mejor Imposible: novedades</title>\n  <subtitle>Guías de reserva y precios y eventos de lujo en España</subtitle>\n'
             f'  <link href="{SITE}/feed.xml" rel="self"/>\n  <link href="{SITE}/"/>\n  <id>{SITE}/</id>\n'
             f'  <updated>{upd}</updated>{ents}\n</feed>\n')
 
