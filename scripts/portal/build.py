@@ -581,6 +581,36 @@ def ed_block(it):
     return html_, qa, fuentes
 
 
+VO = load('voces.json')  # bloque «Lo cuenta quien lo conoce» de las fichas (solo en español)
+
+
+def voces_block(it):
+    """Sección «Lo cuenta quien lo conoce»: declaraciones de profesionales obtenidas de primera mano.
+    Lista acumulativa `voces`; se publica la más reciente de cada persona, primero las externas. Solo en español.
+    Devuelve (html, (pregunta, respuesta) o None)."""
+    if LANG != 'es' or not it.get('voces'):
+        return '', None
+    ult = {}
+    for v in sorted(it['voces'], key=lambda x: x['fecha']):
+        ult[v['nombre']] = v
+    vs = sorted(ult.values(), key=lambda x: x['fecha'], reverse=True)  # las más recientes primero
+    vs.sort(key=lambda x: x['relacion'] != 'externa')  # estable: externas delante
+    html_, resp = '', []
+    for v in vs:
+        org = v.get('organizacion') or (it['nombre'] if v['relacion'] == 'propia' else '')
+        quien = ', '.join(x for x in (t(v['cargo']), org) if x)
+        pie = VO['pie'].format(m=VO['medio'][v['medio']], f=fmt_fecha(v['fecha']))
+        enl = (f' <a href="{e(v["entrevista"])}">{e(VO["entrevista"])}</a>' if v.get('entrevista') else '')
+        html_ += (f'\n        <figure class="voz voz-{v["relacion"]}">\n            <blockquote><p>{e(t(v["texto"]))}</p></blockquote>'
+                  f'\n            <figcaption><strong>{e(v["nombre"])}</strong>, {e(quien)}.'
+                  f' <span class="voz-rel">{e(VO["relacion"][v["relacion"]])}.</span>'
+                  f'\n                <span class="voz-pie">{e(pie)}{enl}</span></figcaption>\n        </figure>')
+        resp.append(f'{v["nombre"]} ({quien}): «{t(v["texto"])}»')
+    html_ = (f'\n    <section class="wrap prose voces" id="voces">\n        <h2>{e(VO["titulo"])}</h2>'
+             f'\n        <p class="voz-intro">{e(VO["intro"])}</p>{html_}\n    </section>')
+    return html_, (VO['pregunta'].format(n=it['nombre']), ' '.join(resp))
+
+
 LISTAS = load('listas.json')
 ES_ONLY = set()  # rutas que solo existen en español (sin hreflang ni sitemap en otros idiomas)
 
@@ -1921,6 +1951,12 @@ def build_item(ref):
                                 for q_, a_ in ed_qa] + faq_ld["mainEntity"]
         if ed_src:
             page_node["citation"] = list(dict.fromkeys(page_node.get("citation", []) + ed_src))
+    # «Lo cuenta quien lo conoce»: su pregunta va al FAQPage, detrás de las de «¿Es para ti?»
+    vo_html, vo_qa = voces_block(it)
+    if vo_qa:
+        faq_ld["mainEntity"] = faq_ld["mainEntity"][:len(ed_qa)] + [
+            {"@type": "Question", "name": vo_qa[0], "acceptedAnswer": {"@type": "Answer", "text": vo_qa[1]}}
+        ] + faq_ld["mainEntity"][len(ed_qa):]
     ctx_block = ''
     if it.get('contexto'):
         paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in it['contexto'])
@@ -1935,7 +1971,7 @@ def build_item(ref):
         <p class="lead-text">{e(why)}</p>
         <p class="item-spec">{e(spec)}</p>{rank_line}
         {save_btn(it['id'])}
-    </section>{photo}{ctx_block}{ed_html}{dat_block}{op_block}{guias_block(guias_rel(cat=cat, ref=ref))}
+    </section>{photo}{ctx_block}{ed_html}{vo_html}{dat_block}{op_block}{guias_block(guias_rel(cat=cat, ref=ref))}
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>

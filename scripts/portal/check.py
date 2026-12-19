@@ -153,8 +153,36 @@ def check_editorial():
     return out
 
 
+def check_voces():
+    """Valida el bloque "voces" («Lo cuenta quien lo conoce») de las fichas."""
+    out = []
+    es = lambda x: isinstance(x, dict) and bool(x.get('es'))
+    for ref, it in build.ITEMS.items():
+        for n, v in enumerate(it.get('voces', [])):
+            tag = f'{ref}.voces[{n}]'
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(v.get('fecha', ''))):
+                out.append(f'{tag}: fecha {v.get("fecha")!r} (AAAA-MM-DD)')
+            if not str(v.get('nombre', '')).strip():
+                out.append(f'{tag}: falta nombre')
+            for k in ('cargo', 'texto'):
+                if not es(v.get(k)):
+                    out.append(f'{tag}.{k}: debe ser {{"es": ...}}')
+            if v.get('relacion') not in build.VO['relacion']:
+                out.append(f'{tag}.relacion: {v.get("relacion")!r} (propia | externa)')
+            if v.get('relacion') == 'externa' and not v.get('organizacion'):
+                out.append(f'{tag}: una voz externa necesita organizacion')
+            if v.get('medio') not in build.VO['medio']:
+                out.append(f'{tag}.medio: {v.get("medio")!r} ({" | ".join(build.VO["medio"])})')
+            if 'entrevista' in v and not str(v['entrevista']).startswith('/'):
+                out.append(f'{tag}.entrevista: debe ser una ruta del portal (/entrevistas/...)')
+            extra = set(v) - {'fecha', 'nombre', 'cargo', 'organizacion', 'relacion', 'medio', 'texto', 'entrevista'}
+            if extra:
+                out.append(f'{tag}: campos desconocidos {sorted(extra)}')
+    return out
+
+
 def main():
-    problems = check_atributos() + check_editorial()
+    problems = check_atributos() + check_editorial() + check_voces()
     pages = {}
     for lang in build.PUBLISHED:
         for path in build.PAGE_PATHS:

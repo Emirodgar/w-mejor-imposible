@@ -1,0 +1,17 @@
+{
+  "_doc": "Bloque «Lo cuenta quien lo conoce» de las fichas (solo en español). Cada ficha puede llevar el campo `voces`: lista acumulativa de declaraciones fechadas de profesionales, obtenidas por Mejor Imposible de primera mano. No se borra nada: si la misma persona vuelve a hablar, se añade otra entrada y se publica la más reciente de cada persona. Campos: fecha (AAAA-MM-DD), nombre, cargo {es}, organizacion (si se omite y relacion es propia, es el propio establecimiento), relacion (propia = trabaja en el sitio; externa = profesional ajeno que habla de él, p. ej. un conserje), medio (correo | llamada | presencial), texto {es} (palabras de la persona, revisadas solo en datos), entrevista (ruta de la entrevista larga, opcional). Las voces no cuentan en el ranking ni en el índice, y no se marcan como Review en el JSON-LD.",
+  "titulo": "Lo cuenta quien lo conoce",
+  "intro": "Declaraciones obtenidas por Mejor Imposible de primera mano. Hablar con nosotros no cambia la inclusión ni el puesto en ningún ranking.",
+  "relacion": {
+    "propia": "Habla del establecimiento en el que trabaja",
+    "externa": "Profesional sin relación con el establecimiento"
+  },
+  "medio": {
+    "correo": "por correo",
+    "llamada": "por teléfono",
+    "presencial": "en persona"
+  },
+  "pie": "Declaración a Mejor Imposible {m}, {f}.",
+  "entrevista": "Leer la entrevista completa",
+  "pregunta": "¿Qué dicen los profesionales de {n}?"
+}

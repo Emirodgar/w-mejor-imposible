@@ -570,3 +570,13 @@ ul.dat-src { padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; 
 /* Hub de experiencias: aire entre guía, ranking, planes y nota */
 .exp-block > * + * { margin-top: 28px; }
 .exp-block > h2 + .lead { margin-top: 12px; }
+
+/* Fichas: «Lo cuenta quien lo conoce» (voces de profesionales) */
+.voces .voz-intro { font-size: 14px; color: var(--muted); }
+.voces .voz { margin: 28px 0 0; padding-left: 20px; border-left: 2px solid var(--accent-light); }
+.voces .voz-externa { border-left-color: var(--accent); }
+.voces blockquote { margin: 0; }
+.voces blockquote p { font-family: var(--serif); font-size: 22px; line-height: 1.35; }
+.voces figcaption { margin-top: 10px; font-size: 14px; }
+.voces .voz-rel, .voces .voz-pie { color: var(--muted); }
+.voces .voz-pie { display: block; font-size: 13px; }
