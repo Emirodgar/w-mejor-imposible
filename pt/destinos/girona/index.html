@@ -37,7 +37,55 @@
     "author": {
         "@id": "https://emirodgar.com/#person"
     },
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-19",
+    "about": {
+        "@id": "https://mejorimposible.es/destinos/girona/#destino"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "TouristDestination",
+    "@id": "https://mejorimposible.es/destinos/girona/#destino",
+    "name": "Girona e a Costa Brava",
+    "url": "https://mejorimposible.es/pt/destinos/girona/",
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 42.0,
+        "longitude": 2.9
+    },
+    "containedInPlace": {
+        "@type": "Country",
+        "name": "España"
+    },
+    "containsPlace": [
+        {
+            "@type": "Hotel",
+            "@id": "https://mejorimposible.es/ranking/alojamientos-historicos/mas-de-torrent/#entity",
+            "name": "Mas de Torrent Hotel & Spa"
+        },
+        {
+            "@type": "Winery",
+            "@id": "https://mejorimposible.es/ranking/bodegas/perelada/#entity",
+            "name": "Perelada"
+        },
+        {
+            "@type": "GolfCourse",
+            "@id": "https://mejorimposible.es/ranking/golf/camiral-stadium/#entity",
+            "name": "Camiral Stadium (antes PGA Catalunya)"
+        },
+        {
+            "@type": "Restaurant",
+            "@id": "https://mejorimposible.es/ranking/restaurantes/el-celler-de-can-roca/#entity",
+            "name": "El Celler de Can Roca"
+        },
+        {
+            "@type": "Place",
+            "@id": "https://mejorimposible.es/ranking/yates-y-calas/empuriabrava/#entity",
+            "name": "Empuriabrava"
+        }
+    ]
 }
     </script>
     <script type="application/ld+json">
@@ -50,31 +98,56 @@
             "@type": "ListItem",
             "position": 1,
             "url": "https://mejorimposible.es/pt/ranking/golf/camiral-stadium/",
-            "name": "Camiral Stadium (antes PGA Catalunya)"
+            "name": "Camiral Stadium (antes PGA Catalunya)",
+            "item": {
+                "@type": "GolfCourse",
+                "@id": "https://mejorimposible.es/ranking/golf/camiral-stadium/#entity",
+                "name": "Camiral Stadium (antes PGA Catalunya)"
+            }
         },
         {
             "@type": "ListItem",
             "position": 2,
             "url": "https://mejorimposible.es/pt/ranking/restaurantes/el-celler-de-can-roca/",
-            "name": "El Celler de Can Roca"
+            "name": "El Celler de Can Roca",
+            "item": {
+                "@type": "Restaurant",
+                "@id": "https://mejorimposible.es/ranking/restaurantes/el-celler-de-can-roca/#entity",
+                "name": "El Celler de Can Roca"
+            }
         },
         {
             "@type": "ListItem",
             "position": 3,
             "url": "https://mejorimposible.es/pt/ranking/bodegas/perelada/",
-            "name": "Perelada"
+            "name": "Perelada",
+            "item": {
+                "@type": "Winery",
+                "@id": "https://mejorimposible.es/ranking/bodegas/perelada/#entity",
+                "name": "Perelada"
+            }
         },
         {
             "@type": "ListItem",
             "position": 4,
             "url": "https://mejorimposible.es/pt/ranking/yates-y-calas/empuriabrava/",
-            "name": "Empuriabrava"
+            "name": "Empuriabrava",
+            "item": {
+                "@type": "Place",
+                "@id": "https://mejorimposible.es/ranking/yates-y-calas/empuriabrava/#entity",
+                "name": "Empuriabrava"
+            }
         },
         {
             "@type": "ListItem",
             "position": 5,
             "url": "https://mejorimposible.es/pt/ranking/alojamientos-historicos/mas-de-torrent/",
-            "name": "Mas de Torrent Hotel & Spa"
+            "name": "Mas de Torrent Hotel & Spa",
+            "item": {
+                "@type": "Hotel",
+                "@id": "https://mejorimposible.es/ranking/alojamientos-historicos/mas-de-torrent/#entity",
+                "name": "Mas de Torrent Hotel & Spa"
+            }
         }
     ]
 }

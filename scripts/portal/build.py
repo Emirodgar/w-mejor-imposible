@@ -45,7 +45,7 @@ STRIP_TONES = ['', ' t2', ' t3', ' t4', '']
 LABEL_TIPO = {'Hotel': 'hotel', 'Restaurante': 'restaurante', 'Golf': 'golf', 'Aeropuerto': 'aeropuerto',
               'Spa': 'spa', 'Puerto': 'puerto', 'Bodega': 'bodega'}
 CAT_SCHEMA = {'golf': 'GolfCourse', 'restaurantes': 'Restaurant', 'hoteles-de-lujo': 'Hotel',
-              'bodegas': 'Winery', 'spas': 'HealthAndBeautyBusiness', 'vida-nocturna': 'NightClub', 'bares-de-cocteleria': 'BarOrPub', 'alojamientos-historicos': 'Hotel', 'museos': 'Museum', 'helicopteros': 'Organization'}
+              'bodegas': 'Winery', 'spas': 'DaySpa', 'vida-nocturna': 'NightClub', 'bares-de-cocteleria': 'BarOrPub', 'alojamientos-historicos': 'Hotel', 'museos': 'Museum', 'helicopteros': 'Organization'}
 HOME_STRIPS = [('hoteles-de-lujo', 'hoteles', 'r-hoteles'), ('golf', 'golf', 'r-golf'),
                ('restaurantes', 'restaurantes', 'r-mesas'), ('casas-de-lujo', 'casas', 'r-casas')]
 HOME_CHIPS = ['hoteles-de-lujo', 'golf', 'restaurantes', 'casas-de-lujo', 'compras-de-lujo', 'bodegas', 'spas', 'yates-y-calas', 'motor', 'vida-nocturna', 'bares-de-cocteleria', 'alojamientos-historicos', 'helicopteros', 'museos']
@@ -171,6 +171,23 @@ def credits_html():
 def item_url(ref):
     cat, slug = ref.split('/')
     return u(f'/ranking/{cat}/{slug}/')
+
+
+def ent_id(ref):
+    """@id persistente de la entidad de una ficha: el mismo en todos los idiomas y en todas las páginas que la citan
+    (rankings, listas, destinos, intereses, planes), para que se lea como un único establecimiento."""
+    cat, slug = ref.split('/')
+    return f'{SITE}/ranking/{cat}/{slug}/#entity'
+
+
+def ent_type(it):
+    return it.get('schema') or SCHEMA_OF.get(it['categoria'], 'Place')
+
+
+def list_entry(n, it):
+    """ListItem que apunta a la ficha (url) y a su entidad (@id), sin repetir sus datos."""
+    return {"@type": "ListItem", "position": n, "url": SITE + item_url(it['id']), "name": it['nombre'],
+            "item": {"@type": ent_type(it), "@id": ent_id(it['id']), "name": it['nombre']}}
 
 
 # ---------------- Plantilla común ----------------
@@ -615,7 +632,7 @@ def build_lista(x):
 </main>
 '''
     items_ld = {"@type": "ItemList", "name": title, "numberOfItems": len(si), "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "url": SITE + item_url(it['id']), "name": it['nombre']} for i, (it, _) in enumerate(si)]}
+        list_entry(i + 1, it) for i, (it, _) in enumerate(si)]}
     lds = [webpage('CollectionPage', path, title, desc, mainEntity={"@id": SITE + u(path) + '#lista'}), {**items_ld, "@id": SITE + u(path) + '#lista'}, bc_ld(crumb)]
     write(path + 'index.html', page(path, f'{title} · Mejor Imposible', desc, lds, body))
 
@@ -1152,12 +1169,12 @@ def build_rank(slug):
     if LANG == 'es' and slug in ATR['categorias'] and LISTAS_PUB:
         extra_link += f'\n        <p class="hero-link"><a href="{u("/listas/")}">{e(LISTAS["textos"]["titulo"])}</a></p>'
     crumb = [(ui('crumb.home'), u(HOME)), (ui('crumb.rankings'), u(HOME) + '#rankings'), (short, None)]
-    schema = CAT_SCHEMA.get(slug)
+    schema = CAT_SCHEMA.get(slug) or SCHEMA_OF.get(slug, 'Place')
     ld_items = []
     for n, en in enumerate(entries, 1):
         li = {"@type": "ListItem", "position": n, "name": en['nombre'], "url": SITE + item_url(en['item']['id'])}
         if schema:
-            li["item"] = {"@type": schema, "name": en['nombre'],
+            li["item"] = {"@type": ent_type(en['item']), "@id": ent_id(en['item']['id']), "name": en['nombre'],
                           "address": {"@type": "PostalAddress", "addressLocality": en['lugar'], "addressCountry": "ES"}}
             if coords(en['item']):
                 geo_into(li["item"], coords(en['item']))
@@ -1359,7 +1376,7 @@ def build_plan(slug):
         if s.get('ref'):
             ref_it = ITEMS[s['ref']]
             li["url"] = SITE + item_url(s['ref'])
-            li["item"] = {"@type": SCHEMA_OF.get(ref_it['categoria'], 'Place'), "name": ref_it['nombre'],
+            li["item"] = {"@type": ent_type(ref_it), "@id": ent_id(s['ref']), "name": ref_it['nombre'],
                           "url": SITE + item_url(s['ref'])}
         route_ld.append(li)
 
@@ -1545,14 +1562,17 @@ def build_item(ref):
     if rk:
         rank_line = (f'\n        <p class="rank-line">{e(ui("item.position", n=rk[1], total=rk[2]))} · '
                      f'<a href="{u(f"/ranking/{cat}/")}#{slug}">{e(h1)}</a></p>')
-    ld_obj = {"@type": it.get('schema') or SCHEMA_OF.get(cat, 'Place'), "name": name, "description": why,
+    ld_obj = {"@type": ent_type(it), "name": name, "description": why,
               "url": SITE + u(path), "address": {"@type": "PostalAddress", "addressLocality": it['lugar'], "addressCountry": "ES"}}
     if coords(it):
         geo_into(ld_obj, coords(it))
-    ld_obj["@id"] = SITE + u(path) + '#entity'
+    ld_obj["@id"] = ent_id(ref)
     ld_obj["mainEntityOfPage"] = {"@id": SITE + u(path) + '#webpage'}
     ld_obj.update(item_extra(cat, it['ficha']))
     fit_place(ld_obj)
+    dst = dest_of(it)
+    if dst and ld_obj["@type"] != 'Organization':
+        ld_obj["containedInPlace"] = {"@type": "TouristDestination", "@id": dest_id(dst), "name": tr(dst['nombre'])}
     if it.get('web_oficial'):
         ld_obj["sameAs"] = [it['web_oficial']]
     if it.get('foto_real'):
@@ -2167,17 +2187,23 @@ def build_destinos():
 DESTS = load('destinos.json')['destinos']
 
 
+def dest_of(it):
+    # cada lugar va al destino más cercano en proporción a su radio, si cae dentro de él
+    c = coords(it)
+    if not c:
+        return None
+    best = min(((haversine_km(c, tuple(x['centro'])) / x['radio'], x['slug']) for x in DESTS), default=None)
+    if best and best[0] <= 1:
+        return next(x for x in DESTS if x['slug'] == best[1])
+    return None
+
+
+def dest_id(d):
+    return f'{SITE}/destinos/{d["slug"]}/#destino'
+
+
 def dest_items(d):
-    # lugares dentro del radio del destino; cada uno va al destino más cercano en proporción a su radio
-    out = []
-    for it in ITEMS.values():
-        c = coords(it)
-        if not c:
-            continue
-        best = min(((haversine_km(c, tuple(x['centro'])) / x['radio'], x['slug']) for x in DESTS), default=None)
-        if best and best[0] <= 1 and best[1] == d['slug']:
-            out.append(it)
-    return out
+    return [it for it in ITEMS.values() if (dest_of(it) or {}).get('slug') == d['slug']]
 
 
 def build_dest(d):
@@ -2206,7 +2232,7 @@ def build_dest(d):
                       f'\n                <h3><a href="{item_url(it["id"])}">{e(it["nombre"])}</a></h3>'
                       f'\n                <p>{e(t(it["por_que"]))}</p>'
                       + (f'\n                <p class="muted">{e(spec)}</p>' if spec else '') + f'\n                {save_btn(it["id"])}\n            </li>')
-            ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "url": SITE + item_url(it['id']), "name": it['nombre']})
+            ld_items.append(list_entry(len(ld_items) + 1, it))
             c = coords(it)
             if c:
                 pts.append({'n': it['nombre'], 'lat': c[0], 'lon': c[1], 'k': 'p', 'i': cat})
@@ -2259,7 +2285,13 @@ def build_dest(d):
     </section>
 </main>
 '''
-    lds = [webpage('CollectionPage', path, title, desc), {"@type": "ItemList", "name": title, "itemListElement": ld_items}, bc_ld(crumb)]
+    dest_ld = {"@type": "TouristDestination", "@id": dest_id(d), "name": name, "url": SITE + u(path),
+               "geo": {"@type": "GeoCoordinates", "latitude": d['centro'][0], "longitude": d['centro'][1]},
+               "containedInPlace": {"@type": "Country", "name": "España"},
+               "containsPlace": [{"@type": ent_type(it), "@id": ent_id(it['id']), "name": it['nombre']}
+                                 for it in items if ent_type(it) != 'Organization']}
+    lds = [webpage('CollectionPage', path, title, desc, about={"@id": dest_id(d)}), dest_ld,
+           {"@type": "ItemList", "name": title, "itemListElement": ld_items}, bc_ld(crumb)]
     html_page = page(path, f'{title} · Mejor Imposible', desc, lds, body)
     write(path + 'index.html', html_page.replace('</body>', MAP_JS + '\n</body>') if mp else html_page)
 
@@ -2363,7 +2395,14 @@ def build_trip():
 </main>
 '''
     write('/mi-viaje/index.html', page('/mi-viaje/', f'{ui("trip.title")} · Mejor Imposible', ui('trip.desc'),
-                                       [webpage('WebPage', '/mi-viaje/', ui('trip.title'), ui('trip.desc')), bc_ld(crumb)], body))
+                                       [webpage('WebPage', '/mi-viaje/', ui('trip.title'), ui('trip.desc'),
+                                                mainEntity={"@id": SITE + u('/mi-viaje/') + '#app'}),
+                                        {"@type": "WebApplication", "@id": SITE + u('/mi-viaje/') + '#app', "name": ui('trip.title'),
+                                         "description": ui('trip.desc'), "url": SITE + u('/mi-viaje/'), "inLanguage": LANG,
+                                         "applicationCategory": "TravelApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
+                                         "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+                                         "provider": {"@id": ORG_ID}, "creator": {"@id": PERSON_ID}},
+                                        bc_ld(crumb)], body))
 
 
 
@@ -2464,7 +2503,7 @@ def build_interes(x):
                   f'\n                <h3><a href="{item_url(it["id"])}">{e(it["nombre"])}</a></h3>'
                   f'\n                <p>{e(t(it["por_que"]))}</p>'
                   + (f'\n                <p class="muted">{e(spec)}</p>' if spec else '') + f'\n                {save_btn(it["id"])}\n            </li>')
-        ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "url": SITE + item_url(it['id']), "name": it['nombre']})
+        ld_items.append(list_entry(len(ld_items) + 1, it))
     cats_used = []
     for cat, _ in x['lugares']:
         if cat not in cats_used:

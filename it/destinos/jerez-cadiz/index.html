@@ -37,7 +37,45 @@
     "author": {
         "@id": "https://emirodgar.com/#person"
     },
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-19",
+    "about": {
+        "@id": "https://mejorimposible.es/destinos/jerez-cadiz/#destino"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "TouristDestination",
+    "@id": "https://mejorimposible.es/destinos/jerez-cadiz/#destino",
+    "name": "Jerez e Cadice",
+    "url": "https://mejorimposible.es/it/destinos/jerez-cadiz/",
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.65,
+        "longitude": -6.15
+    },
+    "containedInPlace": {
+        "@type": "Country",
+        "name": "España"
+    },
+    "containsPlace": [
+        {
+            "@type": "Winery",
+            "@id": "https://mejorimposible.es/ranking/bodegas/gonzalez-byass-tio-pepe/#entity",
+            "name": "González Byass-Tío Pepe"
+        },
+        {
+            "@type": "SportsActivityLocation",
+            "@id": "https://mejorimposible.es/ranking/motor/circuito-de-jerez-angel-nieto/#entity",
+            "name": "Circuito de Jerez – Ángel Nieto"
+        },
+        {
+            "@type": "Restaurant",
+            "@id": "https://mejorimposible.es/ranking/restaurantes/aponiente/#entity",
+            "name": "Aponiente"
+        }
+    ]
 }
     </script>
     <script type="application/ld+json">
@@ -50,19 +88,34 @@
             "@type": "ListItem",
             "position": 1,
             "url": "https://mejorimposible.es/it/ranking/restaurantes/aponiente/",
-            "name": "Aponiente"
+            "name": "Aponiente",
+            "item": {
+                "@type": "Restaurant",
+                "@id": "https://mejorimposible.es/ranking/restaurantes/aponiente/#entity",
+                "name": "Aponiente"
+            }
         },
         {
             "@type": "ListItem",
             "position": 2,
             "url": "https://mejorimposible.es/it/ranking/bodegas/gonzalez-byass-tio-pepe/",
-            "name": "González Byass-Tío Pepe"
+            "name": "González Byass-Tío Pepe",
+            "item": {
+                "@type": "Winery",
+                "@id": "https://mejorimposible.es/ranking/bodegas/gonzalez-byass-tio-pepe/#entity",
+                "name": "González Byass-Tío Pepe"
+            }
         },
         {
             "@type": "ListItem",
             "position": 3,
             "url": "https://mejorimposible.es/it/ranking/motor/circuito-de-jerez-angel-nieto/",
-            "name": "Circuito de Jerez – Ángel Nieto"
+            "name": "Circuito de Jerez – Ángel Nieto",
+            "item": {
+                "@type": "SportsActivityLocation",
+                "@id": "https://mejorimposible.es/ranking/motor/circuito-de-jerez-angel-nieto/#entity",
+                "name": "Circuito de Jerez – Ángel Nieto"
+            }
         }
     ]
 }

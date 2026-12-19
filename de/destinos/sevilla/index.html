@@ -37,7 +37,35 @@
     "author": {
         "@id": "https://emirodgar.com/#person"
     },
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-19",
+    "about": {
+        "@id": "https://mejorimposible.es/destinos/sevilla/#destino"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "TouristDestination",
+    "@id": "https://mejorimposible.es/destinos/sevilla/#destino",
+    "name": "Sevilla",
+    "url": "https://mejorimposible.es/de/destinos/sevilla/",
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.39,
+        "longitude": -5.99
+    },
+    "containedInPlace": {
+        "@type": "Country",
+        "name": "España"
+    },
+    "containsPlace": [
+        {
+            "@type": "Place",
+            "@id": "https://mejorimposible.es/ranking/compras-de-lujo/sierpes-y-tetuan/#entity",
+            "name": "Sierpes y Tetuán"
+        }
+    ]
 }
     </script>
     <script type="application/ld+json">
@@ -50,7 +78,12 @@
             "@type": "ListItem",
             "position": 1,
             "url": "https://mejorimposible.es/de/ranking/compras-de-lujo/sierpes-y-tetuan/",
-            "name": "Sierpes y Tetuán"
+            "name": "Sierpes y Tetuán",
+            "item": {
+                "@type": "Place",
+                "@id": "https://mejorimposible.es/ranking/compras-de-lujo/sierpes-y-tetuan/#entity",
+                "name": "Sierpes y Tetuán"
+            }
         }
     ]
 }

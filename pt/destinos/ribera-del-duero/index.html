@@ -37,7 +37,45 @@
     "author": {
         "@id": "https://emirodgar.com/#person"
     },
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-19",
+    "about": {
+        "@id": "https://mejorimposible.es/destinos/ribera-del-duero/#destino"
+    }
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "TouristDestination",
+    "@id": "https://mejorimposible.es/destinos/ribera-del-duero/#destino",
+    "name": "Ribera del Duero",
+    "url": "https://mejorimposible.es/pt/destinos/ribera-del-duero/",
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.6,
+        "longitude": -4.25
+    },
+    "containedInPlace": {
+        "@type": "Country",
+        "name": "España"
+    },
+    "containsPlace": [
+        {
+            "@type": "Winery",
+            "@id": "https://mejorimposible.es/ranking/bodegas/abadia-retuerta/#entity",
+            "name": "Abadía Retuerta"
+        },
+        {
+            "@type": "Winery",
+            "@id": "https://mejorimposible.es/ranking/bodegas/pago-de-carraovejas/#entity",
+            "name": "Pago de Carraovejas"
+        },
+        {
+            "@type": "Hotel",
+            "@id": "https://mejorimposible.es/ranking/hoteles-de-lujo/abadia-retuerta-ledomaine/#entity",
+            "name": "Abadía Retuerta LeDomaine"
+        }
+    ]
 }
     </script>
     <script type="application/ld+json">
@@ -50,19 +88,34 @@
             "@type": "ListItem",
             "position": 1,
             "url": "https://mejorimposible.es/pt/ranking/hoteles-de-lujo/abadia-retuerta-ledomaine/",
-            "name": "Abadía Retuerta LeDomaine"
+            "name": "Abadía Retuerta LeDomaine",
+            "item": {
+                "@type": "Hotel",
+                "@id": "https://mejorimposible.es/ranking/hoteles-de-lujo/abadia-retuerta-ledomaine/#entity",
+                "name": "Abadía Retuerta LeDomaine"
+            }
         },
         {
             "@type": "ListItem",
             "position": 2,
             "url": "https://mejorimposible.es/pt/ranking/bodegas/pago-de-carraovejas/",
-            "name": "Pago de Carraovejas"
+            "name": "Pago de Carraovejas",
+            "item": {
+                "@type": "Winery",
+                "@id": "https://mejorimposible.es/ranking/bodegas/pago-de-carraovejas/#entity",
+                "name": "Pago de Carraovejas"
+            }
         },
         {
             "@type": "ListItem",
             "position": 3,
             "url": "https://mejorimposible.es/pt/ranking/bodegas/abadia-retuerta/",
-            "name": "Abadía Retuerta"
+            "name": "Abadía Retuerta",
+            "item": {
+                "@type": "Winery",
+                "@id": "https://mejorimposible.es/ranking/bodegas/abadia-retuerta/#entity",
+                "name": "Abadía Retuerta"
+            }
         }
     ]
 }
