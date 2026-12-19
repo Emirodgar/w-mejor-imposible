@@ -186,5 +186,47 @@
         "https://www.relaischateaux.com/gb/hotel/a-quinta-da-auga-hotel-spa/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para dormir en Santiago con encanto rural, spa y buena mesa, lejos del bullicio; también en familia."
+      },
+      "diferencia": {
+        "es": "Una antigua fábrica de papel del siglo XVIII en una finca de una hectárea, a pocos minutos del casco histórico. El spa, en la parte alta, tiene varias piscinas, un spa privado para hasta ocho personas y flotarium, y el restaurante Filigrana hace cocina gallega."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se espera el spa incluido: se reserva y se paga aparte."
+        },
+        {
+          "es": "Si se quiere ir a pie a la catedral: hay que coger un taxi de 5 a 10 minutos."
+        },
+        {
+          "es": "Si se busca calma total: se celebran muchas bodas."
+        }
+      ],
+      "epoca": {
+        "es": "El spa cierra en enero por mantenimiento; el resto del año abre todos los días. La piscina exterior, solo para alojados, abre a diario de 12:00 a 20:00."
+      },
+      "alternativas": [
+        {
+          "ref": "alojamientos-historicos/helguera-palacio",
+          "motivo": {
+            "es": "Palacio del siglo XVII solo para adultos en el campo cántabro, con spa privado."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/molino-de-alcuneza",
+          "motivo": {
+            "es": "Molino del siglo XV con spa y restaurante con estrella Michelin, cerca de Sigüenza."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.aquintadaauga.com/faqs"
+      ]
+    }
   ]
 }

@@ -196,5 +196,48 @@
         "https://guide.michelin.com/mx/es/hotels-stays/marbella/la-fonda-heritage-hotel-relais-chateaux-13663"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas que prefieren el Marbella con encanto histórico a los resorts de playa, también con un perro pequeño."
+      },
+      "diferencia": {
+        "es": "Tres edificios del siglo XVI en el casco antiguo de Marbella, junto a la plaza del Santo Cristo, con columnas de piedra y arcos. Tiene 20 habitaciones, una casa de 180 m² para seis personas y traslado privado al aeropuerto de Málaga."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quiere piscina o spa: no tiene."
+        },
+        {
+          "es": "Si se llega en coche: no hay aparcamiento propio; el más cercano está a unos 200 metros."
+        },
+        {
+          "es": "Con maletas pesadas: las calles son empedradas."
+        }
+      ],
+      "epoca": {
+        "es": "En temporada alta, puentes y fiestas locales puede pedir una estancia mínima. El bar de la azotea abre de martes a sábado por la tarde y, en verano, tiene una barra de sushi."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/marbella-club-hotel",
+          "motivo": {
+            "es": "El gran clásico de playa de Marbella, con villas, spa y club infantil."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/hotel-neri",
+          "motivo": {
+            "es": "Otro hotel pequeño en un casco antiguo, el Barrio Gótico de Barcelona."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://lafondaheritage.com/preguntas-frecuentes/",
+        "https://lafondaheritage.com/sky-bar/"
+      ]
+    }
   ]
 }

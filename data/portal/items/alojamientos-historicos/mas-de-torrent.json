@@ -160,5 +160,48 @@
         "https://guide.michelin.com/be/nl/hotels-stays/girona/mas-de-torrent-hotel-spa-7200"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas o familias que quieren spa y campo cerca de la Costa Brava, también con perro."
+      },
+      "diferencia": {
+        "es": "Una masía del siglo XVIII entre olivos, en Relais & Châteaux desde 1990, con un spa de más de 600 m² y piscina interior. Algunas suites tienen piscina propia y está cerca de Pals, Peratallada y las playas del Empordà."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se esperan instalaciones impecables: hay quejas de desgaste en piscina, grifos y duchas."
+        },
+        {
+          "es": "Con niños que quieran usar el spa: es solo para mayores de 15 años."
+        },
+        {
+          "es": "Si se necesita silencio total: varias reseñas hablan de poca insonorización."
+        }
+      ],
+      "epoca": {
+        "es": "Cierra del 6 de enero al 4 de febrero de 2027 y reabre el 5 de febrero. En verano abre junto a la piscina Las Brasas del Mas, un restaurante más informal."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/la-residencia-deia",
+          "motivo": {
+            "es": "Casa histórica para amantes del arte en la Tramuntana de Mallorca, con spa y club infantil."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/la-vella-farga",
+          "motivo": {
+            "es": "Masía del siglo XI más aislada, en el Pirineo catalán."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.relaischateaux.com/es/restaurant/el-mas/",
+        "https://www.unicohotels.com/es/hotel-mas-de-torrent/faqs/"
+      ]
+    }
   ]
 }

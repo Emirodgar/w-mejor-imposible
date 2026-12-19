@@ -163,5 +163,47 @@
         "https://www.articulo14.es/estilo-vida/palacio-helguera-dormir-entre-antiguedades-en-la-cantabria-mas-autentica-20261023.html"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas que buscan una casa palacio íntima, con buena mesa y campo cántabro."
+      },
+      "diferencia": {
+        "es": "Un palacio del siglo XVII solo para adultos, con 11 habitaciones inspiradas cada una en un personaje histórico y vistas a los valles pasiegos. Parte de las antigüedades están a la venta, tiene spa de uso privado y piscina climatizada, y Michelin le da una Llave."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños o adolescentes: solo admite adultos a partir de 16 años."
+        },
+        {
+          "es": "Sin coche: está a unos 30 minutos de Santander."
+        },
+        {
+          "es": "Si se espera un servicio de restaurante rápido: algunas reseñas lo encuentran lento."
+        }
+      ],
+      "epoca": {
+        "es": "La web no anuncia cierres. Tiene piscina interior climatizada para el invierno y otra exterior sin climatizar para los meses de calor."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/terra-dominicata",
+          "motivo": {
+            "es": "También solo para adultos, con bodega propia en el Priorat y tres Llaves."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/a-quinta-da-auga",
+          "motivo": {
+            "es": "Otra casa histórica del norte con spa y spa privado, junto a Santiago de Compostela."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.relaischateaux.com/es/hotel/helguera-palacio-boutique-antique-hotel/"
+      ]
+    }
   ]
 }

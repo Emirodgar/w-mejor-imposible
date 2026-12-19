@@ -165,5 +165,47 @@
         "https://guide.michelin.com/es/es/hotels-stays/siguenza/el-molino-de-alcuneza-9821"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas aficionadas a la gastronomía que buscan una escapada con spa a una hora larga de Madrid, también con perro."
+      },
+      "diferencia": {
+        "es": "Un molino harinero del siglo XV cuyo restaurante, de Samuel Moreno, tiene una estrella Michelin en 2026, con cocina Slow Food y siete panes artesanos en cada menú. Tiene spa de tres plantas y es el más asequible del ranking con precio publicado: desde 233 € la noche con desayuno en mayo de 2027."
+      },
+      "no_ideal": [
+        {
+          "es": "Si molesta oír a los vecinos: varias reseñas lo mencionan."
+        },
+        {
+          "es": "Si se busca un menú abundante: a algunos les resulta corto para su precio."
+        },
+        {
+          "es": "Si se quiere pasear por la ciudad a pie: Sigüenza queda a unos 5 km."
+        }
+      ],
+      "epoca": {
+        "es": "El restaurante gastronómico, el de la estrella Michelin, cierra del 8 de diciembre de 2026 al 11 de febrero de 2027. El resto del año abre de jueves a domingo (el jueves solo cena): si se va por él, hay que elegir esos días."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/atrio",
+          "motivo": {
+            "es": "Hotel y restaurante con tres estrellas Michelin en Cáceres, para una escapada gastronómica de más nivel y precio."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/la-torre-del-visco",
+          "motivo": {
+            "es": "Cocina de huerta en una finca ecológica del Matarraña, más aislada."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.relaischateaux.com/es/restaurant/molino-de-alcuneza-gastronomico/"
+      ]
+    }
   ]
 }

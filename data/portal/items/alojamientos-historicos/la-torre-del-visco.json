@@ -188,5 +188,47 @@
         "https://guide.michelin.com/en/hotels-stays/teruel/la-torre-del-visco-9765"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para quien busca un retiro rural gastronómico y silencioso, también con perro."
+      },
+      "diferencia": {
+        "es": "Una casa señorial de 1449 en una finca agrícola ecológica de más de 80 hectáreas, con huertos, olivares y jardines junto al río Tastavins. Se puede reservar entera, admite llegada en helicóptero y organiza traslados desde Barcelona, Reus, Zaragoza, Madrid, Castellón y Valencia."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños menores de 6 años: hay que reservar directamente con el hotel."
+        },
+        {
+          "es": "Si se quiere spa: no tiene, aunque da masajes con cita."
+        },
+        {
+          "es": "Si incomoda conducir por pista de tierra: los últimos 5,5 km lo son."
+        }
+      ],
+      "epoca": {
+        "es": "El restaurante El Visco cierra del 9 al 25 y del 29 al 31 de diciembre de 2026: en esas fechas conviene preguntar al hotel cómo se come. La piscina exterior no está climatizada, así que es para los meses de calor."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/torre-del-marques",
+          "motivo": {
+            "es": "En el mismo Matarraña, con spa privado y tres Llaves Michelin."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/la-vella-farga",
+          "motivo": {
+            "es": "Masía del siglo XI con vistas al Pirineo catalán y piscina infinita."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.relaischateaux.com/es/restaurant/restaurante-el-visco/"
+      ]
+    }
   ]
 }

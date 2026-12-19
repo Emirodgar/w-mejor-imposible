@@ -164,5 +164,47 @@
         "https://www.relaischateaux.com/es/hotel/hotel-neri/"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas que quieren dormir en pleno Barrio Gótico, en un hotel pequeño con encanto histórico."
+      },
+      "diferencia": {
+        "es": "Dos edificios históricos, uno de origen medieval, frente a la plaza de Sant Felip Neri, entre la catedral y el Palau de la Generalitat. Tiene 22 habitaciones, terraza con tapas en la cuarta planta y es miembro de Relais & Châteaux desde 2012."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se llega con mucho equipaje: los taxis no llegan a la puerta por las calles peatonales."
+        },
+        {
+          "es": "Si se reserva la categoría de entrada esperando amplitud: hay habitaciones pequeñas para su precio, desde 553 € la noche en mayo de 2027."
+        },
+        {
+          "es": "Si se buscan instalaciones de resort, como una piscina grande."
+        }
+      ],
+      "epoca": {
+        "es": "La piscina de la azotea cierra de diciembre a abril y el resto del año abre de 9:00 a 21:00, así que para usarla hay que ir entre mayo y noviembre. El restaurante abre todos los días."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/mandarin-oriental-barcelona",
+          "motivo": {
+            "es": "Gran hotel en el Passeig de Gràcia, con spa y piscina cubierta."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/hotel-orfila",
+          "motivo": {
+            "es": "El mismo concepto en Madrid: palacete pequeño de Relais & Châteaux con jardín."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://hotelneri.com/en/directory"
+      ]
+    }
   ]
 }

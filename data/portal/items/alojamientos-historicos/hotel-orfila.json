@@ -153,5 +153,48 @@
         "https://www.thehotelguru.com/en-gb/hotel/hotel-orfila-madrid"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para quien quiere un Madrid señorial y discreto, con jardín y lejos del ruido."
+      },
+      "diferencia": {
+        "es": "Un palacete de 1886 en Chamberí, cerca de Colón, con mobiliario de época y un patio ajardinado donde cena el restaurante El Jardín de Orfila, ligado a Mario Sandoval. Según el portal turístico de Madrid, es el único hotel de la ciudad en Relais & Châteaux."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se esperan baños nuevos: algunos acusan los años."
+        },
+        {
+          "es": "En planta baja si se tiene el sueño ligero: el patio se oye; mejor pedir planta alta."
+        },
+        {
+          "es": "Si se buscan las instalaciones de un gran hotel."
+        }
+      ],
+      "epoca": {
+        "es": "El restaurante del jardín sirve desayunos, comidas, cenas, brunch los domingos y té por la tarde. En verano el jardín tiene programación propia, como las cenas con velas de los jueves."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/mandarin-oriental-ritz-madrid",
+          "motivo": {
+            "es": "El gran hotel clásico de Madrid, frente al Prado, con tres Llaves y spa."
+          }
+        },
+        {
+          "ref": "hoteles-de-lujo/four-seasons-madrid",
+          "motivo": {
+            "es": "Hotel grande y moderno en el centro, con el mayor spa urbano que anuncia el propio hotel."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://hotelorfila.com/restaurante-jardin-de-orfila/",
+        "https://www.vinetur.com/20260624103202/el-jardin-de-orfila-amplia-su-oferta-con-seis-momentos-distintos-a-lo-largo-del-dia.html"
+      ]
+    }
   ]
 }

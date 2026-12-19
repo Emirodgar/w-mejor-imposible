@@ -152,5 +152,48 @@
         "https://www.es.kayak.com/Lladurs-Hoteles-Rusticae-Hotel-La-Vella-Farga.2374998.ksp"
       ]
     }
+  ],
+  "editorial": [
+    {
+      "revisado": "2026-12-19",
+      "para_quien": {
+        "es": "Para parejas que buscan aislamiento rural y buena mesa a unas dos horas de Barcelona, y para grupos que quieran una masía entera."
+      },
+      "diferencia": {
+        "es": "Una masía del siglo XI en las estribaciones del Pirineo catalán, con piscina infinita climatizada y vistas a las montañas. Además del hotel alquila aparte dos masías restauradas, una de ellas con spa, para grupos de hasta 20 personas."
+      },
+      "no_ideal": [
+        {
+          "es": "Sin coche: está a unos 10 km de Solsona y no hay otra forma práctica de llegar."
+        },
+        {
+          "es": "Si se quiere spa en el propio hotel: solo hay sala de masajes; el spa está en la masía Cirera d'Avall, a 800 metros."
+        },
+        {
+          "es": "Con niños menores de 12 años: no se admiten."
+        }
+      ],
+      "epoca": {
+        "es": "La web no anuncia cierres de temporada y el restaurante abre a mediodía y por la noche todos los días. La piscina infinita exterior está climatizada."
+      },
+      "alternativas": [
+        {
+          "ref": "alojamientos-historicos/la-torre-del-visco",
+          "motivo": {
+            "es": "Casa del siglo XV en una finca ecológica del Matarraña, que también se puede reservar entera."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/mas-de-torrent",
+          "motivo": {
+            "es": "Masía del siglo XVIII en el Empordà, con spa de más de 600 m² y cerca de la Costa Brava."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.relaischateaux.com/es/restaurant/restaurant-de-la-vella-farga/",
+        "https://www.relaischateaux.com/es/hotel/la-vella-farga/"
+      ]
+    }
   ]
 }
