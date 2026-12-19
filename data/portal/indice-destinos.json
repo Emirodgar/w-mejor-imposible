@@ -45,6 +45,20 @@
   {"p": "¿Qué destino de España tiene más hoteles con Llave Michelin?", "r": "{hotel_d}, con {hotel_v} Llaves Michelin en total."},
   {"p": "¿Qué destino de España está mejor preparado para la aviación privada?", "r": "{aviacion_d}, con {aviacion_v} terminales de aviación privada (FBO) en sus aeropuertos."}
  ],
+ "destino": {
+  "h2": "El lujo en {n}, en datos comprobados",
+  "lead": "{n} ocupa el puesto {p} de {t} destinos en el Índice Mejor Imposible, con {x} puntos sobre 100. Estos son los datos que lo componen, cada uno con su fuente.",
+  "ver_indice": "Ver el índice completo y su método",
+  "h_cocina": "Restaurantes con estrella Michelin ({g})",
+  "h_hotel": "Hoteles con Llave Michelin",
+  "h_marcas": "Boutiques propias de las grandes marcas",
+  "h_aviacion": "Aviación privada: terminales FBO",
+  "fuente": "Fuente",
+  "localizador": "localizador oficial",
+  "nota_marcas": "Solo boutiques de las 10 marcas que mide el índice, según su localizador oficial de tiendas, consultado el {f}.",
+  "nota_aviacion": "Terminales que cada operador declara como FBO o base propia en su web oficial, consultadas el {f}.",
+  "fbo_en": "FBO en el aeropuerto de {a} ({i})"
+ },
  "cortes": [
   {"fecha": "2026-12-19", "version": "1", "guia": "Guía MICHELIN España 2027", "totales": {"madrid": 88.7, "barcelona": 86.1, "costa-del-sol": 54.6, "mallorca": 54.3, "girona": 32.4, "ibiza": 30.1, "valencia": 27.6, "san-sebastian": 18.5, "sevilla": 17, "alicante": 16.7, "tenerife": 15.2, "bilbao": 13, "la-rioja": 11.8, "jerez-cadiz": 8.8, "ribera-del-duero": 4.7}}
  ]

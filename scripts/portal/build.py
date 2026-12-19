@@ -1069,6 +1069,10 @@ def idx_asigna(puntos, destinos):
     return out
 
 
+IDX_DET = {}  # detalle por destino (restaurantes, hoteles, tiendas y FBO) que calcula idx_calcula(); lo usan las páginas de destino
+_IDX_FILAS = []
+
+
 def idx_calcula():
     """Valores, puntuaciones y total de cada destino, ordenados de mayor a menor total."""
     est = idx_asigna(load('michelin/guia-2027.json')['restaurantes'], DESTS)
@@ -1090,6 +1094,7 @@ def idx_calcula():
                       "restaurantes": len(est[s]), "hoteles": len(lla[s]), "tiendas": len(tie[s]),
                       "lista_marcas": sorted({t['marca'] for t in tie[s]}),
                       "lista_fbo": sorted(f'{x["operador"]} ({x["iata"]})' for x in fbo[s])})
+        IDX_DET[s] = {"est": est[s], "lla": lla[s], "tie": tie[s], "fbo": fbo[s]}
     dims = [x['id'] for x in IDX['dimensiones']]
     mx = {k: max(f['v'][k] for f in filas) or 1 for k in dims}
     for f in filas:
@@ -2508,6 +2513,52 @@ def dest_items(d):
     return [it for it in ITEMS.values() if (dest_of(it) or {}).get('slug') == d['slug']]
 
 
+def dest_datos(d, name):
+    """«El lujo en {destino}, en datos»: estrellas y Llaves Michelin, boutiques de las 10 marcas y FBO, con la misma
+    asignación que el Índice Mejor Imposible. Solo en español (los textos viven en indice-destinos.json)."""
+    if LANG != 'es':
+        return ''
+    if not _IDX_FILAS:
+        _IDX_FILAS.extend(idx_calcula())
+    f = next((x for x in _IDX_FILAS if x['slug'] == d['slug']), None)
+    det = IDX_DET.get(d['slug'])
+    if not f or not det or not any(det.values()):
+        return ''
+    T = IDX['destino']
+    dims = {x['id']: x for x in IDX['dimensiones']}
+
+    def enlace(x):
+        return f'<a href="{item_url(x["ref"])}">{e(x["nombre"])}</a>' if x.get('ref') in ITEMS else e(x['nombre'])
+
+    def uds(n, k):
+        return f'{n} {dims[k]["unidad1"] if n == 1 else dims[k]["unidad"]}'
+
+    def bloque(h, lis, fuente):
+        if not lis:
+            return ''
+        return f'\n        <h3>{e(h)}</h3>\n        <ul class="guia-lista">{"".join(lis)}\n        </ul>\n        <p class="muted">{fuente}</p>'
+
+    mich, llav = load('michelin/guia-2027.json'), load('michelin/llaves-2026.json')
+    fte = lambda url, txt: f'{e(T["fuente"])}: <a href="{e(url)}" rel="noopener">{e(txt)} <span aria-hidden="true">↗</span></a>'
+    est = sorted(det['est'], key=lambda x: (-x['estrellas'], x['nombre']))
+    lla = sorted(det['lla'], key=lambda x: (-x['llaves'], x['nombre']))
+    tie = sorted(det['tie'], key=lambda x: (x['marca'], x['nombre']))
+    fbo = sorted(det['fbo'], key=lambda x: (x['iata'], x['operador']))
+    html_ = bloque(T['h_cocina'].format(g=mich['guia']), [f'\n            <li>{enlace(x)}: {uds(x["estrellas"], "cocina")} <span class="muted">· {e(x["ciudad"])}</span></li>' for x in est],
+                   fte(mich['fuente'], dominio_corto(mich['fuente'])))
+    html_ += bloque(T['h_hotel'].format(g=llav['guia']), [f'\n            <li>{enlace(x)}: {uds(x["llaves"], "hotel")} <span class="muted">· {e(x["ciudad"])}</span></li>' for x in lla],
+                    fte(llav['fuente'], dominio_corto(llav['fuente'])))
+    html_ += bloque(T['h_marcas'], [f'\n            <li><strong>{e(x["marca"])}</strong>: {e(x["nombre"])}' + (f', {e(x["direccion"])}' if x.get('direccion') else '')
+                                    + f' <span class="muted">· {e(x["ciudad"])} · <a href="{e(x.get("fuente") or "")}" rel="noopener">{e(T["localizador"])}</a></span></li>' for x in tie],
+                    e(T['nota_marcas'].format(f=fmt_fecha(load('indice/marcas.json')['fecha']))))
+    html_ += bloque(T['h_aviacion'], [f'\n            <li><strong>{e(x["operador"])}</strong>: {e(T["fbo_en"].format(a=x["aeropuerto"], i=x["iata"]))} <span class="muted">· <a href="{e(x["fuente"])}" rel="noopener">{e(dominio_corto(x["fuente"]))}</a></span></li>' for x in fbo],
+                    e(T['nota_aviacion'].format(f=fmt_fecha(load('indice/aviacion.json')['fecha']))))
+    total = f'{f["total"]:.1f}'.replace('.', ',')
+    lead = T['lead'].format(n=name, p=f['pos'], t=len(_IDX_FILAS), x=total)
+    return (f'\n    <section class="wrap prose" id="en-datos">\n        <h2>{e(T["h2"].format(n=name))}</h2>'
+            f'\n        <p>{e(lead)} <a href="/observatorio/indice-mejor-imposible/">{e(T["ver_indice"])}</a>.</p>{html_}\n    </section>')
+
+
 def build_dest(d):
     items = dest_items(d)
     name = tr(d['nombre'])
@@ -2568,7 +2619,7 @@ def build_dest(d):
         li = ''.join(f'\n            <li><a href="{u("/eventos/" + x["id"] + "/")}">{e(x["nombre"])}</a> <span class="muted">{e(fechas_evento(x))} · {e(tr(x["lugar"]))}</span></li>' for x in evs_d[:8])
         ev_html = (f'\n    <section class="wrap prose" id="eventos">\n        <h2>{e(ui("dest.guide.events", n=name))}</h2>\n        <ul class="guia-lista">{li}\n        </ul>'
                    f'\n        <p><a href="{u("/eventos/")}">{e(ui("nav.events"))} <span aria-hidden="true">→</span></a></p>\n    </section>')
-    sections += ev_html + guias_block(guias_rel(dest=d['slug'], limite=8))
+    sections += dest_datos(d, name) + ev_html + guias_block(guias_rel(dest=d['slug'], limite=8))
     mp = (f'<div class="map live" id="plan-map" role="region" aria-label="{e(ui("dest.guide.map_aria", n=name))}" '
           f'data-points="{e(json.dumps(pts, ensure_ascii=False))}"></div>') if pts else ''
     about = ''
