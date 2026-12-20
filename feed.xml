@@ -5,7 +5,34 @@
   <link href="https://mejorimposible.es/feed.xml" rel="self"/>
   <link href="https://mejorimposible.es/"/>
   <id>https://mejorimposible.es/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <entry>
+    <title>Semana Santa de Sevilla</title>
+    <link href="https://mejorimposible.es/eventos/semana-santa-sevilla/"/>
+    <id>https://mejorimposible.es/eventos/semana-santa-sevilla/</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>La Semana Santa de Sevilla es una celebración tradicional que se desarrolla del 21 al 28 de marzo de 2027 en la ciudad de Sevilla.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
+  <entry>
+    <title>Mutua Madrid Open</title>
+    <link href="https://mejorimposible.es/eventos/mutua-madrid-open/"/>
+    <id>https://mejorimposible.es/eventos/mutua-madrid-open/</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>El Mutua Madrid Open es un torneo oficial de tenis que se celebra en el recinto de la Caja Mágica de Madrid del 19 de abril al 2 de mayo de 2027.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
+  <entry>
+    <title>Estrella Damm Catalunya Championship</title>
+    <link href="https://mejorimposible.es/eventos/estrella-damm-catalunya-championship/"/>
+    <id>https://mejorimposible.es/eventos/estrella-damm-catalunya-championship/</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>El Estrella Damm Catalunya Championship es un torneo de golf profesional del DP World Tour que se disputa del 6 al 9 de mayo de 2027 en Empordà Golf, en Cataluña.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
   <entry>
     <title>Cómo contratar un chef privado en España y cuánto cuesta</title>
     <link href="https://mejorimposible.es/guias/chef-privado/"/>

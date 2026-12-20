@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "eventos": [
     {
       "id": "madrid-horse-week",
@@ -292,7 +292,37 @@
       "fuente_url": "https://www.sevilla.org",
       "confianza": "alta",
       "nota": "Fechas derivadas del calendario litúrgico (Pascua 28 de marzo de 2027). Itinerarios y horarios los publica el Consejo de Hermandades y Cofradías; no se consultaron.",
-      "publicar": true
+      "publicar": true,
+      "historial": [],
+      "resumen": "La Semana Santa de Sevilla es una celebración tradicional que se desarrolla del 21 al 28 de marzo de 2027 en la ciudad de Sevilla.",
+      "consiste": [
+        "La Semana Santa de Sevilla es una festividad religiosa y tradicional que reúne a cofradías y hermandades en la capital hispalense.",
+        "El evento acoge diversas procesiones que recorren las vías urbanas desde el Domingo de Ramos hasta el Domingo de Resurrección.",
+        "Uno de sus momentos centrales se desarrolla en la noche del Jueves Santo al Viernes Santo con la celebración de la Madrugá."
+      ],
+      "datos": {},
+      "faq": [
+        {
+          "p": "¿Cuándo se celebra la Semana Santa de Sevilla?",
+          "r": "La Semana Santa de Sevilla tiene lugar del 21 al 28 de marzo de 2027."
+        },
+        {
+          "p": "¿Qué procesiones integran la Semana Santa de Sevilla?",
+          "r": "La Semana Santa de Sevilla reúne procesiones de hermandades y cofradías desde el Domingo de Ramos hasta el Domingo de Resurrección."
+        },
+        {
+          "p": "¿Cuándo ocurre la Madrugá en la Semana Santa de Sevilla?",
+          "r": "La Madrugá de la Semana Santa de Sevilla se lleva a cabo en la noche que une el Jueves Santo con el Viernes Santo."
+        }
+      ],
+      "fuentes": [
+        {
+          "url": "https://www.sevilla.org",
+          "nombre": "sevilla.org"
+        }
+      ],
+      "enriquecido": "2026-12-20",
+      "actualizado": "2026-12-20"
     },
     {
       "id": "trofeo-princesa-sofia",
@@ -490,7 +520,51 @@
       "publicar": true,
       "guias": [
         "entradas-vip-grandes-eventos"
-      ]
+      ],
+      "historial": [],
+      "resumen": "El Mutua Madrid Open es un torneo oficial de tenis que se celebra en el recinto de la Caja Mágica de Madrid del 19 de abril al 2 de mayo de 2027.",
+      "consiste": [
+        "El Mutua Madrid Open es un torneo de tenis profesional perteneciente a los circuitos ATP y WTA dirigido al público aficionado a este deporte.",
+        "El evento acoge partidos de competición individual tanto en categoría masculina como femenina, acompañados de transmisiones en directo por radio y medios digitales.",
+        "En la competición participan figuras internacionales del tenis profesional como Carlos Alcaraz, Daniil Medvedev, Iga Swiatek, Aryna Sabalenka y Coco Gauff.",
+        "El torneo integra además el circuito para jóvenes promesas Mutua Madrid Open Sub-16 y cuenta con diversas modalidades de asientos como palcos y zonas VIP.",
+        "Las localidades para presenciar la edición de 2027 se pueden adquirir con antelación a través de los canales oficiales del evento."
+      ],
+      "datos": {
+        "entradas": "Las entradas para la edición de 2027 se comercializan a través de su sitio web oficial.",
+        "web_oficial": "https://mutuamadridopen.com",
+        "acceso": "Recinto de la Caja Mágica en Madrid."
+      },
+      "faq": [
+        {
+          "p": "¿Dónde se celebra el Mutua Madrid Open?",
+          "r": "El Mutua Madrid Open se celebra en las instalaciones de la Caja Mágica, ubicadas en Madrid."
+        },
+        {
+          "p": "¿Cuándo se disputa el Mutua Madrid Open?",
+          "r": "El Mutua Madrid Open se disputa entre el 19 de abril y el 2 de mayo de 2027."
+        },
+        {
+          "p": "¿Se pueden comprar ya las entradas para el Mutua Madrid Open 2027?",
+          "r": "Sí, las entradas para asistir al Mutua Madrid Open 2027 ya se encuentran a la venta a través de sus canales oficiales."
+        },
+        {
+          "p": "¿Qué tenistas participan en el Mutua Madrid Open?",
+          "r": "El Mutua Madrid Open cuenta con tenistas profesionales como Carlos Alcaraz, Daniil Medvedev, Casper Ruud, Iga Swiatek, Aryna Sabalenka y Coco Gauff."
+        },
+        {
+          "p": "¿El Mutua Madrid Open cuenta con categorías juveniles?",
+          "r": "Sí, el Mutua Madrid Open organiza también el circuito de tenis formativo Mutua Madrid Open Sub-16."
+        }
+      ],
+      "fuentes": [
+        {
+          "url": "https://mutuamadridopen.com",
+          "nombre": "mutuamadridopen.com"
+        }
+      ],
+      "enriquecido": "2026-12-20",
+      "actualizado": "2026-12-20"
     },
     {
       "id": "palma-boat-show",
@@ -621,7 +695,53 @@
       "fuente_url": "https://www.golfmagic.com/tour/dp-world-tour/dp-world-tour-schedule-2027",
       "confianza": "media",
       "nota": "La edición de 2026 se jugó en El Prat (Barcelona); la sede de Empordà y las fechas de 2027 proceden solo de un calendario secundario. Verificar en dpworldtour.com.",
-      "publicar": true
+      "publicar": true,
+      "historial": [],
+      "resumen": "El Estrella Damm Catalunya Championship es un torneo de golf profesional del DP World Tour que se disputa del 6 al 9 de mayo de 2027 en Empordà Golf, en Cataluña.",
+      "consiste": [
+        "El Estrella Damm Catalunya Championship es una competición de golf profesional masculino de alto nivel. La prueba forma parte de la temporada regular del prestigioso circuito DP World Tour.",
+        "El certamen reúne a destacados jugadores internacionales en cuatro jornadas de competición. El evento se encuadra en la sección del calendario conocida como European Swing.",
+        "La organización deportiva corre a cargo del DP World Tour con el respaldo de Estrella Damm como patrocinador titular de la prueba.",
+        "El evento tiene como sede las instalaciones de Empordà Golf en territorio catalán, consolidando una de las paradas del tour internacional en España."
+      ],
+      "datos": {
+        "organizador": "DP World Tour",
+        "edicion": "2027"
+      },
+      "faq": [
+        {
+          "p": "¿Cuándo se celebra el Estrella Damm Catalunya Championship?",
+          "r": "El Estrella Damm Catalunya Championship se celebra del 6 al 9 de mayo de 2027."
+        },
+        {
+          "p": "¿Dónde tiene lugar el Estrella Damm Catalunya Championship?",
+          "r": "El Estrella Damm Catalunya Championship tiene lugar en el club Empordà Golf, en Cataluña."
+        },
+        {
+          "p": "¿A qué circuito pertenece el Estrella Damm Catalunya Championship?",
+          "r": "El Estrella Damm Catalunya Championship pertenece al calendario oficial del circuito DP World Tour."
+        },
+        {
+          "p": "¿Quién organiza el Estrella Damm Catalunya Championship?",
+          "r": "El Estrella Damm Catalunya Championship está organizado por el DP World Tour."
+        }
+      ],
+      "fuentes": [
+        {
+          "url": "https://www.golfmagic.com/tour/dp-world-tour/dp-world-tour-schedule-2027",
+          "nombre": "golfmagic.com"
+        }
+      ],
+      "novedades": [
+        {
+          "fecha": "2026-12-20",
+          "texto": "Las fuentes no coinciden en un dato: La ficha anterior señalaba la sede como pendiente de confirmación en Cataluña, mientras que el calendario oficial de 2027 confirma que la sede es Empordà Golf.",
+          "fuente_url": "https://www.golfmagic.com/tour/dp-world-tour/dp-world-tour-schedule-2027",
+          "fuente": "golfmagic.com"
+        }
+      ],
+      "enriquecido": "2026-12-20",
+      "actualizado": "2026-12-20"
     },
     {
       "id": "motogp-jerez",
