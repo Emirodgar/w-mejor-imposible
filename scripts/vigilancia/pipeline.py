@@ -11,6 +11,7 @@ Variables de entorno:
     GEMINI_MODEL           por defecto gemini-flash-latest
     GOOGLE_ALERTS_FEEDS    feeds de Google Alerts, uno por línea (en local, el archivo google-alerts-feeds.txt)
     MAX_ARTICULOS          tope de artículos que se analizan por ejecución (por defecto 30)
+    TRADUCIR_MAX_LOTES     tope de lotes de traducción (20 textos cada uno) por ejecución, todos los idiomas (por defecto 10)
 
 Reglas que no se rompen:
   * Solo se escribe lo que dice el artículo; el modelo no completa con conocimiento propio.
@@ -169,10 +170,16 @@ def es_oficial(url, ev=None):
 
 
 # ---------------------------------------------------------------- Gemini
+class CuotaAgotada(RuntimeError):
+    """La API devolvió 429 de cuota: no se hacen más llamadas en esta ejecución."""
+
+
 def gemini(prompt, schema, intentos=4):
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave:
         raise SystemExit("Falta GEMINI_API_KEY")
+    if gemini.cuota_agotada:
+        raise CuotaAgotada("cuota de Gemini agotada en esta ejecución: no se llama")
     cuerpo = json.dumps({
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json", "responseSchema": schema},
@@ -191,13 +198,19 @@ def gemini(prompt, schema, intentos=4):
             texto = data["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(texto)
         except urllib.error.HTTPError as exc:
+            try:
+                cuerpo_err = exc.read().decode("utf-8", "replace")
+            except Exception:
+                cuerpo_err = ""
+            detalle = cuerpo_err[:300].replace("\n", " ")
+            # Cuota diaria agotada: reintentar solo gasta peticiones. Se corta todo lo que queda de la ejecución.
+            if exc.code == 429 and ("PerDay" in cuerpo_err or n == intentos - 1):
+                gemini.cuota_agotada = True
+                log("  ! cuota de Gemini agotada: no se harán más llamadas en esta ejecución")
+                raise CuotaAgotada("HTTP 429 %s" % detalle) from exc
             if exc.code in (429, 500, 502, 503, 504) and n < intentos - 1:
                 time.sleep(5 * (n + 1) ** 2)
                 continue
-            try:
-                detalle = exc.read().decode("utf-8", "replace")[:300].replace("\n", " ")
-            except Exception:
-                detalle = ""
             raise RuntimeError("HTTP %s %s" % (exc.code, detalle)) from exc
         except (KeyError, IndexError, json.JSONDecodeError):
             if n < intentos - 1:
@@ -208,6 +221,7 @@ def gemini(prompt, schema, intentos=4):
 
 
 gemini.ultima = 0.0
+gemini.cuota_agotada = False
 PAUSA_GEMINI = float(os.environ.get("PAUSA_GEMINI", "4.5"))
 
 
@@ -218,7 +232,7 @@ ESQUEMA_EXTRACCION = {
         "motivo": {"type": "STRING"},
         "evento_id": {"type": "STRING"},
         "nombre": {"type": "STRING"},
-        "categoria": {"type": "STRING", "enum": CATEGORIAS + [""]},
+        "categoria": {"type": "STRING", "enum": CATEGORIAS + ["ninguna"]},  # la API rechaza "" en un enum
         "destino": {"type": "STRING", "enum": DESTINOS + ["ninguno"]},
         "lugar": {"type": "STRING"},
         "inicio": {"type": "STRING"},
@@ -242,7 +256,7 @@ Reglas:
 6. Fechas en formato AAAA-MM-DD. Rellena inicio/fin solo si el texto da el día concreto y el año es inequívoco. Si solo hay mes, usa mes_aprox con formato AAAA-MM.
 7. "confianza": alta = el texto da explícitamente nombre, fechas y lugar; media = falta alguno de ellos; baja = ambiguo o rumor.
 8. "que_es": una frase que explique qué es el evento, solo con datos del texto. Vacío si actualizas.
-9. "categoria" y "destino" solo cuando creas. Usa destino "ninguno" si el lugar no corresponde a ninguno de los destinos permitidos.
+9. "categoria" y "destino" solo cuando creas; si actualizas o ignoras, usa categoria "ninguna". Usa destino "ninguno" si el lugar no corresponde a ninguno de los destinos permitidos.
 10. "lugar": el recinto o la ciudad tal como aparece en el texto."""
 
 
@@ -294,6 +308,8 @@ def aplicar(res, art, datos, informe):
     eventos = datos["eventos"]
     por_id = {e["id"]: e for e in eventos}
     accion = res["accion"]
+    if res.get("categoria") == "ninguna":
+        res["categoria"] = ""
     if accion == "ignorar":
         return None
     ev = por_id.get(res["evento_id"]) if accion == "actualizar" else None
@@ -425,9 +441,16 @@ def escribir_json(path, datos, indent=2):
 IDIOMAS = {"en": "inglés", "fr": "francés", "de": "alemán", "pt": "portugués de Portugal", "it": "italiano"}
 
 
+TRADUCIR_MAX_LOTES = int(os.environ.get("TRADUCIR_MAX_LOTES", "10"))
+
+
 def traducir_pendientes():
     ok = True
+    lotes_hechos = 0
     for lg, nombre in IDIOMAS.items():
+        if lotes_hechos >= TRADUCIR_MAX_LOTES or gemini.cuota_agotada:
+            ok = False
+            break
         pend = DATA / "i18n" / ("_pendiente-%s.json" % lg)
         if not pend.exists():
             continue
@@ -437,6 +460,11 @@ def traducir_pendientes():
         destino = DATA / "i18n" / ("%s.json" % lg)
         tabla = json.loads(destino.read_text(encoding="utf-8"))
         for i in range(0, len(claves), 20):
+            if lotes_hechos >= TRADUCIR_MAX_LOTES:
+                log("  tope de %d lotes de traducción alcanzado: el resto queda para la próxima ejecución" % TRADUCIR_MAX_LOTES)
+                ok = False
+                break
+            lotes_hechos += 1
             lote = claves[i:i + 20]
             prompt = ("Traduce del español al %s estos textos de un portal de planes de lujo en España. Conserva nombres propios, cifras, fechas y signos tal cual; "
                       "tono neutro e informativo; no añadas ni quites información. Devuelve un array JSON con las traducciones en el mismo orden.\n\n%s" % (nombre, json.dumps(lote, ensure_ascii=False)))
