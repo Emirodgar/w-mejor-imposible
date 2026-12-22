@@ -735,7 +735,7 @@ def enriquecer(datos, tocados, informe, pool=()):
 
 # ---------------------------------------------------------------- triaje: Gemini decide qué titulares interesan
 ESQUEMA_TRIAJE = {"type": "ARRAY", "items": {"type": "INTEGER"}}
-LOTE_TRIAJE = 120
+LOTE_TRIAJE = 60  # con 120 titulares la respuesta superaba los 90 s de espera
 
 REGLAS_TRIAJE = """Eres el editor de mejorimposible.es, un repositorio de planes de lujo y eventos de alto standing en España. Recibes una lista numerada de titulares de prensa y decides cuáles merece la pena leer entero para crear o enriquecer la ficha de un evento.
 
