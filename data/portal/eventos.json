@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-26",
   "eventos": [
     {
       "id": "madrid-horse-week",
@@ -502,7 +502,43 @@
       "fuente_url": "https://www.sevilla.org",
       "confianza": "media",
       "nota": "Fechas deducidas de la regla tradicional y de calendarios secundarios; dos páginas dan fechas contradictorias. Confirmar con el Ayuntamiento. Las obras de ampliación del recinto no estarán listas en 2027.",
-      "publicar": true
+      "publicar": true,
+      "historial": [],
+      "resumen": "La Feria de Abril de Sevilla es una fiesta tradicional de casetas, enganches de caballos y sevillanas que se celebra del 13 al 18 de abril de 2027 en el Real de la Feria de Sevilla.",
+      "consiste": [
+        "La Feria de Abril de Sevilla es una fiesta tradicional caracterizada por sus casetas, el baile por sevillanas y los enganches de caballos.",
+        "El festejo comienza con el alumbrado la noche del 12 de abril. Tradicionalmente, la celebración se sitúa en el calendario dos semanas después de la Semana Santa.",
+        "Las fechas programadas para la edición de 2027 abarcan del 13 al 18 de abril. Toda la actividad se concentra en el recinto del Real de la Feria, en Sevilla."
+      ],
+      "datos": {
+        "web_oficial": "https://www.sevilla.org"
+      },
+      "faq": [
+        {
+          "p": "¿Cuándo se celebra la Feria de Abril de Sevilla?",
+          "r": "La Feria de Abril de Sevilla se celebra del 13 al 18 de abril de 2027."
+        },
+        {
+          "p": "¿Dónde tiene lugar la Feria de Abril de Sevilla?",
+          "r": "La Feria de Abril de Sevilla tiene lugar en el Real de la Feria, en la ciudad de Sevilla."
+        },
+        {
+          "p": "¿Cuándo es el alumbrado de la Feria de Abril de Sevilla?",
+          "r": "El alumbrado de la Feria de Abril de Sevilla se celebra la noche del 12 de abril."
+        },
+        {
+          "p": "¿Qué actividades y elementos componen la Feria de Abril de Sevilla?",
+          "r": "La Feria de Abril de Sevilla cuenta con casetas, paseos de enganches de caballos y música de sevillanas."
+        }
+      ],
+      "fuentes": [
+        {
+          "url": "https://www.sevilla.org",
+          "nombre": "sevilla.org"
+        }
+      ],
+      "enriquecido": "2026-12-26",
+      "actualizado": "2026-12-26"
     },
     {
       "id": "mutua-madrid-open",

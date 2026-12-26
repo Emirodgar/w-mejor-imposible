@@ -5,7 +5,16 @@
   <link href="https://mejorimposible.es/feed.xml" rel="self"/>
   <link href="https://mejorimposible.es/"/>
   <id>https://mejorimposible.es/</id>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <entry>
+    <title>Feria de Abril de Sevilla</title>
+    <link href="https://mejorimposible.es/eventos/feria-abril-sevilla/"/>
+    <id>https://mejorimposible.es/eventos/feria-abril-sevilla/</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>La Feria de Abril de Sevilla es una fiesta tradicional de casetas, enganches de caballos y sevillanas que se celebra del 13 al 18 de abril de 2027 en el Real de la Feria de Sevilla.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
   <entry>
     <title>Semana Santa de Sevilla</title>
     <link href="https://mejorimposible.es/eventos/semana-santa-sevilla/"/>
