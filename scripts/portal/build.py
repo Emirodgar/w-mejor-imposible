@@ -1440,8 +1440,8 @@ def others_html(slug):
             href = item_url(o['ref'])
         else:
             m = next((r for r in guia if r['nombre'] == o['nombre']), None)
-            pic = ''
             name, place, href = o['nombre'], (m['ciudad'] if m else o.get('lugar', '')), None
+            pic = thumb(dict(o, lugar=place))  # sin ficha: la foto va en la propia entrada de «otros»
         stars = m['estrellas'] if m else 0
         badge = ui('michelin.star1' if stars == 1 else 'michelin.star2', n=stars) if stars else ''
         notes = ' · '.join(([badge] if badge else []) + [

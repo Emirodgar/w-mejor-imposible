@@ -38,7 +38,14 @@
       "ref": "restaurantes/lasarte"
     },
     {
-      "nombre": "Atrio"
+      "nombre": "Atrio",
+      "foto_real": {
+        "archivo": "/img/portal/restaurantes/atrio.jpg",
+        "autor": "Atrio Restaurante Hotel",
+        "licencia": "Imagen del establecimiento",
+        "origen": "propia",
+        "fuente": "https://atriocaceres.com/restaurante/"
+      }
     },
     {
       "ref": "restaurantes/noor"
@@ -53,13 +60,27 @@
       "nombre": "El Portal de Echaurren",
       "planes": [
         "la-rioja-de-bodega-en-bodega"
-      ]
+      ],
+      "foto_real": {
+        "archivo": "/img/portal/restaurantes/el-portal-de-echaurren.jpg",
+        "autor": "El Portal de Echaurren",
+        "licencia": "Imagen del establecimiento",
+        "origen": "propia",
+        "fuente": "https://echaurren.com/"
+      }
     },
     {
       "nombre": "Venta Moncalvillo",
       "planes": [
         "la-rioja-de-bodega-en-bodega"
-      ]
+      ],
+      "foto_real": {
+        "archivo": "/img/portal/restaurantes/venta-moncalvillo.jpg",
+        "autor": "Venta Moncalvillo",
+        "licencia": "Imagen del establecimiento",
+        "origen": "propia",
+        "fuente": "https://ventamoncalvillo.com/"
+      }
     },
     {
       "ref": "restaurantes/elkano",
@@ -71,25 +92,53 @@
       "nombre": "BACK",
       "planes": [
         "marbella-golf-y-mesa"
-      ]
+      ],
+      "foto_real": {
+        "archivo": "/img/portal/restaurantes/back.jpg",
+        "autor": "BACK",
+        "licencia": "Imagen del establecimiento",
+        "origen": "propia",
+        "fuente": "https://backrestaurante.com/"
+      }
     },
     {
       "nombre": "Massana",
       "planes": [
         "girona-golf-y-can-roca"
-      ]
+      ],
+      "foto_real": {
+        "archivo": "/img/portal/restaurantes/massana.jpg",
+        "autor": "Massana",
+        "licencia": "Imagen del establecimiento",
+        "origen": "propia",
+        "fuente": "https://www.restaurantmassana.com/"
+      }
     },
     {
       "nombre": "Unic",
       "planes": [
         "ibiza-y-formentera-en-barco"
-      ]
+      ],
+      "foto_real": {
+        "archivo": "/img/portal/restaurantes/unic.jpg",
+        "autor": "Unic",
+        "licencia": "Imagen del establecimiento",
+        "origen": "propia",
+        "fuente": "https://www.unicrestaurantibiza.com/"
+      }
     },
     {
-      "nombre": "La Gaia",
+      "nombre": "Brula",
       "planes": [
         "ibiza-y-formentera-en-barco"
-      ]
+      ],
+      "foto_real": {
+        "archivo": "/img/portal/restaurantes/brula.jpg",
+        "autor": "Brula",
+        "licencia": "Imagen del establecimiento",
+        "origen": "propia",
+        "fuente": "https://brulaibiza.com/"
+      }
     },
     {
       "ref": "restaurantes/enigma"
