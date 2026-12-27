@@ -78,5 +78,12 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
+  },
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/akelarre.jpg",
+    "autor": "Akelarre",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://akelarre.net/"
   }
 }

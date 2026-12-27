@@ -132,5 +132,12 @@
         "https://cenadordeamos.com/reservas/"
       ]
     }
-  ]
+  ],
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/cenador-de-amos.jpg",
+    "autor": "El Cenador de Amós",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://cenadordeamos.com/"
+  }
 }

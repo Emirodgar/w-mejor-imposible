@@ -146,5 +146,12 @@
         "https://abacrestaurant.com/es/espacio"
       ]
     }
-  ]
+  ],
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/abac.jpg",
+    "autor": "ABaC",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://abacrestaurant.com/es/espacio"
+  }
 }

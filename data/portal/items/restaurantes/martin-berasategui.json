@@ -142,5 +142,12 @@
         "https://www.martinberasategui.com/es/reservar"
       ]
     }
-  ]
+  ],
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/martin-berasategui.jpg",
+    "autor": "Martín Berasategui",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.martinberasategui.com/es/inicio"
+  }
 }

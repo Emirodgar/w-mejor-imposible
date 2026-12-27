@@ -151,5 +151,12 @@
         "https://www.restaurantlasarte.com/es/il-milione-1"
       ]
     }
-  ]
+  ],
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/lasarte.jpg",
+    "autor": "Lasarte",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.restaurantlasarte.com/es"
+  }
 }

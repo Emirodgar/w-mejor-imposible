@@ -83,5 +83,12 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
+  },
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/cocina-hermanos-torres.jpg",
+    "autor": "Cocina Hermanos Torres",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://cocinahermanostorres.com/es/descubrir/"
   }
 }

@@ -130,5 +130,12 @@
         "https://noorrestaurant.es/Menu_ESP.pdf"
       ]
     }
-  ]
+  ],
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/noor.jpg",
+    "autor": "Noor",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://noorrestaurant.es/"
+  }
 }

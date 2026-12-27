@@ -91,5 +91,12 @@
       "verificacion": "publica",
       "fecha": "2026-12-09"
     }
+  },
+  "foto_real": {
+    "archivo": "/img/portal/restaurantes/casa-marcial.jpg",
+    "autor": "Casa Marcial",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://casamarcial.es/"
   }
 }
