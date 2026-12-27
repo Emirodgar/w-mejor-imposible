@@ -22,6 +22,8 @@ import sys
 import time
 import urllib.parse
 
+import miniaturas
+
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 UA = 'mejorimposible-portal-build/1.0 (static site generator; Wikimedia API, low volume)'
 OK_LICENSE = re.compile(r'^(CC BY(-SA)? [0-9.]+|CC0|Public domain|PD)', re.I)
@@ -173,6 +175,7 @@ def main():
                 continue
             rel = f'/img/portal/{cat}/{fn[:-5]}.jpg'
             save(info, os.path.join(ROOT, *rel.strip('/').split('/')))
+            miniaturas.crear(item['id'])
             item['foto_real'] = dict(archivo=rel, autor=info['autor'], licencia=info['licencia'],
                                      licencia_url=info['licencia_url'], fuente=info['fuente'], titulo=info['titulo'])
             with open(path, 'w', encoding='utf-8', newline='\n') as f:

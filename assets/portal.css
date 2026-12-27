@@ -298,7 +298,10 @@ h1, h2, p, ol { margin: 0; }
     .method .box { padding: 28px 24px; }
     .method .txt { font-size: 24px; }
     .compact-list a { gap: 16px; }
-    .compact-list .thumb { display: none; }
+    .compact-list .thumb { flex-basis: 84px; }
+    .compact-list .n { flex-basis: 40px; font-size: 28px; }
+    .compact-list .nm { flex: 1 1 130px; font-size: 22px; }
+    .compact-list .pl { flex: 1 1 60%; }
     .plan-hero { min-height: 420px; padding: 28px 24px; }
 }
 
@@ -391,6 +394,7 @@ h1, h2, p, ol { margin: 0; }
 @media (min-width: 720px) { .search { grid-template-columns: 2fr 1fr 1fr; } }
 .count { margin: 8px 0 0; }
 .results { margin-top: 12px; }
+.results, .trip-group .dealers { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 
 /* Mi viaje */
 .save, .link-btn { padding: 10px 16px; border: 1px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); font: 14px/1.2 var(--sans); cursor: pointer; }
@@ -553,6 +557,9 @@ table.cal tbody th { font-weight: 500; }
   .dat .dat-lista thead { display: none; }
   .dat .dat-lista th[scope="row"] { font-size: 15px; color: inherit; }
 }
+.con-mini { display: flex; align-items: center; gap: 16px; }
+.con-mini .thumb { flex: 0 0 96px; aspect-ratio: 3 / 2; }
+.con-mini .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .dat .dat-det { display: block; font-size: 14px; color: var(--muted); }
 .dat > p a { text-decoration: underline; text-decoration-color: var(--accent-light); text-underline-offset: 3px; }
 .dat .dat-src { margin-top: 12px; font-size: 13px; color: var(--muted); }

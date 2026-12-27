@@ -25,6 +25,8 @@ import sys
 
 from PIL import Image, ImageOps
 
+import miniaturas
+
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 SRC = os.path.join(ROOT, 'fotos-propias')
 ITEMS = os.path.join(ROOT, 'data', 'portal', 'items')
@@ -114,6 +116,7 @@ def main():
         dest = os.path.join(ROOT, *rel.strip('/').split('/'))
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         im.save(dest, 'JPEG', quality=74, optimize=True, progressive=True, subsampling='4:2:0')
+        miniaturas.crear(it['id'])
         it['foto_real'] = {'archivo': rel, 'autor': creditos.get(it['id'], 'Mejor Imposible'),
                            'licencia': 'Propia', 'origen': 'propia'}
         with open(path, 'w', encoding='utf-8', newline='\n') as f:

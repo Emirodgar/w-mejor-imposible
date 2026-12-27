@@ -16,7 +16,7 @@
         });
         var shown = out.slice(0, 80);
         list.innerHTML = shown.map(function (d) {
-            return '<li class="dealer"><p class="city">' + esc(cats[d.c] || d.c) + ' · ' + esc(d.p) + '</p>' +
+            return '<li class="dealer">' + (d.f ? '<div class="ph card-photo has-img"><img src="' + esc(d.f) + '" alt="" loading="lazy" decoding="async"></div>' : '<div class="ph card-photo" aria-hidden="true"></div>') + '<p class="city">' + esc(cats[d.c] || d.c) + ' · ' + esc(d.p) + '</p>' +
                 '<h3><a href="' + esc(d.u) + '">' + esc(d.n) + '</a></h3><p>' + esc(d.w) + '</p>' +
                 (d.s ? '<p class="muted">' + esc(d.s) + '</p>' : '') +
                 '<button type="button" class="save" data-ref="' + esc(d.id) + '" data-on="' + esc(form.dataset.saved) + '" data-off="' + esc(form.dataset.save) + '" aria-pressed="false">' + esc(form.dataset.save) + '</button></li>';

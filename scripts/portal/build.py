@@ -124,7 +124,14 @@ PAGES = []  # rutas (en español) de las páginas generadas, para el sitemap
 USED = []   # ítems cuya foto se muestra en la página en curso (para la sección de créditos)
 
 
-def photo_img(item, eager=False, cls='', alt=None):
+def mini(item):
+    """Ruta de la miniatura de la foto (miniaturas.py); si aún no existe, la foto entera; vacía si no tiene foto."""
+    src = ((item or {}).get('foto_real') or {}).get('archivo', '')
+    m = re.sub(r'^/img/portal/(.+)\.jpg$', r'/img/portal/mini/\1.webp', src)
+    return m if m and os.path.exists(os.path.join(ROOT, *m.strip('/').split('/'))) else src
+
+
+def photo_img(item, eager=False, cls='', alt=None, small=False):
     """Etiqueta <img> de la foto real del ítem (vacía si no tiene) y la anota para los créditos."""
     fr = (item or {}).get('foto_real')
     if not fr:
@@ -132,8 +139,14 @@ def photo_img(item, eager=False, cls='', alt=None):
     if item not in USED:
         USED.append(item)
     alt_txt = e(item["nombre"]) + (", " + e(item["lugar"]) if item["lugar"] else "") if alt is None else alt
-    return (f'<img{f" class={chr(34)}{cls}{chr(34)}" if cls else ""} src="{e(fr["archivo"])}" alt="{alt_txt}" '
+    return (f'<img{f" class={chr(34)}{cls}{chr(34)}" if cls else ""} src="{e(mini(item) if small else fr["archivo"])}" alt="{alt_txt}" '
             f'{"" if eager else "loading=" + chr(34) + "lazy" + chr(34) + " "}decoding="async">')
+
+
+def thumb(item):
+    """Miniatura de una fila de listado (nada si no hay foto: mejor que un recuadro gris)."""
+    img = photo_img(item, alt='', small=True)  # alt vacío: el nombre va al lado
+    return f'<span class="thumb">{img}</span>' if img else ''
 
 
 def ph_box(item, extra=''):
@@ -700,7 +713,7 @@ def build_lista(x):
         else:
             det = f'<span class="dat-det">{e(t(v["detalle"]))}</span>' if v.get('detalle') else ''
             celda = f'<strong>{e(val)}</strong>{det}'
-        rows += (f'\n                <tr><th scope="row"><a href="{item_url(it["id"])}">{e(it["nombre"])}</a><span class="dat-det">{where}</span></th>'
+        rows += (f'\n                <tr><th scope="row"><div class="con-mini">{thumb(it)}<div><a href="{item_url(it["id"])}">{e(it["nombre"])}</a><span class="dat-det">{where}</span></div></div></th>'
                  f'<td>{celda}</td></tr>')
     extra = ''
     if no:
@@ -1386,7 +1399,7 @@ def near_entries(cat, item):
         if entry:
             if entry.get('ref'):
                 ref_item = ITEMS[entry['ref']]
-                img = photo_img(ref_item, alt='')  # alt vacío: el nombre ya está en el texto del enlace
+                img = photo_img(ref_item, alt='', small=True)  # alt vacío: el nombre ya está en el texto del enlace
                 name, href = ref_item['nombre'], item_url(entry['ref'])
                 if not entry.get('min') and coords(item) and coords(ref_item):
                     entry = dict(entry, min=drive_min(haversine_km(coords(item), coords(ref_item))))
@@ -1421,17 +1434,19 @@ def others_html(slug):
     for o in rk['otros']:
         if o.get('ref'):
             it = ITEMS[o['ref']]
+            pic = thumb(it)
             name, place = it['nombre'], it['lugar']
             m = next((r for r in guia if r.get('ref') == o['ref']), None)
             href = item_url(o['ref'])
         else:
             m = next((r for r in guia if r['nombre'] == o['nombre']), None)
+            pic = ''
             name, place, href = o['nombre'], (m['ciudad'] if m else o.get('lugar', '')), None
         stars = m['estrellas'] if m else 0
         badge = ui('michelin.star1' if stars == 1 else 'michelin.star2', n=stars) if stars else ''
         notes = ' · '.join(([badge] if badge else []) + [
             ui('rank.others_plan', plan=t(plans[sl]['titulo'])) for sl in o.get('planes', [])])
-        inner = (f'<span class="nm">{e(name)}</span><span class="pl">{e(place)}</span>'
+        inner = (f'{pic}<span class="nm">{e(name)}</span><span class="pl">{e(place)}</span>'
                  f'<span class="note">{e(notes)}</span>')
         if href:
             rows += f'''
@@ -1475,7 +1490,7 @@ def build_rank(slug):
             </div>
         </li>'''
     restli = ''.join(f'''
-            <li id="{en["slug"]}" data-zone="{en['zona']}"><a href="{item_url(en['item']['id'])}"><span class="n">{i+6:02d}</span><span class="thumb"></span><span class="nm">{e(en['nombre'])}</span><span class="pl">{e(en['lugar'])}</span><span class="arrow" aria-hidden="true">→</span></a></li>'''
+            <li id="{en["slug"]}" data-zone="{en['zona']}"><a href="{item_url(en['item']['id'])}"><span class="n">{i+6:02d}</span>{thumb(en['item'])}<span class="nm">{e(en['nombre'])}</span><span class="pl">{e(en['lugar'])}</span><span class="arrow" aria-hidden="true">→</span></a></li>'''
                      for i, en in enumerate(rest))
     chips = ''.join(
         f'<button type="button" data-filter="{k}" aria-pressed="{"true" if k == "todas" else "false"}">{e(ui("zone." + k))}</button>'
@@ -2701,7 +2716,8 @@ def build_search():
     for it in ITEMS.values():
         cat = it['categoria']
         idx.append({'id': it['id'], 'n': it['nombre'], 'p': it['lugar'], 'c': cat, 'z': it['zona'], 'u': item_url(it['id']),
-                    's': spec_text(cat, it['ficha']), 'w': t(it['por_que']), **(viaje_datos(it) if LANG == 'es' else {})})
+                    's': spec_text(cat, it['ficha']), 'w': t(it['por_que']), **({'f': mini(it)} if mini(it) else {}), **(viaje_datos(it) if LANG == 'es' else {})})
+    USED.extend(it for it in ITEMS.values() if it.get('foto_real'))  # el buscador puede mostrar cualquiera: se acreditan todas
     idx.sort(key=lambda x: (HOME_CHIPS.index(x['c']) if x['c'] in HOME_CHIPS else 99, x['n']))
     write('/buscar/indice.json', json.dumps(idx, ensure_ascii=False, separators=(',', ':')))
     cat_opts = f'<option value="">{e(ui("search.all_cats"))}</option>' + ''.join(
@@ -2765,6 +2781,7 @@ def trip_plan():
 
 
 def build_trip():
+    USED.extend(it for it in ITEMS.values() if it.get('foto_real'))  # la lista del viaje puede mostrar cualquiera
     cat_names = json.dumps({c: t(CATS[c]['corto']) for c in HOME_CHIPS if c in CATS}, ensure_ascii=False)
     crumb = [(ui('crumb.home'), u(HOME)), (ui('trip.h1'), None)]
     body = f'''

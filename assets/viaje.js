@@ -43,7 +43,7 @@
                 var g = rows.filter(function (d) { return d.c === c; });
                 if (!g.length) return;
                 out += '<li class="trip-group"><h2>' + esc(cats[c]) + '</h2><ul class="dealers">' + g.map(function (d) {
-                    return '<li class="dealer"><p class="city">' + esc(d.p) + '</p><h3><a href="' + esc(d.u) + '">' + esc(d.n) + '</a></h3>' +
+                    return '<li class="dealer">' + (d.f ? '<div class="ph card-photo has-img"><img src="' + esc(d.f) + '" alt="" loading="lazy" decoding="async"></div>' : '<div class="ph card-photo" aria-hidden="true"></div>') + '<p class="city">' + esc(d.p) + '</p><h3><a href="' + esc(d.u) + '">' + esc(d.n) + '</a></h3>' +
                         (d.s ? '<p class="muted">' + esc(d.s) + '</p>' : '') +
                         (shared ? '' : '<button type="button" class="link-btn no-print" data-remove="' + esc(d.id) + '">' + esc(root.dataset.rm) + '</button>') + '</li>';
                 }).join('') + '</ul></li>';
