@@ -8,6 +8,7 @@ Datos (un archivo por elemento, con referencias cruzadas por id "categoria/slug"
   data/portal/items/<cat>/<slug>.json  un lugar (campo, restaurante...)
   data/portal/rankings/<cat>.json      orden del ranking (lista de ids)
   data/portal/planes/<slug>.json       un plan completo; sus pasos apuntan a ítems por id
+  data/portal/fotos-cerca.json         fotos de los sitios sin ficha que salen en "Lo mejor cerca" (img/portal/cerca/)
   data/portal/aeropuertos.json         aeropuertos con coordenadas ("Lo mejor cerca" se calcula con ellas)
 Las coordenadas se obtienen con scripts/portal/geocode.py; "Lo mejor cerca" (hotel, restaurante, golf, aeropuerto)
 se calcula por distancia a partir de ellas, salvo que el ítem lo fije a mano en "cerca".
@@ -1320,6 +1321,7 @@ def viaje_datos(it):
 
 
 AIRPORTS = load('aeropuertos.json')['aeropuertos']
+FOTOS_CERCA = load('fotos-cerca.json')  # nombre -> foto de los sitios sin ficha que salen en «Lo mejor cerca»
 MICHELIN = [r for r in (load('michelin/guia-2027.json')['restaurantes'] if exists('michelin/guia-2027.json') else [])
             if r.get('coordenadas') and not r.get('ref')]  # los que ya son ítems del ranking salen como ítem
 LLAVES = [r for r in (load('michelin/llaves-2026.json')['hoteles'] if exists('michelin/llaves-2026.json') else [])
@@ -1369,7 +1371,7 @@ def nearest(item, tipo):
     if not best or (tipo != 'aeropuerto' and best[0] > MAX_KM) or (tipo == 'aeropuerto' and drive_min(best[0]) > 150):
         return None
     name = tr(best[1]) if tipo == 'aeropuerto' else best[1]
-    out = dict(tipo=tipo, nombre=name, ref=best[2], min=drive_min(best[0]), geo=coords(best[4]))
+    out = dict(tipo=tipo, nombre=name, clave=best[1], ref=best[2], min=drive_min(best[0]), geo=coords(best[4]))
     mismo = best[1].lower() in item['nombre'].lower() or item['nombre'].lower() in best[1].lower()
     if best[0] < 0.3 and mismo and tipo in ('restaurante', 'hotel'):
         out['nota'] = ui('near.same')
@@ -1379,8 +1381,13 @@ def nearest(item, tipo):
     return out
 
 
+def sin_foto(name):
+    """Inicial del sitio para el recuadro cuando no hay foto en fotos-cerca.json."""
+    return f'<span class="ini" aria-hidden="true">{e(name[:1].upper())}</span>'
+
+
 def near_tiles(cat, item):
-    return ''.join(f'<a href="{href or "#"}"><span class="sq">{img}</span><span class="k">{e(name)}</span><span class="t">{e(tt)}</span></a>'
+    return ''.join(f'<a href="{href or "#"}"><span class="sq">{img or sin_foto(name)}</span><span class="k">{e(name)}</span><span class="t">{e(tt)}</span></a>'
                    for name_l, name, href, img, tt in near_entries(cat, item))
 
 
@@ -1405,6 +1412,9 @@ def near_entries(cat, item):
                     entry = dict(entry, min=drive_min(haversine_km(coords(item), coords(ref_item))))
             else:
                 name = entry.get('nombre')
+                foto = FOTOS_CERCA.get(entry.get('clave') or name)
+                if foto:
+                    img = photo_img({'nombre': name, 'lugar': '', 'foto_real': foto}, alt='', small=True)
         if name:
             detail = entry.get('nota') or (ui('near.min', n=entry['min']) if entry.get('min') else '')
             out.append((name_l, name, href, img, f'{name_l} · {detail}' if detail else name_l))

@@ -1,0 +1,750 @@
+{
+  "7Pines Resort Ibiza": {
+    "archivo": "/img/portal/cerca/7pines-resort-ibiza.jpg",
+    "autor": "7Pines Resort Ibiza",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://7pines.com/en"
+  },
+  "ARREA!": {
+    "archivo": "/img/portal/cerca/arrea.jpg",
+    "autor": "ARREA!",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://arrea.eus/"
+  },
+  "Ababol": {
+    "archivo": "/img/portal/cerca/ababol.jpg",
+    "autor": "Ababol",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://restauranteababol.es/"
+  },
+  "Aeropuerto de A Coruña": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-a-coruna.jpg",
+    "autor": "Bene Riobó",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeroporto_A_Coru%C3%B1a.jpg",
+    "titulo": "File:Aeroporto A Coruña.jpg"
+  },
+  "Aeropuerto de Alicante-Elche": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-alicante-elche.jpg",
+    "autor": "Dr RdL",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Terminal-1-Aeropuerto-Alicante.JPG",
+    "titulo": "File:Terminal-1-Aeropuerto-Alicante.JPG"
+  },
+  "Aeropuerto de Asturias": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-asturias.jpg",
+    "autor": "Ordenalfabetix",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeropuerto_20.11.21.jpg",
+    "titulo": "File:Aeropuerto 20.11.21.jpg"
+  },
+  "Aeropuerto de Badajoz": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-badajoz.jpg",
+    "autor": "JulioCorrales",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:AeropuertBadajoz.JPG",
+    "titulo": "File:AeropuertBadajoz.JPG"
+  },
+  "Aeropuerto de Barcelona-El Prat": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-barcelona-el-prat.jpg",
+    "autor": "Aitor Agirregabiria",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:T1_Prat_Aitor_Agirregabiria.jpg",
+    "titulo": "File:T1 Prat Aitor Agirregabiria.jpg"
+  },
+  "Aeropuerto de Bilbao": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-bilbao.jpg",
+    "autor": "Basotxerri",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Bilbao_Loiu_01.jpg",
+    "titulo": "File:Aeropuerto Bilbao Loiu 01.jpg"
+  },
+  "Aeropuerto de Castellón": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-castellon.jpg",
+    "autor": "Sanbec",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Terminal_aeropuerto_Castell%C3%B3n.JPG",
+    "titulo": "File:Terminal aeropuerto Castellón.JPG"
+  },
+  "Aeropuerto de Gibraltar": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-gibraltar.jpg",
+    "autor": "Romazur",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gibraltar_Airport_New_Terminal.jpg",
+    "titulo": "File:Gibraltar Airport New Terminal.jpg"
+  },
+  "Aeropuerto de Girona-Costa Brava": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-girona-costa-brava.jpg",
+    "autor": "Grobuonis",
+    "licencia": "Public domain",
+    "licencia_url": "",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Girona_airport.jpg",
+    "titulo": "File:Girona airport.jpg"
+  },
+  "Aeropuerto de Ibiza": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-ibiza.jpg",
+    "autor": "serge Ottaviani",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ibiza_Airport_-_la_tour_de_contr%C3%B4le.JPG",
+    "titulo": "File:Ibiza Airport - la tour de contrôle.JPG"
+  },
+  "Aeropuerto de Jerez": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-jerez.jpg",
+    "autor": "Wafry",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Jerez_Airport_back.JPG",
+    "titulo": "File:Jerez Airport back.JPG"
+  },
+  "Aeropuerto de Logroño-Agoncillo": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-logrono-agoncillo.jpg",
+    "autor": "Jynus",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Logro%C3%B1o-Agoncillo_exterior_edit.jpg",
+    "titulo": "File:Aeropuerto de Logroño-Agoncillo exterior edit.jpg"
+  },
+  "Aeropuerto de Madrid-Barajas": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-madrid-barajas.jpg",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Terminal_4_del_aeropuerto_de_Madrid-Barajas,_Espa%C3%B1a,_2013-01-09,_DD_01.jpg",
+    "titulo": "File:Terminal 4 del aeropuerto de Madrid-Barajas, España, 2013-01-09, DD 01.jpg"
+  },
+  "Aeropuerto de Menorca": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-menorca.jpg",
+    "autor": "Hugh Llewelyn",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Menorca_Airport_(7336476996).jpg",
+    "titulo": "File:Menorca Airport (7336476996).jpg"
+  },
+  "Aeropuerto de Málaga": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-malaga.jpg",
+    "autor": "Terry Wha",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Malaga_aeropuerto.jpg",
+    "titulo": "File:Malaga aeropuerto.jpg"
+  },
+  "Aeropuerto de Palma": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-palma.jpg",
+    "autor": "Wusel007",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Palma_de_Mallorca_Airport_Terminal_C_Outside.JPG",
+    "titulo": "File:Palma de Mallorca Airport Terminal C Outside.JPG"
+  },
+  "Aeropuerto de Reus": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-reus.jpg",
+    "autor": "Johnny19w",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:REU_exterior.jpg",
+    "titulo": "File:REU exterior.jpg"
+  },
+  "Aeropuerto de San Sebastián": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-san-sebastian.jpg",
+    "autor": "Mikel Arrazola",
+    "licencia": "CC BY 3.0 es",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0/es/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Txingudi_badia.jpg",
+    "titulo": "File:Txingudi badia.jpg"
+  },
+  "Aeropuerto de Santander": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-santander.jpg",
+    "autor": "Emilio Gómez Fernández",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Santander_Airport.jpg",
+    "titulo": "File:Santander Airport.jpg"
+  },
+  "Aeropuerto de Santiago de Compostela": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-santiago-de-compostela.jpg",
+    "autor": "Nikoxpress",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Santiago_de_Compostela.jpg",
+    "titulo": "File:Aeropuerto de Santiago de Compostela.jpg"
+  },
+  "Aeropuerto de Sevilla": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-sevilla.jpg",
+    "autor": "Marostegui",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Sevilla_desde_el_aire.jpg",
+    "titulo": "File:Aeropuerto de Sevilla desde el aire.jpg"
+  },
+  "Aeropuerto de Tenerife Sur": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-tenerife-sur.jpg",
+    "autor": "Ad Meskens You are free to use this picture for any purpose as long as you credi",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Airport_Tenerife_Sur_05.jpg",
+    "titulo": "File:Airport Tenerife Sur 05.jpg"
+  },
+  "Aeropuerto de Valencia": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-valencia.jpg",
+    "autor": "א (Aleph)",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Valencia_Airport_Terminal.jpg",
+    "titulo": "File:Valencia Airport Terminal.jpg"
+  },
+  "Aeropuerto de Valladolid": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-valladolid.jpg",
+    "autor": "Jorge Franganillo",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Valladolid_(54316573555).jpg",
+    "titulo": "File:Aeropuerto de Valladolid (54316573555).jpg"
+  },
+  "Aeropuerto de Vitoria": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-vitoria.jpg",
+    "autor": "Zarateman",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Asteguieta_-_Vista_del_Aeropuerto_de_Foronda.jpg",
+    "titulo": "File:Asteguieta - Vista del Aeropuerto de Foronda.jpg"
+  },
+  "Aeropuerto de Zaragoza": {
+    "archivo": "/img/portal/cerca/aeropuerto-de-zaragoza.jpg",
+    "autor": "Jzh2074",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Zaragoza_2_(cropped).jpg",
+    "titulo": "File:Aeropuerto de Zaragoza 2 (cropped).jpg"
+  },
+  "Ajonegro": {
+    "archivo": "/img/portal/cerca/ajonegro.jpg",
+    "autor": "Ajonegro",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://restauranteajonegro.es/"
+  },
+  "Akelarre": {
+    "archivo": "/img/portal/restaurantes/akelarre.jpg",
+    "autor": "Akelarre",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://akelarre.net/"
+  },
+  "Ambivium": {
+    "archivo": "/img/portal/cerca/ambivium.jpg",
+    "autor": "Ambivium",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.restauranteambivium.com/"
+  },
+  "Ancestral": {
+    "archivo": "/img/portal/cerca/ancestral.jpg",
+    "autor": "Ancestral",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://ancestralrestaurante.com/"
+  },
+  "Andreu Genestra": {
+    "archivo": "/img/portal/cerca/andreu-genestra.jpg",
+    "autor": "Andreu Genestra",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://andreugenestra.com/"
+  },
+  "Aquiara": {
+    "archivo": "/img/portal/cerca/aquiara.jpg",
+    "autor": "Aquiara",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://annuahotels.com/en/boutique-hotels-menorca/morvedra-nou/aquiara-by-jose-maria-borras"
+  },
+  "Atrio": {
+    "archivo": "/img/portal/restaurantes/atrio.jpg",
+    "autor": "Atrio Restaurante Hotel",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://atriocaceres.com/restaurante/"
+  },
+  "Bahia del Duque": {
+    "archivo": "/img/portal/cerca/bahia-del-duque.jpg",
+    "autor": "Bahia del Duque",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://thetaishotels.com/en/bahia-del-duque/"
+  },
+  "Bo.TiC": {
+    "archivo": "/img/portal/cerca/bo-tic.jpg",
+    "autor": "Bo.TiC",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://bo-tic.com/ca/"
+  },
+  "Boutique Hotel Posada Terra Santa": {
+    "archivo": "/img/portal/cerca/boutique-hotel-posada-terra-santa.jpg",
+    "autor": "Boutique Hotel Posada Terra Santa",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://hiddenhotels.com/posada-terra-santa/"
+  },
+  "Brula": {
+    "archivo": "/img/portal/restaurantes/brula.jpg",
+    "autor": "Brula",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://brulaibiza.com/"
+  },
+  "Cabaña Buenavista": {
+    "archivo": "/img/portal/cerca/cabana-buenavista.jpg",
+    "autor": "Cabaña Buenavista",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://restaurantecabanabuenavista.com/"
+  },
+  "Can Alberti 1740 Hotel Boutique": {
+    "archivo": "/img/portal/cerca/can-alberti-1740-hotel-boutique.jpg",
+    "autor": "Can Alberti 1740 Hotel Boutique",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.hotelcanalberti.com:443/es/"
+  },
+  "Can Bordoy Grand House & Garden": {
+    "archivo": "/img/portal/cerca/can-bordoy-grand-house-garden.jpg",
+    "autor": "Can Bordoy Grand House & Garden",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.canbordoy.com/"
+  },
+  "Can Bosch": {
+    "archivo": "/img/portal/cerca/can-bosch.jpg",
+    "autor": "Can Bosch",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://canbosch.com/galeria-plats/"
+  },
+  "Cap Vermell Grand Hotel": {
+    "archivo": "/img/portal/cerca/cap-vermell-grand-hotel.jpg",
+    "autor": "Cap Vermell Grand Hotel",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://capvermellgrandhotel.com/"
+  },
+  "Caro Hotel": {
+    "archivo": "/img/portal/cerca/caro-hotel.jpg",
+    "autor": "Caro Hotel",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.carohotel.com/"
+  },
+  "Casa Beatnik Country House": {
+    "archivo": "/img/portal/cerca/casa-beatnik-country-house.jpg",
+    "autor": "Casa Beatnik Country House",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.casabeatnik.com/"
+  },
+  "Casa Marcelo": {
+    "archivo": "/img/portal/cerca/casa-marcelo.jpg",
+    "autor": "Casa Marcelo",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://casamarcelo.net/es/espacios"
+  },
+  "Castell Perelada": {
+    "archivo": "/img/portal/bodegas/perelada.jpg",
+    "autor": "Gordito1869",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Castell_de_Peralada_20.JPG",
+    "titulo": "File:Castell de Peralada 20.JPG"
+  },
+  "Castell Son Claret": {
+    "archivo": "/img/portal/cerca/castell-son-claret.jpg",
+    "autor": "Castell Son Claret",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.castellsonclaret.com/"
+  },
+  "Cañabota": {
+    "archivo": "/img/portal/cerca/canabota.jpg",
+    "autor": "Cañabota",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://canabota.es/"
+  },
+  "CoolRooms Palacio Villapanés": {
+    "archivo": "/img/portal/cerca/coolrooms-palacio-villapanes.jpg",
+    "autor": "CoolRooms Palacio Villapanés",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://coolrooms.com/palaciovillapanes/en/"
+  },
+  "DINS Santi Taura": {
+    "archivo": "/img/portal/cerca/dins-santi-taura.jpg",
+    "autor": "DINS Santi Taura",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "http://www.grupsantitaura.com/es/dins-santitaura/"
+  },
+  "Eclectic": {
+    "archivo": "/img/portal/cerca/eclectic.jpg",
+    "autor": "Eclectic",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.eclecticrestaurante.com/"
+  },
+  "El Molino de Alcuneza": {
+    "archivo": "/img/portal/alojamientos-historicos/molino-de-alcuneza.jpg",
+    "autor": "Molino de Alcuneza",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.molinodealcuneza.com/"
+  },
+  "El Xato": {
+    "archivo": "/img/portal/cerca/el-xato.jpg",
+    "autor": "El Xato",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://elxato.com/"
+  },
+  "Els Casals": {
+    "archivo": "/img/portal/cerca/els-casals.jpg",
+    "autor": "Els Casals",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://elscasals.cat/"
+  },
+  "Emporium": {
+    "archivo": "/img/portal/cerca/emporium.jpg",
+    "autor": "Emporium",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.emporiumhotel.com/"
+  },
+  "Es Fum": {
+    "archivo": "/img/portal/cerca/es-fum.jpg",
+    "autor": "Es Fum",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.restaurant-esfum.com/"
+  },
+  "Estragón": {
+    "archivo": "/img/portal/cerca/estragon.jpg",
+    "autor": "Estragón",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://estragonibiza.com/"
+  },
+  "Fairmont La Hacienda Costa del Sol": {
+    "archivo": "/img/portal/cerca/fairmont-la-hacienda-costa-del-sol.jpg",
+    "autor": "Fairmont La Hacienda Costa del Sol",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.fairmont.com/en/hotels/san-roque/fairmont-la-hacienda-costa-del-sol.html"
+  },
+  "Finca Cortesín": {
+    "archivo": "/img/portal/cerca/finca-cortesin.jpg",
+    "autor": "Finca Cortesín",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://fincacortesin.com/"
+  },
+  "Finca La Donaira": {
+    "archivo": "/img/portal/cerca/finca-la-donaira.jpg",
+    "autor": "Finca La Donaira",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.ladonaira.com/"
+  },
+  "Finca Serena Mallorca": {
+    "archivo": "/img/portal/cerca/finca-serena-mallorca.jpg",
+    "autor": "Finca Serena Mallorca",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.unicohotels.com/en/finca-serena-mallorca/"
+  },
+  "Finca Victoria Hotel & Spa": {
+    "archivo": "/img/portal/cerca/finca-victoria-hotel-spa.jpg",
+    "autor": "Finca Victoria Hotel & Spa",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://hotelfincavictoria.com/es/begur/hotel-finca-victoria"
+  },
+  "Fraula": {
+    "archivo": "/img/portal/cerca/fraula.jpg",
+    "autor": "Fraula Restaurante",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://fraula.es/"
+  },
+  "Helguera Palacio Boutique & Antique": {
+    "archivo": "/img/portal/alojamientos-historicos/helguera-palacio.jpg",
+    "autor": "Helguera Palacio Boutique & Antique",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://palaciohelguera.com/en/"
+  },
+  "Hospes Palacio Del Bailio": {
+    "archivo": "/img/portal/cerca/hospes-palacio-del-bailio.jpg",
+    "autor": "Design Hotels",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.designhotels.com/hotels/spain/cordoba/hospes-palacio-del-bailio/"
+  },
+  "Hotel Maria Cristina": {
+    "archivo": "/img/portal/cerca/hotel-maria-cristina.jpg",
+    "autor": "San Sebastián Turismoa",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://sansebastianturismoa.eus/establecimientos/hotel-maria-cristina/"
+  },
+  "Hotel Marques de Riscal, a Luxury Collection Hotel": {
+    "archivo": "/img/portal/cerca/hotel-marques-de-riscal-a-luxury-collection-hotel.jpg",
+    "autor": "Marqués de Riscal",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.marquesderiscal.com/hotel-marques-de-riscal"
+  },
+  "Hotel Peralada Wine Spa & Golf": {
+    "archivo": "/img/portal/cerca/hotel-peralada-wine-spa-golf.jpg",
+    "autor": "Hotel Peralada Wine Spa & Golf",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.hotelperalada.com/es"
+  },
+  "Hotel Santa María Briones": {
+    "archivo": "/img/portal/cerca/hotel-santa-maria-briones.jpg",
+    "autor": "Hotel Santa María Briones",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://santamariabriones.com/"
+  },
+  "L'Antic Molí": {
+    "archivo": "/img/portal/cerca/l-antic-moli.jpg",
+    "autor": "L'Antic Molí",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://anticmoli.com/"
+  },
+  "La Zambra Resort": {
+    "archivo": "/img/portal/cerca/la-zambra-resort.jpg",
+    "autor": "La Zambra Resort",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://lazambrahotel.com/"
+  },
+  "Lasala Plaza Hotel": {
+    "archivo": "/img/portal/cerca/lasala-plaza-hotel.jpg",
+    "autor": "Lasala Plaza Hotel",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.lasalaplazahotel.com/"
+  },
+  "M.B": {
+    "archivo": "/img/portal/cerca/m-b.jpg",
+    "autor": "M.B",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.mb-tenerife.com/es"
+  },
+  "Maca de Castro": {
+    "archivo": "/img/portal/cerca/maca-de-castro.jpg",
+    "autor": "Maca de Castro",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://macadecastro.com/"
+  },
+  "Mandarin Oriental Punta Negra, Mallorca": {
+    "archivo": "/img/portal/cerca/mandarin-oriental-punta-negra-mallorca.jpg",
+    "autor": "Mandarin Oriental Punta Negra, Mallorca",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.mandarinoriental.com/en/mallorca/punta-negra"
+  },
+  "Marc Fosh": {
+    "archivo": "/img/portal/cerca/marc-fosh.jpg",
+    "autor": "Marc Fosh",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.marcfosh.com/"
+  },
+  "Mas de Torrent": {
+    "archivo": "/img/portal/alojamientos-historicos/mas-de-torrent.jpg",
+    "autor": "Único Hotels",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.unicohotels.com/"
+  },
+  "Mesón Sabor Andaluz": {
+    "archivo": "/img/portal/cerca/meson-sabor-andaluz.jpg",
+    "autor": "Mesón Sabor Andaluz",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://mesonsaborandaluz.com/"
+  },
+  "Nobis Hotel Palma": {
+    "archivo": "/img/portal/cerca/nobis-hotel-palma.jpg",
+    "autor": "Nobis Hotel Palma",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.designhotels.com/hotels/spain/mallorca/palma/nobis-hotel-palma/"
+  },
+  "Nublo": {
+    "archivo": "/img/portal/cerca/nublo.jpg",
+    "autor": "Nublo",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.nublorestaurant.com/"
+  },
+  "Palacio de Los Angeles": {
+    "archivo": "/img/portal/cerca/palacio-de-los-angeles.jpg",
+    "autor": "Palacio de Los Angeles",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://palaciodelosangeles.com/es/haro/hotel-palacio-angeles"
+  },
+  "Palacio de Luces": {
+    "archivo": "/img/portal/cerca/palacio-de-luces.jpg",
+    "autor": "Palacio de Luces",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.unicohotels.com/en/palacio-de-luces/"
+  },
+  "Parador de El Saler": {
+    "archivo": "/img/portal/cerca/parador-de-el-saler.jpg",
+    "autor": "Parador de El Saler",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://paradores.es/es/parador-de-el-saler"
+  },
+  "Petunia Ibiza, Beaumier Hotel": {
+    "archivo": "/img/portal/cerca/petunia-ibiza-beaumier-hotel.jpg",
+    "autor": "Petunia Ibiza, Beaumier Hotel",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.beaumier.com/en/properties/petunia/"
+  },
+  "Puente Romano Beach Resort": {
+    "archivo": "/img/portal/cerca/puente-romano-beach-resort.jpg",
+    "autor": "Puente Romano Beach Resort",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.puenteromano.com/"
+  },
+  "Quatre Molins": {
+    "archivo": "/img/portal/cerca/quatre-molins.jpg",
+    "autor": "Quatre Molins",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://quatremolins.com/"
+  },
+  "Refectorio": {
+    "archivo": "/img/portal/cerca/refectorio.jpg",
+    "autor": "Refectorio",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://abadia-retuerta.com/gastronomia/"
+  },
+  "Ricard Camarena": {
+    "archivo": "/img/portal/cerca/ricard-camarena.jpg",
+    "autor": "Ricard Camarena",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://ricardcamarena.com/"
+  },
+  "Room Mate Helen Berger": {
+    "archivo": "/img/portal/cerca/room-mate-helen-berger.jpg",
+    "autor": "Room Mate Helen Berger",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://room-matehotels.com/gb/hotel-helen-berger-centre-valencia/"
+  },
+  "Rosewood Villa Magna": {
+    "archivo": "/img/portal/cerca/rosewood-villa-magna.jpg",
+    "autor": "Rosewood Villa Magna",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.rosewoodhotels.com/en/villa-magna"
+  },
+  "Sa Clastra": {
+    "archivo": "/img/portal/cerca/sa-clastra.jpg",
+    "autor": "Sa Clastra",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.castellsonclaret.com/en/gastronomy/best-restaurants-in-mallorca-castell-son-claret"
+  },
+  "Simposio": {
+    "archivo": "/img/portal/cerca/simposio.jpg",
+    "autor": "Visit Valencia",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.visitvalencia.com/que-hacer-valencia/gastronomia/restaurantes-valencia/simposio"
+  },
+  "Six Senses Ibiza": {
+    "archivo": "/img/portal/cerca/six-senses-ibiza.jpg",
+    "autor": "Six Senses Ibiza",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/"
+  },
+  "Taste 1973": {
+    "archivo": "/img/portal/cerca/taste-1973.jpg",
+    "autor": "Taste 1973",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.europe-hotels.org/villa-cortes/taste-1973/"
+  },
+  "The Artist Grand Hotel of Art": {
+    "archivo": "/img/portal/cerca/the-artist-grand-hotel-of-art.jpg",
+    "autor": "The Artist Grand Hotel of Art",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://hoteltheartist.com/"
+  },
+  "The Ritz-Carlton, Abama": {
+    "archivo": "/img/portal/cerca/the-ritz-carlton-abama.jpg",
+    "autor": "The Ritz-Carlton, Abama",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.ritzcarlton.com/en/hotels/tfsrz-the-ritz-carlton-abama/dining/"
+  },
+  "The St. Regis Mardavall Mallorca Resort": {
+    "archivo": "/img/portal/cerca/the-st-regis-mardavall-mallorca-resort.jpg",
+    "autor": "The St. Regis Mardavall Mallorca Resort",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.restaurant-esfum.com/"
+  },
+  "Unic": {
+    "archivo": "/img/portal/restaurantes/unic.jpg",
+    "autor": "Unic",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.unicrestaurantibiza.com/"
+  },
+  "VIVOOD Landscape Hotel & Spa": {
+    "archivo": "/img/portal/cerca/vivood-landscape-hotel-spa.jpg",
+    "autor": "VIVOOD Landscape Hotel & Spa",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://vivood.com/"
+  },
+  "Villa Retiro": {
+    "archivo": "/img/portal/cerca/villa-retiro.jpg",
+    "autor": "Villa Retiro",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://hotelvillaretiro.com/restaurante/"
+  }
+}
