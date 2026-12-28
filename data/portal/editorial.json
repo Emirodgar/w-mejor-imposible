@@ -17,6 +17,13 @@
       "no_ideal": "¿Cuándo no es {n} la mejor elección?",
       "epoca": "¿Cuál es la mejor época para ir a {n}?",
       "alternativas": "¿Qué alternativas parecidas hay a {n}?"
+    },
+    "spa": {
+      "para_quien": "¿Para quién es especialmente recomendable {n}?",
+      "diferencia": "¿Qué diferencia a {n} de otros spas de lujo?",
+      "no_ideal": "¿Cuándo no es {n} la mejor elección?",
+      "epoca": "¿Cuál es la mejor época para ir a {n}?",
+      "alternativas": "¿Qué alternativas parecidas hay a {n}?"
     }
   }
 }

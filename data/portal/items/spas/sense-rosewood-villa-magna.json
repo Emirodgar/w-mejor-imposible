@@ -108,5 +108,151 @@
         "https://www.mrandmrssmith.com/luxury-hotels/rosewood-villa-magna"
       ]
     }
+  ],
+  "web_oficial": "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa",
+  "atributos": {
+    "precio_acceso": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_masaje": {
+      "valor": {
+        "desde": 195
+      },
+      "detalle": {
+        "es": "Aromaterapia y respiración, 60 minutos; 280 € si dura 90. El masaje de firma cuesta desde 230 €."
+      },
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa/treatment-menu",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con un tratamiento reservado y según disponibilidad."
+      },
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 18,
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "Todos los días, de 9:00 a 21:00."
+      },
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "si",
+      "detalle": {
+        "es": "Sauna finlandesa, ducha sensorial y jacuzzi."
+      },
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "detalle": {
+        "es": "Ritual de hammam de 60 minutos por 225 €; versión de 30 minutos por 110 €."
+      },
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "si",
+      "detalle": {
+        "es": "Masaje de 60 minutos y 90 minutos en la zona de hidroterapia, desde 480 €."
+      },
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa/treatment-menu",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cosmetica": {
+      "valor": {
+        "es": "La Prairie, EviDenS de Beauté y Claudia Di Paolo."
+      },
+      "fuente": "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa/treatment-menu",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para adultos que quieren un tratamiento concreto en el centro de Madrid, sobre todo un hammam o un facial de alta cosmética."
+      },
+      "diferencia": {
+        "es": "Publica la carta completa con precios y ofrece un ritual de hammam propio, de 30 o 60 minutos. Trabaja con La Prairie, EviDenS de Beauté y Claudia Di Paolo."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca solo un pase de día: quien no se aloja necesita reservar un tratamiento."
+        },
+        {
+          "es": "Si se quiere nadar: la web no menciona piscina."
+        },
+        {
+          "es": "Con menores: el acceso es para mayores de 18 años."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "spas/the-beauty-concept-spa-mandarin-oriental-ritz",
+          "motivo": {
+            "es": "También en el centro de Madrid, con piscina cubierta climatizada; el masaje de una hora parte de 200 €."
+          }
+        },
+        {
+          "ref": "spas/spa-mandarin-oriental-barcelona",
+          "motivo": {
+            "es": "En Barcelona, con piscina cubierta de 12 metros y masajes de 90 minutos desde 210 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.rosewoodhotels.com/en/villa-magna/wellness",
+        "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa/treatment-menu"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí, pero solo si se reserva antes un tratamiento, y según disponibilidad."
+      },
+      "reserva": {
+        "es": "Por teléfono o por correo con el spa, o en la web del hotel."
+      },
+      "antelacion": {
+        "es": "Todos los tratamientos se reservan por adelantado; la web no fija un plazo."
+      },
+      "condiciones": {
+        "es": "Mayores de 18 años. Se pide tarjeta de crédito y llegar entre 20 y 30 minutos antes. Se puede cancelar hasta 12 horas antes, o 2 horas si la reserva es para el mismo día; después se cobra el 100 %."
+      },
+      "telefono": "+34 91 587 1980",
+      "email": "villamagna.sensespa@rosewoodhotels.com",
+      "url_reserva": "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa",
+      "fuentes": [
+        "https://www.rosewoodhotels.com/en/villa-magna/faq",
+        "https://www.rosewoodhotels.com/en/villa-magna/wellness/spa/treatment-menu"
+      ]
+    }
   ]
 }

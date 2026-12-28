@@ -112,5 +112,93 @@
         "https://shawellness.com/en/programs-packs/"
       ]
     }
+  ],
+  "web_oficial": "https://shawellness.com/es/localizaciones/sha-espana/",
+  "atributos": {
+    "precio_programa": {
+      "valor": {
+        "desde": 2800
+      },
+      "detalle": {
+        "es": "Rebalance & Energize, 4 noches, por persona. Según la ficha del programa, el alojamiento se paga aparte."
+      },
+      "fuente": "https://shawellness.com/es/rebalance-and-energize/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 12,
+      "detalle": {
+        "es": "Los menores de 12 años no pueden usar las zonas comunes, como piscinas, gimnasio y circuito de hidroterapia. La dirección puede hacer excepciones."
+      },
+      "fuente": "https://shawellness.com/es/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien quiere una estancia de salud con seguimiento médico, no un masaje suelto."
+      },
+      "diferencia": {
+        "es": "Es una clínica de bienestar con alojamiento: los programas duran 4, 7, 10 o 14 noches, los dirigen médicos y empiezan con un diagnóstico. Las suites van de 70 a 120 m². Ganó el premio a mejor retiro de bienestar de España en los World Spa Awards 2026."
+      },
+      "no_ideal": [
+        {
+          "es": "Si solo se busca un tratamiento o un pase de día: la web solo publica programas de varias noches."
+        },
+        {
+          "es": "Con un presupuesto cerrado: el programa más corto parte de 2.800 € y su ficha avisa de que no incluye el alojamiento, mientras que la página general habla de tarifas por noche con todo incluido. Conviene pedir un presupuesto detallado."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "spas/six-senses-spa-ibiza",
+          "motivo": {
+            "es": "En Ibiza, con programas de sueño, detox o deporte de 3 a 7 noches y también tratamientos sueltos."
+          }
+        },
+        {
+          "ref": "spas/six-senses-spa-puente-romano",
+          "motivo": {
+            "es": "En Marbella, si basta con tratamientos sueltos y zona de aguas."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://shawellness.com/es/programas-y-packs/",
+        "https://shawellness.com/es/rebalance-and-energize/",
+        "https://shawellness.com/es/localizaciones/sha-espana/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "La web oficial solo publica programas de varias noches y no aclara si se puede ir sin alojarse. Hay que preguntarlo a su equipo."
+      },
+      "reserva": {
+        "es": "Con un asesor, por teléfono o por correo, o en la web oficial."
+      },
+      "condiciones": {
+        "es": "A partir de 12 años. La reserva se confirma con un depósito del 50 %. Se puede cancelar sin penalización hasta 14 días antes, salvo un 3 % de gastos; después se cobra la mitad de lo contratado. Las tarifas con descuento por reservar con antelación pueden no ser reembolsables."
+      },
+      "telefono": "+34 865 614 147",
+      "email": "reservations@shawellness.com",
+      "url_reserva": "https://shawellness.com/es/reserva-online/",
+      "fuentes": [
+        "https://shawellness.com/es/faqs/",
+        "https://shawellness.com/es/politica-de-cancelacion-y-confirmacion/",
+        "https://shawellness.com/es/contacto/"
+      ]
+    }
   ]
 }

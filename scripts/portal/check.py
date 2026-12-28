@@ -4,6 +4,7 @@
 Uso:  python scripts/portal/check.py
 Sale con código 1 si encuentra problemas.
 """
+import functools
 import json
 import os
 import re
@@ -153,6 +154,28 @@ def check_editorial():
     return out
 
 
+def check_acceso():
+    """Valida el bloque "acceso" («Cómo se accede») de las fichas."""
+    out = []
+    textos = set(build.AC['preguntas'])
+    for ref, it in build.ITEMS.items():
+        for n, ac in enumerate(it.get('acceso', [])):
+            tag = f'{ref}.acceso[{n}]'
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(ac.get('revisado', ''))):
+                out.append(f'{tag}: revisado {ac.get("revisado")!r} (AAAA-MM-DD)')
+            if not any(k in ac for k in textos):
+                out.append(f'{tag}: no responde a ninguna pregunta')
+            for k in textos & set(ac):
+                if not (isinstance(ac[k], dict) and ac[k].get('es')):
+                    out.append(f'{tag}.{k}: debe ser {{"es": ...}}')
+            if not ac.get('fuentes') or not all(str(x).startswith('http') for x in ac['fuentes']):
+                out.append(f'{tag}.fuentes: hace falta al menos una URL')
+            extra = set(ac) - textos - {'revisado', 'telefono', 'email', 'url_reserva', 'fuentes'}
+            if extra:
+                out.append(f'{tag}: campos desconocidos {sorted(extra)}')
+    return out
+
+
 def check_voces():
     """Valida el bloque "voces" («Lo cuenta quien lo conoce») de las fichas."""
     out = []
@@ -212,8 +235,16 @@ def check_agencias():
     return out
 
 
+@functools.lru_cache(maxsize=None)
+def ids_de(f):
+    """Ids de una página; en caché, porque muchas páginas enlazan a las mismas anclas."""
+    t = Page()
+    t.feed(open(f, encoding='utf-8').read())
+    return frozenset(t.ids)
+
+
 def main():
-    problems = check_atributos() + check_editorial() + check_voces() + check_agencias()
+    problems = check_atributos() + check_editorial() + check_acceso() + check_voces() + check_agencias()
     pages = {}
     for lang in build.PUBLISHED:
         for path in build.PAGE_PATHS:
@@ -260,9 +291,7 @@ def main():
             if target and '#' in link:
                 anchor = link.split('#')[1]
                 if anchor and os.path.exists(target) and target.endswith('.html') and target != f:
-                    t = Page()
-                    t.feed(open(target, encoding='utf-8').read())
-                    if anchor not in t.ids:
+                    if anchor not in ids_de(target):
                         problems.append(f'{name}: ancla inexistente {link}')
             if link.startswith('#') and len(link) > 1 and link[1:] not in p.ids:
                 problems.append(f'{name}: ancla interna inexistente {link}')

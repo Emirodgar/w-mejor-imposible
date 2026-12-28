@@ -109,5 +109,138 @@
         "https://wanderlog.com/place/details/2570497/pure-seven-spa--longevity"
       ]
     }
+  ],
+  "web_oficial": "https://7pines-ibiza.com/en/spa-wellness",
+  "atributos": {
+    "precio_acceso": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_masaje": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "si",
+      "detalle": {
+        "es": "El spa está abierto a huéspedes del hotel y a visitantes."
+      },
+      "fuente": "https://7pines-ibiza.com/en/spa-wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "Spa, de 10:00 a 21:00. Gimnasio, de 7:00 a 21:00."
+      },
+      "fuente": "https://7pines-ibiza.com/en/spa-wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cabinas": {
+      "valor": 6,
+      "detalle": {
+        "es": "Una de ellas es una suite para parejas."
+      },
+      "fuente": "https://7pines-ibiza.com/en/spa-wellness/facilities",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "superficie": {
+      "valor": 1500,
+      "fuente": "https://7pines-ibiza.com/en/spa-wellness/facilities",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "si",
+      "detalle": {
+        "es": "Dos saunas, cueva de hielo y duchas."
+      },
+      "fuente": "https://7pines-ibiza.com/en/spa-wellness/facilities",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "fuente": "https://7pines-ibiza.com/en/spa-wellness/facilities",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "si",
+      "detalle": {
+        "es": "Suite para parejas."
+      },
+      "fuente": "https://7pines-ibiza.com/en/spa-wellness/facilities",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien está en Ibiza y quiere un spa amplio en la costa oeste sin tener que alojarse en el hotel."
+      },
+      "diferencia": {
+        "es": "Tiene 1.500 m², seis cabinas y un circuito con dos saunas, baño de vapor y cueva de hielo. Añade una cámara de crioterapia y diagnósticos con la firma Longevity."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca una piscina cubierta: la web no menciona ninguna."
+        },
+        {
+          "es": "Si se quiere comparar precios: la web no publica los de los tratamientos."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "spas/six-senses-spa-ibiza",
+          "motivo": {
+            "es": "En el norte de la isla, con carta de precios publicada y admisión de no alojados según disponibilidad; abre de abril a octubre."
+          }
+        },
+        {
+          "ref": "spas/six-senses-spa-puente-romano",
+          "motivo": {
+            "es": "En Marbella, con precio publicado para usar la zona de aguas sin tratamiento."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://7pines-ibiza.com/en/spa-wellness",
+        "https://7pines-ibiza.com/en/spa-wellness/facilities"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. El spa admite a visitantes, además de a los huéspedes del hotel."
+      },
+      "reserva": {
+        "es": "Por correo, por teléfono o con el formulario de la página de tratamientos."
+      },
+      "condiciones": {
+        "es": "El pase de día que publica el hotel, desde 120 €, es de piscina y tumbona: incluye 100 € para consumir y un 15 % de descuento en masajes, pero no el circuito del spa. Hay que reservarlo."
+      },
+      "telefono": "+34 971 596 557",
+      "email": "spa.ibiza@7pines.com",
+      "url_reserva": "https://7pines-ibiza.com/en/spa-wellness/treatments",
+      "fuentes": [
+        "https://7pines-ibiza.com/en/spa-wellness",
+        "https://7pines-ibiza.com/en/day-pass",
+        "https://7pines-ibiza.com/en/spa-wellness/treatments"
+      ]
+    }
   ]
 }

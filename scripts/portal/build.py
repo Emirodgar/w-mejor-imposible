@@ -620,6 +620,36 @@ def ed_block(it):
     return html_, qa, fuentes
 
 
+AC = load('acceso.json')  # bloque «Cómo se accede» de las fichas (solo en español)
+
+
+def acceso_block(it):
+    """Sección «Cómo se accede»: quién puede ir, cómo se reserva, con cuánta antelación y con qué condiciones.
+    Lista acumulativa de lecturas fechadas en `acceso`; se publica la más reciente. Solo en español.
+    Devuelve (html, [(pregunta, respuesta)], fuentes)."""
+    if LANG != 'es' or not it.get('acceso'):
+        return '', [], []
+    ac, name = max(it['acceso'], key=lambda x: x['revisado']), it['nombre']
+    preguntas = {**AC['preguntas'], **AC['grupos'].get(ATR['categorias'].get(it['categoria']), {})}
+    html_, qa = '', []
+    for k, q in preguntas.items():
+        if ac.get(k):
+            html_ += f'\n        <h3>{e(q.format(n=name))}</h3>\n        <p>{e(t(ac[k]))}</p>'
+            qa.append((q.format(n=name), t(ac[k])))
+    con = []
+    if ac.get('telefono'):
+        con.append(f'<a href="tel:{e(ac["telefono"].replace(" ", ""))}">{e(ac["telefono"])}</a>')
+    if ac.get('email'):
+        con.append(f'<a href="mailto:{e(ac["email"])}">{e(ac["email"])}</a>')
+    if ac.get('url_reserva'):
+        con.append(f'<a href="{e(ac["url_reserva"])}" rel="noopener">{e(AC["reservar"])}</a>')
+    if con:
+        html_ += f'\n        <p>{e(AC["contacto"])} {" · ".join(con)}</p>'
+    pie = pie_fuentes([{'fuente': f_, 'verificacion': 'publica', 'fecha': ac['revisado']} for f_ in ac['fuentes']], ATR['textos']['metodo'])
+    return (f'\n    <section class="wrap prose dat" id="acceso">\n        <h2>{e(AC["titulo"])}</h2>{html_}\n        {pie}\n    </section>',
+            qa, ac['fuentes'])
+
+
 VO = load('voces.json')  # bloque «Lo cuenta quien lo conoce» de las fichas (solo en español)
 
 
@@ -1539,7 +1569,7 @@ def build_rank(slug):
                   if slug == 'motor' else
                   f'\n        <p class="hero-link"><a href="{u("/ranking/compras-de-lujo/tiendas/")}">{e(ui("rank.shops_link"))}</a></p>'
                   if slug == 'compras-de-lujo' else '')
-    if LANG == 'es' and slug in ATR['categorias'] and LISTAS_PUB:
+    if LANG == 'es' and any(x['grupo'] == ATR['categorias'].get(slug) for x in LISTAS_PUB):
         extra_link += f'\n        <p class="hero-link"><a href="{u("/listas/")}">{e(LISTAS["textos"]["titulo"])}</a></p>'
     crumb = [(ui('crumb.home'), u(HOME)), (ui('crumb.rankings'), u(HOME) + '#rankings'), (short, None)]
     schema = CAT_SCHEMA.get(slug) or SCHEMA_OF.get(slug, 'Place')
@@ -2051,6 +2081,13 @@ def build_item(ref):
         faq_ld["mainEntity"] = faq_ld["mainEntity"][:n_] + [
             {"@type": "Question", "name": ag_qa[0], "acceptedAnswer": {"@type": "Answer", "text": ag_qa[1]}}
         ] + faq_ld["mainEntity"][n_:]
+    # «Cómo se accede»: sus preguntas van al FAQPage, detrás de las de «¿Es para ti?»
+    ac_html, ac_qa, ac_src = acceso_block(it)
+    if ac_qa:
+        faq_ld["mainEntity"] = faq_ld["mainEntity"][:len(ed_qa)] + [
+            {"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in ac_qa
+        ] + faq_ld["mainEntity"][len(ed_qa):]
+        page_node["citation"] = list(dict.fromkeys(page_node.get("citation", []) + ac_src))
     ctx_block = ''
     if it.get('contexto'):
         paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in it['contexto'])
@@ -2065,7 +2102,7 @@ def build_item(ref):
         <p class="lead-text">{e(why)}</p>
         <p class="item-spec">{e(spec)}</p>{rank_line}
         {save_btn(it['id'])}
-    </section>{photo}{ctx_block}{ed_html}{vo_html}{ag_html}{dat_block}{op_block}{guias_block(guias_rel(cat=cat, ref=ref))}
+    </section>{photo}{ctx_block}{ed_html}{vo_html}{ag_html}{ac_html}{dat_block}{op_block}{guias_block(guias_rel(cat=cat, ref=ref))}
     <section class="wrap near item-near">
         <p class="label">{e(ui('rank.near'))}</p>
         <div class="near-grid">{tiles}</div>
@@ -3588,8 +3625,10 @@ if __name__ == '__main__':
             for _x in LISTAS_PUB:
                 build_lista(_x)
             _filas = filas_dataset()
+            build_datos_abiertos(_filas, obs_cifras(_filas))
+            # el informe habla solo de hoteles y restaurantes: el resto de categorías va a los datos abiertos
+            _filas = [f_ for f_ in _filas if ATR['categorias'][f_['categoria']] in OBS['observatorio']['grupo']]
             _c = obs_cifras(_filas)
-            build_datos_abiertos(_filas, _c)
             build_observatorio(_filas, _c)
             build_prensa(_c)
             build_indice_precios()

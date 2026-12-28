@@ -107,5 +107,151 @@
         "https://press.fourseasons.com/mallorca/hotel-news/2025/introducing-the-spa-and-wellness-retreat"
       ]
     }
+  ],
+  "web_oficial": "https://www.fourseasons.com/es-es/mallorca/spa/",
+  "atributos": {
+    "precio_masaje": {
+      "valor": {
+        "desde": 250
+      },
+      "detalle": {
+        "es": "Moment of Mindfulness, 60 minutos; 300 € si dura 90. Puede variar según la temporada."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/massages/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 12,
+      "detalle": {
+        "es": "Para las instalaciones del spa. El gimnasio, desde los 16."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "Instalaciones, de 10:00 a 20:00. Tratamientos, de 11:00 a 20:00."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cabinas": {
+      "valor": 2,
+      "detalle": {
+        "es": "Dato de la web del hotel; algunas guías hablan de seis."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "si",
+      "detalle": {
+        "es": "También piscina de agua fría, fuente de hielo y «vitality pool»."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "detalle": {
+        "es": "Baño turco."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "si",
+      "detalle": {
+        "es": "Las dos salas se prestan a rituales en pareja."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cosmetica": {
+      "valor": {
+        "es": "Biologique Recherche y Sepai."
+      },
+      "fuente": "https://www.fourseasons.com/es-es/mallorca/spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para huéspedes del resort de Formentor y familias con adolescentes que quieren un spa íntimo junto al mar."
+      },
+      "diferencia": {
+        "es": "Solo tiene dos salas de tratamiento, con baño turco, sauna, piscina fría y fuente de hielo, y admite en las instalaciones a mayores de 12 años. Trabaja con Biologique Recherche y Sepai."
+      },
+      "no_ideal": [
+        {
+          "es": "En invierno: el resort está cerrado del 1 de noviembre de 2026 al 17 de marzo de 2027."
+        },
+        {
+          "es": "Si se necesita una cita de última hora: con dos salas, en temporada alta se agotan."
+        }
+      ],
+      "epoca": {
+        "es": "El resort cierra del 1 de noviembre de 2026 al 17 de marzo de 2027. Fuera de julio y agosto es más fácil encontrar hora."
+      },
+      "alternativas": [
+        {
+          "ref": "spas/arabella-spa-st-regis-mardavall",
+          "motivo": {
+            "es": "También de resort en Mallorca, mucho más grande y con 11 cabinas, pero sin precios publicados."
+          }
+        },
+        {
+          "ref": "spas/unico-spa-finca-serena",
+          "motivo": {
+            "es": "En el interior de la isla, con masajes de una hora desde 140 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.fourseasons.com/es-es/mallorca/",
+        "https://www.fourseasons.com/es-es/mallorca/spa/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "La web oficial no dice si se puede reservar un tratamiento suelto sin alojarse. Sí ofrece membresías semanales, mensuales y de temporada: hay que consultar las condiciones con el spa."
+      },
+      "reserva": {
+        "es": "En el sistema de reservas del spa, desde la web oficial, o por teléfono."
+      },
+      "condiciones": {
+        "es": "Las instalaciones son para mayores de 12 años y el gimnasio para mayores de 16. El resort está cerrado del 1 de noviembre de 2026 al 17 de marzo de 2027."
+      },
+      "telefono": "+34 971 899 100",
+      "url_reserva": "https://emea.spatime.com/fsrm7470/38288733/home",
+      "fuentes": [
+        "https://www.fourseasons.com/es-es/mallorca/spa/",
+        "https://www.fourseasons.com/es-es/mallorca/landing-pages/property/spa-memberships/",
+        "https://www.fourseasons.com/es-es/mallorca/"
+      ]
+    }
   ]
 }

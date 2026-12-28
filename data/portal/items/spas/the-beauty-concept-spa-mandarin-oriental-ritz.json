@@ -104,5 +104,148 @@
         "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa"
       ]
     }
+  ],
+  "web_oficial": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+  "atributos": {
+    "precio_acceso": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_masaje": {
+      "valor": {
+        "desde": 200
+      },
+      "detalle": {
+        "es": "Masaje relajante y antiestrés, 60 minutos; 280 € si dura 90."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "si",
+      "detalle": {
+        "es": "Según disponibilidad."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 18,
+      "detalle": {
+        "es": "Los menores pueden recibir algunos tratamientos con autorización y un adulto presente."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "Spa, de 9:00 a 21:00. Piscina, de 6:30 a 21:00."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "si",
+      "detalle": {
+        "es": "Climatizada, además de piscina de vitalidad y duchas de sensaciones."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "si",
+      "detalle": {
+        "es": "Suite doble. Rituales desde 650 € por pareja, 90 minutos."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cosmetica": {
+      "valor": {
+        "es": "Anne Semonin, Cellcosmet y Aromatherapy Associates."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para parejas y adultos que quieren una sesión larga con piscina cubierta en el centro de Madrid."
+      },
+      "diferencia": {
+        "es": "Tiene piscina cubierta climatizada, piscina de vitalidad y una suite doble, con rituales para parejas desde 650 €. Ofrece tratamientos fuera de horario con recargo. Ganó el premio a mejor spa de hotel de España en los World Spa Awards 2026."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca un circuito de aguas grande: los clientes dicen que la zona termal es pequeña."
+        },
+        {
+          "es": "Con menores: las instalaciones son para mayores de 18 años."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "spas/sense-rosewood-villa-magna",
+          "motivo": {
+            "es": "También en Madrid, con sauna finlandesa, ritual de hammam y masajes de una hora desde 195 €."
+          }
+        },
+        {
+          "ref": "spas/spa-mandarin-oriental-barcelona",
+          "motivo": {
+            "es": "De la misma cadena, en Barcelona, con piscina cubierta de 12 metros."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+        "https://cdn-assets-dynamic.frontify.com/4001946/eyJhc3NldF9pZCI6NTkzNzUsInNjb3BlIjoiYXNzZXQ6dmlldyJ9:mandarin-oriental-hotel-group:sWH9ZEIdTdma0KnkvaMV7GnKR7NNWzPr8S1joqInWGI"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. El spa admite a visitantes que no se alojan en el hotel, según disponibilidad."
+      },
+      "reserva": {
+        "es": "En la web oficial, por correo o por teléfono con el spa."
+      },
+      "antelacion": {
+        "es": "El hotel recomienda reservar con antelación, sobre todo los tratamientos, sin fijar un plazo."
+      },
+      "condiciones": {
+        "es": "Mayores de 18 años. A los clientes externos se les pide tarjeta o pago previo. Se cancela gratis hasta 24 horas antes; con menos margen puede cobrarse el 50 o el 100 %. Hay que llegar 15 minutos antes."
+      },
+      "telefono": "+34 91 701 6760",
+      "email": "mrmad-spa@mohg.com",
+      "url_reserva": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa/book-treatment",
+      "fuentes": [
+        "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness",
+        "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz/wellness/the-spa"
+      ]
+    }
   ]
 }

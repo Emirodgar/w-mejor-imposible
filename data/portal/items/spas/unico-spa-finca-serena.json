@@ -105,5 +105,146 @@
         "https://www.unicohotels.com/en/finca-serena-mallorca/hotel-spa-majorca"
       ]
     }
+  ],
+  "web_oficial": "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+  "atributos": {
+    "precio_acceso": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_masaje": {
+      "valor": {
+        "desde": 140
+      },
+      "detalle": {
+        "es": "Masaje relajante, 60 minutos; 175 € si dura 90. IVA incluido."
+      },
+      "fuente": "https://www.unicohotels.com/wp-content/uploads/2026/03/fs_catalogowellbeing2025_v1.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 16,
+      "detalle": {
+        "es": "La carta de tratamientos dice 15."
+      },
+      "fuente": "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "Zona de aguas y gimnasio, de 7:00 a 21:00. Tratamientos, de 10:00 a 19:00."
+      },
+      "fuente": "https://www.unicohotels.com/wp-content/uploads/2026/03/fs_catalogowellbeing2025_v1.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "superficie": {
+      "valor": 250,
+      "fuente": "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "si",
+      "detalle": {
+        "es": "Climatizada, junto a la chimenea."
+      },
+      "fuente": "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "si",
+      "detalle": {
+        "es": "Sauna seca."
+      },
+      "fuente": "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cosmetica": {
+      "valor": {
+        "es": "Natura Bissé y Comfort Zone."
+      },
+      "fuente": "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien busca un spa pequeño y silencioso en una finca del interior de Mallorca."
+      },
+      "diferencia": {
+        "es": "Tiene el masaje de una hora más barato entre los spas de esta lista que publican precio: 140 €. Son 250 m² con piscina climatizada junto a la chimenea y vistas al campo."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quiere un circuito de aguas completo: hay piscina climatizada y sauna, pero la web no es clara sobre el hammam."
+        },
+        {
+          "es": "Con menores de 16 años."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "spas/arabella-spa-st-regis-mardavall",
+          "motivo": {
+            "es": "También en Mallorca, si se prefiere un spa grande con circuito termal completo."
+          }
+        },
+        {
+          "ref": "spas/spa-four-seasons-formentor",
+          "motivo": {
+            "es": "En el norte de la isla y junto al mar, con baño turco y fuente de hielo; cierra en invierno."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+        "https://www.unicohotels.com/wp-content/uploads/2026/03/fs_catalogowellbeing2025_v1.pdf"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "La web oficial no aclara si se puede reservar sin alojarse. Hay que preguntarlo al hotel."
+      },
+      "reserva": {
+        "es": "Por teléfono o por correo con el hotel."
+      },
+      "condiciones": {
+        "es": "Mayores de 16 años según la web; la carta de tratamientos dice 15. Se puede cancelar o cambiar hasta 12 horas antes; después, o si no se acude, se cobra el 100 %."
+      },
+      "telefono": "+34 971 18 17 58",
+      "email": "concierge@fincaserenamallorca.com",
+      "url_reserva": "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+      "fuentes": [
+        "https://www.unicohotels.com/es/finca-serena-mallorca/hotel-spa-mallorca/",
+        "https://www.unicohotels.com/wp-content/uploads/2026/03/fs_catalogowellbeing2025_v1.pdf"
+      ]
+    }
   ]
 }

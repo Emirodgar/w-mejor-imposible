@@ -110,5 +110,134 @@
         "https://www.headforpoints.com/2021/07/13/review-st-regis-mardavall-mallorca-spain"
       ]
     }
+  ],
+  "web_oficial": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+  "atributos": {
+    "precio_masaje": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 13,
+      "detalle": {
+        "es": "En la piscina climatizada, con un adulto. En la zona termal, 18 años."
+      },
+      "fuente": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "Piscina climatizada, de 8:00 a 21:00. Zona termal, de 10:00 a 21:00."
+      },
+      "fuente": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cabinas": {
+      "valor": 11,
+      "fuente": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "superficie": {
+      "valor": 4700,
+      "detalle": {
+        "es": "La web da 50.591 pies cuadrados."
+      },
+      "fuente": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "si",
+      "detalle": {
+        "es": "Climatizada, interior y exterior, con jacuzzi y camas balinesas."
+      },
+      "fuente": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "si",
+      "fuente": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "detalle": {
+        "es": "Baño turco, además de piscina salina egipcia, sala de hielo y ducha de sensaciones."
+      },
+      "fuente": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien busca un spa de resort grande en Mallorca, con circuito de aguas completo y muchas cabinas."
+      },
+      "diferencia": {
+        "es": "Es el más amplio de los spas de esta lista que publican su superficie: unos 4.700 m² y 11 cabinas, con piscina climatizada interior y exterior, baño turco, sauna, piscina salina egipcia y sala de hielo. Ganó el premio a mejor spa de resort de España en los World Spa Awards 2026."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quiere saber el precio antes de llamar: la web oficial no publica tarifas de tratamientos ni de acceso."
+        },
+        {
+          "es": "Si se viaja con menores: la zona termal es para mayores de 18 años."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "spas/spa-four-seasons-formentor",
+          "motivo": {
+            "es": "También en Mallorca y de resort, con precios publicados y zona de aguas desde los 12 años, pero con solo dos cabinas."
+          }
+        },
+        {
+          "ref": "spas/unico-spa-finca-serena",
+          "motivo": {
+            "es": "Más pequeño y más barato, en una finca del interior de la isla, para mayores de 16 años."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "La web oficial no aclara si admite a personas no alojadas. Hay que preguntarlo al hotel antes de ir."
+      },
+      "reserva": {
+        "es": "Los tratamientos se reservan desde la página del spa en la web del hotel o por teléfono."
+      },
+      "condiciones": {
+        "es": "La piscina climatizada admite a mayores de 13 años y la zona termal a mayores de 18. El gimnasio abre las 24 horas para huéspedes."
+      },
+      "telefono": "+34 971 629 629",
+      "url_reserva": "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/",
+      "fuentes": [
+        "https://www.marriott.com/en-us/hotels/pmixr-the-st-regis-mardavall-mallorca-resort/experiences/"
+      ]
+    }
   ]
 }

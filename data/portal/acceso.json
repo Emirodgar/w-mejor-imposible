@@ -1,0 +1,17 @@
+{
+ "_doc": "Bloque «Cómo se accede» de las fichas (solo en español). Cada ficha lleva el campo `acceso`: lista acumulativa de lecturas fechadas; se publica la más reciente y las anteriores no se borran. Campos de una lectura: revisado (AAAA-MM-DD), quien, reserva, antelacion, condiciones (todos {\"es\": ...}, se omite el que no se haya podido comprobar), telefono, email, url_reserva, fuentes (URL). Solo datos de la web oficial o confirmados por el establecimiento. `grupos` cambia una pregunta para un grupo de atributos.json.",
+ "titulo": "Cómo se accede",
+ "contacto": "Contacto para reservar:",
+ "reservar": "reservar en la web oficial",
+ "preguntas": {
+  "quien": "¿Quién puede ir a {n}?",
+  "reserva": "¿Cómo se reserva en {n}?",
+  "antelacion": "¿Con cuánta antelación hay que reservar en {n}?",
+  "condiciones": "¿Qué condiciones hay que conocer antes de ir a {n}?"
+ },
+ "grupos": {
+  "spa": {
+   "quien": "¿Se puede ir a {n} sin alojarse?"
+  }
+ }
+}

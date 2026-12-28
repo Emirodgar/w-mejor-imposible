@@ -109,5 +109,162 @@
         "https://dinewithjp.com/puente-romano-beach-resort-review"
       ]
     }
+  ],
+  "web_oficial": "https://www.puenteromano.com/spa-wellness/six-senses/",
+  "atributos": {
+    "precio_acceso": {
+      "valor": {
+        "desde": 90,
+        "hasta": 180
+      },
+      "detalle": {
+        "es": "Una hora o media jornada (4 horas) para no alojados. Los huéspedes pagan 75 o 150 €."
+      },
+      "fuente": "https://www.puenteromano.com/spa-wellness/six-senses/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_masaje": {
+      "valor": {
+        "desde": 205
+      },
+      "detalle": {
+        "es": "Masaje holístico, 50 minutos; 280 € si dura 80. La carta enlazada en la web lleva fecha de julio de 2024: conviene confirmar el precio."
+      },
+      "fuente": "https://www.puenteromano.com/media/faikx0s1/20240701-en-spa-price-list.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con tarifa propia para la zona de aguas."
+      },
+      "fuente": "https://www.puenteromano.com/spa-wellness/six-senses/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 15,
+      "detalle": {
+        "es": "De 15 a 18 años, con un adulto."
+      },
+      "fuente": "https://www.puenteromano.com/media/faikx0s1/20240701-en-spa-price-list.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "En verano, de 9:30 a 21:00. El resto del año, de 11:00 a 19:30."
+      },
+      "fuente": "https://www.sixsenses.com/en/spas/europe/spain/marbella/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con bañeras de hidromasaje."
+      },
+      "fuente": "https://www.sixsenses.com/en/spas/europe/spain/marbella/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "si",
+      "detalle": {
+        "es": "También poza de agua fría, fuente de hielo y duchas."
+      },
+      "fuente": "https://www.sixsenses.com/en/spas/europe/spain/marbella/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "detalle": {
+        "es": "Baño de vapor de hierbas y hammam."
+      },
+      "fuente": "https://www.sixsenses.com/en/spas/europe/spain/marbella/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cosmetica": {
+      "valor": {
+        "es": "Subtle Energies y Swissline."
+      },
+      "fuente": "https://www.puenteromano.com/spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien está en Marbella y quiere usar la zona de aguas por horas, sin alojarse ni contratar un tratamiento."
+      },
+      "diferencia": {
+        "es": "Es el único spa de esta lista que publica un precio para usar solo la zona de aguas: 90 € la hora para no alojados. Tiene piscina cubierta, sauna, poza fría, baño de vapor y hammam."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca un circuito tranquilo en hora punta: los clientes cuentan que la zona termal es compacta y se llena."
+        },
+        {
+          "es": "Con menores de 15 años."
+        }
+      ],
+      "epoca": {
+        "es": "El horario es más amplio en verano, de 9:30 a 21:00; el resto del año abre de 11:00 a 19:30."
+      },
+      "alternativas": [
+        {
+          "ref": "spas/six-senses-spa-ibiza",
+          "motivo": {
+            "es": "De la misma marca, en Ibiza, con programas de varios días; cierra en invierno."
+          }
+        },
+        {
+          "ref": "spas/sense-rosewood-villa-magna",
+          "motivo": {
+            "es": "En Madrid, con ritual de hammam desde 110 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.puenteromano.com/spa-wellness/six-senses/",
+        "https://www.sixsenses.com/en/spas/europe/spain/marbella/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Quien no se aloja puede usar la zona de aguas pagando 90 € por una hora o 180 € por media jornada, esta última según disponibilidad, o reservar un tratamiento."
+      },
+      "reserva": {
+        "es": "Por correo o por teléfono con el spa."
+      },
+      "antelacion": {
+        "es": "El spa recomienda reservar con antelación para asegurar la hora, sin fijar un plazo."
+      },
+      "condiciones": {
+        "es": "A partir de 15 años; los menores de 18, con un adulto. Hay que llegar 25 minutos antes. Los cambios y cancelaciones con menos de 24 horas se cobran al 100 %. Sin tratamiento reservado, la zona de aguas se paga aparte."
+      },
+      "telefono": "+34 952 820 900",
+      "email": "reservations-marbella-spa@sixsenses.com",
+      "url_reserva": "https://www.puenteromano.com/spa-wellness/six-senses/",
+      "fuentes": [
+        "https://www.puenteromano.com/spa-wellness/six-senses/",
+        "https://www.puenteromano.com/media/faikx0s1/20240701-en-spa-price-list.pdf",
+        "https://www.sixsenses.com/en/spas/europe/spain/marbella/"
+      ]
+    }
   ]
 }

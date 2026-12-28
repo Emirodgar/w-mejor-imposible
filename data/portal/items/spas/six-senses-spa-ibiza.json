@@ -106,5 +106,162 @@
         "https://wanderlog.com/place/details/1462103/six-senses-ibiza"
       ]
     }
+  ],
+  "web_oficial": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+  "atributos": {
+    "precio_acceso": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_masaje": {
+      "valor": {
+        "desde": 215
+      },
+      "detalle": {
+        "es": "Masaje holístico, 60 minutos; 260 € si dura 90. Con impuestos y sin el cargo por servicio."
+      },
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "si",
+      "detalle": {
+        "es": "De 10:00 a 18:00, con solicitud previa y según disponibilidad."
+      },
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 16,
+      "detalle": {
+        "es": "Para la zona de calor y aguas. Hay tratamientos adaptados para niños, con un adulto presente si tienen menos de 14 años."
+      },
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "De abril a octubre, de 10:00 a 21:00."
+      },
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cabinas": {
+      "valor": 5,
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "superficie": {
+      "valor": 1200,
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "si",
+      "detalle": {
+        "es": "También caldarium y ducha tropical."
+      },
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "detalle": {
+        "es": "Ritual de purificación en el hammam, de 60 minutos, por 195 €."
+      },
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "si",
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cosmetica": {
+      "valor": {
+        "es": "Biologique Recherche en algunos faciales."
+      },
+      "fuente": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien quiere combinar spa y programas de varios días de yoga, sueño o detox en el norte de Ibiza."
+      },
+      "diferencia": {
+        "es": "Tiene 1.200 m² con hammam, sauna y caldarium, un taller para preparar cosmética y programas de 3, 5 o 7 noches."
+      },
+      "no_ideal": [
+        {
+          "es": "En invierno: el spa abre de abril a octubre."
+        },
+        {
+          "es": "Si se quiere ir sin avisar: quien no se aloja debe pedirlo antes y depende de la ocupación."
+        }
+      ],
+      "epoca": {
+        "es": "Abre de abril a octubre. En julio y agosto se llena, según sus clientes: conviene ir en primavera o a principios de otoño."
+      },
+      "alternativas": [
+        {
+          "ref": "spas/pure-seven-7pines-ibiza",
+          "motivo": {
+            "es": "En la costa oeste de la isla, algo más amplio y abierto a visitantes, pero sin precios publicados."
+          }
+        },
+        {
+          "ref": "spas/six-senses-spa-puente-romano",
+          "motivo": {
+            "es": "De la misma marca, en Marbella, con precio publicado para usar la zona de aguas."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+        "https://media.sixsenses.com/B60H3R33/at/jc9hvbjvqnpp7gcvqxr6x66b/Six_Senses_Ibiza_Spa_Menu.pdf"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Admite a personas no alojadas de 10:00 a 18:00, si lo piden antes y hay sitio."
+      },
+      "reserva": {
+        "es": "Contactando con la recepción del spa por correo o por teléfono."
+      },
+      "antelacion": {
+        "es": "El spa recomienda reservar con antelación para asegurar la hora, sin fijar un plazo."
+      },
+      "condiciones": {
+        "es": "La zona de calor y aguas es para mayores de 16 años. Hay que llegar 15 minutos antes. Si se cancela con menos de 12 horas se cobra el 50 %, y el 100 % si no se acude. Los precios no incluyen el cargo por servicio."
+      },
+      "telefono": "+34 871 005 603",
+      "email": "spa-ibiza@sixsenses.com",
+      "url_reserva": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/",
+      "fuentes": [
+        "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/wellness-spa/"
+      ]
+    }
   ]
 }

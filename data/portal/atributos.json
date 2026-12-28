@@ -25,7 +25,8 @@
  "categorias": {
   "hoteles-de-lujo": "alojamiento",
   "alojamientos-historicos": "alojamiento",
-  "restaurantes": "restaurante"
+  "restaurantes": "restaurante",
+  "spas": "spa"
  },
  "grupos": {
   "alojamiento": [
@@ -56,6 +57,21 @@
    {"clave": "antelacion", "tipo": "texto", "etiqueta": "Antelación recomendada para reservar"},
    {"clave": "acceso_barco", "tipo": "si_no", "etiqueta": "Se puede llegar en barco", "schema": "amenityFeature"},
    {"clave": "acceso_helicoptero", "tipo": "si_no", "etiqueta": "Se puede llegar en helicóptero", "schema": "amenityFeature"}
+  ],
+  "spa": [
+   {"clave": "precio_acceso", "tipo": "precio", "etiqueta": "Precio de la zona de aguas sin tratamiento"},
+   {"clave": "precio_masaje", "tipo": "precio", "etiqueta": "Masaje de cuerpo entero, desde", "schema": "priceRange"},
+   {"clave": "precio_programa", "tipo": "precio", "etiqueta": "Programa más económico", "schema": "priceRange"},
+   {"clave": "no_huespedes", "tipo": "si_no", "etiqueta": "Admite a personas no alojadas", "schema": "amenityFeature"},
+   {"clave": "edad_minima", "tipo": "numero", "etiqueta": "Edad mínima"},
+   {"clave": "horario", "tipo": "texto", "etiqueta": "Horario"},
+   {"clave": "cabinas", "tipo": "numero", "etiqueta": "Cabinas de tratamiento"},
+   {"clave": "superficie", "tipo": "numero", "etiqueta": "Superficie en metros cuadrados"},
+   {"clave": "piscina_cubierta", "tipo": "si_no", "etiqueta": "Piscina cubierta o climatizada", "schema": "amenityFeature"},
+   {"clave": "sauna", "tipo": "si_no", "etiqueta": "Sauna", "schema": "amenityFeature"},
+   {"clave": "bano_vapor", "tipo": "si_no", "etiqueta": "Baño de vapor o hammam", "schema": "amenityFeature"},
+   {"clave": "pareja", "tipo": "si_no", "etiqueta": "Tratamientos en pareja", "schema": "amenityFeature"},
+   {"clave": "cosmetica", "tipo": "texto", "etiqueta": "Marcas de cosmética"}
   ]
  }
 }

@@ -111,5 +111,136 @@
         "https://www.timeout.es/barcelona/es/salud-y-belleza/the-spa-at-mandarin-oriental"
       ]
     }
+  ],
+  "web_oficial": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+  "atributos": {
+    "precio_acceso": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_masaje": {
+      "valor": {
+        "desde": 210
+      },
+      "detalle": {
+        "es": "Aromaterapia, 90 minutos. La web no muestra masajes más cortos para adultos."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness/the-spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_huespedes": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con tratamiento; algunos paquetes incluyen la piscina y el gimnasio."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "edad_minima": {
+      "valor": 18,
+      "detalle": {
+        "es": "Los menores pueden recibir tratamientos con autorización del spa y de sus padres."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness/the-spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "horario": {
+      "valor": {
+        "es": "Tratamientos, de 10:00 a 20:00. Piscina, de 8:00 a 20:00."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "piscina_cubierta": {
+      "valor": "si",
+      "detalle": {
+        "es": "De 12 metros, climatizada."
+      },
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "sauna": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "bano_vapor": {
+      "valor": "si",
+      "fuente": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness/the-spa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "pareja": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para adultos que están en Barcelona y quieren un masaje largo con tiempo de piscina antes, en pleno Passeig de Gràcia."
+      },
+      "diferencia": {
+        "es": "Tiene piscina cubierta de 12 metros, medicina china tradicional y un espacio propio de tratamiento capilar de Miriam Quevedo. Los masajes duran 90 minutos."
+      },
+      "no_ideal": [
+        {
+          "es": "Con menores: spa y gimnasio son para mayores de 18 años."
+        },
+        {
+          "es": "Si se quiere un circuito de aguas amplio: los clientes señalan que la piscina y el baño de vapor son pequeños."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "spas/the-beauty-concept-spa-mandarin-oriental-ritz",
+          "motivo": {
+            "es": "De la misma cadena, en Madrid, con suite doble para parejas y masajes de una hora desde 200 €."
+          }
+        },
+        {
+          "ref": "spas/sense-rosewood-villa-magna",
+          "motivo": {
+            "es": "En Madrid, con sauna finlandesa y ritual de hammam."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness/the-spa"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Quien no se aloja puede reservar tratamientos, y algunos paquetes incluyen la piscina y el gimnasio. Conviene preguntar qué entra en cada reserva."
+      },
+      "reserva": {
+        "es": "En la web oficial, por correo o por teléfono con el spa."
+      },
+      "antelacion": {
+        "es": "El hotel recomienda reservar todos los tratamientos, sobre todo en épocas de mucha ocupación. A veces hay citas sin reserva."
+      },
+      "condiciones": {
+        "es": "Mayores de 18 años. Se pide tarjeta o pago previo. Cancelar con menos de 24 horas se cobra al 100 %. El spa recomienda llegar 60 minutos antes para usar la piscina y el baño de vapor."
+      },
+      "telefono": "+34 93 151 87 51",
+      "email": "mobcn-spa@mohg.com",
+      "url_reserva": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness/book-treatment",
+      "fuentes": [
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness/the-spa"
+      ]
+    }
   ]
 }
