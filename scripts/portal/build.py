@@ -3118,7 +3118,7 @@ def exp_home_card():
 def build_experiencias():
     """Hub de experiencias: agrupa guías, rankings y planes ya publicados en cuatro bloques. No añade datos propios."""
     path = '/experiencias/'
-    titulo, lead = t(EXP['titulo']), t(EXP['lead'])
+    titulo, lead = t(EXP['titulo']), t(EXP['lead'] if cargar_guias() else EXP['lead_sin_guias'])  # sin guías no se prometen precios
     secciones, ld_items = '', []
     for b, guias, cats, planes in exp_bloques():
         hid = 'exp-' + b['slug']
