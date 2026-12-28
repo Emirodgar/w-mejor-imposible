@@ -285,8 +285,8 @@
       "ciudad": "El Palmar",
       "estrellas": 2,
       "coordenadas": {
-        "lat": 39.3116,
-        "lon": -0.31768
+        "lat": 37.93912,
+        "lon": -1.16345
       },
       "geo_precision": "localidad"
     },
@@ -351,7 +351,7 @@
       "geo_precision": "local"
     },
     {
-      "nombre": "El Poblet",
+      "nombre": "Flores Raras",
       "ciudad": "Valencia",
       "estrellas": 2,
       "coordenadas": {

@@ -121,13 +121,13 @@
     },
     {
       "nombre": "Casa Beatnik Country House",
-      "ciudad": "La Coruña",
+      "ciudad": "Vedra",
       "llaves": 2,
       "coordenadas": {
-        "lat": 43.34546,
-        "lon": -8.41385
+        "lat": 42.78474,
+        "lon": -8.43549
       },
-      "geo_precision": "localidad"
+      "geo_precision": "local"
     },
     {
       "nombre": "Four Seasons Hotel Madrid",
@@ -227,10 +227,10 @@
       "ciudad": "Torrent",
       "llaves": 2,
       "coordenadas": {
-        "lat": 39.43667,
-        "lon": -0.46562
+        "lat": 41.95404,
+        "lon": 3.1249
       },
-      "geo_precision": "localidad"
+      "geo_precision": "local"
     },
     {
       "nombre": "Bahia del Duque",
@@ -684,23 +684,23 @@
     },
     {
       "nombre": "Hotel Mas Lazuli",
-      "ciudad": "Girona",
+      "ciudad": "Pau",
       "llaves": 1,
       "coordenadas": {
-        "lat": 41.9793,
-        "lon": 2.81994
+        "lat": 42.31364,
+        "lon": 3.12446
       },
-      "geo_precision": "localidad"
+      "geo_precision": "local"
     },
     {
       "nombre": "Finca Victoria Hotel & Spa",
-      "ciudad": "Girona",
+      "ciudad": "Begur",
       "llaves": 1,
       "coordenadas": {
-        "lat": 41.9793,
-        "lon": 2.81994
+        "lat": 41.97095,
+        "lon": 3.21112
       },
-      "geo_precision": "localidad"
+      "geo_precision": "local"
     },
     {
       "nombre": "Seda Club Hotel",

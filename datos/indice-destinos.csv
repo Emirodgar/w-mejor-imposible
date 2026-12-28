@@ -3,9 +3,9 @@ puesto,destino,slug,indice,cocina_puntos,hotel_puntos,marcas_puntos,aviacion_pun
 2,Barcelona,barcelona,86.1,95.5,61.3,100.0,87.5,42,19,10,7,44,29,18,15,Bulgari; Cartier; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton; Prada; Tiffany & Co.,AviaVIP (Aviapartner) (BCN); ExecuJet (BCN); General Aviation Services (BCN); Jetex (BCN); Sky Valet (BCN); United Aviation (BCN); Universal Aviation (BCN),40
 3,Marbella y la Costa del Sol,costa-del-sol,54.6,31.8,29.0,70.0,87.5,14,9,7,7,13,12,8,10,Bulgari; Chanel; Dior; Gucci; Hermès; Loewe; Louis Vuitton,Air Taxis Handling (AGP); AviaVIP (Aviapartner) (AGP); General Aviation Services (AGP); Jetex (AGP); Sky Valet (AGP); United Aviation (AGP); Universal Aviation (AGP),70
 4,Mallorca,mallorca,54.3,27.3,100.0,40.0,50.0,12,31,4,4,11,10,24,4,Bulgari; Cartier; Loewe; Louis Vuitton,AviaVIP (Aviapartner) (PMI); General Aviation Services (PMI); Mallorcair (United Aviation) (PMI); Sky Valet (PMI),85
-5,Girona y la Costa Brava,girona,32.4,47.7,19.4,0.0,62.5,21,6,0,5,20,16,5,0,,AviaVIP (Aviapartner) (GRO); ExecuJet (GRO); General Aviation Services (GRO); Sky Valet (GRO); Universal Aviation (GRO),55
+5,Girona y la Costa Brava,girona,34.0,47.7,25.8,0.0,62.5,21,8,0,5,20,16,6,0,,AviaVIP (Aviapartner) (GRO); ExecuJet (GRO); General Aviation Services (GRO); Sky Valet (GRO); Universal Aviation (GRO),55
 6,Ibiza,ibiza,30.1,11.4,6.5,40.0,62.5,5,2,4,5,4,5,2,4,Bulgari; Dior; Gucci; Louis Vuitton,AviaVIP (Aviapartner) (IBZ); General Aviation Services (IBZ); Jetex (IBZ); Sky Valet (IBZ); United Aviation (IBZ),30
-7,Valencia,valencia,27.6,34.1,16.1,10.0,50.0,15,5,1,4,15,12,4,1,Loewe,AviaVIP (Aviapartner) (VLC); ExecuJet (VLC); General Aviation Services (VLC); Sky Valet (VLC),40
+7,Valencia,valencia,24.8,29.5,9.7,10.0,50.0,13,3,1,4,13,11,3,1,Loewe,AviaVIP (Aviapartner) (VLC); ExecuJet (VLC); General Aviation Services (VLC); Sky Valet (VLC),40
 8,San Sebastián,san-sebastian,18.5,45.5,16.1,0.0,12.5,20,5,0,1,19,12,4,0,,AviaVIP (Aviapartner) (EAS),45
 9,Sevilla,sevilla,17.0,4.5,16.1,10.0,37.5,2,5,1,3,2,2,5,1,Loewe,AviaVIP (Aviapartner) (SVQ); Jetex (SVQ); Universal Aviation (SVQ),40
 10,Alicante y la Costa Blanca,alicante,16.7,38.6,3.2,0.0,25.0,17,1,0,2,16,13,1,0,,AviaVIP (Aviapartner) (ALC); General Aviation Services (ALC),60

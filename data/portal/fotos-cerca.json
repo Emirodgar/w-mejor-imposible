@@ -6,6 +6,13 @@
     "origen": "propia",
     "fuente": "https://7pines.com/en"
   },
+  "A Quinta da Auga": {
+    "archivo": "/img/portal/alojamientos-historicos/a-quinta-da-auga.jpg",
+    "autor": "A Quinta da Auga",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.aquintadaauga.com/"
+  },
   "ARREA!": {
     "archivo": "/img/portal/cerca/arrea.jpg",
     "autor": "ARREA!",
@@ -481,6 +488,13 @@
     "origen": "propia",
     "fuente": "https://hotelfincavictoria.com/es/begur/hotel-finca-victoria"
   },
+  "Flores Raras": {
+    "archivo": "/img/portal/cerca/flores-raras.jpg",
+    "autor": "Flores Raras",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://floresraras.com/"
+  },
   "Fraula": {
     "archivo": "/img/portal/cerca/fraula.jpg",
     "autor": "Fraula Restaurante",
@@ -502,6 +516,13 @@
     "origen": "propia",
     "fuente": "https://www.designhotels.com/hotels/spain/cordoba/hospes-palacio-del-bailio/"
   },
+  "Hotel Esperit Roca": {
+    "archivo": "/img/portal/cerca/hotel-esperit-roca.jpg",
+    "autor": "Esperit Roca",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://esperitroca.com/"
+  },
   "Hotel Maria Cristina": {
     "archivo": "/img/portal/cerca/hotel-maria-cristina.jpg",
     "autor": "San Sebastián Turismoa",
@@ -515,6 +536,13 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.marquesderiscal.com/hotel-marques-de-riscal"
+  },
+  "Hotel Mas Lazuli": {
+    "archivo": "/img/portal/cerca/hotel-mas-lazuli.jpg",
+    "autor": "Mas Lazuli",
+    "licencia": "Imagen del establecimiento",
+    "origen": "propia",
+    "fuente": "https://www.hotelmaslazuli.es/"
   },
   "Hotel Peralada Wine Spa & Golf": {
     "archivo": "/img/portal/cerca/hotel-peralada-wine-spa-golf.jpg",
