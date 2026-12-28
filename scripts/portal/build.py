@@ -269,7 +269,7 @@ FOOT = '''
             <a href="@@METHOD@@">@@N_METHOD@@</a>
             <a href="@@EVENTS@@">@@N_EVENTS@@</a>
             <a href="@@GUIDES@@">@@N_GUIDES@@</a>
-            <a href="@@CHANGES@@">@@N_CHANGES@@</a>
+            <a href="@@CHANGES@@">@@N_CHANGES@@</a>@@FOOT_ES@@
         </nav>
     </div>
     <p class="wrap footer-author">@@AUTHOR@@</p>
@@ -366,6 +366,35 @@ def ld(*objs):
         {"@context": "https://schema.org", **o}, ensure_ascii=False, indent=4) + '\n    </script>' for o in objs)
 
 
+# Secciones que solo existen en español: se enlazan desde el pie y la portada de las páginas en español.
+SECCIONES_ES = [
+    ('/listas/', 'Listas', 'Hoteles que admiten a tu perro, restaurantes con reservado o menús por precio: elige según lo que necesitas.'),
+    ('/marcas/', 'Marcas', 'Dónde están las boutiques y los distribuidores oficiales de las grandes marcas, ciudad por ciudad.'),
+    ('/observatorio/', 'Observatorio', 'Cuánto cuesta el lujo en España y qué destinos concentran más oferta, en cifras.'),
+]
+
+
+def foot_es():
+    if LANG != 'es':
+        return ''
+    return ''.join(f'\n            <a href="{ruta}">{e(nombre)}</a>' for ruta, nombre, _ in SECCIONES_ES)
+
+
+def secciones_home():
+    if LANG != 'es':
+        return ''
+    cards = ''.join(f'\n            <a href="{ruta}"><span class="ititle">{e(nombre)}</span><span class="itxt">{e(txt)}</span></a>'
+                    for ruta, nombre, txt in SECCIONES_ES)
+    return f'''
+    <section class="wrap interests" aria-labelledby="secciones-h">
+        <h2 id="secciones-h">Para decidir con datos</h2>
+        <p class="lead">Listas según lo que buscas, tiendas oficiales y precios comparados.</p>
+        <div class="interest-grid">{cards}
+        </div>
+    </section>
+'''
+
+
 def page(path, title, desc, lds, body):
     """path: ruta de la página en español (con barra inicial); sirve para canonical, hreflang y selector de idioma."""
     if path not in PAGES and path not in NOINDEX_PATHS:
@@ -379,7 +408,7 @@ def page(path, title, desc, lds, body):
            '@@LD@@': ld(*lds, *entity_nodes()), '@@HOME@@': u(HOME), '@@DEST@@': u('/destinos/'), '@@SEARCH@@': u('/buscar/'), '@@TRIP@@': u('/mi-viaje/'), '@@N_TRIP@@': e(ui('nav.trip')), '@@N_SEARCH@@': e(ui('nav.search')), '@@METHOD@@': u('/metodologia/'), '@@CHANGES@@': u('/novedades/'), '@@EVENTS@@': u('/eventos/'), '@@N_EVENTS@@': e(ui('nav.events')), '@@GUIDES@@': u('/guias/'), '@@N_GUIDES@@': e(ui('nav.guides')), '@@N_CHANGES@@': e(ui('nav.changes')),
            '@@ARIA_MAIN@@': e(ui('aria.main')), '@@ARIA_LANG@@': e(ui('aria.lang')), '@@ARIA_FOOT@@': e(ui('aria.footer')),
            '@@N_RANK@@': e(ui('nav.rankings')), '@@N_PLANS@@': e(ui('nav.plans')), '@@N_DEST@@': e(ui('nav.destinations')),
-           '@@AUTHOR@@': ui('foot.author'), '@@N_METHOD@@': e(ui('nav.method')), '@@LANG@@': lang_html(path)}
+           '@@FOOT_ES@@': foot_es(), '@@AUTHOR@@': ui('foot.author'), '@@N_METHOD@@': e(ui('nav.method')), '@@LANG@@': lang_html(path)}
     h, f = HEAD, FOOT
     for k, v in rep.items():
         h, f = h.replace(k, v), f.replace(k, v)
@@ -2450,7 +2479,7 @@ def build_home():
             </div>
         </div>
     </section>
-
+{secciones_home()}
     <section class="wrap trust">
         <h2>{ui('home.trust_h')}</h2>
         <a href="{u('/metodologia/')}">{e(ui('home.trust_link'))}</a>
