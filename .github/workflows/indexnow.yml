@@ -1,0 +1,42 @@
+name: Avisar a buscadores (IndexNow)
+
+on:
+  schedule:
+    # Una vez al día, después de la vigilancia de eventos
+    - cron: '30 16 * * *'
+  workflow_dispatch:
+    inputs:
+      todo:
+        description: 'Enviar todo el sitemap, no solo lo que ha cambiado'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: indexnow
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: Enviar las páginas cambiadas desde el último aviso correcto
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TODO: ${{ inputs.todo }}
+        run: |
+          desde=""
+          if [ "$TODO" != "true" ]; then
+            desde=$(gh run list --workflow indexnow.yml --branch main --status success --limit 1 --json headSha --jq '.[0].headSha // ""')
+          fi
+          # Sin aviso anterior (primera vez) se envía todo el sitemap.
+          python3 scripts/indexnow.py --desde "$desde" --enviar
