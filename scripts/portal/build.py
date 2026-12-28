@@ -17,8 +17,9 @@ Idiomas:
   - Los textos van en español en los datos ({"es": "..."} o cadenas sueltas).
   - data/portal/i18n/ui.json        textos de la interfaz en los 6 idiomas (clave -> {es, en, fr, de, pt, it}).
   - data/portal/i18n/<idioma>.json  traducción del contenido: {"texto en español": "traducción"}.
-  - PUBLISHED (abajo) lista los idiomas que se generan. Un idioma solo debe entrar ahí cuando no le falte
-    ninguna traducción: el script lo avisa y escribe las que faltan en data/portal/i18n/_pendiente-<idioma>.json.
+  - PUBLISHED (abajo) lista los idiomas que se generan. Lo que no está traducido se oculta en ese idioma (ok_tr):
+    el bloque de la ficha o del evento no sale, y una guía incompleta redirige a la versión en español. El script
+    avisa y escribe las que faltan en data/portal/i18n/_pendiente-<idioma>.json; al traducirlas vuelven a salir.
   - es vive en la raíz; el resto bajo /<idioma>/. Cada página lleva canonical, hreflang y x-default.
   - También se genera sitemap-portal.xml (con alternativas por idioma), referenciado desde robots.txt.
   - HOME y NOINDEX controlan la ruta de la home y si las páginas llevan noindex (borrador).
@@ -86,6 +87,26 @@ def tr(es):
         MISSING[LANG].add(es)
         return es
     return v
+
+
+def ok_tr(x):
+    """¿Se puede publicar este texto en el idioma actual? Si falta la traducción lo anota y devuelve False:
+    lo no traducido se oculta en vez de salir en español. En cuanto se traduce, vuelve a salir solo."""
+    if LANG == 'es' or not x:
+        return True
+    if isinstance(x, dict):
+        if LANG in x:
+            return True
+        x = x.get('es', '')
+    if x in TEXT[LANG]:
+        return True
+    MISSING[LANG].add(x)
+    return False
+
+
+def si_tr(x):
+    """El texto en el idioma actual, o cadena vacía si no está traducido."""
+    return t(x) if ok_tr(x) else ''
 
 
 def t(x):
@@ -206,6 +227,13 @@ def list_entry(n, it):
 
 
 # ---------------- Plantilla común ----------------
+def idiomas_de(path):
+    """Idiomas en los que existe una página: todos los publicados, salvo las que solo están en español y las guías sin traducir."""
+    if path in ES_ONLY:
+        return ['es']
+    return [c for c in PUBLISHED if c == 'es' or path not in guias_ocultas(c)]
+
+
 def lang_html(path):
     # Dic-2026: las páginas en español no enlazan a las traducciones (foco de rastreo e indexación en es).
     # Las traducciones siguen publicadas, con hreflang en <head> y su selector enlazando de vuelta a es.
@@ -213,7 +241,7 @@ def lang_html(path):
         return ''
     out = []
     for c, n in LANGS:
-        if c not in PUBLISHED or (path in ES_ONLY and c != 'es'):
+        if c not in idiomas_de(path):
             continue
         cur = ' aria-current="true"' if c == LANG else ''
         out.append(f'        <a href="{prefix(c)}{path}" hreflang="{c}" lang="{c}"{cur}>{n}</a>')
@@ -222,7 +250,7 @@ def lang_html(path):
 
 def head_links(path):
     out = [f'    <link rel="canonical" href="{SITE}{prefix(LANG)}{path}">']
-    for c in (['es'] if path in ES_ONLY else PUBLISHED):
+    for c in idiomas_de(path):
         out.append(f'    <link rel="alternate" hreflang="{c}" href="{SITE}{prefix(c)}{path}">')
     out.append(f'    <link rel="alternate" hreflang="x-default" href="{SITE}{path}">')
     return '\n'.join(out)
@@ -268,8 +296,7 @@ FOOT = '''
         <nav class="footer-links" aria-label="@@ARIA_FOOT@@">
             <a href="@@METHOD@@">@@N_METHOD@@</a>
             <a href="@@EVENTS@@">@@N_EVENTS@@</a>
-            <a href="@@GUIDES@@">@@N_GUIDES@@</a>
-            <a href="@@CHANGES@@">@@N_CHANGES@@</a>@@FOOT_ES@@
+@@GUIDES@@            <a href="@@CHANGES@@">@@N_CHANGES@@</a>@@FOOT_ES@@
         </nav>
     </div>
     <p class="wrap footer-author">@@AUTHOR@@</p>
@@ -405,10 +432,12 @@ def page(path, title, desc, lds, body):
               '    <meta name="robots" content="noindex, nofollow">') if NOINDEX else (
         '    <meta name="robots" content="noindex, follow">' if path in NOINDEX_PATHS else '')
     rep = {'@@L@@': LANG, '@@TITLE@@': e(title), '@@DESC@@': e(desc), '@@ROBOTS@@': robots, '@@LINKS@@': head_links(path),
-           '@@LD@@': ld(*lds, *entity_nodes()), '@@HOME@@': u(HOME), '@@DEST@@': u('/destinos/'), '@@SEARCH@@': u('/buscar/'), '@@TRIP@@': u('/mi-viaje/'), '@@N_TRIP@@': e(ui('nav.trip')), '@@N_SEARCH@@': e(ui('nav.search')), '@@METHOD@@': u('/metodologia/'), '@@CHANGES@@': u('/novedades/'), '@@EVENTS@@': u('/eventos/'), '@@N_EVENTS@@': e(ui('nav.events')), '@@GUIDES@@': u('/guias/'), '@@N_GUIDES@@': e(ui('nav.guides')), '@@N_CHANGES@@': e(ui('nav.changes')),
+           '@@LD@@': ld(*lds, *entity_nodes()), '@@HOME@@': u(HOME), '@@DEST@@': u('/destinos/'), '@@SEARCH@@': u('/buscar/'), '@@TRIP@@': u('/mi-viaje/'), '@@N_TRIP@@': e(ui('nav.trip')), '@@N_SEARCH@@': e(ui('nav.search')), '@@METHOD@@': u('/metodologia/'), '@@CHANGES@@': u('/novedades/'), '@@EVENTS@@': u('/eventos/'), '@@N_EVENTS@@': e(ui('nav.events')), '@@GUIDES@@': f'            <a href="{u("/guias/")}">{e(ui("nav.guides"))}</a>\n' if cargar_guias() else '', '@@N_CHANGES@@': e(ui('nav.changes')),
            '@@ARIA_MAIN@@': e(ui('aria.main')), '@@ARIA_LANG@@': e(ui('aria.lang')), '@@ARIA_FOOT@@': e(ui('aria.footer')),
            '@@N_RANK@@': e(ui('nav.rankings')), '@@N_PLANS@@': e(ui('nav.plans')), '@@N_DEST@@': e(ui('nav.destinations')),
            '@@FOOT_ES@@': foot_es(), '@@AUTHOR@@': ui('foot.author'), '@@N_METHOD@@': e(ui('nav.method')), '@@LANG@@': lang_html(path)}
+    if LANG != 'es':  # párrafos que se quedan vacíos porque su texto aún no está traducido
+        body = re.sub(r'\n *<p(?: class="(?:lead-text|why|muted|itxt)")?></p>', '', body)
     h, f = HEAD, FOOT
     for k, v in rep.items():
         h, f = h.replace(k, v), f.replace(k, v)
@@ -1488,7 +1517,7 @@ def ranking_entries(slug):
     for ref in rk['items']:
         it = ITEMS[ref]
         out.append(dict(slug=ref.split('/')[1], nombre=it['nombre'], lugar=it['lugar'], zona=it['zona'],
-                        foto=t(it['foto']), why=t(it['por_que']), spec=spec_text(slug, it['ficha']), item=it))
+                        foto=t(it['foto']), why=si_tr(it['por_que']), spec=spec_text(slug, it['ficha']), item=it))
     return out, t(rk['actualizado'])
 
 
@@ -1591,7 +1620,7 @@ def build_rank(slug):
     t1, t2, t3 = entries[:3]
     pl = lambda en_: en_['lugar'].replace(' · ', ', ')
     lead = ui('rank.lead', h1=h1, updated=updated, n1=t1['nombre'], p1=pl(t1), n2=t2['nombre'], n3=t3['nombre'])
-    qa = [(ui('rank.q1', h1=h1), ui('rank.a1', n1=t1['nombre'], p1=pl(t1), why=t1['why'])),
+    qa = [(ui('rank.q1', h1=h1), ui('rank.a1', n1=t1['nombre'], p1=pl(t1), why=t1['why']).strip()),
           (ui('rank.q2', h1=h1), ui('rank.a2', n1=t1['nombre'], p1=pl(t1), n2=t2['nombre'], p2=pl(t2), n3=t3['nombre'], p3=pl(t3))),
           (ui('rank.q3', h1=h1), ui('rank.a3', how=t(c['como_ordenamos']), updated=updated))]
     faq_html = ''.join(f'\n        <h3>{e(q)}</h3>\n        <p>{e(a)}</p>' for q, a in qa)
@@ -1930,11 +1959,11 @@ def build_item(ref):
     rk = RANK_POS.get(ref)
     c = CATS[cat]
     short, h1 = t(c['corto']), t(c['titulo'])
-    name, why, spec = it['nombre'], t(it['por_que']), spec_text(cat, it['ficha'])
+    name, why, spec = it['nombre'], si_tr(it['por_que']), spec_text(cat, it['ficha'])
     path = f'/ranking/{cat}/{slug}/'
     pos = rk[1] if rk else None
     title = (ui('item.title', name=name, n=pos, cat=short) if pos else f'{name} · {short}') + ' · Mejor Imposible'
-    desc = trim(why if len(why) >= 60 else f'{why} {it["lugar"]} · {short}.')
+    desc = trim(' · '.join(x for x in (name, spec, it['lugar'], short) if x) if not why else why if len(why) >= 60 else f'{why} {it["lugar"]} · {short}.')
     crumb = [(ui('crumb.home'), u(HOME)), (ui('crumb.rankings'), u(HOME) + '#rankings'), (short, u(f'/ranking/{cat}/')), (name, None)]
     photo = ''
     if it.get('foto_real'):
@@ -1965,7 +1994,7 @@ def build_item(ref):
     if rk:
         rank_line = (f'\n        <p class="rank-line">{e(ui("item.position", n=rk[1], total=rk[2]))} · '
                      f'<a href="{u(f"/ranking/{cat}/")}#{slug}">{e(h1)}</a></p>')
-    ld_obj = {"@type": ent_type(it), "name": name, "description": why,
+    ld_obj = {"@type": ent_type(it), "name": name, **({"description": why} if why else {}),
               "url": SITE + u(path), "address": {"@type": "PostalAddress", "addressLocality": it['lugar'], "addressCountry": "ES"}}
     if coords(it):
         geo_into(ld_obj, coords(it))
@@ -1993,7 +2022,7 @@ def build_item(ref):
         page_node["primaryImageOfPage"] = {"@id": SITE + u(path) + '#image'}
         ld_obj["image"]["@id"] = SITE + u(path) + '#image'
     # preguntas frecuentes derivadas de los datos de la ficha: (pregunta, respuesta, [(texto, url)])
-    qa = [(ui('ev.q.what', n=name), why, []), (ui('item.q.where', n=name), ui('item.a.where', n=name, l=it['lugar'].replace(' · ', ', ')), [])]
+    qa = ([(ui('ev.q.what', n=name), why, [])] if why else []) + [(ui('item.q.where', n=name), ui('item.a.where', n=name, l=it['lugar'].replace(' · ', ', ')), [])]
     if rk:
         upd = t(load(f'rankings/{cat}.json')['actualizado'])
         qa.append((ui('item.q.pos', n=name, h1=h1), ui('item.a.pos', n=name, p=rk[1], tot=rk[2], h1=h1, u=upd, how=t(c['como_ordenamos'])), []))
@@ -2026,6 +2055,11 @@ def build_item(ref):
     # opiniones de clientes: lista acumulativa de lecturas fechadas; se publica la más reciente
     op_block = ''
     op = max(it['opiniones'], key=lambda x: x['revisado']) if it.get('opiniones') else None
+    if op and LANG != 'es':
+        base = all([ok_tr(op['muestra']), ok_tr(op['resumen'])])  # lista, no «and»: así se anotan todas las que faltan
+        op = {**op, **{k: [x for x in op.get(k) or [] if ok_tr(x)] for k in ('destacan', 'consejos', 'pegas')},
+              'para_quien': op.get('para_quien') if ok_tr(op.get('para_quien')) else None}
+        op = op if base else None
     if op:
         g = op.get('google')
         meta = ui('op.meta', f=fmt_fecha(op['revisado']), m=t(op['muestra']))
@@ -2089,8 +2123,9 @@ def build_item(ref):
         ] + faq_ld["mainEntity"][len(ed_qa):]
         page_node["citation"] = list(dict.fromkeys(page_node.get("citation", []) + ac_src))
     ctx_block = ''
-    if it.get('contexto'):
-        paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in it['contexto'])
+    ctx = [c for c in it.get('contexto', []) if ok_tr(c)]
+    if ctx:
+        paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in ctx)
         ctx_block = f'\n    <section class="wrap prose item-ctx">\n        <h2>{e(ui("item.context"))}</h2>{paras}\n    </section>'
     body = f'''
 {crumbs(crumb)}
@@ -2160,9 +2195,9 @@ def build_directory():
             if r.get('telefono'):
                 digits = re.sub(r'[^+0-9]', '', r['telefono'])
                 lines.append(f'<p class="tel"><a href="tel:{digits}">{e(r["telefono"])}</a></p>')
-            if r.get('horario'):
+            if r.get('horario') and ok_tr(r['horario']):
                 lines.append(f'<p class="muted">{e(tr(r["horario"]))}</p>')
-            if r.get('notas'):
+            if r.get('notas') and ok_tr(r['notas']):
                 lines.append(f'<p class="muted">{e(tr(r["notas"]))}</p>')
             slug = CITY_SLUG.get(r['ciudad'], r['ciudad'].lower())
             cards += (f'\n            <li class="dealer" id="{r["id"]}" data-c="{slug}">'
@@ -2237,9 +2272,9 @@ def build_tiendas():
             if r.get('telefono'):
                 digits = re.sub(r'[^+0-9]', '', r['telefono'])
                 lines.append(f'<p class="tel"><a href="tel:{digits}">{e(r["telefono"])}</a></p>')
-            if r.get('horario'):
+            if r.get('horario') and ok_tr(r['horario']):
                 lines.append(f'<p class="muted">{e(tr(r["horario"]))}</p>')
-            if r.get('notas'):
+            if r.get('notas') and ok_tr(r['notas']):
                 lines.append(f'<p class="muted">{e(tr(r["notas"]))}</p>')
             slug = SHOP_CITIES.get(r['ciudad'], r['ciudad'].lower())
             cards += (f'\n            <li class="dealer" id="{r["id"]}" data-c="{slug}">'
@@ -2709,7 +2744,7 @@ def build_dest(d):
             spec = spec_text(cat, it['ficha'])
             cards += (f'\n            <li class="dealer">\n                {ph_box(it, "card-photo")}\n                <p class="city">{e(it["lugar"])} {rank}</p>'
                       f'\n                <h3><a href="{item_url(it["id"])}">{e(it["nombre"])}</a></h3>'
-                      f'\n                <p>{e(t(it["por_que"]))}</p>'
+                      f'\n                <p>{e(si_tr(it["por_que"]))}</p>'
                       + (f'\n                <p class="muted">{e(spec)}</p>' if spec else '') + f'\n                {save_btn(it["id"])}\n            </li>')
             ld_items.append(list_entry(len(ld_items) + 1, it))
             c = coords(it)
@@ -2749,8 +2784,9 @@ def build_dest(d):
     mp = (f'<div class="map live" id="plan-map" role="region" aria-label="{e(ui("dest.guide.map_aria", n=name))}" '
           f'data-points="{e(json.dumps(pts, ensure_ascii=False))}"></div>') if pts else ''
     about = ''
-    if d.get('contexto'):
-        paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in d['contexto'])
+    ctx = [c for c in d.get('contexto', []) if ok_tr(c)]
+    if ctx:
+        paras = ''.join(f'\n            <p>{e(t(c))}</p>' for c in ctx)
         srcs = ''.join(f'<li><a href="{e(x)}" rel="noopener">{e(x.split("/")[2].replace("www.", ""))}</a></li>' for x in d.get('fuentes', []))
         about = (f'\n    <section class="wrap prose item-ctx">\n        <h2>{e(ui("dest.guide.about"))}</h2>{paras}'
                  + (f'\n        <ul class="sources">{srcs}</ul>' if srcs else '') + '\n    </section>')
@@ -2792,7 +2828,7 @@ def build_search():
     for it in ITEMS.values():
         cat = it['categoria']
         idx.append({'id': it['id'], 'n': it['nombre'], 'p': it['lugar'], 'c': cat, 'z': it['zona'], 'u': item_url(it['id']),
-                    's': spec_text(cat, it['ficha']), 'w': t(it['por_que']), **({'f': mini(it)} if mini(it) else {}), **(viaje_datos(it) if LANG == 'es' else {})})
+                    's': spec_text(cat, it['ficha']), 'w': si_tr(it['por_que']), **({'f': mini(it)} if mini(it) else {}), **(viaje_datos(it) if LANG == 'es' else {})})
     USED.extend(it for it in ITEMS.values() if it.get('foto_real'))  # el buscador puede mostrar cualquiera: se acreditan todas
     idx.sort(key=lambda x: (HOME_CHIPS.index(x['c']) if x['c'] in HOME_CHIPS else 99, x['n']))
     write('/buscar/indice.json', json.dumps(idx, ensure_ascii=False, separators=(',', ':')))
@@ -2929,7 +2965,7 @@ def build_novedades():
     cal = load('calendario.json')['fuentes'] if exists('calendario.json') else []
     news = ''.join(
         f'\n        <article class="chg"><p class="eyebrow"><time datetime="{c["fecha"]}">{e(fmt_fecha(c["fecha"]))}</time></p>'
-        f'<h3>{e(t(c["titulo"]))}</h3><p>{e(t(c["texto"]))}</p></article>' for c in cam)
+        f'<h3>{e(t(c["titulo"]))}</h3><p>{e(t(c["texto"]))}</p></article>' for c in cam if all([ok_tr(c['titulo']), ok_tr(c['texto'])]))
     rows = ''
     for f in [c for c in cal if not c.get('interno')]:
         name = e(TEXT[LANG].get(f['fuente'], f['fuente']) if LANG != 'es' else f['fuente'])  # nombres propios (DJ Mag...) pueden quedar sin traducir
@@ -2994,7 +3030,7 @@ def build_interes(x):
         spec = spec_text(cat, it['ficha'])
         cards += (f'\n            <li class="dealer">\n                {ph_box(it, "card-photo")}\n                <p class="city">{e(t(CATS[cat]["corto"]))} · {e(it["lugar"])} {rank}</p>'
                   f'\n                <h3><a href="{item_url(it["id"])}">{e(it["nombre"])}</a></h3>'
-                  f'\n                <p>{e(t(it["por_que"]))}</p>'
+                  f'\n                <p>{e(si_tr(it["por_que"]))}</p>'
                   + (f'\n                <p class="muted">{e(spec)}</p>' if spec else '') + f'\n                {save_btn(it["id"])}\n            </li>')
         ld_items.append(list_entry(len(ld_items) + 1, it))
     cats_used = []
@@ -3074,8 +3110,9 @@ def exp_bloques():
 def exp_home_card():
     bl = exp_bloques()
     n_g, n_p = sum(len(x[1]) for x in bl), sum(len(x[3]) for x in bl)
+    cuenta = ui('exp.count', g=n_g, q=n_p) if n_g else ui('exp.count', g=0, q=n_p).split(' · ')[1]
     return (f'\n            <a href="{u("/experiencias/")}"><span class="ititle">{e(ui("exp.short"))}</span>'
-            f'<span class="itxt">{e(t(EXP["lead"]).split(":")[0].strip())}</span><span class="icount">{e(ui("exp.count", g=n_g, q=n_p))}</span></a>')
+            f'<span class="itxt">{e(t(EXP["lead"]).split(":")[0].strip())}</span><span class="icount">{e(cuenta)}</span></a>')
 
 
 def build_experiencias():
@@ -3092,7 +3129,7 @@ def build_experiencias():
         pcards = ''.join(
             f'\n                <a href="{u("/planes/" + p["slug"] + "/")}">{ph_box(plan_cover(p), "t3")}<p class="meta">{e(t(p["meta_corta"]))}</p><p class="ptitle">{e(t(p["titulo"]))}</p></a>'
             for p in planes)
-        pend = f'\n            <p class="muted">{e(ui("exp.pending", x=t(b["sin_guia"])))}</p>' if b.get('sin_guia') else ''
+        pend = f'\n            <p class="muted">{e(ui("exp.pending", x=t(b["sin_guia"])))}</p>' if b.get('sin_guia') and cargar_guias() else ''
         secciones += (f'\n    <section class="wrap dir-brand exp-block" aria-labelledby="{hid}">\n        <h2 id="{hid}">{e(t(b["nombre"]))}</h2>\n        <p class="lead">{e(t(b["lead"]))}</p>'
                       + (f'\n        <div class="ev-list">{gcards}\n        </div>' if gcards else '')
                       + (f'\n        <nav class="chips" aria-label="{e(t(b["nombre"]))}">{chips}\n        </nav>' if chips else '')
@@ -3104,6 +3141,8 @@ def build_experiencias():
             ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "url": SITE + u(f'/ranking/{c}/'), "name": t(CATS[c]['titulo'])})
         for p in planes:
             ld_items.append({"@type": "ListItem", "position": len(ld_items) + 1, "url": SITE + u('/planes/' + p['slug'] + '/'), "name": t(p['titulo'])})
+    todas = (f'\n    <section class="wrap dir-brand"><p><a href="{u("/guias/")}">{e(ui("guide.all"))}</a></p></section>'
+             if cargar_guias() else '')
     crumb = [(ui('crumb.home'), u(HOME)), (ui('exp.short'), None)]
     body = f'''
 {crumbs(crumb)}
@@ -3113,8 +3152,7 @@ def build_experiencias():
         <p class="eyebrow">{e(ui('exp.eyebrow'))}</p>
         <h1>{e(titulo)}</h1>
         <p class="lead-text">{e(lead)}</p>
-    </section>{secciones}
-    <section class="wrap dir-brand"><p><a href="{u('/guias/')}">{e(ui('guide.all'))}</a></p></section>
+    </section>{secciones}{todas}
 </main>
 '''
     desc = recorta(lead)
@@ -3202,11 +3240,11 @@ def build_eventos():
                 f'\n                <p class="eyebrow">{e(fechas_evento(x))} {badge}</p>'
                 f'\n                <h3><a href="{u("/eventos/" + x["id"] + "/")}">{e(x["nombre"])}</a></h3>'
                 f'\n                <p class="city">{e(ui("ev.cat." + x["categoria"]))} · {e(tr(x["lugar"]))}</p>'
-                f'\n                <p>{e(tr(x["que_es"]))}</p>'
+                f'\n                <p>{e(si_tr(x["que_es"]))}</p>'
                 f'\n                <p class="muted"><a href="{e(x["fuente_url"])}" rel="noopener">{e(ui("ev.source"))}</a>{guide}</p>\n            </article>')
         ld.append({"@type": "Event", "name": x['nombre'], "location": {"@type": "Place", "name": tr(x['lugar']), "address": {"@type": "PostalAddress", "addressCountry": "ES"}},
                    **({"startDate": x['inicio']} if x.get('inicio') else {}), **({"endDate": x['fin']} if x.get('fin') else {}),
-                   "description": tr(x['que_es']), "url": x['fuente_url'], "eventStatus": "https://schema.org/EventScheduled"})
+                   **({"description": tr(x['que_es'])} if ok_tr(x['que_es']) else {}), "url": x['fuente_url'], "eventStatus": "https://schema.org/EventScheduled"})
     crumb = [(ui('crumb.home'), u(HOME)), (ui('ev.h1'), None)]
     body = f'''
 {crumbs(crumb)}
@@ -3241,13 +3279,18 @@ def recorta(s, n=158):
 def build_evento(x):
     """Ficha propia de un evento, escrita para que la lean personas y la citen los asistentes de IA:
     respuesta primero, datos clave, párrafos cortos, preguntas frecuentes, novedades acumuladas y fuentes."""
+    if LANG != 'es':  # solo lo traducido
+        x = {**x, 'datos': {k: v for k, v in x.get('datos', {}).items() if k in ('organizador', 'web_oficial') or ok_tr(v)},
+             'consiste': [p for p in x.get('consiste', []) if ok_tr(p)],
+             'faq': [f for f in x.get('faq', []) if all([ok_tr(f['p']), ok_tr(f['r'])])]}
     name, lugar = x['nombre'], tr(x['lugar'])
     when = fechas_evento(x)
     ok = x['confianza'] == 'alta'
     badge_txt = ui("ev.confirmed" if ok else "ev.tbc")
     badge = f'<span class="badge{" ok" if ok else ""}">{e(badge_txt)}</span>'
     datos = x.get('datos', {})
-    resumen = tr(x['resumen']) if x.get('resumen') else tr(x['que_es'])
+    resumen = (si_tr(x['resumen']) if x.get('resumen') else '') or si_tr(x['que_es'])
+    descr = resumen or f'{name}: {when} · {lugar}'
     dest_names = {d['slug']: tr(d['nombre']) for d in DESTS}
     path = f'/eventos/{x["id"]}/'
     page_url = SITE + u(path)
@@ -3275,8 +3318,8 @@ def build_evento(x):
     if not x.get('faq'):
         guias_faq = [g_ for g_ in cargar_guias() if g_['slug'] in x.get('guias', [])]
         src_dom = dominio_corto(x['fuente_url'])
-        qa += [(ui('ev.q.what', n=name), resumen, []),
-               (ui('ev.q.when', n=name), ui('ev.a.when', n=name, f=when), []),
+        qa += [(ui('ev.q.what', n=name), resumen, [])] if resumen else []
+        qa += [(ui('ev.q.when', n=name), ui('ev.a.when', n=name, f=when), []),
                (ui('ev.q.where', n=name), ui('ev.a.where', n=name, l=lugar), []),
                (ui('ev.q.conf', n=name), ui('ev.a.conf.ok' if ok else 'ev.a.conf.tbc'), []),
                (ui('ev.q.src', n=name), ui('ev.a.src', d=src_dom), [(src_dom, x['fuente_url'])])]
@@ -3296,9 +3339,16 @@ def build_evento(x):
     items = ''.join(
         f'\n            <article class="ev">\n                <p class="eyebrow"><time datetime="{n["fecha"]}">{e(fmt_fecha(n["fecha"]))}</time></p>\n                <p>{e(tr(n["texto"]))}</p>'
         + (f'\n                <p class="muted"><a href="{e(n["fuente_url"])}" rel="noopener">{e(n.get("fuente") or ui("ev.source"))}</a></p>' if n.get('fuente_url') else '')
-        + '\n            </article>' for n in news)
-    if not items:
+        + '\n            </article>' for n in news if ok_tr(n['texto']))
+    if not news:
         items = f'\n            <p class="muted">{e(ui("ev.page.nonews"))}</p>'
+
+    news_html = f'''
+    <section class="wrap ev-month" id="novedades">
+        <h2>{e(ui("ev.page.news"))}</h2>
+        <div class="ev-list">{items}
+        </div>
+    </section>''' if items else ''
 
     # ---- fuentes
     srcs, seen = [], set()
@@ -3323,7 +3373,7 @@ def build_evento(x):
     # ---- datos estructurados
     crumb = [(ui('crumb.home'), u(HOME)), (ui('ev.h1'), u('/eventos/')), (name, None)]
     loc_name = dest_names.get(x.get('destino')) or lugar
-    ev_ld = {"@type": "Event", "@id": page_url + '#event', "name": name, "description": resumen,
+    ev_ld = {"@type": "Event", "@id": page_url + '#event', "name": name, "description": descr,
              "location": {"@type": "Place", "name": lugar, "address": {"@type": "PostalAddress", "addressLocality": loc_name, "addressCountry": "ES"}},
              **({"startDate": x['inicio']} if x.get('inicio') else {}), **({"endDate": x['fin']} if x.get('fin') else {}),
              "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -3334,7 +3384,7 @@ def build_evento(x):
     faq_ld = {"@type": "FAQPage", "@id": page_url + '#faq', "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a + ''.join(' ' + (h if h.startswith('http') else SITE + h) for _, h in links)}}
         for q, a, links in qa]}
-    wp = webpage('WebPage', path, ui('ev.page.title', n=name), recorta(resumen), mainEntity={"@id": page_url + '#event'}, about={"@id": page_url + '#event'},
+    wp = webpage('WebPage', path, ui('ev.page.title', n=name), recorta(descr), mainEntity={"@id": page_url + '#event'}, about={"@id": page_url + '#event'},
                  **({"dateModified": upd} if upd else {}), **({"datePublished": x['creado']} if x.get('creado') else {}))
 
     body = f'''
@@ -3353,12 +3403,7 @@ def build_evento(x):
     </section>{about}{book}{guias_block(guias_rel(evento=x['id']))}
     <section class="wrap prose ev-faq" id="preguntas">
         <h2>{e(ui("ev.page.faq"))}</h2>{faq_html}
-    </section>
-    <section class="wrap ev-month" id="novedades">
-        <h2>{e(ui("ev.page.news"))}</h2>
-        <div class="ev-list">{items}
-        </div>
-    </section>
+    </section>{news_html}
     <section class="wrap prose" id="fuentes">
         <h2>{e(ui("ev.page.sources"))}</h2>
         <ul class="ev-sources">{"".join(srcs)}</ul>
@@ -3368,7 +3413,7 @@ def build_evento(x):
 </main>
 '''
     title_full = f'{ui("ev.page.title", n=name)} · Mejor Imposible'
-    write(path + 'index.html', page(path, title_full, recorta(resumen), [wp, ev_ld, faq_ld, bc_ld(crumb)], body))
+    write(path + 'index.html', page(path, title_full, recorta(descr), [wp, ev_ld, faq_ld, bc_ld(crumb)], body))
 
 
 def dominio_corto(url):
@@ -3376,12 +3421,63 @@ def dominio_corto(url):
     return h
 
 
+def textos_guia(g):
+    """Todos los textos traducibles de una guía."""
+    pr = g.get('precios') or {}
+    out = [g['titulo'], g['resumen'], pr.get('nota')]
+    out += [f.get(k) for f in pr.get('filas', []) for k in ('unidad', 'temporada', 'fecha_dato', 'concepto')]
+    out += [p[k] for p in g.get('pasos', []) for k in ('titulo', 'texto')]
+    out += [r.get(k) for r in g.get('reservas', []) for k in ('concepto', 'como', 'antelacion', 'politica')]
+    out += g.get('consejos', []) + g.get('errores_comunes', []) + g.get('huecos', [])
+    return [x for x in out + [f[k] for f in g.get('faq', []) for k in ('p', 'r')] if x]
+
+
+_OCULTAS = {}
+
+
+def guias_ocultas(lang):
+    """Rutas de guías que no se publican en un idioma porque les falta alguna traducción (y el índice, si no queda ninguna)."""
+    if lang not in _OCULTAS:
+        gs = [g for g in _leer_guias() if not g.get('solo_es')]
+        falta = {}
+        for g in gs:
+            m = {x for x in textos_guia(g) if x not in TEXT[lang]}
+            if m:
+                falta[f'/guias/{g["slug"]}/'] = m
+                MISSING[lang] |= m
+        _OCULTAS[lang] = set(falta) | ({'/guias/'} if len(falta) == len(gs) else set())
+    return _OCULTAS[lang]
+
+
+def build_redirecciones():
+    """Las guías que no están en este idioma llevan a la versión en español, para no romper enlaces ya publicados."""
+    for path in sorted(guias_ocultas(LANG)):
+        dest = SITE + path
+        write(path + 'index.html', f'''<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mejor Imposible</title>
+    <link rel="canonical" href="{dest}">
+    <meta http-equiv="refresh" content="0; url={dest}">
+</head>
+<body>
+    <p><a href="{dest}">{dest}</a></p>
+</body>
+</html>
+''')
+
+
 def cargar_guias():
+    return [g for g in _leer_guias() if LANG == 'es' or not (g.get('solo_es') or f'/guias/{g["slug"]}/' in guias_ocultas(LANG))]
+
+
+def _leer_guias():
     d = os.path.join(DATA, 'guias')
     if not os.path.isdir(d):
         return []
     gs = [json.load(open(os.path.join(d, f), encoding='utf-8')) for f in sorted(os.listdir(d)) if f.endswith('.json')]
-    return [g for g in gs if g.get('publicar', True) and (LANG == 'es' or not g.get('solo_es'))]
+    return [g for g in gs if g.get('publicar', True)]
 
 
 _GUIAS_CACHE = {}
@@ -3608,7 +3704,10 @@ if __name__ == '__main__':
         build_trip()
         build_novedades()
         build_eventos()
-        build_guias()
+        if LANG != 'es':
+            build_redirecciones()
+        if cargar_guias():
+            build_guias()
         for _g in cargar_guias():
             build_guia(_g)
         for _ev in load('eventos.json')['eventos']:
