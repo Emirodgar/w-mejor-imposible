@@ -49,7 +49,7 @@
     "pt": "Iates com tripulação, amarrações nos melhores portos desportivos e travessias de vários dias entre as enseadas das Baleares.",
     "it": "Yacht con equipaggio, ormeggi nei migliori porti turistici e traversate di più giorni tra le calette delle Baleari."
    },
-   "guias": ["amarres-y-yates"],
+   "guias": ["amarres-y-yates", "beach-clubs"],
    "rankings": ["yates-y-calas"],
    "planes": ["ibiza-y-formentera-en-barco", "mallorca-mar-golf-y-spa"],
    "sin_guia": {

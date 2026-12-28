@@ -1,0 +1,906 @@
+{
+  "slug": "beach-clubs",
+  "solo_es": true,
+  "titulo": "Beach clubs de lujo en España: precios y reservas 2027",
+  "resumen": "Una hamaca cuesta 110 € por persona en Blue Marlin Ibiza en 2027, y desde 65 € junto a la piscina de La Sala, en Marbella. Las camas para grupos van de 350 a 1.200 € y las mesas VIP llegan a 24.000 € de consumo mínimo. Aquí tienes 22 beach clubs con fechas de apertura, reservas y normas.",
+  "precios": {
+    "nota": "Solo siete de los 22 beach clubs publican lo que cuestan sus hamacas o camas. Las tarifas sin año pueden cambiar en 2027, y las de 2026 sirven como referencia.",
+    "filas": [
+      {
+        "concepto": "La Sala by the Sea · cama individual en la playa",
+        "importe": "20 – 35 €",
+        "unidad": "por cama, toalla aparte",
+        "temporada": "Temporada 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://lasalabythesea.com/beds/beds-price-list/",
+        "fuente": "La Sala by the Sea, tarifa 2027"
+      },
+      {
+        "concepto": "La Sala by the Sea · hamaca de piscina",
+        "importe": "65 – 180 €",
+        "unidad": "por persona: 65 € de lunes a miércoles; 120 € de jueves a domingo, con 40 € de consumo; 180 € en festivos, con 100 €",
+        "temporada": "Temporada 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://lasalabythesea.com/beds/beds-price-list/",
+        "fuente": "La Sala by the Sea, tarifa 2027"
+      },
+      {
+        "concepto": "La Sala by the Sea · cabaña de piscina",
+        "importe": "350 – 1.200 €",
+        "unidad": "hasta 8 personas: 350 € de lunes a miércoles; 800 € de jueves a domingo, con 350 € de consumo; 1.200 € en festivos, con 650 €",
+        "temporada": "Temporada 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://lasalabythesea.com/beds/beds-price-list/",
+        "fuente": "La Sala by the Sea, tarifa 2027"
+      },
+      {
+        "concepto": "Marina Beach Club · hamaca",
+        "importe": "25 – 100 €",
+        "unidad": "por persona, con cóctel o consumo incluido; suplemento de 10 a 30 € en las mejores posiciones",
+        "temporada": "Temporada 2026",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://marinabeachclub.com/wp-content/uploads/2026/01/HAMACAS-15012026.pdf",
+        "fuente": "Marina Beach Club, tarifa 2026"
+      },
+      {
+        "concepto": "Experimental Beach · hamaca",
+        "importe": "40 €",
+        "unidad": "al día",
+        "temporada": "Sin año en la tarifa",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza",
+        "fuente": "Experimental Beach Ibiza"
+      },
+      {
+        "concepto": "Experimental Beach · Balibed",
+        "importe": "70 €",
+        "unidad": "al día, hasta 2 personas, con sombrilla y toalla",
+        "temporada": "Sin año en la tarifa",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza",
+        "fuente": "Experimental Beach Ibiza"
+      },
+      {
+        "concepto": "Amù · hamaca",
+        "importe": "100 €",
+        "unidad": "por persona; 70 € si te alojas en el hotel",
+        "temporada": "Sin año en la tarifa",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://www.granmarbellaresort.com/faqs/",
+        "fuente": "Gran Marbella Resort, preguntas frecuentes"
+      },
+      {
+        "concepto": "Amù · cama balinesa",
+        "importe": "350 €",
+        "unidad": "con 50 € de consumo; 300 € si te alojas en el hotel. Pregunta si es por cama o por persona",
+        "temporada": "Sin año en la tarifa",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://www.granmarbellaresort.com/faqs/",
+        "fuente": "Gran Marbella Resort, preguntas frecuentes"
+      },
+      {
+        "concepto": "Blue Marlin · hamaca",
+        "importe": "110 €",
+        "unidad": "por persona: 40 € de alquiler y 70 € de consumo mínimo",
+        "temporada": "Temporada 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza, condiciones 2027"
+      },
+      {
+        "concepto": "Blue Marlin · cama grande",
+        "importe": "600 €",
+        "unidad": "hasta 4 personas: 100 € de alquiler y 500 € de consumo mínimo",
+        "temporada": "Temporada 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza, condiciones 2027"
+      },
+      {
+        "concepto": "Blue Marlin · cama grande, temporada baja",
+        "importe": "400 €",
+        "unidad": "de lunes a miércoles en abril, mayo, septiembre y octubre",
+        "temporada": "Temporada 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza, condiciones 2027"
+      },
+      {
+        "concepto": "Blue Marlin · mesa VIP",
+        "importe": "500 – 24.000 €",
+        "unidad": "de consumo mínimo por mesa, desde las 17:00. El máximo es la mesa para 30 en domingo; lunes y martes no hay mínimo",
+        "temporada": "Temporada 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza, condiciones 2027"
+      },
+      {
+        "concepto": "Playa Padre · cama individual",
+        "importe": "120 €",
+        "unidad": "50 € de cama y 70 € de consumo mínimo; servicio del 10 % aparte",
+        "temporada": "Sin año en la tarifa",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://menus.grupomosh.com/menu/playa-padre/sunbeds-services",
+        "fuente": "Playa Padre, tarifas"
+      },
+      {
+        "concepto": "Playa Padre · cama VIP",
+        "importe": "650 €",
+        "unidad": "hasta 2 personas: 250 € de cama y 400 € de consumo mínimo, con champán y fruta; servicio del 10 % aparte",
+        "temporada": "Sin año en la tarifa",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://menus.grupomosh.com/menu/playa-padre/sunbeds-services",
+        "fuente": "Playa Padre, tarifas"
+      },
+      {
+        "concepto": "Ocean Club · cama pequeña",
+        "importe": "300 €",
+        "unidad": "hasta 3 personas, con 1 botella de champán",
+        "temporada": "Verano 2026",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://oceanclub.es/app/uploads/2025/10/OC-BED-PACKAGES-2026-1-1.pdf",
+        "fuente": "Ocean Club Marbella, camas 2026"
+      },
+      {
+        "concepto": "Ocean Club · cama para 8",
+        "importe": "600 – 1.100 €",
+        "unidad": "con 2 botellas de champán. Las VIP suman 500 o 1.000 € de consumo mínimo de viernes a domingo y en eventos",
+        "temporada": "Verano 2026",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://oceanclub.es/app/uploads/2025/10/OC-BED-PACKAGES-2026-1-1.pdf",
+        "fuente": "Ocean Club Marbella, camas 2026"
+      }
+    ]
+  },
+  "lugares_titulo": "Los 22 beach clubs, por zonas",
+  "lugares_intro": "Todos tienen hamacas, camas o piscina y una web oficial con sus condiciones. Van agrupados por zona, no de mejor a peor: no hay una clasificación independiente de beach clubs en España. Nadie paga por aparecer.",
+  "lugares": [
+    {
+      "grupo": "Ibiza",
+      "id": "blue-marlin",
+      "nombre": "Blue Marlin Ibiza",
+      "zona": "Cala Jondal",
+      "municipio": "Sant Josep de sa Talaia",
+      "texto": "Restaurante de playa con hamacas, camas grandes y una zona VIP con servicio de botella. Es el que publica las condiciones más completas de 2027.",
+      "datos": [
+        [
+          "Temporada",
+          "Fiesta de apertura el 25 de abril y de cierre el 3 de octubre de 2027"
+        ],
+        [
+          "Precios",
+          "Hamaca, 110 € por persona; cama para 4, 600 €; mesas VIP, de 500 a 24.000 € de consumo mínimo, y sin mínimo lunes y martes"
+        ],
+        [
+          "Reserva",
+          "En su web, con pago por adelantado en 24 horas. Suma una tarifa de gestión de 2 a 10 € según el espacio, o 0,50 € por persona en el restaurante"
+        ],
+        [
+          "Cancelación",
+          "Reembolso íntegro si avisas 96 horas antes; la tarifa de gestión no se devuelve"
+        ],
+        [
+          "Llegada",
+          "Hamacas, de 10:30 a 14:00; camas, de 10:30 a 15:00; zona VIP, antes de las 19:00. Si llegas tarde, pierdes la reserva y el pago"
+        ],
+        [
+          "Vestimenta",
+          "Smart casual, sin chanclas"
+        ]
+      ],
+      "web": "https://www.bluemarlinibiza.com/"
+    },
+    {
+      "grupo": "Ibiza",
+      "id": "tropicana",
+      "nombre": "Tropicana Ibiza",
+      "zona": "Cala Jondal",
+      "municipio": "Sant Josep de sa Talaia",
+      "texto": "Restaurante de playa con hamacas, en la misma cala que Blue Marlin.",
+      "datos": [
+        [
+          "Temporada",
+          "Cerrado hasta 2027"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "Hamacas solo en su web; no las reservan por teléfono, Instagram ni correo"
+        ]
+      ],
+      "web": "https://tropicanaibiza.com/"
+    },
+    {
+      "grupo": "Ibiza",
+      "id": "experimental-beach",
+      "nombre": "Experimental Beach Ibiza",
+      "zona": "Cap des Falcó, Ses Salines",
+      "municipio": "Sant Josep de sa Talaia",
+      "texto": "Restaurante, hamacas y zona de sofás para la puesta de sol, junto a las salinas.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre en primavera de 2027"
+        ],
+        [
+          "Precios",
+          "Hamaca, 40 € al día; Balibed para 2, 70 € al día"
+        ],
+        [
+          "Reserva",
+          "En su web. Las hamacas se reservan de 10:00 a 13:00; fuera de ese horario se puede ir sin reserva"
+        ]
+      ],
+      "web": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza"
+    },
+    {
+      "grupo": "Ibiza",
+      "id": "el-chiringuito",
+      "nombre": "El Chiringuito Ibiza",
+      "zona": "Es Cavallet",
+      "municipio": "Sant Josep de sa Talaia",
+      "texto": "Restaurante en la playa de Es Cavallet, con carta infantil y un jardín para niños.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre en primavera de 2027"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "Teléfono +34 971 395 355 o WhatsApp +34 662 906 550"
+        ]
+      ],
+      "web": "https://elchiringuitoibiza.com/"
+    },
+    {
+      "grupo": "Ibiza",
+      "id": "beachouse",
+      "nombre": "Beachouse Ibiza",
+      "zona": "Platja d'en Bossa",
+      "municipio": "Sant Josep de sa Talaia",
+      "texto": "Restaurante y club de playa con yoga junto al mar y un espacio para niños, Little Beachouse.",
+      "datos": [
+        [
+          "Temporada",
+          "Cerrado hasta 2027, sin fecha de apertura"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web"
+        ]
+      ],
+      "web": "https://beachouseibiza.com/"
+    },
+    {
+      "grupo": "Ibiza",
+      "id": "cala-bassa",
+      "nombre": "CBbC Cala Bassa Beach Club",
+      "zona": "Cala Bassa",
+      "municipio": "Sant Josep de sa Talaia",
+      "texto": "Varios restaurantes en la misma playa, con hamacas y camas balinesas que se reservan por zonas.",
+      "datos": [
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web o en el +34 971 342 661"
+        ]
+      ],
+      "web": "https://cbbcgroup.com/cbbc-cala-bassa-beach-club/en/"
+    },
+    {
+      "grupo": "Ibiza",
+      "id": "nikki-beach-ibiza",
+      "nombre": "Nikki Beach Ibiza",
+      "zona": "S'Argamassa",
+      "municipio": "Santa Eulària des Riu",
+      "texto": "Restaurante, piscina y zona de playa en la costa este de la isla.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre el 22 de abril de 2027"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web; ya admite reservas para 2027"
+        ],
+        [
+          "Cancelación",
+          "Piscina y playa: vale si avisas por escrito 48 horas antes, nunca reembolso. Restaurante: 50 € por persona, más un 5 % de comisión, si cancelas con menos de 24 horas"
+        ],
+        [
+          "Niños y edad",
+          "Familias en el restaurante y la playa. Piscina, tumbonas y cabañas VIP, solo para mayores de 18 años"
+        ],
+        [
+          "Vestimenta",
+          "Ropa de playa elegante; no se come en bañador"
+        ]
+      ],
+      "web": "https://nikkibeach.com/ibiza/"
+    },
+    {
+      "grupo": "Formentera",
+      "id": "gecko",
+      "nombre": "Gecko Beach Club",
+      "zona": "Playa de Migjorn",
+      "municipio": "Formentera",
+      "texto": "Hotel y beach club con piscina y acceso directo a la playa. Tiene hamacas, camas balinesas, pases de día y el restaurante Orilla.",
+      "datos": [
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "Mesas y pases de día en su web; +34 971 32 80 24"
+        ],
+        [
+          "Niños y edad",
+          "A partir de 12 años"
+        ]
+      ],
+      "web": "https://geckobeachclub.com/beach-club-formentera/"
+    },
+    {
+      "grupo": "Mallorca",
+      "id": "nikki-beach-mallorca",
+      "nombre": "Nikki Beach Mallorca",
+      "zona": "Magaluf",
+      "municipio": "Calvià",
+      "texto": "Restaurante, piscina y camas en la playa, frente a la isla de sa Porrassa. Abrió en 2012.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre el 22 de abril de 2027"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web o en el +34 697 164 853"
+        ],
+        [
+          "Cancelación",
+          "Avisa por escrito 72 horas antes; después pueden cobrarte el paquete de cama completo. La comisión del 5 % no se devuelve"
+        ],
+        [
+          "Niños y edad",
+          "Familias en el restaurante y la playa; piscina, solo mayores de 18 años"
+        ],
+        [
+          "Vestimenta",
+          "Ropa de playa elegante; no se come en bañador"
+        ]
+      ],
+      "web": "https://nikkibeach.com/mallorca/"
+    },
+    {
+      "grupo": "Mallorca",
+      "id": "purobeach-palma",
+      "nombre": "Purobeach Palma",
+      "zona": "Carrer del Pagell",
+      "municipio": "Palma",
+      "texto": "El primer Purobeach, abierto en 2005. Tiene piscina, terraza, restaurante, azotea y tratamientos.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre el 24 de marzo de 2027"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web, ya abierta para 2027; +34 971 744 744"
+        ],
+        [
+          "Niños y edad",
+          "Piscina, solo mayores de 16 años"
+        ]
+      ],
+      "web": "https://purogroup.com/purobeach/es/purobeach-palma"
+    },
+    {
+      "grupo": "Mallorca",
+      "id": "purobeach-illetas",
+      "nombre": "Purobeach Illetas",
+      "zona": "Illetas",
+      "municipio": "Calvià",
+      "texto": "Abierto en 2017, con acceso directo al mar, restaurante, una cueva natural y zona de bienestar.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre el 25 de marzo de 2027"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web, ya abierta para 2027; +34 971 703 235"
+        ],
+        [
+          "Niños y edad",
+          "Piscina, solo mayores de 16 años"
+        ]
+      ],
+      "web": "https://purogroup.com/purobeach/es/purobeach-illetas"
+    },
+    {
+      "grupo": "Mallorca",
+      "id": "gran-folies",
+      "nombre": "Gran Folies Beach Club",
+      "zona": "Cala Llamp",
+      "municipio": "Andratx",
+      "texto": "Piscina, restaurante, hamacas y camas balinesas en una cala cercana al Port d'Andratx, con acceso al mar.",
+      "datos": [
+        [
+          "Temporada",
+          "De mayo a octubre; piscina de 10:30 a 19:30"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "Hamacas y restaurante, en su web; +34 971 67 10 94"
+        ],
+        [
+          "Cancelación",
+          "Hamacas: sin cambios ni cancelación con menos de 72 horas; si llueve, cambio o reembolso. Restaurante: hasta 24 horas antes"
+        ],
+        [
+          "Niños y edad",
+          "Niños de cualquier edad solo en Solarium Beach y las camas balinesas; en el resto, mayores de 12 años"
+        ]
+      ],
+      "web": "https://beachclubgranfolies.com/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "la-sala",
+      "nombre": "La Sala by the Sea",
+      "zona": "Puerto Banús",
+      "municipio": "Marbella",
+      "texto": "Piscina, camas junto al agua y en la arena, restaurante y sesiones de DJ.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre el 21 de abril de 2027"
+        ],
+        [
+          "Precios",
+          "En la playa, de 20 a 100 € por cama; en la piscina, de 65 a 1.200 €"
+        ],
+        [
+          "Reserva",
+          "En su web, con pago íntegro por adelantado; +34 952 813 882"
+        ],
+        [
+          "Niños y edad",
+          "Piscina, solo para adultos; las familias con menores de 14 años van a las camas de playa"
+        ]
+      ],
+      "web": "https://lasalabythesea.com/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "ocean-club",
+      "nombre": "Ocean Club Marbella",
+      "zona": "Puerto Banús",
+      "municipio": "Marbella",
+      "texto": "Beach club de 9.000 m² con una gran piscina de agua salada rodeada de camas, el restaurante Amaï y fiestas con DJ.",
+      "datos": [
+        [
+          "Temporada",
+          "Fiesta de apertura el 30 de abril y de cierre el 2 de octubre de 2027"
+        ],
+        [
+          "Precios",
+          "Verano de 2026: cama para 3, 300 €; para 8, 600 o 1.100 €, con champán incluido"
+        ],
+        [
+          "Reserva",
+          "En bookings.oceanclub.es, con pago completo"
+        ],
+        [
+          "Cancelación",
+          "Las camas no se reembolsan. La reserva se guarda hasta las 16:00"
+        ],
+        [
+          "Vestimenta",
+          "Ropa de playa elegante; sin disfraces, purpurina ni ropa deportiva"
+        ]
+      ],
+      "web": "https://oceanclub.es/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "nikki-beach-marbella",
+      "nombre": "Nikki Beach Marbella",
+      "zona": "Playa del Hotel Don Carlos",
+      "municipio": "Marbella",
+      "texto": "Restaurante, piscina, terraza y zona de playa junto al Hotel Don Carlos. Abrió en 2003.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre el 25 de marzo de 2027"
+        ],
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web o en el +34 952 836 239"
+        ],
+        [
+          "Cancelación",
+          "Vale para la temporada si avisas por escrito 24 horas antes"
+        ],
+        [
+          "Niños y edad",
+          "Piscina, solo mayores de 21 años; los menores, en el restaurante y la playa con un adulto"
+        ],
+        [
+          "Vestimenta",
+          "Ropa de playa elegante; sin ropa deportiva"
+        ]
+      ],
+      "web": "https://nikkibeach.com/marbella/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "la-cabane",
+      "nombre": "La Cabane",
+      "zona": "Calle Jabalí",
+      "municipio": "Marbella",
+      "texto": "Abierto desde 1965, con piscina, camas balinesas, hamacas y restaurante. Lo gestionan Grupo Dani García y Grupo Mosh, con decoración de Dolce & Gabbana.",
+      "datos": [
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web, con prepago en la piscina; 951 55 22 16"
+        ],
+        [
+          "Cancelación",
+          "Vale para la temporada si avisas por escrito 24 horas antes. No acudir al restaurante cuesta 50 € por persona"
+        ],
+        [
+          "Niños y edad",
+          "Piscina, a partir de 16 años; los menores de 18, con su tutor"
+        ]
+      ],
+      "web": "https://lacabanemarbella.com/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "amu",
+      "nombre": "Amù Beach Club",
+      "zona": "Playa del Real de Zaragoza",
+      "municipio": "Marbella",
+      "texto": "Beach club del Gran Marbella Resort, abierto también a quien no se aloja. Tiene piscina, zona familiar y restaurante mediterráneo.",
+      "datos": [
+        [
+          "Temporada",
+          "Reabre el 1 de marzo de 2027"
+        ],
+        [
+          "Precios",
+          "Hamaca, 100 € (70 € si te alojas); cama balinesa, 350 € (300 € si te alojas)"
+        ],
+        [
+          "Reserva",
+          "En su web o en el +34 951 053 970"
+        ],
+        [
+          "Niños y edad",
+          "Admite niños; los externos pagan hamaca desde los 4 años"
+        ]
+      ],
+      "web": "https://www.granmarbellaresort.com/amu-beach-club/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "playa-padre",
+      "nombre": "Playa Padre",
+      "zona": "Playa del Cable",
+      "municipio": "Marbella",
+      "texto": "Restaurante mediterráneo con acento mexicano, hamacas y camas balinesas cerca de la orilla, y sesiones de DJ.",
+      "datos": [
+        [
+          "Precios",
+          "Cama individual, 120 €; cama VIP para 2, 650 €. Servicio del 10 % aparte"
+        ],
+        [
+          "Reserva",
+          "En su web o en el +34 650 822 226"
+        ],
+        [
+          "Los domingos",
+          "Las camas se usan hasta las 18:00"
+        ]
+      ],
+      "web": "https://playapadre.com/inicio/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "trocadero-arena",
+      "nombre": "Trocadero Arena",
+      "zona": "Playa de Río Real",
+      "municipio": "Marbella",
+      "texto": "Restaurante y beach club decorado por Lorenzo Queipo de Llano, con barra de sushi, coctelería, hamacas y DJ.",
+      "datos": [
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "Restaurante, +34 952 86 55 79; hamacas, +34 621 492 889"
+        ]
+      ],
+      "web": "https://grupotrocadero.com/trocadero-arena/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "beso-estepona",
+      "nombre": "Beso Beach Estepona",
+      "zona": "Playa El Padrón",
+      "municipio": "Estepona",
+      "texto": "Restaurante con hamacas y servicio de desembarco para quien llega en barco. Admite perros pequeños.",
+      "datos": [
+        [
+          "Precios",
+          "No publica el de las hamacas"
+        ],
+        [
+          "Reserva",
+          "En su web"
+        ],
+        [
+          "Niños y edad",
+          "Menores solo a mediodía y con un adulto"
+        ]
+      ],
+      "web": "https://besobeach.com/reservation-estepona/"
+    },
+    {
+      "grupo": "Costa del Sol y Sotogrande",
+      "id": "trocadero-sotogrande",
+      "nombre": "Trocadero Sotogrande",
+      "zona": "Paseo del Parque, Sotogrande",
+      "municipio": "San Roque",
+      "texto": "Ocupa el antiguo club de playa El Cucurucho. Tiene piscina, hamacas, zona familiar, un restaurante mediterráneo y otro asiático en verano.",
+      "datos": [
+        [
+          "Precios",
+          "No los publica en su web"
+        ],
+        [
+          "Reserva",
+          "En su web o en el +34 667 62 58 78"
+        ]
+      ],
+      "web": "https://grupotrocadero.com/trocadero-sotogrande/"
+    },
+    {
+      "grupo": "Valencia",
+      "id": "marina-valencia",
+      "nombre": "Marina Beach Club",
+      "zona": "La Marina, paseo de Neptuno",
+      "municipio": "València",
+      "texto": "Piscina para adultos, hamacas en la playa, dos restaurantes y club nocturno.",
+      "datos": [
+        [
+          "Temporada",
+          "Tarifas de 2026 de marzo a noviembre; sin fechas publicadas para 2027"
+        ],
+        [
+          "Precios",
+          "De 25 a 100 € por persona en 2026, según mes, día y zona"
+        ],
+        [
+          "Reserva",
+          "En su web o en el +34 961 150 007"
+        ],
+        [
+          "Niños y edad",
+          "Piscina, solo mayores de 18 años; los menores, en las hamacas de playa"
+        ]
+      ],
+      "web": "https://marinabeachclub.com/en/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Elige el tipo de espacio",
+      "texto": "Hamaca, cama grande, mesa de restaurante y mesa VIP se reservan y se pagan por separado. En Blue Marlin, lo que gastas en el restaurante no cuenta para el consumo mínimo de la playa."
+    },
+    {
+      "titulo": "Mira qué parte del precio se consume",
+      "texto": "En Blue Marlin y Playa Padre, la mayor parte es consumo mínimo. En La Sala, de lunes a miércoles la cama no incluye consumo, y de jueves a domingo sí."
+    },
+    {
+      "titulo": "Reserva en el canal del propio club",
+      "texto": "Tropicana solo acepta reservas de hamacas en su web. Blue Marlin y La Sala cobran por adelantado."
+    },
+    {
+      "titulo": "Comprueba la cancelación antes de pagar",
+      "texto": "Blue Marlin devuelve el pago si avisas 96 horas antes. Nikki Beach y La Cabane dan un vale. Ocean Club no reembolsa las camas."
+    },
+    {
+      "titulo": "Llega dentro de tu horario",
+      "texto": "En Blue Marlin pierdes el pago si llegas después de las 14:00 a una hamaca o de las 15:00 a una cama. Ocean Club guarda la cama hasta las 16:00."
+    }
+  ],
+  "consejos": [
+    "Entre semana sale más barato: la cabaña de La Sala cuesta 350 € de lunes a miércoles y 800 € de jueves a domingo.",
+    "En Blue Marlin, la cama grande baja de 600 a 400 € de lunes a miércoles en abril, mayo, septiembre y octubre.",
+    "Si viajas con niños, pregunta por la zona concreta: en muchos clubs la piscina es solo para adultos aunque el restaurante sea familiar.",
+    "Si te alojas en el Gran Marbella Resort, la hamaca de Amù cuesta 70 € en lugar de 100 €."
+  ],
+  "faq": [
+    {
+      "p": "¿Cuánto cuesta un día en un beach club de lujo en España?",
+      "r": "En 2027, una hamaca en Blue Marlin Ibiza cuesta 110 € por persona, con 70 € de consumo incluidos. En La Sala by the Sea, en Marbella, la hamaca de piscina va de 65 a 180 € según el día. Una cama para 4 en Blue Marlin son 600 €."
+    },
+    {
+      "p": "¿Cuándo abren los beach clubs en 2027?",
+      "r": "En la Costa del Sol, Amù el 1 de marzo, Nikki Beach Marbella el 25 de marzo, La Sala el 21 de abril y Ocean Club el 30 de abril. En Mallorca, Purobeach Palma el 24 de marzo, Purobeach Illetas el 25 de marzo y Nikki Beach el 22 de abril. En Ibiza, Nikki Beach el 22 de abril y Blue Marlin el 25 de abril."
+    },
+    {
+      "p": "¿Qué beach clubs admiten niños?",
+      "r": "El Chiringuito, en Ibiza, tiene carta infantil y jardín para niños, y Amù, en Marbella, zona familiar. Trocadero Sotogrande también tiene zona familiar. Gecko, en Formentera, admite a partir de 12 años."
+    },
+    {
+      "p": "¿Qué beach clubs tienen la piscina solo para adultos?",
+      "r": "Nikki Beach Marbella, desde 21 años; Nikki Beach Ibiza, Nikki Beach Mallorca y Marina Beach Club, desde 18; Purobeach y La Cabane, desde 16. En La Sala by the Sea también es solo para adultos."
+    },
+    {
+      "p": "¿Se pueden reservar hamacas en Beso Beach?",
+      "r": "En Estepona, sí. En Ibiza y Formentera, no: allí Beso Beach es un restaurante de playa, con un consumo mínimo de 75 € por persona en 2026."
+    }
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+      "nombre": "Blue Marlin Ibiza, condiciones y precios 2027"
+    },
+    {
+      "url": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza",
+      "nombre": "Experimental Beach Ibiza"
+    },
+    {
+      "url": "https://nikkibeach.com/ibiza/reservation-door-policy/",
+      "nombre": "Nikki Beach Ibiza, política de reservas"
+    },
+    {
+      "url": "https://www.tropicanaibiza.com/reservas/",
+      "nombre": "Tropicana Ibiza, reservas"
+    },
+    {
+      "url": "https://elchiringuitoibiza.com/reservations/",
+      "nombre": "El Chiringuito Ibiza, reservas"
+    },
+    {
+      "url": "https://beachouseibiza.com/",
+      "nombre": "Beachouse Ibiza"
+    },
+    {
+      "url": "https://cbbcgroup.com/cbbc-cala-bassa-beach-club/en/",
+      "nombre": "CBbC Cala Bassa"
+    },
+    {
+      "url": "https://geckobeachclub.com/beach-club-formentera/",
+      "nombre": "Gecko Beach Club"
+    },
+    {
+      "url": "https://nikkibeach.com/mallorca/reservation-door-policy/",
+      "nombre": "Nikki Beach Mallorca, política de reservas"
+    },
+    {
+      "url": "https://purogroup.com/purobeach/es/faqs",
+      "nombre": "Purobeach, preguntas frecuentes"
+    },
+    {
+      "url": "https://beachclubgranfolies.com/preguntas-frecuentes/",
+      "nombre": "Gran Folies, preguntas frecuentes"
+    },
+    {
+      "url": "https://lasalabythesea.com/beds/beds-price-list/",
+      "nombre": "La Sala by the Sea, tarifa 2027"
+    },
+    {
+      "url": "https://oceanclub.es/app/uploads/2025/10/OC-BED-PACKAGES-2026-1-1.pdf",
+      "nombre": "Ocean Club Marbella, camas 2026"
+    },
+    {
+      "url": "https://oceanclub.es/calendar",
+      "nombre": "Ocean Club Marbella, calendario 2027"
+    },
+    {
+      "url": "https://nikkibeach.com/marbella/reservation-door-policy/",
+      "nombre": "Nikki Beach Marbella, política de reservas"
+    },
+    {
+      "url": "https://lacabanemarbella.com/door/",
+      "nombre": "La Cabane, política de admisión"
+    },
+    {
+      "url": "https://www.granmarbellaresort.com/faqs/",
+      "nombre": "Gran Marbella Resort, preguntas frecuentes"
+    },
+    {
+      "url": "https://menus.grupomosh.com/menu/playa-padre/sunbeds-services",
+      "nombre": "Playa Padre, tarifas"
+    },
+    {
+      "url": "https://grupotrocadero.com/trocadero-arena/",
+      "nombre": "Trocadero Arena"
+    },
+    {
+      "url": "https://grupotrocadero.com/trocadero-sotogrande/",
+      "nombre": "Trocadero Sotogrande"
+    },
+    {
+      "url": "https://besobeach.com/wp-content/uploads/2026/04/POLITICA-DE-RESERVA-FAQS-2026_IBZ_CAST.pdf",
+      "nombre": "Beso Beach Ibiza, política de reserva 2026"
+    },
+    {
+      "url": "https://besobeach.com/wp-content/uploads/2026/04/POLITICA-DE-RESERVA-FAQS-2026_FRM_CAST.pdf",
+      "nombre": "Beso Beach Formentera, política de reserva 2026"
+    },
+    {
+      "url": "https://besobeach.com/wp-content/uploads/2025/02/POLITICA-DE-RESERVA-FAQS-2025_EST.pdf",
+      "nombre": "Beso Beach Estepona, política de reserva 2025"
+    },
+    {
+      "url": "https://marinabeachclub.com/wp-content/uploads/2026/01/HAMACAS-15012026.pdf",
+      "nombre": "Marina Beach Club, tarifa 2026"
+    }
+  ],
+  "relacionados": {
+    "rankings": [
+      "vida-nocturna"
+    ],
+    "eventos": [
+      "ibiza-opening-parties"
+    ],
+    "destinos": [
+      "ibiza",
+      "costa-del-sol",
+      "mallorca",
+      "valencia"
+    ]
+  },
+  "publicar": true,
+  "actualizado": "2026-12-28",
+  "publicado": "2026-12-28"
+}

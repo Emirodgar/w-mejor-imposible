@@ -3727,6 +3727,23 @@ def build_guia(g):
         <p class="muted">{e(ui("guide.disclaimer"))}</p>{idx_link}
     </section>'''
 
+    # lugares: una tarjeta por sitio, con datos y web oficial; agrupados por zona si llevan "grupo"
+    lugares = g.get('lugares', [])
+    lug_html = ''
+    if lugares:
+        zonas = list(dict.fromkeys(x.get('grupo', '') for x in lugares))
+        bloques = ''
+        for z in zonas:
+            cards = ''
+            for x in (y for y in lugares if y.get('grupo', '') == z):
+                dl = ''.join(f'\n                <dt>{e(tr(k))}</dt><dd>{e(tr(v))}</dd>' for k, v in x.get('datos', []))
+                web = f'\n                <p class="guia-fuente"><a href="{e(x["web"])}" rel="noopener">{e(dominio_corto(x["web"]))} <span aria-hidden="true">↗</span></a></p>' if x.get('web') else ''
+                cards += (f'\n            <article class="guia-card" id="{e(x["id"])}">\n                <p class="city">{e(x["zona"])}</p>\n                <h{4 if z else 3}>{e(x["nombre"])}</h{4 if z else 3}>'
+                          f'\n                <p>{e(tr(x["texto"]))}</p>\n                <dl class="guia-dl">{dl}\n                </dl>{web}\n            </article>')
+            bloques += (f'\n        <h3 class="guia-zona">{e(tr(z))}</h3>' if z else '') + f'\n        <div class="guia-grid">{cards}\n        </div>'
+        intro = f'\n        <p>{e(tr(g["lugares_intro"]))}</p>' if g.get('lugares_intro') else ''
+        lug_html = f'\n    <section class="wrap prose guia" id="lugares">\n        <h2>{e(tr(g.get("lugares_titulo", titulo)))}</h2>{intro}{bloques}\n    </section>'
+
     # pasos
     pasos = g.get('pasos', [])
     pasos_html = ''
@@ -3801,7 +3818,7 @@ def build_guia(g):
         <p class="eyebrow">{e(ui("guide.eyebrow"))}</p>
         <h1>{e(titulo)}</h1>
         <p class="lead-text">{e(resumen)}</p>
-    </section>{precios}{pasos_html}{res_html}{consejos}{faq_html}{huecos}{rel_html}{fuentes_html}
+    </section>{precios}{lug_html}{pasos_html}{res_html}{consejos}{faq_html}{huecos}{rel_html}{fuentes_html}
 </main>
 '''
     article = {"@type": "Article", "@id": page_url + '#article', "headline": titulo, "description": recorta(resumen), "inLanguage": LANG,
@@ -3815,7 +3832,12 @@ def build_guia(g):
     howto = {"@type": "HowTo", "@id": page_url + '#howto', "name": titulo, "description": recorta(resumen),
              "step": [{"@type": "HowToStep", "position": i + 1, "name": tr(p['titulo']), "text": tr(p['texto'])} for i, p in enumerate(pasos)]} if pasos else None
     faq_ld = {"@type": "FAQPage", "@id": page_url + '#faq', "mainEntity": [{"@type": "Question", "name": tr(f['p']), "acceptedAnswer": {"@type": "Answer", "text": tr(f['r'])}} for f in faq]} if faq else None
-    lds = [webpage('WebPage', path, titulo, recorta(resumen), **({"dateModified": upd} if upd else {})), article] + [x for x in (howto, faq_ld) if x] + [bc_ld(crumb)]
+    lista_ld = {"@type": "ItemList", "@id": page_url + '#lugares', "name": tr(g.get('lugares_titulo', titulo)), "numberOfItems": len(lugares), "itemListOrder": "https://schema.org/ItemListUnordered",
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": page_url + '#' + x['id'],
+                                     "item": {"@type": "LocalBusiness", "name": x['nombre'], **({"url": x['web']} if x.get('web') else {}),
+                                              "address": {"@type": "PostalAddress", "addressLocality": x['municipio'], "addressCountry": "ES"}}}
+                                    for i, x in enumerate(lugares)]} if lugares else None
+    lds = [webpage('WebPage', path, titulo, recorta(resumen), **({"dateModified": upd} if upd else {})), article] + [x for x in (lista_ld, howto, faq_ld) if x] + [bc_ld(crumb)]
     write(path + 'index.html', page(path, f'{titulo} · Mejor Imposible', recorta(resumen), lds, body))
 
 
