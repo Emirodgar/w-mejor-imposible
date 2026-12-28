@@ -2450,7 +2450,7 @@
  "op.meta": {
   "es": "Síntesis propia, revisada el {f}, de {m}.",
   "en": "Our own synthesis, reviewed on {f}, of {m}.",
-  "fr": "Synthèse réalisée par nos soins, revue le {f}, à partir de {m}.",
+  "fr": "Synthèse réalisée par nos soins, revue le {f}. Sources : {m}.",
   "de": "Eigene Zusammenfassung, geprüft am {f}, aus {m}.",
   "pt": "Síntese própria, revista em {f}, de {m}.",
   "it": "Sintesi nostra, rivista il {f}, di {m}."
