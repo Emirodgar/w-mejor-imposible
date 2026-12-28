@@ -109,5 +109,135 @@
         "https://www.realclubdegolflasbrisas.com/club-info"
       ]
     }
+  ],
+  "atributos": {
+    "precio_greenfee": {
+      "valor": "sin_confirmar",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "no",
+      "detalle": {
+        "es": "Los invitados solo pueden jugar acompañados de un socio."
+      },
+      "fuente": "https://realclubdegolflasbrisas.com/club-info/",
+      "verificacion": "publica",
+      "fecha": "2026-08-13"
+    },
+    "dias_visitantes": {
+      "valor": {
+        "es": "Siempre con un socio, que puede llevar hasta tres invitados."
+      },
+      "detalle": {
+        "es": "En temporada alta, solo uno."
+      },
+      "fuente": "https://realclubdegolflasbrisas.com/club-info/",
+      "verificacion": "publica",
+      "fecha": "2026-08-13"
+    },
+    "licencia": {
+      "valor": {
+        "es": "Certificado de hándicap vigente."
+      },
+      "fuente": "https://realclubdegolflasbrisas.com/club-info/",
+      "verificacion": "publica",
+      "fecha": "2026-08-13"
+    },
+    "precio_buggy": {
+      "valor": {
+        "desde": 40
+      },
+      "detalle": {
+        "es": "Tarifa de 2026. Carro manual gratis; eléctrico, 25 €."
+      },
+      "fuente": "https://realclubdegolflasbrisas.com/club-info/",
+      "verificacion": "publica",
+      "fecha": "2026-08-13"
+    },
+    "buggy_incluido": {
+      "valor": "no",
+      "fuente": "https://realclubdegolflasbrisas.com/club-info/",
+      "verificacion": "publica",
+      "fecha": "2026-08-13"
+    },
+    "precio_palos": {
+      "valor": {
+        "desde": 50
+      },
+      "detalle": {
+        "es": "Tarifa de 2026."
+      },
+      "fuente": "https://realclubdegolflasbrisas.com/club-info/",
+      "verificacion": "publica",
+      "fecha": "2026-08-13"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Ropa de golf y tacos blandos."
+      },
+      "detalle": {
+        "es": "No se admiten vaqueros en el campo, pantalones cargo ni camisas sin cuello o sin mangas en hombres."
+      },
+      "fuente": "https://realclubdegolflasbrisas.com/club-info/",
+      "verificacion": "publica",
+      "fecha": "2026-08-13"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien conoce a un socio o pertenece a un club con correspondencia y quiere jugar en el corazón de Nueva Andalucía."
+      },
+      "diferencia": {
+        "es": "Es un club de socios de 1968, diseñado por Robert Trent Jones Sr. y renovado por Kyle Phillips. Es uno de los dos de esta lista, junto con el Club de Campo, que recibe a los de fuera como invitados de un miembro."
+      },
+      "no_ideal": [
+        {
+          "es": "Si no se conoce a ningún socio: las normas exigen jugar con uno."
+        },
+        {
+          "es": "En temporada alta y en grupo: cada socio puede llevar un solo invitado."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "golf/finca-cortesin",
+          "motivo": {
+            "es": "En Casares, abierto a cualquier jugador, con buggy incluido."
+          }
+        },
+        {
+          "ref": "golf/real-club-de-golf-sotogrande",
+          "motivo": {
+            "es": "También de Robert Trent Jones Sr., con salidas para visitantes entre semana."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://realclubdegolflasbrisas.com/",
+        "https://realclubdegolflasbrisas.com/club-info/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-08-13",
+      "quien": {
+        "es": "No por libre. Según sus normas, los invitados solo pueden jugar acompañados de un socio. El club también tiene correspondencia con algunos clubes, como Aloha y Sotogrande."
+      },
+      "reserva": {
+        "es": "A través del socio. La recepción y las reservas se atienden por teléfono, en la extensión 1."
+      },
+      "condiciones": {
+        "es": "Certificado de hándicap vigente. Un no socio puede jugar como máximo ocho veces al año. Hay que presentarse al starter 10 minutos antes, y los grupos de menos de cuatro pueden completarse con otros jugadores."
+      },
+      "telefono": "+34 952 81 08 75",
+      "email": "info@realclubdegolflasbrisas.com",
+      "fuentes": [
+        "https://realclubdegolflasbrisas.com/club-info/"
+      ]
+    }
   ]
 }

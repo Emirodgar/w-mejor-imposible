@@ -111,5 +111,136 @@
         "https://golf-alcanada.com/rates-and-offers"
       ]
     }
+  ],
+  "web_oficial": "https://www.golf-alcanada.com/es/",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 115,
+        "hasta": 230
+      },
+      "detalle": {
+        "es": "Tarifas de 2027. Hasta el 28 de febrero solo están abiertos los hoyos 10 a 18. De 13 a 18 años, 60 €; de 19 a 24, 100 €. Por la tarde, desde 69 €."
+      },
+      "fuente": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "fuente": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "handicap": {
+      "valor": {
+        "es": "33 para hombres y 35 para mujeres."
+      },
+      "fuente": "https://www.golf-alcanada.com/es/el-campo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "licencia": {
+      "valor": {
+        "es": "Licencia española o seguro diario de 3 €."
+      },
+      "detalle": {
+        "es": "El seguro se contrata al reservar o en la tienda del club."
+      },
+      "fuente": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_buggy": {
+      "valor": {
+        "desde": 48
+      },
+      "detalle": {
+        "es": "18 hoyos. Carro manual, 6 €; eléctrico, 20 €."
+      },
+      "fuente": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "buggy_incluido": {
+      "valor": "no",
+      "fuente": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_palos": {
+      "valor": {
+        "desde": 38
+      },
+      "detalle": {
+        "es": "TaylorMade, 18 hoyos."
+      },
+      "fuente": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien viaja a Mallorca y quiere vistas al mar con un acceso sencillo, también con hijos que juegan."
+      },
+      "diferencia": {
+        "es": "Lo diseñó Robert Trent Jones Jr. y el faro de Alcanada se ve desde casi todo el recorrido. Publica las tarifas de todo el año, con descuentos para menores de 25 años y por la tarde."
+      },
+      "no_ideal": [
+        {
+          "es": "En temporada alta con presupuesto ajustado: 230 € en primavera y otoño."
+        },
+        {
+          "es": "Este invierno, si se quieren jugar 18 hoyos: los nueve primeros están cerrados por obras hasta el 28 de febrero de 2027."
+        }
+      ],
+      "epoca": {
+        "es": "Lo más barato con el campo completo es del 1 al 21 de diciembre de 2027: 115 €. En enero y febrero solo se pueden jugar nueve hoyos, por obras. Lo más caro, del 15 de marzo al 31 de mayo y del 13 de septiembre al 31 de octubre: 230 €."
+      },
+      "alternativas": [
+        {
+          "ref": "golf/abama-golf",
+          "motivo": {
+            "es": "En Tenerife, también con vistas al mar, en la ladera del Teide."
+          }
+        },
+        {
+          "ref": "golf/el-saler",
+          "motivo": {
+            "es": "En Valencia, junto al mar y entre pinos, desde 110 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+        "https://www.golf-alcanada.com/es/el-campo/",
+        "https://open.teeone.golf/es/alcanada/disponibilidad"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Está abierto a cualquier jugador que cumpla el hándicap."
+      },
+      "reserva": {
+        "es": "En la plataforma de reservas del club, por teléfono o por correo."
+      },
+      "condiciones": {
+        "es": "Hándicap máximo de 33 para hombres y 35 para mujeres. Quien no tenga licencia de la federación española paga un seguro diario obligatorio de 3 €. Las tarifas de tarde, Twilight y Afterwork, cambian de horario según la época. Hasta el 28 de febrero de 2027 solo se juegan los hoyos 10 a 18. También hay cierres parciales del 21 al 24 de junio y del 23 al 26 de agosto, por el pinchado de los greens."
+      },
+      "telefono": "+34 971 54 95 60",
+      "email": "info@golf-alcanada.com",
+      "url_reserva": "https://open.teeone.golf/es/alcanada/disponibilidad",
+      "fuentes": [
+        "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+        "https://www.golf-alcanada.com/es/el-campo/",
+        "https://open.teeone.golf/es/alcanada/disponibilidad"
+      ]
+    }
   ]
 }

@@ -26,7 +26,8 @@
   "hoteles-de-lujo": "alojamiento",
   "alojamientos-historicos": "alojamiento",
   "restaurantes": "restaurante",
-  "spas": "spa"
+  "spas": "spa",
+  "golf": "golf"
  },
  "grupos": {
   "alojamiento": [
@@ -72,6 +73,18 @@
    {"clave": "bano_vapor", "tipo": "si_no", "etiqueta": "Baño de vapor o hammam", "schema": "amenityFeature"},
    {"clave": "pareja", "tipo": "si_no", "etiqueta": "Tratamientos en pareja", "schema": "amenityFeature"},
    {"clave": "cosmetica", "tipo": "texto", "etiqueta": "Marcas de cosmética"}
+  ],
+  "golf": [
+   {"clave": "precio_greenfee", "tipo": "precio", "etiqueta": "Green fee de 18 hoyos", "schema": "priceRange"},
+   {"clave": "no_socios", "tipo": "si_no", "etiqueta": "Se puede jugar sin ser socio ni invitado de uno", "schema": "amenityFeature"},
+   {"clave": "dias_visitantes", "tipo": "texto", "etiqueta": "Cuándo juegan los visitantes"},
+   {"clave": "handicap", "tipo": "texto", "etiqueta": "Hándicap máximo"},
+   {"clave": "licencia", "tipo": "texto", "etiqueta": "Licencia o certificado"},
+   {"clave": "precio_buggy", "tipo": "precio", "etiqueta": "Alquiler de buggy"},
+   {"clave": "buggy_incluido", "tipo": "si_no", "etiqueta": "Buggy incluido en el green fee", "schema": "amenityFeature"},
+   {"clave": "precio_palos", "tipo": "precio", "etiqueta": "Alquiler de palos"},
+   {"clave": "vestimenta", "tipo": "texto", "etiqueta": "Vestimenta"},
+   {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
   ]
  }
 }

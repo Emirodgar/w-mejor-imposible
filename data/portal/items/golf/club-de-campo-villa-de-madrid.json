@@ -112,5 +112,148 @@
         "https://www.ccvm.es/sites/default/files/2026-04/Normativa%20Invitados%20de%20abonados%202026.pdf"
       ]
     }
+  ],
+  "web_oficial": "https://www.ccvm.es/deportes/golf",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 115,
+        "hasta": 260
+      },
+      "detalle": {
+        "es": "Tarifas de 2026: 115 € como invitado de un abonado. Para no abonados, 178 € en día laborable y 260 € en sábado o festivo."
+      },
+      "fuente": "https://www.ccvm.es/tarifas",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "no",
+      "detalle": {
+        "es": "Las normas de 2026 describen la vía de la invitación: el abonado juega en la misma partida."
+      },
+      "fuente": "https://www.ccvm.es/deportes/golf/normativa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "dias_visitantes": {
+      "valor": {
+        "es": "Con invitación, de lunes a jueves no festivos y desde las 12:05 en el recorrido Negro."
+      },
+      "detalle": {
+        "es": "En el Amarillo, de lunes a viernes no festivos y a cualquier hora."
+      },
+      "fuente": "https://www.ccvm.es/deportes/golf/normativa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "licencia": {
+      "valor": {
+        "es": "Licencia en vigor de la Real Federación Española de Golf."
+      },
+      "detalle": {
+        "es": "El reglamento la exige a todos los jugadores, abonados o no."
+      },
+      "fuente": "https://www.ccvm.es/normativa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_buggy": {
+      "valor": {
+        "desde": 40
+      },
+      "detalle": {
+        "es": "Tarifa de 2026 para no abonados, 18 hoyos. Los abonados pagan 24 €."
+      },
+      "fuente": "https://www.ccvm.es/tarifas",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "buggy_incluido": {
+      "valor": "no",
+      "fuente": "https://www.ccvm.es/tarifas",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_palos": {
+      "valor": {
+        "desde": 36
+      },
+      "fuente": "https://www.ccvm.es/tarifas",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Sin devolución en las reservas con invitados."
+      },
+      "fuente": "https://www.ccvm.es/deportes/golf/normativa",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien está en Madrid y conoce a un abonado que pueda invitarle."
+      },
+      "diferencia": {
+        "es": "Está dentro de la ciudad, junto a la Casa de Campo. Su recorrido Negro, de Javier Arana, ha acogido 11 veces el Open de España, y allí ganaron Severiano Ballesteros en 1995 y Jon Rahm en 2019 y 2022."
+      },
+      "no_ideal": [
+        {
+          "es": "Si no se conoce a un abonado: la reserva en línea pide identificarse."
+        },
+        {
+          "es": "En fin de semana: las invitaciones al Negro son de lunes a jueves."
+        },
+        {
+          "es": "Si se quiere reservar con mucho margen: los invitados se apuntan con tres días de antelación como máximo."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "golf/el-saler",
+          "motivo": {
+            "es": "También de Javier Arana, en Valencia, con salidas a la venta para cualquiera desde 110 €."
+          }
+        },
+        {
+          "ref": "golf/real-club-de-golf-el-prat",
+          "motivo": {
+            "es": "En Terrassa, club privado con reserva en línea para visitantes."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.ccvm.es/deportes/golf",
+        "https://www.ccvm.es/deportes/golf/normativa",
+        "https://www.ccvm.es/tarifas"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "La vía que explica el club es la invitación: un abonado reserva y juega en la misma partida. La tarifa de 2026 también incluye un precio para no abonados, pero la web no dice cómo pueden reservar; hay que preguntarlo a la oficina de golf."
+      },
+      "reserva": {
+        "es": "El abonado llama a la oficina de golf y da el nombre, los apellidos y la licencia del invitado."
+      },
+      "antelacion": {
+        "es": "Tres días de antelación como máximo para las partidas con invitados."
+      },
+      "condiciones": {
+        "es": "El club admite cuatro partidas con invitados al día. Cada persona puede ir invitada seis veces al año como máximo. Es obligatoria la licencia federativa en vigor. El green fee se paga al reservar y no se devuelve."
+      },
+      "telefono": "+34 915 502 022",
+      "email": "deportes@ccvm.es",
+      "fuentes": [
+        "https://www.ccvm.es/deportes/golf/normativa",
+        "https://www.ccvm.es/tarifas"
+      ]
+    }
   ]
 }

@@ -117,5 +117,112 @@
         "https://www.golfmonthly.com/courses/finca-cortesin-golf-course-review-148560"
       ]
     }
+  ],
+  "web_oficial": "https://fincacortesin.com/es/golf-costa-sol/",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 326,
+        "hasta": 392
+      },
+      "detalle": {
+        "es": "Reservando en línea, por persona y con buggy: 326 € a finales de diciembre de 2026, 383 € en julio y 392 € en abril y octubre de 2027."
+      },
+      "fuente": "https://fincacortesin.golfmanager.com/consumer/ebookings?i=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "detalle": {
+        "es": "Salidas a la venta en su web."
+      },
+      "fuente": "https://fincacortesin.golfmanager.com/consumer/ebookings?i=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "buggy_incluido": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con GPS. También bolas de práctica, agua, fruta y limpieza de palos."
+      },
+      "fuente": "https://fincacortesin.com/es/golf-costa-sol/green-fee/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_palos": {
+      "valor": {
+        "desde": 60,
+        "hasta": 75
+      },
+      "detalle": {
+        "es": "TaylorMade, 60 €; Honma, 75 €."
+      },
+      "fuente": "https://fincacortesin.com/es/golf-costa-sol/green-fee/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien quiere un campo de torneo con servicio de resort y precio cerrado, sin límites de día para visitantes."
+      },
+      "diferencia": {
+        "es": "Acogió la Solheim Cup de 2023 y el Volvo World Match Play Championship. El green fee incluye buggy con GPS, bolas de práctica, agua, fruta y limpieza de palos."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se prefiere caminar: el buggy es casi imprescindible, según quienes lo han jugado, por el desnivel y la distancia entre hoyos."
+        },
+        {
+          "es": "Con presupuesto ajustado: no baja de 326 € en las fechas consultadas."
+        }
+      ],
+      "epoca": {
+        "es": "Entre diciembre y octubre el precio en línea va de 326 € en invierno a 392 € en abril y octubre."
+      },
+      "alternativas": [
+        {
+          "ref": "golf/real-club-de-golf-sotogrande",
+          "motivo": {
+            "es": "En Cádiz, un clásico de 1964 con salidas de visitantes entre semana."
+          }
+        },
+        {
+          "ref": "golf/real-club-valderrama",
+          "motivo": {
+            "es": "En Sotogrande, sede de la Ryder Cup de 1997, por 700 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://fincacortesin.com/es/golf-costa-sol/",
+        "https://fincacortesin.com/es/golf-costa-sol/green-fee/",
+        "https://fincacortesin.golfmanager.com/consumer/ebookings?i=1"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. El campo vende salidas a cualquier jugador en su web."
+      },
+      "reserva": {
+        "es": "En su plataforma de reservas o por teléfono. Los grupos, por correo."
+      },
+      "condiciones": {
+        "es": "El precio en línea es por persona e incluye el buggy. Los palos de alquiler se pagan aparte. La web no indica un hándicap máximo: conviene preguntarlo."
+      },
+      "telefono": "+34 952 937 883",
+      "email": "proshop@golfcortesin.es",
+      "url_reserva": "https://fincacortesin.golfmanager.com/consumer/ebookings?i=1",
+      "fuentes": [
+        "https://fincacortesin.golfmanager.com/consumer/ebookings?i=1",
+        "https://fincacortesin.com/es/golf-costa-sol/green-fee/"
+      ]
+    }
   ]
 }

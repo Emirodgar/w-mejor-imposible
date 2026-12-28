@@ -110,5 +110,148 @@
         "https://www.top100golfcourses.com/golf-course/real-valderrama/reviews/48900"
       ]
     }
+  ],
+  "web_oficial": "https://www.valderrama.com/",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 700
+      },
+      "detalle": {
+        "es": "Tarifa de visitante de 2027. Aparte, el forecaddie: 70 € por grupo más propina, obligatorio."
+      },
+      "fuente": "https://www.valderrama.com/golf-course-rates/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "detalle": {
+        "es": "Club privado que recibe visitantes en un horario limitado."
+      },
+      "fuente": "https://www.valderrama.com/golf-course-rates/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "dias_visitantes": {
+      "valor": {
+        "es": "De lunes a jueves, de 12:00 a 13:00."
+      },
+      "detalle": {
+        "es": "Las normas del club mencionan una ampliación hasta las 14:00 durante parte del año, y hay periodos reservados a socios."
+      },
+      "fuente": "https://www.valderrama.com/golf-course-rates/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "handicap": {
+      "valor": {
+        "es": "24 para hombres y 32 para mujeres."
+      },
+      "detalle": {
+        "es": "El club puede pedir el certificado."
+      },
+      "fuente": "https://www.valderrama.com/info/Rules%20of%20Etiquette-%20Real%20Club%20Valderrama.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_buggy": {
+      "valor": {
+        "desde": 70
+      },
+      "detalle": {
+        "es": "Carro manual gratis; eléctrico, 25 €."
+      },
+      "fuente": "https://www.valderrama.com/golf-course-rates/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "buggy_incluido": {
+      "valor": "no",
+      "fuente": "https://www.valderrama.com/golf-course-rates/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "precio_palos": {
+      "valor": {
+        "desde": 50
+      },
+      "fuente": "https://www.valderrama.com/golf-course-rates/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Ropa de golf y zapatos con tacos blandos."
+      },
+      "detalle": {
+        "es": "No se admiten vaqueros, pantalones cargo, camisetas, ropa deportiva ni chanclas."
+      },
+      "fuente": "https://www.valderrama.com/info/Rules%20of%20Etiquette-%20Real%20Club%20Valderrama.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien quiere jugar al menos una vez el campo de la Ryder Cup de 1997 y asume su precio."
+      },
+      "diferencia": {
+        "es": "Fue la sede de la primera Ryder Cup disputada fuera de las islas británicas, en 1997, y acogió 16 veces el Volvo Masters. Es también el green fee más caro de los campos de esta lista: 700 €, sin forecaddie ni buggy."
+      },
+      "no_ideal": [
+        {
+          "es": "Con hándicap superior a 24 en hombres o a 32 en mujeres."
+        },
+        {
+          "es": "Si solo se puede jugar en fin de semana: los visitantes salen de lunes a jueves."
+        },
+        {
+          "es": "Si viaja alguien que no juega: los acompañantes no pueden entrar en el campo."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "golf/real-club-de-golf-sotogrande",
+          "motivo": {
+            "es": "En la misma urbanización y también de Robert Trent Jones Sr., por 460 € entre semana."
+          }
+        },
+        {
+          "ref": "golf/finca-cortesin",
+          "motivo": {
+            "es": "En Casares, abierto a visitantes, con buggy incluido y desde 326 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.valderrama.com/golf-course-rates/",
+        "https://www.valderrama.com/info/Rules%20of%20Etiquette-%20Real%20Club%20Valderrama.pdf",
+        "https://www.valderrama.com/golf-course/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Es un club privado, pero admite visitantes de lunes a jueves, con salidas entre las 12:00 y las 13:00."
+      },
+      "reserva": {
+        "es": "En la plataforma de reservas del club, por correo o por teléfono."
+      },
+      "condiciones": {
+        "es": "Hándicap máximo de 24 para hombres y 32 para mujeres. Cada grupo debe contratar un forecaddie: 70 € más propina, que se le pagan el día de juego. Las partidas son de cuatro jugadores, así que el club puede completar los grupos más pequeños. Un visitante puede jugar dos veces al mes y siete al año. No se permite hablar por el móvil."
+      },
+      "telefono": "+34 956 791 200",
+      "email": "greenfees@valderrama.com",
+      "url_reserva": "https://open.teeone.golf/en/valderrama",
+      "fuentes": [
+        "https://www.valderrama.com/golf-course-rates/",
+        "https://www.valderrama.com/info/Rules%20of%20Etiquette-%20Real%20Club%20Valderrama.pdf"
+      ]
+    }
   ]
 }

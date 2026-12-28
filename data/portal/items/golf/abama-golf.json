@@ -117,5 +117,111 @@
         "https://www.top100golfcourses.com/golf-course/abama/reviews"
       ]
     }
+  ],
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 120,
+        "hasta": 275
+      },
+      "detalle": {
+        "es": "Reservando en línea para 2027: 120 € en agosto, 150 € en mayo, 260 € de enero a marzo y 275 € en noviembre. Sin descuento, 350 €."
+      },
+      "fuente": "https://open.teeone.golf/es/abama/disponibilidad",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "detalle": {
+        "es": "Salidas a la venta en línea."
+      },
+      "fuente": "https://open.teeone.golf/es/abama/disponibilidad",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "licencia": {
+      "valor": {
+        "es": "Licencia federativa o documento equivalente."
+      },
+      "detalle": {
+        "es": "Los extranjeros, el que les permita jugar en Canarias."
+      },
+      "fuente": "https://www.abamagolf.com/images/docs/RULES_OF_ABAMA_GOLF_CLUB.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Ropa de golf."
+      },
+      "detalle": {
+        "es": "No se admiten chándal, vaqueros, camisetas sin cuello o de tirantes ni bañador. También se aplica a los acompañantes."
+      },
+      "fuente": "https://www.abamagolf.com/images/docs/RULES_OF_ABAMA_GOLF_CLUB.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien busca un campo con paisaje volcánico y vistas al mar, y puede elegir fechas para ahorrar."
+      },
+      "diferencia": {
+        "es": "Sube por la ladera oeste del Teide, con 22 lagos, cascadas y más de 20.000 palmeras, y casi todos los hoyos miran al Atlántico y a La Gomera. En agosto cuesta menos de la mitad que en invierno."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se quiere jugar andando: el desnivel obliga a usar buggy, según los jugadores."
+        },
+        {
+          "es": "En invierno con presupuesto ajustado: de enero a marzo cuesta 260 € en línea."
+        }
+      ],
+      "epoca": {
+        "es": "En agosto de 2027 cuesta 120 € en línea y en mayo, 150 €; de enero a marzo sube a 260 € y en noviembre, a 275 €."
+      },
+      "alternativas": [
+        {
+          "ref": "golf/club-de-golf-alcanada",
+          "motivo": {
+            "es": "En Mallorca, con vistas al mar y al faro, y tarifas de 115 a 230 €."
+          }
+        },
+        {
+          "ref": "golf/finca-cortesin",
+          "motivo": {
+            "es": "En la Costa del Sol, con buggy incluido y servicio de resort."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.abamagolf.com/en/golf-course-tenerife",
+        "https://open.teeone.golf/es/abama/disponibilidad"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. El campo vende salidas al público y no hace falta alojarse en el resort."
+      },
+      "reserva": {
+        "es": "En la plataforma de reservas del campo, por teléfono o por correo."
+      },
+      "condiciones": {
+        "es": "Hay que llevar licencia federativa o el documento equivalente de otro país. Solo los mayores de 18 años pueden conducir el buggy, que es obligatorio por el desnivel, según los jugadores. El campo puede juntar los grupos de menos de cuatro jugadores. La web de reservas no aclara si el precio incluye el buggy: conviene preguntarlo."
+      },
+      "telefono": "+34 922 589 623",
+      "email": "info@abamagolf.com",
+      "url_reserva": "https://open.teeone.golf/es/abama/disponibilidad",
+      "fuentes": [
+        "https://www.abamagolf.com/images/docs/RULES_OF_ABAMA_GOLF_CLUB.pdf",
+        "https://open.teeone.golf/es/abama/disponibilidad"
+      ]
+    }
   ]
 }

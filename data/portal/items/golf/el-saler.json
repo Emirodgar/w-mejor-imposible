@@ -114,5 +114,93 @@
         "https://www.teetimes.pt/golf-course/el-saler/reviews"
       ]
     }
+  ],
+  "web_oficial": "https://paradores.es/es/golf-en-paradores",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 110,
+        "hasta": 130
+      },
+      "detalle": {
+        "es": "Reservando en línea, entre semana: 110 € a finales de diciembre de 2026, 115 € en enero y agosto y 130 € en abril de 2027. Sin descuento, de 135 a 156 €."
+      },
+      "fuente": "https://open.teeone.golf/es/parador-saler/disponibilidad",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "detalle": {
+        "es": "Salidas a la venta en línea."
+      },
+      "fuente": "https://paradores.es/es/golf-en-paradores",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien quiere jugar un clásico junto al mar sin ser socio y a un precio contenido."
+      },
+      "diferencia": {
+        "es": "Lo diseñó Javier Arana en 1968, entre las dunas y el pinar del Parque Natural de la Albufera, y pertenece a Paradores. Reservado en línea, es el green fee más bajo de esta lista para un visitante en día laborable."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca un mantenimiento impecable: es la queja que más repiten los jugadores."
+        },
+        {
+          "es": "Para empezar a jugar: es largo y deja poco margen, según quienes lo conocen."
+        },
+        {
+          "es": "En días de torneo: el Parador publica el calendario, y conviene mirarlo antes de elegir fecha."
+        }
+      ],
+      "epoca": {
+        "es": "El precio en línea entre semana cambia poco: 115 € en enero y agosto y 130 € en abril de 2027."
+      },
+      "alternativas": [
+        {
+          "ref": "golf/club-de-campo-villa-de-madrid",
+          "motivo": {
+            "es": "También de Javier Arana, en Madrid, pero hay que ir invitado por un abonado."
+          }
+        },
+        {
+          "ref": "golf/club-de-golf-alcanada",
+          "motivo": {
+            "es": "En Mallorca, con vistas al mar y tarifas desde 115 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://paradores.es/es/golf-en-paradores",
+        "https://open.teeone.golf/es/parador-saler/disponibilidad"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Es un campo de Paradores, abierto al público, y no hace falta alojarse en el Parador."
+      },
+      "reserva": {
+        "es": "En la plataforma de reservas del campo. Paradores también vende paquetes de una noche con desayuno y green fee de 9 o 18 hoyos."
+      },
+      "condiciones": {
+        "es": "El precio en línea lleva descuento sobre la tarifa normal. La web no indica hándicap máximo ni política de cancelación: conviene preguntarlos."
+      },
+      "telefono": "+34 961 611 186",
+      "email": "saler@parador.es",
+      "url_reserva": "https://open.teeone.golf/es/parador-saler/disponibilidad",
+      "fuentes": [
+        "https://paradores.es/es/golf-en-paradores",
+        "https://open.teeone.golf/es/parador-saler/disponibilidad"
+      ]
+    }
   ]
 }

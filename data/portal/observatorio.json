@@ -6,9 +6,9 @@
  },
  "cita": "Mejor Imposible, Observatorio del lujo en España, mejorimposible.es/observatorio/",
  "datos": {
-  "titulo": "Datos abiertos: lo que publican los hoteles, restaurantes y spas de lujo",
+  "titulo": "Datos abiertos: lo que publican los hoteles, restaurantes, spas y campos de golf de lujo",
   "eyebrow": "Datos abiertos",
-  "lead": "Descarga los {n} datos comprobados de {f} fichas de hoteles, alojamientos históricos, restaurantes de alta cocina y spas: qué servicios confirman en su web oficial, qué no y cuánto cuestan, con la fuente y la fecha de cada dato.",
+  "lead": "Descarga los {n} datos comprobados de {f} fichas de hoteles, alojamientos históricos, restaurantes de alta cocina, spas y campos de golf: qué servicios confirman en su web oficial, qué no y cuánto cuestan, con la fuente y la fecha de cada dato.",
   "h_descarga": "Descarga",
   "h_campos": "Qué contiene cada columna",
   "actualizado": "Actualizado el {f}.",
@@ -25,12 +25,13 @@
    "España",
    "servicios de lujo",
    "precios de menú degustación",
-   "spas de lujo"
+   "spas de lujo",
+   "campos de golf"
   ],
-  "tecnica": "Revisión manual de la web oficial y del sistema de reservas de cada hotel, restaurante y spa, con fecha de consulta.",
+  "tecnica": "Revisión manual de la web oficial y del sistema de reservas de cada hotel, restaurante, spa y campo de golf, con fecha de consulta.",
   "campos": {
    "ficha": "Identificador de la ficha (categoría/nombre).",
-   "nombre": "Nombre del hotel, restaurante o spa.",
+   "nombre": "Nombre del hotel, restaurante, spa o campo de golf.",
    "categoria": "Ranking al que pertenece la ficha.",
    "lugar": "Localidad y provincia o isla.",
    "url": "Ficha en Mejor Imposible.",

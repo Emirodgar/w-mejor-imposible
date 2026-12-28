@@ -107,5 +107,98 @@
         "https://destinationgolf.travel/camiral-golf-wellness-latest-investments-reopening-stadium-pga-course/"
       ]
     }
+  ],
+  "web_oficial": "https://www.camiral.com/es/golf/stadium-course",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 130,
+        "hasta": 280
+      },
+      "detalle": {
+        "es": "Precios en línea para 2027, por persona. La tarifa con buggy compartido cuesta 179 € en enero y 280 € en mayo; por la tarde hay salidas desde 130 € en enero y 203 € en mayo."
+      },
+      "fuente": "https://golf.camiral.com/camiral/consumer/book?area=1&lang=es&resourceType=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "detalle": {
+        "es": "Salidas a la venta en su web, también en fin de semana."
+      },
+      "fuente": "https://golf.camiral.com/camiral/consumer/book?area=1&lang=es&resourceType=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "buggy_incluido": {
+      "valor": "si",
+      "detalle": {
+        "es": "Compartido, en la tarifa Premium Web y en la de dos jugadores. También bolas de práctica."
+      },
+      "fuente": "https://golf.camiral.com/camiral/consumer/book?area=1&lang=es&resourceType=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien quiere jugar el campo de la próxima Ryder Cup en España sin ser socio."
+      },
+      "diferencia": {
+        "es": "Será la sede de la Ryder Cup de 2031. Ha acogido tres veces el Open de España y se puede reservar en línea con precio cerrado, a menudo con buggy incluido."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca un campo fácil: el diseño castiga con agua, bosque y greens inclinados. El Tour Course, en el mismo resort, es la opción más amable."
+        },
+        {
+          "es": "En pleno verano sin consultar antes: en 2026 cerró de finales de julio a finales de septiembre."
+        }
+      ],
+      "epoca": {
+        "es": "Enero sale más barato: 179 € con buggy compartido, frente a 280 € en mayo de 2027. En ambos meses las salidas de tarde cuestan menos."
+      },
+      "alternativas": [
+        {
+          "ref": "golf/real-club-de-golf-el-prat",
+          "motivo": {
+            "es": "En Terrassa, más cerca de Barcelona, con green fee desde 132 €."
+          }
+        },
+        {
+          "ref": "golf/finca-cortesin",
+          "motivo": {
+            "es": "En la Costa del Sol, sede de la Solheim Cup de 2023, con buggy incluido."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.camiral.com/es/golf/stadium-course",
+        "https://golf.camiral.com/camiral/consumer/book?area=1&lang=es&resourceType=1"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. El campo vende salidas al público en su web."
+      },
+      "reserva": {
+        "es": "En la web oficial, eligiendo el Stadium Course, o por teléfono."
+      },
+      "condiciones": {
+        "es": "Hay varias tarifas para la misma hora: solo green fee, con buggy compartido y bolas de práctica, o para dos jugadores. Conviene comparar qué incluye cada una. La web no indica un hándicap máximo. Los jugadores cuentan que el buggy es obligatorio en este recorrido."
+      },
+      "telefono": "+34 972 472 577",
+      "url_reserva": "https://golf.camiral.com/camiral/consumer/book?area=1&lang=es&resourceType=1",
+      "fuentes": [
+        "https://golf.camiral.com/camiral/consumer/book?area=1&lang=es&resourceType=1",
+        "https://www.camiral.com/es/golf/servicios-golf"
+      ]
+    }
   ]
 }

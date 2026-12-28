@@ -12,6 +12,11 @@
  "grupos": {
   "spa": {
    "quien": "¿Se puede ir a {n} sin alojarse?"
+  },
+  "golf": {
+   "quien": "¿Se puede jugar en {n} sin ser socio?",
+   "reserva": "¿Cómo se reserva una salida en {n}?",
+   "condiciones": "¿Qué condiciones hay que conocer antes de jugar en {n}?"
   }
  }
 }

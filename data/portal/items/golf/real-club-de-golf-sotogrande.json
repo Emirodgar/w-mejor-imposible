@@ -109,5 +109,131 @@
         "https://www.teetimes.pt/golf-course/real-sotogrande/reviews"
       ]
     }
+  ],
+  "web_oficial": "https://golfsotogrande.com/",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 460
+      },
+      "detalle": {
+        "es": "Entre semana, para jugar en enero o en abril de 2027."
+      },
+      "fuente": "https://eu.golfmanager.com/golfsotogrande/consumer/book?area=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con reserva en línea en horas limitadas."
+      },
+      "fuente": "https://eu.golfmanager.com/golfsotogrande/consumer/book?area=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "dias_visitantes": {
+      "valor": {
+        "es": "Entre semana, a mediodía."
+      },
+      "detalle": {
+        "es": "En enero y abril de 2027 se ofrecen salidas entre las 11:39 y las 12:51."
+      },
+      "fuente": "https://eu.golfmanager.com/golfsotogrande/consumer/book?area=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "handicap": {
+      "valor": {
+        "es": "24 para hombres y 30 para mujeres."
+      },
+      "fuente": "https://eu.golfmanager.com/golfsotogrande/consumer/page?name=bookingconditions",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "buggy_incluido": {
+      "valor": "no",
+      "detalle": {
+        "es": "Los carros y buggies se piden en la tienda del club el día de juego."
+      },
+      "fuente": "https://eu.golfmanager.com/golfsotogrande/consumer/book?area=1",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Hasta 15 días antes."
+      },
+      "detalle": {
+        "es": "Con 14 días o menos se cobra el 100 % del green fee."
+      },
+      "fuente": "https://eu.golfmanager.com/golfsotogrande/consumer/page?name=bookingconditions",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para jugadores con hándicap acreditado que prefieren un clásico de calles anchas a un campo de torneo."
+      },
+      "diferencia": {
+        "es": "Se inauguró en 1964 y fue el primer campo de Robert Trent Jones Sr. en Europa, que lo citó entre sus cinco favoritos de los más de 500 que diseñó. Tiene 6.492 metros, calles anchas y 69 búnkeres alrededor de los greens."
+      },
+      "no_ideal": [
+        {
+          "es": "Si los planes pueden cambiar: se cobra el 100 % al cancelar con 14 días o menos."
+        },
+        {
+          "es": "Con hándicap superior a 24 en hombres o a 30 en mujeres."
+        },
+        {
+          "es": "Si se busca una salida a primera hora: las de visitantes son a mediodía."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "golf/real-club-valderrama",
+          "motivo": {
+            "es": "A pocos minutos y también de Robert Trent Jones Sr.; cuesta 700 € y fue sede de la Ryder Cup."
+          }
+        },
+        {
+          "ref": "golf/finca-cortesin",
+          "motivo": {
+            "es": "En Casares, con buggy incluido y más horas para visitantes."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://golfsotogrande.com/",
+        "https://eu.golfmanager.com/golfsotogrande/consumer/page?name=bookingconditions"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Los visitantes pueden reservar entre semana, en unas pocas salidas a mediodía."
+      },
+      "reserva": {
+        "es": "En la plataforma de reservas del club o por teléfono."
+      },
+      "antelacion": {
+        "es": "El club no fija un plazo para jugar, pero los caddies se reservan y pagan 15 días antes."
+      },
+      "condiciones": {
+        "es": "Hándicap máximo de 24 para hombres y 30 para mujeres. Se puede cancelar hasta 15 días antes; después se cobra el green fee entero. Si el tiempo impide jugar y la espera supera los 60 minutos, el club devuelve el dinero. El club puede asignar un forecaddie al grupo, sin coste para el jugador."
+      },
+      "telefono": "+34 956 78 50 14",
+      "email": "info@golfsotogrande.com",
+      "url_reserva": "https://eu.golfmanager.com/golfsotogrande",
+      "fuentes": [
+        "https://eu.golfmanager.com/golfsotogrande/consumer/book?area=1",
+        "https://golfsotogrande.com/"
+      ]
+    }
   ]
 }

@@ -109,5 +109,118 @@
         "https://where2golf.com/spain/real-royal-club-de-golf-el-prat-rosa-course"
       ]
     }
+  ],
+  "web_oficial": "https://www.realclubdegolfelprat.com/",
+  "atributos": {
+    "precio_greenfee": {
+      "valor": {
+        "desde": 132,
+        "hasta": 205
+      },
+      "detalle": {
+        "es": "Recorrido Rosa, reservando en línea. En enero de 2027, 132 € entre semana y 150 € el sábado; en abril y mayo, de 180 a 205 €."
+      },
+      "fuente": "https://open.teeone.golf/es/prat/disponibilidad",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "no_socios": {
+      "valor": "si",
+      "detalle": {
+        "es": "Salidas a la venta en línea."
+      },
+      "fuente": "https://open.teeone.golf/es/prat/disponibilidad",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "handicap": {
+      "valor": {
+        "es": "36."
+      },
+      "fuente": "https://www.realclubdegolfelprat.com/reglas-de-etiqueta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "licencia": {
+      "valor": {
+        "es": "Licencia federativa vigente del país de origen."
+      },
+      "fuente": "https://www.realclubdegolfelprat.com/reglas-de-etiqueta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Ropa de golf; se admiten bermudas."
+      },
+      "detalle": {
+        "es": "No se permiten prendas vaqueras, mallas, chándal ni bañador."
+      },
+      "fuente": "https://www.realclubdegolfelprat.com/reglas-de-etiqueta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-28"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-28",
+      "para_quien": {
+        "es": "Para quien visita Barcelona y quiere un campo de torneo a menos de media hora, sin necesidad de ser socio."
+      },
+      "diferencia": {
+        "es": "Tiene 45 hoyos de Greg Norman en tres recorridos. El Rosa, de 6.492 metros, une las vueltas Bosque y Arriba. Los greens son de la misma variedad de hierba que usa Augusta National, según el club."
+      },
+      "no_ideal": [
+        {
+          "es": "Con hándicap superior a 36 o sin licencia federativa."
+        },
+        {
+          "es": "Si se quiere jugar un recorrido concreto sin comprobarlo antes: el Rosa se cierra en algunos torneos, según quienes lo juegan."
+        }
+      ],
+      "epoca": {
+        "es": "Enero es más barato: 132 € entre semana. En abril y mayo de 2027 el precio en línea va de 180 a 205 €."
+      },
+      "alternativas": [
+        {
+          "ref": "golf/camiral-stadium",
+          "motivo": {
+            "es": "En Girona, sede de la Ryder Cup de 2031, desde 130 € por la tarde en invierno."
+          }
+        },
+        {
+          "ref": "golf/club-de-campo-villa-de-madrid",
+          "motivo": {
+            "es": "El gran campo urbano de Madrid, aunque solo con invitación de un abonado."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.realclubdegolfelprat.com/recorridos/",
+        "https://www.realclubdegolfelprat.com/reglas-de-etiqueta/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-28",
+      "quien": {
+        "es": "Sí. Es un club de socios, pero vende salidas a visitantes en su web."
+      },
+      "reserva": {
+        "es": "En la plataforma de reservas del club, por correo o por teléfono. El recorrido que se ofrece en línea es el Rosa (Pink)."
+      },
+      "condiciones": {
+        "es": "Licencia federativa vigente y hándicap máximo de 36. Los coches los puede conducir quien tenga 16 años o más."
+      },
+      "telefono": "+34 937 281 000",
+      "email": "reservations@rcgep.com",
+      "url_reserva": "https://open.teeone.golf/es/prat/disponibilidad",
+      "fuentes": [
+        "https://www.realclubdegolfelprat.com/reglas-de-etiqueta/",
+        "https://open.teeone.golf/es/prat/disponibilidad",
+        "https://www.realclubdegolfelprat.com/contacto/"
+      ]
+    }
   ]
 }
