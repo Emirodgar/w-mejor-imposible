@@ -592,6 +592,9 @@ def atr_block(it, ld_obj):
     if en_listas:
         lks = ', '.join(f'<a href="{u("/listas/" + x["slug"] + "/")}">{e(x["corto"].lower())}</a>' for x in en_listas)
         lst = f'\n        <p>{e(LISTAS["textos"]["en_ficha"])}: {lks}.</p>'
+    hc = hc_de_ficha(it['id'])
+    if hc:
+        lst += f'\n        <p>{e(HC["textos"]["en_ficha"])} <a href="{u(hc_path(hc))}">{e(hc["corto"])}</a>.</p>'
     # precio comprobado (menú o noche): se compara con el índice de precios del observatorio
     if any(isinstance((it['atributos'].get(k) or {}).get('valor'), dict) for k in ('precio_menu', 'precio_noche')):
         lst += f'\n        <p>{e(tx["indice_txt"])} <a href="/observatorio/indice-de-precios/">{e(OBS["indice"]["titulo"])}</a>.</p>'
@@ -884,6 +887,153 @@ def build_listas_home():
         {"@type": "ListItem", "position": i + 1, "url": SITE + u('/listas/' + x['slug'] + '/'), "name": x['titulo']} for i, x in enumerate(LISTAS_PUB)]}
     lds = [webpage('CollectionPage', path, T['titulo'], trim(T['lead'])), items_ld, bc_ld(crumb)]
     write(path + 'index.html', page(path, f'{T.get("titulo_seo") or T["titulo"]} · Mejor Imposible', trim(T['lead']), lds, body))
+
+
+# ---------------- Hoteles de lujo por ciudad (solo en español) ----------------
+HC = load('hoteles-ciudad.json')
+
+
+def hc_path(c):
+    return f'/destinos/{c["destino"]}/hoteles-de-lujo/'
+
+
+def hc_de_destino(slug):
+    return next((c for c in HC['ciudades'] if c['destino'] == slug), None) if LANG == 'es' else None
+
+
+def hc_de_ficha(ref):
+    return next((c for c in HC['ciudades'] if any(h.get('ref') == ref for h in c['hoteles'])), None) if LANG == 'es' else None
+
+
+def hc_filas(c):
+    """Hoteles de la ciudad: los datos de la ficha propia mandan; las Llaves salen siempre de la lista de Michelin."""
+    llaves = {r['nombre']: r['llaves'] for r in load('michelin/llaves-2026.json')['hoteles']}
+    out = []
+    for h in c['hoteles']:
+        it = ITEMS.get(h.get('ref'))
+        at = (it or {}).get('atributos', {})
+        pr = (at.get('precio_noche') or {}).get('valor')
+        out.append({**h, 'item': it, 'titulo': it['nombre'] if it else h.get('mostrar') or h['nombre'],
+                    'n_llaves': llaves[h['nombre']] if not h.get('sin_llave') else 0,
+                    'precio': pr['desde'] if isinstance(pr, dict) else None})
+    for h in out:
+        h['ancla'] = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', h['titulo']).encode('ascii', 'ignore').decode().lower()).strip('-')
+    out.sort(key=lambda h: (-h['n_llaves'], h['ancla']))
+    return out
+
+
+def build_hoteles_ciudad(c):
+    T, path = HC['textos'], hc_path(c)
+    ES_ONLY.add(path)
+    d = next(x for x in DESTS if x['slug'] == c['destino'])
+    hs = hc_filas(c)
+    con_llave = [h for h in hs if h['n_llaves']]
+    uds = lambda n: T['sin_llave'] if not n else T['llave1'] if n == 1 else T['llaves'].format(n=n)
+    miles = lambda n: f'{n:,}'.replace(',', '.')
+    dato = lambda x: e(x) if x not in (None, '') else '–'
+    rows = ''.join(
+        f'\n                <tr><th scope="row"><a href="#{h["ancla"]}">{e(h["titulo"])}</a><span class="dat-det">{e(h["zona"])}</span></th>'
+        f'<td data-l="{e(T["col_llaves"])}">{e(uds(h["n_llaves"]))}</td><td data-l="{e(T["col_hab"])}">{dato(h.get("habitaciones"))}</td><td data-l="Spa">{dato(h.get("spa"))}</td><td data-l="Piscina">{dato(h.get("piscina"))}</td></tr>' for h in hs)
+
+    def ficha(h):
+        it = h['item']
+        nombre = f'<a href="{item_url(h["ref"])}">{e(h["titulo"])}</a>' if it else e(h['titulo'])
+        extra = [f'{T["l_rest"]}: {h["restaurante"]}'] if h.get('restaurante') else []
+        extra += [f'{h.get("l_temporada") or T["l_temporada"]}: {h["temporada"]}'] if h.get('temporada') else []
+        edad = h.get('solo_adultos')
+        extra += [f'{T["l_edad"]}: {edad}' if edad[0].isdigit() else edad[0].upper() + edad[1:]] if edad else []
+        extra += [T['precio'].format(p=miles(h['precio']))] if h['precio'] else []
+        ex = ''.join(f'\n                <p class="muted">{e(x)}{"" if x.endswith(".") else "."}</p>' for x in extra)
+        pie = (f'<a href="{item_url(h["ref"])}">{e(T["ver_ficha"].format(n=h["titulo"]))}</a>' if it
+               else f'<a href="{e(h.get("web_oficial") or h["web_alt"])}" rel="noopener">{e(T["web" if h.get("web_oficial") else "web_alt"].format(n=h["titulo"]))} <span aria-hidden="true">↗</span></a>')
+        foto = f'\n                {ph_box(it, "card-photo")}' if it and it.get('foto_real') else ''
+        return (f'\n            <li class="dealer" id="{h["ancla"]}">{foto}\n                <p class="city">{e(h["zona"])} <span class="badge ok">{e(uds(h["n_llaves"]))}</span></p>'
+                f'\n                <h3>{nombre}</h3>\n                <p>{e(h["resumen"])}</p>{ex}\n                <p>{pie}</p>\n            </li>')
+
+    secs = ''
+    for i, g in enumerate(c['grupos']):
+        lis = ''.join(ficha(h) for h in hs if h['grupo'] == g['id'])
+        secs += (f'\n    <section class="wrap dir-brand" aria-labelledby="g-{g["id"]}">\n        <h2 id="g-{g["id"]}">{e(g["titulo"])}</h2>'
+                 f'\n        <ul class="dealers">{lis}\n        </ul>\n    </section>')
+    por_nombre = {h['nombre']: h for h in hs}
+
+    def con_enlaces(txt):  # {{Nombre}} -> enlace a la entrada del hotel en esta página
+        return re.sub(r'\{\{(.+?)\}\}', lambda m: f'<a href="#{por_nombre[html.unescape(m.group(1))]["ancla"]}">{e(por_nombre[html.unescape(m.group(1))]["titulo"])}</a>', e(txt))
+
+    def plano(txt):
+        return re.sub(r'\{\{(.+?)\}\}', lambda m: por_nombre[m.group(1)]['titulo'], txt)
+
+    elegir = ''.join(f'\n            <li><strong>{e(x["para"])}</strong>: {con_enlaces(x["texto"])}</li>' for x in c['elegir'])
+    faq_html = ''.join(f'\n        <h3>{e(q["p"])}</h3>\n        <p>{con_enlaces(q["r"])}</p>' for q in c['faq'])
+    # fuentes: un enlace por dominio
+    doms = {}
+    for h in hs:
+        for x in ([h['web_oficial']] if h.get('web_oficial') else []) + h.get('fuentes', []):
+            doms.setdefault(dominio_corto(x), re.match(r'https?://[^/]+', x).group(0) + '/')
+    mich = load('michelin/llaves-2026.json')
+    fuentes = ', '.join(f'<a href="{e(v)}" rel="noopener">{e(k)}</a>' for k, v in sorted(doms.items()) if 'michelin' not in k)
+    otras = ''.join(f'\n            <a href="{u(hc_path(x))}">{e(x["corto"])}</a>' for x in HC['ciudades'] if x is not c)
+    crumb = [(ui('crumb.home'), u(HOME)), (ui('dest.h1'), u('/destinos/')), (tr(d['nombre']), u(f'/destinos/{d["slug"]}/')), (T['miga'], None)]
+    resumen = c['resumen'].replace('{k}', str(len(con_llave)))
+    body = f'''
+{crumbs(crumb)}
+
+<main>
+    <section class="wrap rank-hero">
+        <p class="eyebrow">{e(T['eyebrow'].format(f=fmt_fecha(HC['actualizado'])))}</p>
+        <h1>{e(c['titulo'])}</h1>
+        <p class="lead-text hc">{con_enlaces(resumen)}</p>
+    </section>
+    <section class="wrap prose hc" id="cual-elegir">
+        <h2>{e(T['h_elegir'])}</h2>
+        <ul class="guia-lista">{elegir}
+        </ul>
+    </section>
+    <section class="wrap prose dat" id="comparativa">
+        <h2>{e(T['h_tabla'])}</h2>
+        <div class="guia-tabla dat-tabla dat-lista hc-tabla">
+            <table>
+                <thead><tr><th scope="col">Hotel</th><th scope="col">{e(T['col_llaves'])}</th><th scope="col">{e(T['col_hab'])}</th><th scope="col">Spa</th><th scope="col">Piscina</th></tr></thead>
+                <tbody>{rows}
+                </tbody>
+            </table>
+        </div>
+        <p class="muted">{e(T['nota_tabla'])}</p>
+    </section>{secs}
+    <section class="wrap prose ev-faq" id="preguntas">
+        <h2>{e(ui("ev.page.faq"))}</h2>{faq_html}
+    </section>{guias_block(guias_rel(cat='hoteles-de-lujo', dest=d['slug'], limite=3))}
+    <section class="wrap prose" id="como-elegimos">
+        <h2>{e(T['h_criterio'])}</h2>
+        <p>{e(T['criterio'])}{(' ' + e(c['nota_criterio'])) if c.get('nota_criterio') else ''}</p>
+        <p class="dat-src">{e(T['fuentes'])}: <a href="{e(mich['fuente'])}" rel="noopener">{e(mich['guia'])}</a>, {e(T['fichas_michelin'])}, {fuentes}. {e(ATR['textos']['fuente_fecha'].format(f=fmt_fecha(HC['actualizado'])))}</p>
+    </section>
+    <section class="wrap dir-brand">
+        <nav class="chips left" aria-label="{e(T['otras'])}">
+            <a href="{u(f'/destinos/{d["slug"]}/')}">{e(T['guia_destino'].format(n=tr(d['nombre'])))}</a>
+            <a href="{u('/ranking/hoteles-de-lujo/')}">{e(t(CATS['hoteles-de-lujo']['titulo']))}</a>{otras}
+        </nav>
+    </section>
+</main>
+'''
+    ents = []
+    for i, h in enumerate(hs):
+        if h['item']:
+            ents.append(list_entry(i + 1, h['item']))
+        else:
+            hotel = {"@type": "Hotel", "@id": SITE + path + '#' + h['ancla'], "name": h['titulo'], **({"url": h['web_oficial']} if h.get('web_oficial') else {}),
+                     "description": h['resumen'], "address": {"@type": "PostalAddress", **({"streetAddress": h['direccion']} if h.get('direccion') else {}),
+                                                              "addressLocality": h['localidad'], "addressCountry": "ES"}}
+            if isinstance(h.get('habitaciones'), int):
+                hotel['numberOfRooms'] = h['habitaciones']
+            if h['n_llaves']:
+                hotel['award'] = f'{uds(h["n_llaves"])} ({mich["guia"]})'
+            ents.append({"@type": "ListItem", "position": i + 1, "name": h['titulo'], "item": hotel})
+    lista = {"@type": "ItemList", "@id": SITE + path + '#lista', "name": c['titulo'], "numberOfItems": len(hs), "itemListElement": ents}
+    faq_ld = {"@type": "FAQPage", "@id": SITE + path + '#faq', "inLanguage": LANG,
+              "mainEntity": [{"@type": "Question", "name": q['p'], "acceptedAnswer": {"@type": "Answer", "text": plano(q['r'])}} for q in c['faq']]}
+    lds = [webpage('CollectionPage', path, c['titulo'], c['meta'], about={"@id": dest_id(d)}, mainEntity={"@id": SITE + path + '#lista'}), lista, faq_ld, bc_ld(crumb)]
+    write(path + 'index.html', page(path, f'{c["titulo"]} · Mejor Imposible', c['meta'], lds, body))
 
 
 # ---------------- Observatorio, datos abiertos y prensa (solo en español) ----------------
@@ -1600,6 +1750,9 @@ def build_rank(slug):
                   if slug == 'compras-de-lujo' else '')
     if LANG == 'es' and any(x['grupo'] == ATR['categorias'].get(slug) for x in LISTAS_PUB):
         extra_link += f'\n        <p class="hero-link"><a href="{u("/listas/")}">{e(LISTAS["textos"]["titulo"])}</a></p>'
+    if LANG == 'es' and slug == 'hoteles-de-lujo':
+        extra_link += (f'\n        <p class="hero-link">{e(HC["textos"]["por_ciudad"])}: '
+                       + ' · '.join(f'<a href="{u(hc_path(x))}">{e(x["ciudad"])}</a>' for x in HC['ciudades']) + '</p>')
     crumb = [(ui('crumb.home'), u(HOME)), (ui('crumb.rankings'), u(HOME) + '#rankings'), (short, None)]
     schema = CAT_SCHEMA.get(slug) or SCHEMA_OF.get(slug, 'Place')
     ld_items = []
@@ -2750,11 +2903,13 @@ def build_dest(d):
             c = coords(it)
             if c:
                 pts.append({'n': it['nombre'], 'lat': c[0], 'lon': c[1], 'k': 'p', 'i': cat})
+        hc = hc_de_destino(d['slug']) if cat == 'hoteles-de-lujo' else None
+        mas = f'\n        <p><a href="{u(hc_path(hc))}">{e(hc["titulo"])} <span aria-hidden="true">→</span></a></p>' if hc else ''
         sections += f'''
     <section class="wrap dir-brand" aria-labelledby="c-{cat}">
         <h2 id="c-{cat}"><a href="{u(f"/ranking/{cat}/")}">{e(t(CATS[cat]["corto"]))}</a></h2>
         <ul class="dealers">{cards}
-        </ul>
+        </ul>{mas}
     </section>'''
     if ap and ap.get('geo'):
         pts.append({'n': ap['nombre'], 'lat': ap['geo'][0], 'lon': ap['geo'][1], 'k': 'a', 'i': 'airport'})
@@ -3717,6 +3872,8 @@ if __name__ == '__main__':
             build_interes(_x)
         build_experiencias()
         if LANG == 'es':  # listas transversales: solo en español mientras los datos comprobados no estén traducidos
+            for _h in HC['ciudades']:
+                build_hoteles_ciudad(_h)
             build_listas_home()
             build_marcas_home()
             for _m in MARCAS['marcas']:

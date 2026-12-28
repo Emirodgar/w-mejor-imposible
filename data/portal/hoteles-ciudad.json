@@ -1,0 +1,1371 @@
+{
+ "_doc": "Hoteles de lujo por ciudad (solo español), en /destinos/<destino>/hoteles-de-lujo/. Las Llaves se leen de michelin/llaves-2026.json por «nombre»; «sin_llave» marca los añadidos por criterio propio. Con «ref», foto, nombre y precio salen de la ficha. «web_alt»: ficha de Michelin cuando la web oficial no se pudo leer. En elegir y faq, {{Nombre}} enlaza a la entrada del hotel. Lo que no consta se omite.",
+ "actualizado": "2026-12-28",
+ "textos": {
+  "eyebrow": "Hoteles · actualizado el {f}",
+  "miga": "Hoteles de lujo",
+  "h_elegir": "Cuál elegir según lo que buscas",
+  "h_tabla": "Comparativa",
+  "col_llaves": "Llaves Michelin",
+  "col_hab": "Habitaciones",
+  "llave1": "1 Llave",
+  "llaves": "{n} Llaves",
+  "sin_llave": "Sin Llave",
+  "nota_tabla": "Un guion indica que el dato no consta o que las fuentes no coinciden. Pregunta al hotel antes de reservar.",
+  "l_rest": "Para comer",
+  "l_temporada": "Temporada",
+  "l_edad": "Edad mínima",
+  "precio": "Desde {p} € la noche del 12 al 13 de mayo de 2027, dos personas; qué incluye la tarifa, en su ficha",
+  "ver_ficha": "Ver la ficha de {n}",
+  "web": "Web oficial de {n}",
+  "web_alt": "{n} en la Guía Michelin",
+  "h_criterio": "Cómo elegimos los hoteles",
+  "criterio": "Están todos los hoteles de la zona con Llave en la Guía Michelin España 2026, la distinción que la guía da a los hoteles por la experiencia de estancia. Van ordenados por número de Llaves y, si empatan, por orden alfabético: entre dos hoteles con las mismas Llaves no hay uno mejor que otro. Nadie paga por aparecer.",
+  "fuentes": "Fuentes",
+  "fichas_michelin": "las páginas de cada hotel en guide.michelin.com",
+  "otras": "Más hoteles",
+  "guia_destino": "Guía de {n}",
+  "en_ficha": "Compáralo con otros de la zona:",
+  "por_ciudad": "Por ciudad"
+ },
+ "ciudades": [
+  {
+   "destino": "madrid",
+   "ciudad": "Madrid",
+   "corto": "Hoteles de lujo en Madrid",
+   "titulo": "Mejores hoteles de lujo de Madrid",
+   "meta": "Los 14 mejores hoteles de lujo de Madrid, comparados: Llaves Michelin, zona, habitaciones, spa y piscina, con los datos de cada hotel.",
+   "resumen": "El {{Mandarin Oriental Ritz, Madrid}} es el único hotel de Madrid con tres Llaves Michelin. Le siguen, con dos, {{Four Seasons Hotel Madrid}} y {{Rosewood Villa Magna}}. Aquí comparas los {k} hoteles de la ciudad con Llave y uno más.",
+   "elegir": [
+    {
+     "para": "Un gran hotel clásico",
+     "texto": "{{Mandarin Oriental Ritz, Madrid}}, de 1910 y junto al Prado, o {{The Palace, A Luxury Collection Hotel, Madrid}}, de 1912 y con su cúpula de vidrieras."
+    },
+    {
+     "para": "Spa y piscina",
+     "texto": "{{Four Seasons Hotel Madrid}} tiene el spa más grande de los que publican superficie, con más de 1.450 m². {{Brach Madrid - Evok Collection}} tiene una piscina cubierta de 20 metros."
+    },
+    {
+     "para": "Compras en el barrio de Salamanca",
+     "texto": "{{Rosewood Villa Magna}}, en la Castellana, y {{Unico}}, en Claudio Coello."
+    },
+    {
+     "para": "Un hotel pequeño",
+     "texto": "{{CoolRooms Palacio de Atocha}} tiene 34 habitaciones y piscina en el jardín; {{Unico}}, 44; {{Heritage Madrid}}, 46, y {{Gran Hotel Inglés}}, 48."
+    },
+    {
+     "para": "Un palacete con jardín",
+     "texto": "{{Hotel Orfila}} y {{Unico}} sirven comidas en el jardín."
+    }
+   ],
+   "grupos": [
+    {
+     "id": "todos",
+     "titulo": "Los hoteles, uno a uno"
+    }
+   ],
+   "nota_criterio": "Añadimos Hotel Orfila, sin Llave, porque pertenece a Relais & Châteaux y tiene ficha en nuestro ranking de alojamientos históricos.",
+   "faq": [
+    {
+     "p": "¿Cuál es el mejor hotel de lujo de Madrid?",
+     "r": "Según las Llaves Michelin de 2026, {{Mandarin Oriental Ritz, Madrid}}: es el único de la ciudad con tres."
+    },
+    {
+     "p": "¿Cuánto cuesta una noche en un hotel de lujo de Madrid?",
+     "r": "Para la noche del 12 al 13 de mayo de 2027, dos personas en la habitación más asequible, {{Mandarin Oriental Ritz, Madrid}} pedía desde 2.100 € sin impuestos ni desayuno y {{Four Seasons Hotel Madrid}}, desde 2.945 €. Lo consultamos en sus motores de reserva el 10 de diciembre de 2026."
+    },
+    {
+     "p": "¿Qué hoteles de lujo de Madrid tienen piscina?",
+     "r": "Tienen piscina {{Mandarin Oriental Ritz, Madrid}}, {{Four Seasons Hotel Madrid}}, {{Brach Madrid - Evok Collection}}, {{CoolRooms Palacio de Atocha}}, {{Palacio de los Duques, Gran Meliá}}, {{Santo Mauro, a Luxury Collection Hotel}} y {{URSO}}. Al aire libre, solo consta en CoolRooms y en Palacio de los Duques."
+    }
+   ],
+   "hoteles": [
+    {
+     "nombre": "Mandarin Oriental Ritz, Madrid",
+     "ref": "hoteles-de-lujo/mandarin-oriental-ritz-madrid",
+     "grupo": "todos",
+     "localidad": "Madrid",
+     "zona": "Paseo del Prado",
+     "resumen": "El Ritz que impulsó Alfonso XIII en 1910, reabierto en 2021 tras su restauración, junto al Museo del Prado. Es el único hotel de Madrid con tres Llaves Michelin y el más clásico de la lista.",
+     "web_oficial": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz",
+     "fuentes": [],
+     "habitaciones": 153,
+     "spa": "The Beauty Concept, también para no huéspedes",
+     "piscina": "Cubierta y climatizada",
+     "restaurante": "Deessa (dos estrellas Michelin)"
+    },
+    {
+     "nombre": "Four Seasons Hotel Madrid",
+     "ref": "hoteles-de-lujo/four-seasons-madrid",
+     "grupo": "todos",
+     "localidad": "Madrid",
+     "zona": "Canalejas (Centro)",
+     "resumen": "Siete edificios históricos del complejo Canalejas, conectados con la galería comercial del mismo nombre. Su spa ocupa más de 1.450 m² en cuatro plantas.",
+     "web_oficial": "https://www.fourseasons.com/madrid/",
+     "fuentes": [],
+     "habitaciones": 200,
+     "spa": "Más de 1.450 m² en cuatro plantas",
+     "piscina": "Interior, de 14 metros",
+     "restaurante": "Dani Brasserie, en la azotea"
+    },
+    {
+     "nombre": "Hotel Orfila",
+     "ref": "alojamientos-historicos/hotel-orfila",
+     "grupo": "todos",
+     "localidad": "Madrid",
+     "zona": "Chamberí, cerca de Colón",
+     "resumen": "Palacete de 1886 con mobiliario de época y un patio ajardinado donde se cena en verano. Pertenece a Relais & Châteaux.",
+     "fuentes": [],
+     "sin_llave": true,
+     "restaurante": "El Jardín de Orfila, ligado a Mario Sandoval"
+    },
+    {
+     "nombre": "Rosewood Villa Magna",
+     "web_oficial": "https://www.rosewoodhotels.com/en/villa-magna",
+     "zona": "Barrio de Salamanca",
+     "direccion": "Paseo de la Castellana, 22",
+     "resumen": "Hotel del paseo de la Castellana, en el solar del palacio de Anglada, del siglo XIX. Reúne el restaurante Amós, de cocina cántabra, una parrilla, coctelería, pastelería y el spa Sense.",
+     "habitaciones": 154,
+     "spa": "Sense, A Rosewood Spa, con sauna y baño de vapor",
+     "restaurante": "Amós, de Jesús Sánchez, y Las Brasas de Castellana",
+     "fuentes": [
+      "https://www.rosewoodhotels.com/en/villa-magna",
+      "https://www.rosewoodhotels.com/es/villa-magna/media/press-kit/hotel-fact-sheet",
+      "https://guide.michelin.com/us/en/hotels-stays/madrid/hotel-villa-magna-5307"
+     ],
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "Brach Madrid - Evok Collection",
+     "web_oficial": "https://www.evokcollection.com/brach-madrid/",
+     "zona": "Gran Vía (Centro)",
+     "direccion": "Gran Vía, 20",
+     "resumen": "Ocupa un edificio de siete plantas terminado en 1922 en la Gran Vía, restaurado por Philippe Starck. Tiene un club de unos 400 m² con piscina cubierta de 20 metros, sauna y hammam.",
+     "habitaciones": 57,
+     "spa": "Spa y club deportivo de 400 m² con sauna y hammam",
+     "piscina": "Cubierta, de 20 metros, en el spa",
+     "restaurante": "Restaurante del chef Adam Bentalha, con cocina abierta; pastelería propia",
+     "fuentes": [
+      "https://www.evokcollection.com/brach-madrid/",
+      "https://www.evokcollection.com/brach-madrid/spa-sports-club/"
+     ],
+     "mostrar": "Brach Madrid",
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "CoolRooms Palacio de Atocha",
+     "web_oficial": "https://www.coolrooms.com/palaciodeatocha/",
+     "zona": "Barrio de las Letras",
+     "direccion": "Calle Atocha, 34",
+     "resumen": "Casa palacio de 1852 en la calle Atocha, con 34 habitaciones y suites de entre 34 y 110 metros cuadrados. Tiene un jardín interior con piscina; dos de sus suites cuentan con terraza privada y jacuzzi.",
+     "habitaciones": 34,
+     "piscina": "Exterior, en el jardín interior",
+     "restaurante": "El patio de Atocha, entre casa de comidas y bistró",
+     "fuentes": [
+      "https://www.coolrooms.com/palaciodeatocha/",
+      "https://coolrooms.com/palaciodeatocha/pool-garden/"
+     ],
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "Gran Hotel Inglés",
+     "web_oficial": "https://hiddenhotels.com/gran-hotel-ingles/",
+     "zona": "Barrio de las Letras",
+     "direccion": "Calle de Echegaray, 8",
+     "resumen": "Abierto el 27 de julio de 1886 en la actual calle Echegaray, reabrió en 2018 tras casi cinco años de restauración, con interiorismo de Rockwell Group. Cuenta con el restaurante y coctelería LobByto, tratamientos y gimnasio.",
+     "habitaciones": 48,
+     "spa": "Tratamientos Sisley y Le Max Club, con gimnasio",
+     "restaurante": "LobByto, cocina madrileña reinterpretada y coctelería",
+     "fuentes": [
+      "https://hiddenhotels.com/gran-hotel-ingles/",
+      "https://hiddenhotels.com/gran-hotel-ingles/historia/",
+      "https://hiddenhotels.com/gran-hotel-ingles/bienestar/",
+      "https://guide.michelin.com/en/hotels-stays/madrid/gran-hotel-ingles-11161"
+     ],
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "Palacio de los Duques, Gran Meliá",
+     "zona": "Santo Domingo (Centro)",
+     "direccion": "Cuesta de Santo Domingo, 5",
+     "resumen": "Hotel instalado en un palacio del siglo XIX que perteneció a los duques de Granada, en el centro histórico. Conserva jardines, ofrece piscina cubierta y otra exterior de temporada, y sirve cocina española en las antiguas caballerizas.",
+     "habitaciones": 186,
+     "spa": "Sauna y tratamientos de spa bajo petición",
+     "piscina": "Cubierta, y exterior de temporada",
+     "restaurante": "Jardín de los Duques (cocina tradicional española, en las antiguas caballerizas); Grand Café",
+     "fuentes": [
+      "https://guide.michelin.com/ar/es/hotels-stays/madrid/gran-melia-palacio-de-los-duques-8808"
+     ],
+     "web_alt": "https://guide.michelin.com/ar/es/hotels-stays/madrid/gran-melia-palacio-de-los-duques-8808",
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "Heritage Madrid",
+     "web_oficial": "https://www.heritagemadridhotel.com/",
+     "zona": "Barrio de Salamanca",
+     "direccion": "Calle de Diego de León, 43",
+     "resumen": "Edificio protegido de principios del siglo XX en el barrio de Salamanca, con interiorismo de Lorenzo Castillo y 46 habitaciones. Su restaurante, Haroma, está dirigido por el cocinero Mario Sandoval.",
+     "habitaciones": 46,
+     "restaurante": "Haroma, del chef Mario Sandoval; bar y terraza",
+     "fuentes": [
+      "https://www.heritagemadridhotel.com/",
+      "https://heritagemadridhotel.com/historia/"
+     ],
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "Unico",
+     "web_oficial": "https://www.unicohotels.com/en/hotel-unico-madrid/",
+     "zona": "Barrio de Salamanca",
+     "direccion": "Calle de Claudio Coello, 67",
+     "resumen": "Palacete del siglo XIX con jardín privado en la calle Claudio Coello, con 44 habitaciones. Tiene el bistró El Patio de Claudio, gimnasio y una sala de bienestar con tratamientos de Natura Bissé.",
+     "habitaciones": 44,
+     "spa": "Wellness Suite con tratamientos Natura Bissé y gimnasio",
+     "restaurante": "El Patio de Claudio, bistró de jardín con cocina mediterránea",
+     "fuentes": [
+      "https://www.unicohotels.com/en/hotel-unico-madrid/",
+      "https://www.unicohotels.com/en/hotel-unico-madrid/activities-and-wellness/",
+      "https://guide.michelin.com/en/hotels-stays/madrid/hotel-unico-madrid-2911"
+     ],
+     "mostrar": "Único Hotel Madrid",
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "Only YOU Boutique Hotel Madrid",
+     "web_oficial": "https://www.onlyyouhotels.com/hoteles/only-you-boutique-hotel-madrid/",
+     "zona": "Salesas",
+     "direccion": "Calle Barquillo, 21",
+     "resumen": "Antiguo palacete del siglo XIX en la calle Barquillo, con interiorismo de Lázaro Rosa-Violán y 125 habitaciones. Incluye YOUNIQUE Arts Club, el restaurante sin gluten CELICIOSO y la coctelería Padrino, en una antigua librería.",
+     "habitaciones": 125,
+     "spa": "Thai Room Wellness, con sala de masajes y tratamientos",
+     "restaurante": "YOUNIQUE Arts Club, CELICIOSO (sin gluten) y la coctelería Padrino",
+     "fuentes": [
+      "https://www.onlyyouhotels.com/hoteles/only-you-boutique-hotel-madrid/",
+      "https://www.onlyyouhotels.com/hoteles/only-you-boutique-hotel-madrid/ubicacion/",
+      "https://www.palladiumhotelgroup.com/en/hotels/espana/madrid/only-you-boutique-hotel-madrid",
+      "https://guide.michelin.com/us/en/hotels-stays/madrid/only-you-boutique-hotel-madrid-8366"
+     ],
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "Santo Mauro, a Luxury Collection Hotel",
+     "zona": "Chamberí",
+     "direccion": "Calle Zurbano, 36",
+     "resumen": "Mansión de 1895 de estilo neoclásico francés, construida para el duque de Santo Mauro en Chamberí. El restaurante ocupa la antigua biblioteca y hay piscina cubierta.",
+     "habitaciones": 51,
+     "spa": "Sauna, baño turco, jacuzzi y tratamientos bajo petición",
+     "piscina": "Cubierta",
+     "restaurante": "Cocina internacional en la antigua biblioteca",
+     "fuentes": [
+      "https://guide.michelin.com/en/hotels-stays/madrid/ac-santo-mauro-200"
+     ],
+     "web_alt": "https://guide.michelin.com/en/hotels-stays/madrid/ac-santo-mauro-200",
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "The Palace, A Luxury Collection Hotel, Madrid",
+     "zona": "Plaza de las Cortes",
+     "direccion": "Plaza de las Cortes, 7",
+     "resumen": "Funciona desde 1912 en el solar del antiguo palacio de los duques de Medinaceli, por encargo de Alfonso XIII. Conserva una cúpula de hierro y vidrieras diseñada por Eduardo Ferrés i Puig.",
+     "habitaciones": 470,
+     "restaurante": "La Cúpula (restaurante); 27 Club (coctelería)",
+     "fuentes": [
+      "https://www.madridcitytourism.com/en/points-of-interest/palace-luxury-collection-hotel-madrid",
+      "https://guide.michelin.com/us/en/hotels-stays/madrid/the-westin-palace-madrid-9482"
+     ],
+     "mostrar": "The Palace (antes The Westin Palace)",
+     "web_alt": "https://guide.michelin.com/us/en/hotels-stays/madrid/the-westin-palace-madrid-9482",
+     "grupo": "todos",
+     "localidad": "Madrid"
+    },
+    {
+     "nombre": "URSO",
+     "web_oficial": "https://www.hotelurso.com/",
+     "zona": "Entre Chamberí y Salesas",
+     "direccion": "Calle Mejía Lequerica, 8",
+     "resumen": "Edificio de 1915 que fue sede de la Papelera Española, entre Chamberí, Chueca y Salesas. Conserva el ascensor, la escalera de mármol y vidrieras originales, y tiene en el sótano un spa con piscina.",
+     "habitaciones": 78,
+     "spa": "Spa con Natura Bissé y Valmont, zona de aguas",
+     "piscina": "Cubierta, en el spa del sótano",
+     "fuentes": [
+      "https://www.hotelurso.com/",
+      "https://hotelurso.com/el-hotel/",
+      "https://hotelurso.com/spa/",
+      "https://guide.michelin.com/us/en/hotels-stays/madrid/urso-hotel-spa-madrid-7607"
+     ],
+     "grupo": "todos",
+     "localidad": "Madrid"
+    }
+   ]
+  },
+  {
+   "destino": "barcelona",
+   "ciudad": "Barcelona",
+   "corto": "Hoteles de lujo en Barcelona",
+   "titulo": "Mejores hoteles de lujo de Barcelona",
+   "meta": "Los 18 hoteles de lujo de Barcelona con Llave Michelin, comparados: zona, habitaciones, spa, piscina y restaurantes de cada uno.",
+   "resumen": "{{Mandarin Oriental Barcelona}}, en Passeig de Gràcia, es el único hotel de la ciudad con dos Llaves Michelin. Otros 17 tienen una. Aquí comparas los {k}.",
+   "elegir": [
+    {
+     "para": "Passeig de Gràcia y compras",
+     "texto": "{{Mandarin Oriental Barcelona}} y {{Monument Hotel}} están en el propio paseo; {{Alma Barcelona}}, al lado y con jardín."
+    },
+    {
+     "para": "Alta cocina sin salir del hotel",
+     "texto": "{{Monument Hotel}} alberga Lasarte y {{ABaC Restaurant & Hotel}}, el restaurante de Jordi Cruz. Los dos tienen tres estrellas Michelin."
+    },
+    {
+     "para": "Cerca de la playa",
+     "texto": "{{Sofitel Barcelona Skipper}}, en la Barceloneta. {{Hotel Arts Barcelona}} también está junto al mar, pero sigue en reforma."
+    },
+    {
+     "para": "Edificios históricos en el Gòtic",
+     "texto": "{{Mercer Barcelona}} integra restos de la muralla romana y {{Neri}} ocupa dos edificios junto a la plaza de Sant Felip Neri."
+    },
+    {
+     "para": "Vistas y tranquilidad",
+     "texto": "{{METT Barcelona}}, en la ladera del Tibidabo, con traslado gratuito a Passeig de Gràcia, o {{Miramar Barcelona}}, en Montjuïc."
+    },
+    {
+     "para": "Piscina al aire libre todo el año",
+     "texto": "{{Alma Barcelona}} mantiene abierta la de la azotea, reservada a huéspedes."
+    }
+   ],
+   "grupos": [
+    {
+     "id": "todos",
+     "titulo": "Los hoteles, uno a uno"
+    }
+   ],
+   "faq": [
+    {
+     "p": "¿Cuál es el mejor hotel de lujo de Barcelona?",
+     "r": "Según las Llaves Michelin de 2026, {{Mandarin Oriental Barcelona}}: es el único de la ciudad con dos."
+    },
+    {
+     "p": "¿Qué hoteles de lujo de Barcelona tienen restaurante con tres estrellas Michelin?",
+     "r": "{{Monument Hotel}}, con Lasarte, y {{ABaC Restaurant & Hotel}}, con el restaurante ABaC."
+    },
+    {
+     "p": "¿Está abierto el Hotel Arts?",
+     "r": "Sí, pero en obras: su web sitúa la reforma en la fase final, hasta mayo de 2027, y el restaurante Enoteca Paco Pérez está cerrado temporalmente. Conviene preguntar qué zonas están abiertas antes de reservar {{Hotel Arts Barcelona}}."
+    },
+    {
+     "p": "¿Hay algún hotel de lujo solo para adultos en Barcelona?",
+     "r": "{{Wittmore}}, en el Barri Gòtic, con 22 habitaciones."
+    }
+   ],
+   "hoteles": [
+    {
+     "nombre": "Mandarin Oriental Barcelona",
+     "ref": "hoteles-de-lujo/mandarin-oriental-barcelona",
+     "grupo": "todos",
+     "localidad": "Barcelona",
+     "zona": "Passeig de Gràcia",
+     "resumen": "El único hotel de Barcelona con dos Llaves Michelin. Interiores de Patricia Urquiola, spa con piscina cubierta y terraza de temporada en la azotea.",
+     "fuentes": [],
+     "spa": "The Spa, también para no huéspedes",
+     "piscina": "Cubierta de 12 metros y de temporada en la azotea"
+    },
+    {
+     "nombre": "Neri",
+     "ref": "alojamientos-historicos/hotel-neri",
+     "grupo": "todos",
+     "localidad": "Barcelona",
+     "zona": "Barri Gòtic",
+     "resumen": "Dos edificios históricos, uno de origen medieval, frente a la plaza de Sant Felip Neri. Pertenece a Relais & Châteaux y tiene además seis apartamentos en la misma calle.",
+     "fuentes": [],
+     "habitaciones": 22,
+     "piscina": "En la azotea, de mayo a noviembre"
+    },
+    {
+     "nombre": "ABaC Restaurant & Hotel",
+     "web_oficial": "https://www.abacbarcelona.com/en/",
+     "zona": "Sant Gervasi",
+     "direccion": "Avinguda del Tibidabo, 1",
+     "resumen": "Hotel de cinco estrellas con 15 habitaciones repartidas entre una casa centenaria y un edificio de arquitectura contemporánea, con jardín. Alberga el restaurante de Jordi Cruz, distinguido con tres estrellas Michelin.",
+     "habitaciones": 15,
+     "spa": "Spa con jacuzzi, gimnasio y dos cabinas de tratamientos",
+     "piscina": "Climatizada en el spa, además de una de agua fría",
+     "restaurante": "ABaC, del chef Jordi Cruz (tres estrellas Michelin)",
+     "fuentes": [
+      "https://www.abacbarcelona.com/en/",
+      "https://www.abacbarcelona.com/en/hotel",
+      "https://www.abacbarcelona.com/en/gym-and-spa"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Alma Barcelona",
+     "web_oficial": "https://www.almahotels.com/barcelona/",
+     "zona": "Eixample, junto a Passeig de Gràcia",
+     "direccion": "Calle Mallorca, 269",
+     "resumen": "Ocupa un edificio restaurado de principios del siglo XX junto a Passeig de Gràcia. Tiene un jardín que sigue el plano original de Cerdà de 1860, piscina en la azotea y spa con otra piscina de 18 metros.",
+     "habitaciones": 70,
+     "spa": "Alma Spa: piscina, sauna finlandesa, baño turco y tratamientos",
+     "piscina": "Exterior en la azotea, todo el año, e interior de 18 m",
+     "restaurante": "Alma, mediterráneo y con jardín, y El Italiano del Alma, en la última planta",
+     "fuentes": [
+      "https://www.almahotels.com/barcelona/",
+      "https://almahotels.com/barcelona/faqs/"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Almanac Barcelona",
+     "web_oficial": "https://www.almanachotels.com/barcelona/",
+     "zona": "Eixample",
+     "direccion": "Gran Via de les Corts Catalanes, 619-621",
+     "resumen": "Edificio del siglo XIX con una ampliación del XX, cerca de Passeig de Gràcia, con interiorismo de Jaime Beriestain. En la octava planta hay una azotea con bar y una pequeña piscina exterior.",
+     "spa": "Sauna, zona de relax y tratamientos en cabina o habitación",
+     "piscina": "Exterior pequeña en la azotea (8.ª planta)",
+     "restaurante": "Virens (cocina centrada en vegetales) y Azimuth Rooftop Bar",
+     "fuentes": [
+      "https://www.almanachotels.com/barcelona/",
+      "https://www.almanachotels.com/barcelona/wellness/",
+      "https://www.almanachotels.com/barcelona/city-guide/inspired-spaces/rooftop/",
+      "https://www.almanachotels.com/barcelona/meetings-events/",
+      "https://guide.michelin.com/us/en/hotels-stays/barcelona/almanac-barcelona-9002"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Antiga Casa Buenavista",
+     "web_oficial": "https://hotelcasabuenavista.com/en/",
+     "zona": "Ronda de Sant Antoni",
+     "direccion": "Ronda de Sant Antoni, 84",
+     "resumen": "Hotel de propiedad familiar surgido de una casa de comidas abierta en 1918, en un edificio que se estima de 1873 y rehabilitado por TDB Arquitectura. Tiene piscina exterior en la quinta planta.",
+     "habitaciones": 43,
+     "spa": "Tratamientos bajo petición",
+     "piscina": "Exterior en la quinta planta, solo para huéspedes",
+     "restaurante": "Casa de Comidas, cocina tradicional actualizada",
+     "fuentes": [
+      "https://hotelcasabuenavista.com/en/",
+      "https://hotelcasabuenavista.com/en/bedrooms/",
+      "https://hotelcasabuenavista.com/en/services/hotel-with-pool-in-barcelona/",
+      "https://hotelcasabuenavista.com/en/architecture-and-design/",
+      "https://guide.michelin.com/en/hotels-stays/barcelona/antiga-casa-buenavista-12122"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Hotel Arts Barcelona",
+     "web_oficial": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/",
+     "zona": "Vila Olímpica",
+     "resumen": "Torre de 44 plantas junto al mar, en la Vila Olímpica, gestionada por Ritz-Carlton. Cuenta con jardines, dos piscinas exteriores y el spa Arts Wellness, y la enmarca la escultura El Peix de Frank Gehry.",
+     "spa": "Arts Wellness, con tratamientos, sauna y baño turco",
+     "piscina": "Dos exteriores entre jardines (infinita y familiar)",
+     "restaurante": "Óleos y Marina Coastal Food (solo en verano)",
+     "temporada": "en reforma; la web la sitúa en fase final, hasta mayo de 2027. Enoteca Paco Pérez, cerrado temporalmente",
+     "fuentes": [
+      "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/",
+      "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/dining/",
+      "https://guide.michelin.com/en/hotels-stays/barcelona/hotel-arts-barcelona-7408"
+     ],
+     "l_temporada": "Obras",
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Mirlo Barcelona",
+     "web_oficial": "https://mirlobarcelona.com/",
+     "zona": "Sarrià-Sant Gervasi, avenida del Tibidabo",
+     "direccion": "Avinguda del Tibidabo, 32",
+     "resumen": "Villa señorial de la avenida del Tibidabo convertida en hotel de 16 habitaciones, con jardín, patio con piscina y biblioteca. Algunas suites incorporan hammam, sauna o bañera de hidromasaje.",
+     "habitaciones": 16,
+     "spa": "Spa con baño turco, sauna y jacuzzi",
+     "piscina": "Interior y exterior",
+     "restaurante": "Restaurante y bar con espacio interior y exterior",
+     "fuentes": [
+      "https://guide.michelin.com/en/hotels-stays/barcelona/hotel-boutique-mirlo-barcelona-12598"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Mercer Barcelona",
+     "web_oficial": "https://www.mercerbarcelona.com/en",
+     "zona": "Barrio Gótico",
+     "direccion": "Carrer dels Lledó, 7",
+     "resumen": "Abierto en 2012 en un antiguo palacio medieval restaurado por Rafael Moneo, integra restos de la muralla romana del siglo I y una torre defensiva. Tiene 28 habitaciones y azotea con piscina.",
+     "habitaciones": 28,
+     "piscina": "En la azotea, solo para huéspedes",
+     "restaurante": "Mercer Restaurant (cenas de martes a sábado) y el bistró Le Bouchon",
+     "fuentes": [
+      "https://www.mercerbarcelona.com/en/explore-the-hotel/the-hotel",
+      "https://www.mercerbarcelona.com/en/preguntas-frecuentes"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "METT Barcelona",
+     "web_oficial": "https://www.metthotelsandresorts.com/barcelona/",
+     "zona": "Tibidabo (Sarrià-Sant Gervasi)",
+     "direccion": "Ctra. de Vallvidrera al Tibidabo, 83-93",
+     "resumen": "Antiguo Gran Hotel La Florida, abierto en 1925, en la ladera del Tibidabo con vistas a la ciudad y al mar. Tiene 70 habitaciones, piscinas climatizadas, spa Valmont y traslado gratuito a Passeig de Gràcia.",
+     "habitaciones": 70,
+     "spa": "Valmont Spa con sauna, hammam y jacuzzi (desde 18 años)",
+     "piscina": "Climatizadas, interior y exterior",
+     "restaurante": "Albarada (mediterráneo) y 1925 Vermutería (tapas)",
+     "fuentes": [
+      "https://www.metthotelsandresorts.com/barcelona/",
+      "https://www.metthotelsandresorts.com/press/things-to-do-at-mett-barcelona-spa-days-a-pool-day-pass-wellness-rituals-above-the-city/",
+      "https://guide.michelin.com/es/es/hotels-stays/barcelona/gran-hotel-la-florida-6513"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Miramar Barcelona",
+     "web_oficial": "https://hotelmiramarbarcelona.com/",
+     "zona": "Montjuïc",
+     "direccion": "Plaza Carlos Ibáñez, 3",
+     "resumen": "Ocupa el palacio que Ramón Raventós diseñó en Montjuïc para la Exposición Internacional de 1929, reinterpretado a comienzos del siglo XXI por Òscar Tusquets y con interiores renovados por Jaime Beriestain.",
+     "habitaciones": 75,
+     "spa": "Spa Alterego con circuito de aguas, sauna y hammam",
+     "piscina": "Exterior, de verano, e interior",
+     "restaurante": "Studio Miramar",
+     "fuentes": [
+      "https://hotelmiramarbarcelona.com/",
+      "https://hotelmiramarbarcelona.com/hotel",
+      "https://hotelmiramarbarcelona.com/salud-y-bienestar",
+      "https://guide.michelin.com/en/hotels-stays/barcelona/hotel-miramar-barcelona-5497"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Monument Hotel",
+     "web_oficial": "https://www.monumenthotel.com/",
+     "zona": "Passeig de Gràcia (Eixample)",
+     "direccion": "Passeig de Gràcia, 75",
+     "resumen": "Palacete premodernista construido entre 1895 y 1896 por Josep Vilaseca i Casanovas, rehabilitado como hotel por Òscar Tusquets, Carles Basso y Tote Moreno. Alberga el restaurante Lasarte, de Martín Berasategui.",
+     "habitaciones": 84,
+     "spa": "Wellness Studio con salas de tratamientos y masajes",
+     "piscina": "Exterior en la azotea de la sexta planta",
+     "restaurante": "Lasarte (tres estrellas Michelin), BERA y Verbena Terrace",
+     "fuentes": [
+      "https://www.monumenthotel.com/",
+      "https://www.monumenthotel.com/es/hotel-paseo-de-gracia/",
+      "https://www.monumenthotel.com/es/wellness/",
+      "https://www.monumenthotel.com/es/terraza-y-piscina/",
+      "https://guide.michelin.com/en/hotels-stays/barcelona/monument-hotel-8177"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Serras Barcelona",
+     "zona": "Barri Gòtic, junto al Port Vell",
+     "direccion": "Passeig de Colom, 9",
+     "resumen": "Hotel pequeño en el Passeig de Colom, donde el Barri Gòtic se encuentra con el Port Vell. Tiene en la azotea una piscina exterior, bar y restaurante con vistas al puerto deportivo.",
+     "habitaciones": 28,
+     "spa": "Tratamientos de spa bajo petición",
+     "piscina": "Exterior en la azotea",
+     "restaurante": "Agreste Mar (cocina catalana de temporada) y restaurante Rooftop",
+     "fuentes": [
+      "https://guide.michelin.com/es/es/hotels-stays/barcelona/serras-barcelona-12051"
+     ],
+     "web_alt": "https://guide.michelin.com/es/es/hotels-stays/barcelona/serras-barcelona-12051",
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Seventy Barcelona",
+     "web_oficial": "https://www.seventybarcelona.com/",
+     "zona": "Carrer de Còrsega (Eixample y Gràcia)",
+     "direccion": "Carrer de Còrsega, 344-352",
+     "resumen": "Hotel de la calle Còrsega con 152 habitaciones en seis plantas, spa de cosmética orgánica y vegana con circuito termal, piscina interior abierta todo el año y otra exterior de temporada en la azotea.",
+     "habitaciones": 152,
+     "spa": "Seventy Spa orgánico y vegano, con circuito termal y masajes",
+     "piscina": "Interior todo el año y exterior de temporada en azotea",
+     "restaurante": "Guesting & Gastro y The Kitchen & TIMELESS",
+     "fuentes": [
+      "https://www.seventybarcelona.com/",
+      "https://www.seventybarcelona.com/faqs"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Sofitel Barcelona Skipper",
+     "web_oficial": "https://sofitel.accor.com/en/hotels/7341.html",
+     "zona": "La Barceloneta",
+     "direccion": "Avinguda del Litoral, 10",
+     "resumen": "Hotel frente al mar en la Barceloneta, reabierto en 2022 tras una reforma completa, con interiores de inspiración marinera, restaurante Tendiez y la playa del Somorrostro a tres minutos a pie.",
+     "habitaciones": 225,
+     "piscina": "Exterior a pie de calle; la de la azotea, cerrada hasta nuevo aviso",
+     "restaurante": "TENDIEZ, tapas y restaurante; Syrah Mediterrani para desayunos",
+     "fuentes": [
+      "https://sofitel.accor.com/en/hotels/7341.html",
+      "https://guide.michelin.com/en/hotels-stays/barcelona/sofitel-barcelona-skipper-6387"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Soho House Barcelona",
+     "zona": "Barri Gòtic",
+     "direccion": "Plaça del Duc de Medinaceli, 4",
+     "resumen": "Club privado con habitaciones en un edificio del siglo XVIII frente a la Marina Port Vell, con colección de arte contemporáneo, gimnasio, spa, restaurante italiano Cecconi's y bar en la azotea para socios.",
+     "habitaciones": 57,
+     "spa": "Spa con tratamientos bajo petición y gimnasio",
+     "piscina": "Interior y exterior de temporada",
+     "restaurante": "Cecconi's (italiano) y restaurante de azotea para socios",
+     "fuentes": [
+      "https://guide.michelin.com/en/hotels-stays/barcelona/soho-house-barcelona-13089"
+     ],
+     "web_alt": "https://guide.michelin.com/en/hotels-stays/barcelona/soho-house-barcelona-13089",
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "The One Barcelona",
+     "web_oficial": "https://www.h10hotels.com/es/hoteles-barcelona/the-one-barcelona",
+     "zona": "Eixample",
+     "direccion": "Carrer de Provença, 277",
+     "resumen": "Hotel de H10 en la calle Provença con interiorismo de Jaime Beriestain, 89 habitaciones, Despacio Spa con sauna finlandesa y una pequeña piscina con solárium en la última planta para huéspedes.",
+     "habitaciones": 89,
+     "spa": "Despacio Spa con piscina de experiencias, sauna y cabinas",
+     "piscina": "Pequeña, en la azotea, solo en verano",
+     "restaurante": "Somni (desayunos; cenas de martes a sábado) y Mood Rooftop Bar",
+     "fuentes": [
+      "https://www.h10hotels.com/es/hoteles-barcelona/the-one-barcelona",
+      "https://guide.michelin.com/en/hotels-stays/barcelona/the-one-barcelona-8519"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    },
+    {
+     "nombre": "Wittmore",
+     "web_oficial": "https://www.wittmorehotel.com/es/",
+     "zona": "Barri Gòtic",
+     "direccion": "Carrer de Riudarenes, 7",
+     "resumen": "Hotel solo para adultos de 22 habitaciones en el Barri Gòtic, con espacios diseñados por Septiembre Arquitectura, obras de arte, patio y el restaurante Contraban del chef Alain Guiard.",
+     "habitaciones": 22,
+     "restaurante": "Contraban, del chef Alain Guiard",
+     "solo_adultos": "solo adultos",
+     "fuentes": [
+      "https://www.wittmorehotel.com/es/"
+     ],
+     "grupo": "todos",
+     "localidad": "Barcelona"
+    }
+   ]
+  },
+  {
+   "destino": "costa-del-sol",
+   "ciudad": "Marbella",
+   "corto": "Hoteles de lujo en Marbella",
+   "titulo": "Mejores hoteles de lujo de Marbella",
+   "meta": "Los mejores hoteles de lujo de Marbella y sus alrededores, comparados: Llaves Michelin, zona, habitaciones, spa, piscinas y restaurantes.",
+   "resumen": "{{Marbella Club Hotel}} es el único hotel de la zona con dos Llaves Michelin. Aquí lo comparas con otros cuatro de Marbella y Benahavís y con cuatro resorts y fincas de los alrededores, de Mijas a San Roque.",
+   "elegir": [
+    {
+     "para": "Playa en la Milla de Oro",
+     "texto": "{{Marbella Club Hotel}} es el clásico, con bungalós y villas; {{Puente Romano Beach Resort}} tiene más de una docena de restaurantes y pistas de tenis de tierra batida."
+    },
+    {
+     "para": "Con niños",
+     "texto": "{{Marbella Club Hotel}} abre su club infantil todos los días, de 4 a 12 años."
+    },
+    {
+     "para": "Golf",
+     "texto": "{{Finca Cortesin}} tiene campo propio de 18 hoyos y {{Anantara Villa Padierna Palace Benahavís Marbella Resort}}, tres. {{La Zambra Resort}} está en Mijas Golf."
+    },
+    {
+     "para": "El casco antiguo a pie",
+     "texto": "{{La Fonda Heritage Hotel}}, con 20 habitaciones en tres edificios del siglo XVI."
+    },
+    {
+     "para": "Villa con piscina propia",
+     "texto": "Las hay en {{Marbella Club Hotel}} y en {{Fairmont La Hacienda Costa del Sol}}, que tiene 47."
+    },
+    {
+     "para": "Campo y pocos huéspedes",
+     "texto": "{{Finca La Donaira}}, un cortijo ecológico con nueve alojamientos en Montecorto."
+    }
+   ],
+   "grupos": [
+    {
+     "id": "marbella",
+     "titulo": "En Marbella y Benahavís"
+    },
+    {
+     "id": "alrededores",
+     "titulo": "En los alrededores: Mijas, Casares, San Roque y Montecorto"
+    }
+   ],
+   "nota_criterio": "Añadimos Puente Romano, sin Llave, por ser uno de los dos grandes resorts de la Milla de Oro y porque su spa está en nuestro ranking.",
+   "faq": [
+    {
+     "p": "¿Cuál es el mejor hotel de lujo de Marbella?",
+     "r": "Según las Llaves Michelin de 2026, {{Marbella Club Hotel}}: es el único de la zona con dos."
+    },
+    {
+     "p": "¿Cuánto cuesta una noche en un hotel de lujo de Marbella?",
+     "r": "Para la noche del 12 al 13 de mayo de 2027, dos personas en la habitación más asequible, {{La Fonda Heritage Hotel}} pedía desde 382 € con desayuno y {{Marbella Club Hotel}}, desde 1.300 € sin él, con impuestos incluidos en ambos. Lo consultamos en sus motores de reserva el 10 de diciembre de 2026."
+    },
+    {
+     "p": "¿Marbella Club o Puente Romano?",
+     "r": "Los dos están en la Milla de Oro. {{Marbella Club Hotel}} destaca por sus villas, el club infantil y el spa con piscina de agua de mar. {{Puente Romano Beach Resort}}, por la oferta de restaurantes, el tenis y el Six Senses Spa."
+    }
+   ],
+   "hoteles": [
+    {
+     "nombre": "Finca Cortesin",
+     "web_oficial": "https://fincacortesin.com/es/",
+     "zona": "Casares",
+     "direccion": "Carretera de Casares, km 2",
+     "resumen": "Hotel de Casares con 67 suites de al menos 50 metros cuadrados, abiertas a jardín o terraza privados. Tiene campo de golf de 18 hoyos, academia Jack Nicklaus y club de playa junto al Mediterráneo.",
+     "habitaciones": 67,
+     "spa": "Spa con tratamientos y gimnasio con piscina cubierta",
+     "piscina": "Dos exteriores y una cubierta de 25 metros",
+     "restaurante": "El Jardín de Lutz, Don Giovanni, REI y Casa Club",
+     "fuentes": [
+      "https://guide.michelin.com/en/hotels-stays/marbella/finca-cortesin-2721",
+      "https://en.andalucia.org/listing/rei-by-hotel-finca-cortes%c3%adn/6465101/",
+      "https://en.andalucia.org/listing/restaurante-don-giovanni-finca-cortes%C3%ADn/25260101/",
+      "https://fincacortesin.com/es/"
+     ],
+     "mostrar": "Finca Cortesín",
+     "localidad": "Casares",
+     "grupo": "alrededores"
+    },
+    {
+     "nombre": "Anantara Villa Padierna Palace Benahavís Marbella Resort",
+     "zona": "Flamingos Golf (Benahavís)",
+     "direccion": "Carretera de Cádiz, km 166, Urbanización Flamingos Golf",
+     "resumen": "Resort de inspiración toscana situado a unos diez minutos de la costa, con interiores de estilo campestre inglés, club de tenis, tres campos de golf de 18 hoyos y traslado a un club de playa.",
+     "habitaciones": 125,
+     "spa": "Spa Thermae con sauna y baño turco; desde 16 años",
+     "piscina": "Una exterior y otra cubierta",
+     "fuentes": [
+      "https://guide.michelin.com/es/es/hotels-stays/marbella/anantara-villa-padierna-palace-benahavis-marbella-resort-8770"
+     ],
+     "mostrar": "Anantara Villa Padierna Palace",
+     "web_alt": "https://guide.michelin.com/es/es/hotels-stays/marbella/anantara-villa-padierna-palace-benahavis-marbella-resort-8770",
+     "localidad": "Benahavís",
+     "grupo": "marbella"
+    },
+    {
+     "nombre": "Gran Marbella Resort & Beach Club",
+     "web_oficial": "https://www.granmarbellaresort.com/",
+     "zona": "Real de Zaragoza (Marbella este)",
+     "direccion": "Avenida José Ribera, 25",
+     "resumen": "Resort abierto en 2025 junto a la playa del Real de Zaragoza, con 135 habitaciones y suites, arquitectura de inspiración morisca, spa Champneys y el club de playa Amù. Pertenece a Iconic Hotels & Resorts.",
+     "habitaciones": 135,
+     "spa": "Spa Champneys con hidroterapia y piscina",
+     "piscina": "Cuatro piscinas en total, incluida la del club de playa",
+     "restaurante": "Terraza, The Garden Bar, The Pool Bar y Amù Beach Club",
+     "fuentes": [
+      "https://www.granmarbellaresort.com/",
+      "https://www.granmarbellaresort.com/the-hotel/",
+      "https://www.granmarbellaresort.com/food-drinks/",
+      "https://www.granmarbellaresort.com/about-us/",
+      "https://www.granmarbellaresort.com/faqs/"
+     ],
+     "localidad": "Marbella",
+     "grupo": "marbella"
+    },
+    {
+     "nombre": "La Zambra Resort",
+     "web_oficial": "https://www.lazambrahotel.com/",
+     "zona": "Mijas Golf (Mijas)",
+     "direccion": "Avenida Louison Bobet, 9",
+     "resumen": "Antiguo hotel Byblos, conocido en los años ochenta y noventa, renovado por completo en Mijas Golf. Se organiza en torno a patios blancos con fuentes, palmeras y cipreses, con vistas al golf y la montaña.",
+     "habitaciones": 196,
+     "spa": "Mood Spa con circuito de agua, sauna y baño turco",
+     "piscina": "Exteriores, una de temporada, y cubierta",
+     "restaurante": "Palmito, Picador, Bamboleo y La Bartola",
+     "fuentes": [
+      "https://www.lazambrahotel.com/",
+      "https://www.lazambrahotel.com/rooms/",
+      "https://www.lazambrahotel.com/wellness/spa/",
+      "https://guide.michelin.com/us/en/hotels-stays/malaga/la-zambra-resort-13703"
+     ],
+     "localidad": "Mijas",
+     "grupo": "alrededores"
+    },
+    {
+     "nombre": "Finca La Donaira",
+     "web_oficial": "https://www.ladonaira.com/",
+     "zona": "Montecorto (Serranía de Ronda)",
+     "direccion": "Camino de las Minas, s/n",
+     "resumen": "Cortijo restaurado con nueve alojamientos, entre ellos una yurta, dentro de una finca de agricultura ecológica con cuadras de caballos lusitanos. La cocina se abastece en gran parte de la propia explotación.",
+     "habitaciones": 9,
+     "spa": "Sauna de leña, baño de vapor, poza fría y masajes",
+     "piscina": "Exterior de agua de manantial y cubierta de 21 metros",
+     "restaurante": "Cocina abierta con productos de la finca y vinos ecológicos",
+     "fuentes": [
+      "https://www.ladonaira.com/",
+      "https://www.ladonaira.com/rooms-and-suites",
+      "https://www.ladonaira.com/spa-and-wellness",
+      "https://www.ladonaira.com/gastronomy",
+      "https://www.ladonaira.com/contact-faqs",
+      "https://guide.michelin.com/en/hotels-stays/Montecorto/la-donaira-14220"
+     ],
+     "localidad": "Montecorto",
+     "grupo": "alrededores"
+    },
+    {
+     "nombre": "Fairmont La Hacienda Costa del Sol",
+     "web_oficial": "https://www.fairmont.com/en/hotels/san-roque/fairmont-la-hacienda-costa-del-sol.html",
+     "zona": "Alcaidesa (San Roque, Cádiz)",
+     "direccion": "Calle del Faro de Punta Mala, 2",
+     "resumen": "Resort abierto en 2025 en la costa de San Roque, con habitaciones, suites y 47 villas con piscina propia. Su spa ocupa 1.800 metros cuadrados y uno de los restaurantes lo dirige el chef Benito Gómez.",
+     "spa": "Spa de 1.800 m² con hidroterapia y hammam",
+     "piscina": "Varias piscinas, una climatizada; privadas en las villas",
+     "restaurante": "Dalmar, del chef Benito Gómez, Il Faro Trattoria y La Cala",
+     "fuentes": [
+      "https://press.accor.com/fairmont-hotels-amp-resorts-introduces-fairmont-la-hacienda-costa-del-sol-a-refined-retreat-where-andalusian-charm-meets-contemporary-elegance/?lang=eng",
+      "https://all.accor.com/hotel/B9L6/index.es.shtml",
+      "https://fairmont.com/en/hotels/san-roque/fairmont-la-hacienda-costa-del-sol/rooms.html"
+     ],
+     "localidad": "San Roque",
+     "grupo": "alrededores"
+    },
+    {
+     "nombre": "Puente Romano Beach Resort",
+     "web_oficial": "https://www.puenteromano.com/",
+     "zona": "Milla de Oro (Marbella)",
+     "direccion": "Bulevar Príncipe Alfonso de Hohenlohe, s/n",
+     "resumen": "Resort de playa en la Milla de Oro, dispuesto como un pueblo andaluz de edificios blancos de baja altura entre jardines subtropicales, con pistas de tenis de tierra batida y numerosos restaurantes.",
+     "spa": "Six Senses Spa con hidroterapia, hammam y sauna",
+     "piscina": "Tres exteriores",
+     "restaurante": "Más de una docena, entre ellos Nobu, Leña, COYA y Cipriani",
+     "fuentes": [
+      "https://www.puenteromano.com/",
+      "https://www.puenteromano.com/about-us/",
+      "https://www.puenteromano.com/spa-wellness/six-senses/",
+      "https://guide.michelin.com/en/hotels-stays/marbella/puente-romano-marbella-117785-7590"
+     ],
+     "sin_llave": true,
+     "localidad": "Marbella",
+     "grupo": "marbella"
+    },
+    {
+     "nombre": "Marbella Club Hotel",
+     "ref": "hoteles-de-lujo/marbella-club-hotel",
+     "grupo": "marbella",
+     "localidad": "Marbella",
+     "zona": "Milla de Oro",
+     "resumen": "Nació en 1954 como un hotel de 20 habitaciones de Alfonso de Hohenlohe. Hoy reúne bungalós y villas junto a la playa, algunas con piscina propia, y club infantil todos los días.",
+     "web_oficial": "https://www.marbellaclub.com/",
+     "fuentes": [],
+     "spa": "Thalasso Spa, también para no huéspedes",
+     "piscina": "Exteriores climatizadas y de agua de mar en el spa"
+    },
+    {
+     "nombre": "La Fonda Heritage Hotel",
+     "ref": "alojamientos-historicos/la-fonda-heritage-hotel",
+     "grupo": "marbella",
+     "localidad": "Marbella",
+     "zona": "Casco antiguo",
+     "resumen": "Tres edificios del siglo XVI junto a la plaza del Santo Cristo, con bar en la azotea. Alquila aparte Casa Olivo, de 180 m² y para seis personas.",
+     "web_oficial": "https://lafondaheritage.com/",
+     "fuentes": [],
+     "habitaciones": 20,
+     "spa": "Sin spa propio; masajes en la habitación"
+    }
+   ]
+  },
+  {
+   "destino": "mallorca",
+   "ciudad": "Mallorca",
+   "corto": "Hoteles de lujo en Mallorca",
+   "titulo": "Mejores hoteles de lujo de Mallorca",
+   "meta": "Los 24 hoteles de lujo de Mallorca con Llave Michelin, comparados: Palma, Tramuntana y costa, con habitaciones, spa, piscina y temporada.",
+   "resumen": "Mallorca es el destino con más Llaves Michelin de nuestro índice: 24 hoteles, siete de ellos con dos. Ninguno tiene tres. Aquí los comparas por zona, spa, piscina y fechas de apertura, porque muchos cierran en invierno.",
+   "elegir": [
+    {
+     "para": "Con niños",
+     "texto": "{{Four Seasons Resort Mallorca at Formentor}} tiene club infantil gratuito y playa delante; {{La Residencia, A Belmond Hotel, Mallorca}}, club infantil de mayo a septiembre."
+    },
+    {
+     "para": "Solo adultos o casi",
+     "texto": "{{Convent de La Missió, Grand Luxury Boutique Hotel}} y {{El Llorenç Parc de la Mar}} piden 16 años; {{Cap Rocat}}, 15; {{Finca Serena Mallorca}} y {{Hotel Can Cera}}, 14."
+    },
+    {
+     "para": "Alta cocina sin salir del hotel",
+     "texto": "{{Cap Vermell Grand Hotel}} alberga Voro, con tres estrellas Michelin. Con una están los restaurantes de {{Castell Son Claret}}, {{Es Princep}}, {{El Llorenç Parc de la Mar}} y {{Convent de La Missió, Grand Luxury Boutique Hotel}}."
+    },
+    {
+     "para": "Serra de Tramuntana",
+     "texto": "{{La Residencia, A Belmond Hotel, Mallorca}}, en Deià; {{Son Bunyola Resort and Villas}}, sobre el mar en Banyalbufar, y {{Castell Son Claret}}."
+    },
+    {
+     "para": "Aguas termales",
+     "texto": "{{Fontsanta Thermal Spa & Wellness}}, en Campos, junto a Es Trenc."
+    },
+    {
+     "para": "Palma a pie",
+     "texto": "Nueve hoteles están en Palma, casi todos en el casco antiguo; {{Castillo Hotel Son Vida, a Luxury Collection Hotel}} queda fuera, en la urbanización Son Vida."
+    }
+   ],
+   "grupos": [
+    {
+     "id": "isla",
+     "titulo": "En la isla: Tramuntana, costa e interior"
+    },
+    {
+     "id": "palma",
+     "titulo": "En Palma"
+    }
+   ],
+   "faq": [
+    {
+     "p": "¿Cuál es el mejor hotel de lujo de Mallorca?",
+     "r": "No hay uno solo: siete comparten dos Llaves Michelin, la nota más alta de la isla en 2026. Son {{Cap Rocat}}, {{Cap Vermell Grand Hotel}}, {{Four Seasons Resort Mallorca at Formentor}}, {{Hotel Can Cera}}, {{Hotel Can Ferrereta}}, {{La Residencia, A Belmond Hotel, Mallorca}} y {{Mandarin Oriental Punta Negra, Mallorca}}."
+    },
+    {
+     "p": "¿Qué hoteles de lujo de Mallorca cierran en invierno?",
+     "r": "Consta el cierre de {{La Residencia, A Belmond Hotel, Mallorca}} (reabre el 16 de marzo de 2027), {{Hotel Can Ferrereta}} (4 de marzo de 2027), {{Son Bunyola Resort and Villas}} (12 de marzo de 2027, salvo las villas) y {{Cap Rocat}} (de mediados de noviembre a mediados de marzo). {{Four Seasons Resort Mallorca at Formentor}} también abre por temporada."
+    },
+    {
+     "p": "¿Cuánto cuesta una noche en un hotel de lujo de Mallorca?",
+     "r": "Como referencia, {{Four Seasons Resort Mallorca at Formentor}} pedía desde 1.840 € por la noche del 12 al 13 de mayo de 2027, dos personas, según su motor de reservas el 10 de diciembre de 2026."
+    }
+   ],
+   "hoteles": [
+    {
+     "nombre": "La Residencia, A Belmond Hotel, Mallorca",
+     "ref": "hoteles-de-lujo/la-residencia-deia",
+     "grupo": "isla",
+     "localidad": "Deià",
+     "zona": "Deià",
+     "resumen": "Casas de los siglos XVI y XVII en la ladera de la Tramuntana. Una de sus suites tiene piscina privada y hay club infantil de mayo a septiembre.",
+     "fuentes": [],
+     "habitaciones": 67,
+     "spa": "Spa con gimnasio",
+     "piscina": "Interior y exterior",
+     "temporada": "cierra en invierno; reabre el 16 de marzo de 2027"
+    },
+    {
+     "nombre": "Four Seasons Resort Mallorca at Formentor",
+     "ref": "hoteles-de-lujo/four-seasons-formentor",
+     "grupo": "isla",
+     "localidad": "Pollença",
+     "zona": "Península de Formentor",
+     "resumen": "Hotel de 1929 con playa delante y muelle privado, reabierto en 2024. Hay habitaciones con piscina de inmersión en la terraza y club infantil gratuito.",
+     "web_oficial": "https://www.fourseasons.com/mallorca/",
+     "fuentes": [],
+     "spa": "Spa con piscina Vitality",
+     "piscina": "En el spa y de inmersión en algunas terrazas",
+     "temporada": "abre por temporada; en 2026 lo hizo el 18 de marzo"
+    },
+    {
+     "nombre": "Cap Rocat",
+     "web_oficial": "https://www.caprocat.com/",
+     "zona": "Cala Blava",
+     "direccion": "Ctra. d'Enderrocat, s/n",
+     "resumen": "Fortaleza militar del siglo XIX sobre la bahía de Palma, rehabilitada por el arquitecto Antonio Obrador. Está declarada Bien de Interés Cultural y ocupa una reserva natural de 30 hectáreas con costa protegida.",
+     "habitaciones": 24,
+     "spa": "Spa con hammam, piscina de agua salada y salas de tratamiento",
+     "piscina": "Exterior y piscina de agua salada en el spa",
+     "restaurante": "La Fortaleza, de cocina mallorquina, y Sea Club, en la cala",
+     "temporada": "cierra de mediados de noviembre a mediados de marzo",
+     "solo_adultos": "15 años",
+     "fuentes": [
+      "https://www.caprocat.com/",
+      "https://caprocat.com/cap-rocat/",
+      "https://guide.michelin.com/us/en/hotels-stays/majorca/cap-rocat-6377"
+     ],
+     "grupo": "isla",
+     "localidad": "Llucmajor"
+    },
+    {
+     "nombre": "Cap Vermell Grand Hotel",
+     "web_oficial": "https://www.capvermellgrandhotel.com/",
+     "zona": "Canyamel",
+     "direccion": "Urbanización Atalaya de Canyamel, Vial A, 12",
+     "resumen": "Complejo en Canyamel con habitaciones, suites y villas. Reúne el spa Serenitas, con sauna de cuarzo rosa, y los restaurantes Voro, con tres estrellas Michelin en la guía de 2027, Bravo, Villa Sofia y ROKA.",
+     "habitaciones": 142,
+     "spa": "Serenitas Spa, con sauna de cuarzo rosa y tratamientos",
+     "piscina": "Dos; una, exterior de temporada",
+     "restaurante": "Voro (tres estrellas Michelin), Bravo, Villa Sofia y ROKA",
+     "fuentes": [
+      "https://www.capvermellgrandhotel.com/",
+      "https://capvermellgrandhotel.com/en/",
+      "https://guide.michelin.com/us/en/hotels-stays/majorca/cap-vermell-grand-hotel-118902-8439"
+     ],
+     "grupo": "isla",
+     "localidad": "Canyamel"
+    },
+    {
+     "nombre": "Mandarin Oriental Punta Negra, Mallorca",
+     "web_oficial": "https://www.mandarinoriental.com/en/mallorca/punta-negra",
+     "zona": "Costa d'en Blanes (Calvià)",
+     "direccion": "Carrer Punta Negra, 12",
+     "resumen": "Abrió en junio de 2026 en una península de Calvià, cerca de Puerto Portals. Tiene 131 habitaciones y suites, algunas con piscina privada, y seis propuestas gastronómicas, entre ellas las de Nobu Matsuhisa y Dani García.",
+     "habitaciones": 131,
+     "spa": "Spa con sauna, jacuzzi y salón de belleza",
+     "piscina": "Exteriores e interior; algunas habitaciones con piscina privada",
+     "restaurante": "Seis propuestas gastronómicas, con Nobu Matsuhisa y Dani García entre los chefs",
+     "fuentes": [
+      "https://press.mandarinoriental.com/mallorca-opening/?lang=eng",
+      "https://guide.michelin.com/us/en/hotels-stays/majorca/mandarin-oriental-punta-negra-mallorca-16249"
+     ],
+     "grupo": "isla",
+     "localidad": "Calvià"
+    },
+    {
+     "nombre": "Hotel Can Ferrereta",
+     "web_oficial": "https://www.hotelcanferrereta.com/",
+     "zona": "Santanyí",
+     "direccion": "Carrer de Can Ferrereta, 12",
+     "resumen": "Casa mallorquina del siglo XVII formada por tres edificios en el pueblo de Santanyí, antigua vivienda de la familia Bonet. La restauración conservó arcos de piedra, vigas de madera y piedra de Santanyí.",
+     "habitaciones": 32,
+     "spa": "Sa Calma Spa, con tratamientos personalizados",
+     "piscina": "Exterior en el jardín; una suite con piscina privada climatizada",
+     "restaurante": "Ocre (cocina mediterránea) y La Fresca (restaurante y bar de piscina)",
+     "temporada": "cierra en invierno; reabre el 4 de marzo de 2027",
+     "fuentes": [
+      "http://www.hotelcanferrereta.com/es/"
+     ],
+     "grupo": "isla",
+     "localidad": "Santanyí"
+    },
+    {
+     "nombre": "Es Raco d'Artà",
+     "web_oficial": "https://www.esracodarta.com/",
+     "zona": "Artà",
+     "direccion": "Camí del Racó, ctra. de Cala Mitjana, km 1,5",
+     "resumen": "Finca de Artà documentada desde la Edad Media, donde se cultivaba la tierra y se producía aceite. Ofrece habitaciones en la casa principal, casitas, algunas con piscina privada, y dos casas independientes dentro de la propiedad.",
+     "habitaciones": 32,
+     "spa": "Spa con piscina interior, baño turco y Watsu",
+     "piscina": "Exterior de temporada, interior y privadas en algunos alojamientos",
+     "restaurante": "Restaurante propio, con desayuno, comida y cena",
+     "solo_adultos": "14 años",
+     "fuentes": [
+      "https://www.esracodarta.com/",
+      "https://www.esracodarta.com/habitaciones",
+      "https://guide.michelin.com/en/hotels-stays/majorca/es-raco-darta-11990"
+     ],
+     "grupo": "isla",
+     "localidad": "Artà"
+    },
+    {
+     "nombre": "Son Bunyola Resort and Villas",
+     "web_oficial": "https://www.virginlimitededition.com/son-bunyola/",
+     "zona": "Banyalbufar",
+     "resumen": "Hotel en una finca del siglo XVI en la Serra de Tramuntana, rehabilitada con el estudio Gras Reynés y Rialto Living. La propiedad tiene unas 328 hectáreas, cinco kilómetros de costa, 27 habitaciones y tres villas.",
+     "habitaciones": 27,
+     "spa": "Spa pequeño con dos salas de tratamiento",
+     "piscina": "Infinita climatizada con vistas al mar; privadas en las villas",
+     "restaurante": "Sa Terrassa (cocina mediterránea con vistas al mar)",
+     "temporada": "el hotel reabre el 12 de marzo de 2027 y abre hasta mediados de noviembre; las villas, todo el año",
+     "fuentes": [
+      "https://www.virginlimitededition.com/son-bunyola/",
+      "https://www.virginlimitededition.com/son-bunyola/faqs/",
+      "https://www.virginlimitededition.com/son-bunyola/the-hotel/"
+     ],
+     "grupo": "isla",
+     "localidad": "Banyalbufar"
+    },
+    {
+     "nombre": "Fontsanta Thermal Spa & Wellness",
+     "web_oficial": "https://www.fontsantahotel.com/",
+     "zona": "Campos",
+     "direccion": "Barri Banys de Sant Joan, 46",
+     "resumen": "Hotel en el Parque Natural de Es Trenc, con aguas termales naturales que usa en su spa. Las habitaciones tienen terraza amueblada.",
+     "habitaciones": 37,
+     "spa": "Spa termal con piscina de Watsu, hammam, sauna y tratamientos",
+     "piscina": "Exterior, interior y piscina termal",
+     "restaurante": "Restaurante de cocina mediterránea con producto local y de temporada",
+     "solo_adultos": "para adultos; la web cita 16 y 18 años, así que conviene confirmarlo",
+     "fuentes": [
+      "https://www.fontsantahotel.com/",
+      "https://www.fontsantahotel.com/wellness.php",
+      "https://guide.michelin.com/us/en/hotels-stays/majorca/fontsanta-thermal-spa-wellness-14062"
+     ],
+     "grupo": "isla",
+     "localidad": "Campos"
+    },
+    {
+     "nombre": "Sa Creu Nova Petit Palais",
+     "web_oficial": "https://sacreunova.com/es/",
+     "zona": "Campos",
+     "direccion": "Carrer Nou, 10",
+     "resumen": "Hotel para adultos en una casa señorial del siglo XVIII en el pueblo de Campos. Ofrece suites, un circuito termal de uso privado con reserva previa y el restaurante Tess de Mar.",
+     "spa": "Spa privado con sauna, baño turco y piscina climatizada",
+     "piscina": "Climatizada en el spa y exterior de temporada",
+     "restaurante": "Tess de Mar (mediterráneo)",
+     "solo_adultos": "14 años",
+     "fuentes": [
+      "https://sacreunova.com/es/",
+      "https://sacreunova.com/es/spa-y-relax/",
+      "https://sacreunova.com/es/habitaciones/",
+      "https://guide.michelin.com/es/es/hotels-stays/majorca/sa-creu-nova-petit-palais-art-spa-8732"
+     ],
+     "grupo": "isla",
+     "localidad": "Campos"
+    },
+    {
+     "nombre": "Predi Son Jaumell",
+     "web_oficial": "https://www.hotelsonjaumell.com/",
+     "zona": "Capdepera",
+     "direccion": "Carretera Cala Mesquida, km 1",
+     "resumen": "Hotel rural de 24 suites en Capdepera, en una finca entre encinas y olivos con huerto y viñedos. Incluye Sa Caseta, un alojamiento de 114 m² con jardín privado en el encinar.",
+     "habitaciones": 24,
+     "spa": "Balneum: masajes y tratamientos faciales y corporales",
+     "piscina": "Exterior, climatizada en los meses fríos de la temporada",
+     "restaurante": "Bistro Llavors (cocina mediterránea con producto local, junto a la piscina)",
+     "fuentes": [
+      "https://www.hotelsonjaumell.com/"
+     ],
+     "grupo": "isla",
+     "localidad": "Capdepera"
+    },
+    {
+     "nombre": "Castell Son Claret",
+     "web_oficial": "https://www.castellsonclaret.com/",
+     "zona": "Es Capdellà (Calvià)",
+     "direccion": "Carretera Es Capdellà-Galilea, km 1,7",
+     "resumen": "Edificio histórico de piedra con torres, dentro de una finca de 132 hectáreas en la Serra de Tramuntana, a unos 25 minutos en coche de Palma. Su restaurante Sa Clastra tiene una estrella Michelin.",
+     "habitaciones": 43,
+     "spa": "Bellesa de Claret Spa, con zona de aguas y masajes",
+     "piscina": "Exterior en los jardines; privadas en las Pool Suites",
+     "restaurante": "Sa Clastra (una estrella Michelin) y Olivera",
+     "fuentes": [
+      "https://www.castellsonclaret.com/",
+      "https://www.castellsonclaret.com/hotel-de-lujo-en-mallorca-castell-son-claret/faqs"
+     ],
+     "grupo": "isla",
+     "localidad": "Es Capdellà"
+    },
+    {
+     "nombre": "Finca Serena Mallorca",
+     "web_oficial": "https://www.unicohotels.com/en/finca-serena-mallorca/",
+     "zona": "Montuïri",
+     "direccion": "Ctra. Ma-3200, km 3",
+     "resumen": "Antigua finca agrícola de Montuïri convertida en hotel de 25 habitaciones para mayores de 14 años, rodeada de viñedos y campos de lavanda. Tiene zona de bienestar con piscina climatizada y el restaurante Jacaranda.",
+     "habitaciones": 25,
+     "spa": "Sauna, hammam, tratamientos, gimnasio y piscina climatizada",
+     "piscina": "Exterior de temporada e interior climatizada",
+     "restaurante": "Jacaranda (cocina mallorquina)",
+     "solo_adultos": "14 años",
+     "fuentes": [
+      "https://www.unicohotels.com/en/finca-serena-mallorca/",
+      "https://www.unicohotels.com/en/finca-serena-mallorca/faqs/",
+      "https://guide.michelin.com/en/hotels-stays/majorca/finca-serena-mallorca-9136"
+     ],
+     "grupo": "isla",
+     "localidad": "Montuïri"
+    },
+    {
+     "nombre": "Son Brull",
+     "web_oficial": "https://www.sonbrull.com/",
+     "zona": "Pollença",
+     "direccion": "Ctra. Palma-Pollença, km 49,8",
+     "resumen": "Hotel en un monasterio del siglo XVIII a 2 km de Pollença y 6 km del mar. Cuenta con 23 habitaciones, spa, el restaurante 3/65 y un bistró.",
+     "habitaciones": 23,
+     "spa": "Spa con sauna, baño turco, jacuzzi y tratamientos",
+     "piscina": "Exterior e interior; privadas en las Villa Suites",
+     "restaurante": "3/65 (cocina mallorquina gastronómica) y Bistro/Bar (mediterráneo)",
+     "temporada": "su web anuncia que está cerrado hasta el 11 de abril, con obras en la zona de piscina",
+     "fuentes": [
+      "https://www.sonbrull.com/",
+      "https://sonbrull.com/en/frequently-asked-questions/",
+      "https://guide.michelin.com/en/hotels-stays/majorca/son-brull-hotel-spa-8464"
+     ],
+     "grupo": "isla",
+     "localidad": "Pollença"
+    },
+    {
+     "nombre": "Hotel L'Avenida",
+     "web_oficial": "https://www.avenida-hotel.com/",
+     "zona": "Sóller, centro histórico",
+     "direccion": "Gran Via, 9",
+     "resumen": "Ocupa Casa Magraner, un edificio modernista de comienzos del siglo XX en la Gran Via de Sóller. Tiene doce habitaciones, jardín con piscina y bistró.",
+     "habitaciones": 12,
+     "spa": "Zona de bienestar en el patio, con tratamientos y gimnasio",
+     "piscina": "Exterior en el jardín, de temporada",
+     "restaurante": "Bistró: desayuno mediterráneo y comidas junto a la piscina",
+     "solo_adultos": "no admite niños; la edad mínima conviene confirmarla con el hotel",
+     "fuentes": [
+      "https://www.avenida-hotel.com/",
+      "https://www.avenida-hotel.com/history",
+      "https://www.avenida-hotel.com/terms",
+      "https://guide.michelin.com/en/hotels-stays/majorca/hotel-lavenida-8574"
+     ],
+     "grupo": "isla",
+     "localidad": "Sóller"
+    },
+    {
+     "nombre": "Hotel Can Cera",
+     "web_oficial": "https://www.cancerahotel.com/",
+     "zona": "Casco antiguo de Palma",
+     "direccion": "Calle Sant Francesc, 8",
+     "resumen": "Hotel pequeño en un palacete del siglo XVII del casco antiguo de Palma, con spa privado que puede reservarse en exclusiva, terraza solárium y La Vermutería, dedicada a tapas y cocina mallorquina actualizada.",
+     "spa": "Spa privado con sauna finlandesa, baño de vapor y jacuzzi",
+     "restaurante": "La Vermutería: tapas y platos mallorquines con un toque actual",
+     "solo_adultos": "14 años",
+     "fuentes": [
+      "https://www.cancerahotel.com/",
+      "https://www.cancerahotel.com/wellness/",
+      "https://guide.michelin.com/en/hotels-stays/majorca/hotel-can-cera-6753"
+     ],
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "Can Bordoy Grand House & Garden",
+     "web_oficial": "https://www.canbordoy.com/en/",
+     "zona": "Casco antiguo de Palma",
+     "direccion": "Carrer del Forn de la Glòria, 14",
+     "resumen": "Ocupa edificios patrimoniales dentro de murallas del siglo XII, en el casco antiguo, con techos del siglo XVI en alguna suite, jardín interior, piscina climatizada, azotea y el restaurante Botànic.",
+     "habitaciones": 24,
+     "spa": "Spa con masajes, faciales e hidroterapia Dornbracht",
+     "piscina": "Climatizada en el jardín y otra en la azotea",
+     "restaurante": "Botànic: alta cocina contemporánea con protagonismo vegetal",
+     "fuentes": [
+      "https://www.canbordoy.com/en/",
+      "https://www.canbordoy.com/en/faqs/",
+      "https://guide.michelin.com/en/hotels-stays/majorca/can-bordoy-grand-house-garden-9143"
+     ],
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "Convent de La Missió, Grand Luxury Boutique Hotel",
+     "web_oficial": "http://www.conventdelamissio.com/es/",
+     "zona": "Casco antiguo de Palma",
+     "direccion": "Carrer de la Missió, 7A",
+     "resumen": "Antiguo convento del siglo XVII donde se formaban misioneros, con la capilla convertida en sala de eventos, piscina en la azotea, spa, galería Art Bar y el restaurante Marc Fosh, con una estrella Michelin.",
+     "spa": "Spa con sauna, piscina interior climatizada, relajación y tratamientos",
+     "piscina": "En la azotea, climatizada en invierno; interior en el spa",
+     "restaurante": "Marc Fosh: cocina mediterránea, una estrella Michelin",
+     "solo_adultos": "16 años",
+     "fuentes": [
+      "http://www.conventdelamissio.com/es/",
+      "http://www.conventdelamissio.com/es/contacto/",
+      "https://guide.michelin.com/en/hotels-stays/majorca/convent-de-la-missio-grand-luxury-boutique-hotel-6707-7476"
+     ],
+     "mostrar": "Convent de la Missió",
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "Es Princep",
+     "web_oficial": "https://www.esprincep.com/",
+     "zona": "La Calatrava",
+     "direccion": "Carrer de Bala Roja, 1",
+     "resumen": "Se levanta sobre las antiguas murallas, en la zona donde trabajaban los curtidores de Palma, y debe su nombre al príncipe que luego reinó como Felipe II. Tiene spa y azotea con piscina.",
+     "habitaciones": 68,
+     "spa": "Cocó Spa con sauna, baño turco, hidromasaje y tratamientos",
+     "piscina": "De 18 metros en el spa y otra en la azotea",
+     "restaurante": "Zaranda (una estrella Michelin) y Almaq, bar en la azotea",
+     "fuentes": [
+      "https://www.esprincep.com/",
+      "https://www.esprincep.com/en/esprincep",
+      "https://www.esprincep.com/en/history",
+      "https://guide.michelin.com/es/es/hotels-stays/majorca/es-princep-9273"
+     ],
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "Sant Francesc Hotel Singular",
+     "web_oficial": "http://www.hotelsantfrancesc.com/es/",
+     "zona": "Plaza de Sant Francesc, casco antiguo",
+     "direccion": "Plaza Sant Francesc, 5",
+     "resumen": "Casona de hacia 1860 que perteneció a la familia Alomar, restaurada conservando vigas, suelos de piedra y frescos, frente a la plaza de Sant Francesc. Tiene restaurante, piscina y bar en la azotea.",
+     "habitaciones": 42,
+     "piscina": "Exterior, en la azotea",
+     "restaurante": "Quadrat: menú degustación del chef Àlvar Albaladejo, con jardín",
+     "fuentes": [
+      "http://www.hotelsantfrancesc.com/es/",
+      "http://www.hotelsantfrancesc.com/es/hotel/"
+     ],
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "Boutique Hotel Posada Terra Santa",
+     "web_oficial": "https://hiddenhotels.com/posada-terra-santa/",
+     "zona": "Casco antiguo de Palma",
+     "direccion": "Carrer de la Posada de Terra Santa, 5",
+     "resumen": "Palacio de 1576 de los barones de Boixadors, restaurado por el estudio neoyorquino Rockwell Group, con spa en el antiguo granero, piscina en la azotea y restaurante bajo arcos de piedra del siglo XIV.",
+     "habitaciones": 26,
+     "spa": "Spa en el antiguo granero, con piscina, sauna y tratamientos",
+     "piscina": "En la azotea con solárium; otra en el spa",
+     "restaurante": "La Despensa del Barón: cocina mediterránea de inspiración mallorquina",
+     "fuentes": [
+      "https://hiddenhotels.com/posada-terra-santa/",
+      "https://guide.michelin.com/en/hotels-stays/majorca/boutique-hotel-posada-terra-santa-9261"
+     ],
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "Castillo Hotel Son Vida, a Luxury Collection Hotel",
+     "zona": "Son Vida (Palma)",
+     "direccion": "Carrer Raixa, 2",
+     "resumen": "Hotel instalado en un edificio del siglo XIII en la urbanización Son Vida, entre pinares y con vistas a la bahía de Palma, con spa, piscina interior y exterior y campos de golf cercanos.",
+     "habitaciones": 174,
+     "spa": "Spa con piscina interior, saunas, baño de vapor y tratamientos",
+     "piscina": "Interior en el spa y exterior de temporada",
+     "fuentes": [
+      "https://en.sonvida.com/son_vida/",
+      "https://guide.michelin.com/cz/en/hotels-stays/majorca/castillo-h-son-vida-9796"
+     ],
+     "mostrar": "Castillo Hotel Son Vida",
+     "web_alt": "https://guide.michelin.com/cz/en/hotels-stays/majorca/castillo-h-son-vida-9796",
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "El Llorenç Parc de la Mar",
+     "web_oficial": "https://www.elllorenc.com/",
+     "zona": "La Calatrava",
+     "direccion": "Plaça de Llorenç Villalonga, 4",
+     "resumen": "Hotel de 33 habitaciones en La Calatrava, junto a la catedral, con concepto del diseñador sueco Magnus Ehrland, obra del artista Toni Font, piscina en la azotea y el restaurante estrellado DINS Santi Taura.",
+     "habitaciones": 33,
+     "spa": "Piscina climatizada de 14 m, jacuzzi, sauna, vapor y tratamientos",
+     "piscina": "Infinita en la azotea; climatizada de 14 m en spa",
+     "restaurante": "DINS Santi Taura (una estrella Michelin); Urbà, a la carta",
+     "solo_adultos": "16 años",
+     "fuentes": [
+      "https://www.elllorenc.com/",
+      "https://www.elllorenc.com/es/hotel-boutique-palma-mallorca/"
+     ],
+     "grupo": "palma",
+     "localidad": "Palma"
+    },
+    {
+     "nombre": "Nobis Hotel Palma",
+     "web_oficial": "https://www.nobishotel.es/",
+     "zona": "Casco antiguo de Palma",
+     "direccion": "Carrer de les Caputxines, 9",
+     "resumen": "Edificio con origen en un palacio musulmán del siglo XII, con interiorismo del estudio sueco Wingårdhs, 37 habitaciones y suites, zona de bienestar con piscina interior, azotea y el restaurante NOI.",
+     "habitaciones": 37,
+     "spa": "Piscina interior, sauna seca e infrarroja; tratamientos fuera del hotel",
+     "piscina": "Interior, en la zona de bienestar",
+     "restaurante": "NOI: cocina mediterránea de inspiración europea; Mirall Bar",
+     "fuentes": [
+      "https://www.nobishotel.es/",
+      "https://www.nobishotel.es/about-us",
+      "https://www.nobishotel.es/wellbeing-fitness"
+     ],
+     "grupo": "palma",
+     "localidad": "Palma"
+    }
+   ]
+  }
+ ]
+}

@@ -236,6 +236,28 @@ def check_agencias():
 
 
 @functools.lru_cache(maxsize=None)
+def check_hoteles_ciudad():
+    """Valida data/portal/hoteles-ciudad.json: nombres de Michelin, fichas, fuentes y enlaces {{Nombre}}."""
+    out = []
+    llaves = {h['nombre'] for h in build.load('michelin/llaves-2026.json')['hoteles']}
+    for c in build.HC['ciudades']:
+        nombres, grupos = {h['nombre'] for h in c['hoteles']}, {g['id'] for g in c['grupos']}
+        for h in c['hoteles']:
+            tag = f'hoteles-ciudad.{c["destino"]}.{h["nombre"]}'
+            if not h.get('sin_llave') and h['nombre'] not in llaves:
+                out.append(f'{tag}: no está en llaves-2026.json')
+            if h.get('ref') and h['ref'] not in build.ITEMS:
+                out.append(f'{tag}: ficha inexistente {h["ref"]}')
+            if not h.get('ref') and not (h.get('fuentes') and (h.get('web_oficial') or h.get('web_alt'))):
+                out.append(f'{tag}: faltan fuentes o enlace')
+            if h['grupo'] not in grupos:
+                out.append(f'{tag}: grupo {h["grupo"]!r} desconocido')
+        for m in re.findall(r'\{\{(.+?)\}\}', json.dumps([c['resumen'], c['elegir'], c['faq']], ensure_ascii=False)):
+            if m not in nombres:
+                out.append(f'hoteles-ciudad.{c["destino"]}: enlace a {m!r}, que no está en la lista')
+    return out
+
+
 def ids_de(f):
     """Ids de una página; en caché, porque muchas páginas enlazan a las mismas anclas."""
     t = Page()
@@ -244,7 +266,7 @@ def ids_de(f):
 
 
 def main():
-    problems = check_atributos() + check_editorial() + check_acceso() + check_voces() + check_agencias()
+    problems = check_atributos() + check_editorial() + check_acceso() + check_voces() + check_agencias() + check_hoteles_ciudad()
     pages = {}
     for lang in build.PUBLISHED:
         for path in build.PAGE_PATHS:
@@ -253,6 +275,10 @@ def main():
             if path.endswith('/'):
                 f = os.path.join(f, 'index.html')
             pages[(lang, path)] = f
+    for c in build.HC['ciudades']:  # solo en español
+        path = build.hc_path(c)
+        build.ES_ONLY.add(path)
+        pages[('es', path)] = os.path.join(ROOT, *path.strip('/').split('/'), 'index.html')
     for (lang, path), f in pages.items():
         name = f'{lang}:{path}'
         if not os.path.exists(f):
@@ -278,7 +304,7 @@ def main():
                 problems.append(f'{name}: JSON-LD inválido ({ex})')
         if (build.NOINDEX or path in build.NOINDEX_PATHS) != ('noindex' in p.robots):
             problems.append(f'{name}: robots={p.robots!r} no coincide con NOINDEX={build.NOINDEX}')
-        want = {c: SITE + build.prefix(c) + path for c in build.PUBLISHED}
+        want = {c: SITE + build.prefix(c) + path for c in build.idiomas_de(path)}
         want['x-default'] = SITE + path
         if p.alternates != want:
             problems.append(f'{name}: hreflang distinto del esperado')

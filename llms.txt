@@ -31,6 +31,10 @@
 - [Plan: marbella golf y mesa](https://mejorimposible.es/planes/marbella-golf-y-mesa/)
 - [Plan: ribera del duero abadia y bodega](https://mejorimposible.es/planes/ribera-del-duero-abadia-y-bodega/)
 - [Plan: san sebastian mesa a mesa](https://mejorimposible.es/planes/san-sebastian-mesa-a-mesa/)
+- [Mejores hoteles de lujo de Madrid](https://mejorimposible.es/destinos/madrid/hoteles-de-lujo/): Los 14 mejores hoteles de lujo de Madrid, comparados: Llaves Michelin, zona, habitaciones, spa y piscina, con los datos de cada hotel.
+- [Mejores hoteles de lujo de Barcelona](https://mejorimposible.es/destinos/barcelona/hoteles-de-lujo/): Los 18 hoteles de lujo de Barcelona con Llave Michelin, comparados: zona, habitaciones, spa, piscina y restaurantes de cada uno.
+- [Mejores hoteles de lujo de Marbella](https://mejorimposible.es/destinos/costa-del-sol/hoteles-de-lujo/): Los mejores hoteles de lujo de Marbella y sus alrededores, comparados: Llaves Michelin, zona, habitaciones, spa, piscinas y restaurantes.
+- [Mejores hoteles de lujo de Mallorca](https://mejorimposible.es/destinos/mallorca/hoteles-de-lujo/): Los 24 hoteles de lujo de Mallorca con Llave Michelin, comparados: Palma, Tramuntana y costa, con habitaciones, spa, piscina y temporada.
 
 ## Eventos de alto standing en España (calendario con ficha por evento)
 - [Calendario de eventos](https://mejorimposible.es/eventos/): fechas, lugar y novedades de cada evento

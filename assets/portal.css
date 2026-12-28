@@ -550,6 +550,7 @@ table.cal tbody th { font-weight: 500; }
 .dat .guia-tabla { margin-top: 18px; }
 .dat .guia-tabla table { min-width: 0; }
 .dat .guia-tabla th[scope="row"] { width: 38%; }
+.dat .hc-tabla th[scope="row"] { width: 30%; }
 .dat .guia-tabla tbody tr:first-child > * { border-top: 0; }
 @media (max-width: 600px) {
   .dat .guia-tabla th[scope="row"], .dat .guia-tabla td { display: block; width: auto; }
@@ -557,7 +558,11 @@ table.cal tbody th { font-weight: 500; }
   .dat .guia-tabla td { border-top: 0; padding-top: 0; }
   .dat .dat-lista thead { display: none; }
   .dat .dat-lista th[scope="row"] { font-size: 15px; color: inherit; }
+  .dat .hc-tabla td { padding-bottom: 4px; }
+  .dat .hc-tabla td:last-child { padding-bottom: 14px; }
+  .hc-tabla td::before { content: attr(data-l) ": "; color: var(--muted); }
 }
+.hc a { text-decoration: underline; text-decoration-color: var(--accent-light); text-underline-offset: 3px; }
 .con-mini { display: flex; align-items: center; gap: 16px; }
 .con-mini .thumb { flex: 0 0 96px; aspect-ratio: 3 / 2; }
 .con-mini .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }

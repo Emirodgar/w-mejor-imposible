@@ -48,6 +48,8 @@ def llms(with_portal=True):
         for slug in sorted(os.listdir(os.path.join(ROOT, 'planes'))):
             if os.path.isdir(os.path.join(ROOT, 'planes', slug)):
                 out.append(f'- [Plan: {slug.replace("-", " ")}]({SITE}/planes/{slug}/)')
+        hc = _jl('hoteles-ciudad.json')['ciudades']
+        out += [f"- [{c['titulo']}]({SITE}/destinos/{c['destino']}/hoteles-de-lujo/): {c['meta']}" for c in hc]
     if with_portal:
         import json
         ev = json.load(open(os.path.join(ROOT, 'data', 'portal', 'eventos.json'), encoding='utf-8'))['eventos']
