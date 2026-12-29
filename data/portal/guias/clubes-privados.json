@@ -1,0 +1,739 @@
+{
+  "slug": "clubes-privados",
+  "solo_es": true,
+  "titulo": "Clubes privados en España: cómo se entra y cuánto cuestan",
+  "resumen": "Entrar en el Real Casino de Madrid cuesta 10.000 €, más 110 € al mes. En Vega, el primer año sale por 4.400 € con la tarifa de apertura; en Club Matador, por 3.290 €, y en Soho House Barcelona, por 3.325 €. Aquí tienes las cuotas que publica cada club y lo que pide para admitirte.",
+  "precios": {
+    "nota": "Es lo que pagas el primer año, con la entrada y doce meses de cuota, según la web de cada club. Donde no se indica, el club no aclara si el precio lleva IVA. A partir del segundo año solo pagas la cuota.",
+    "filas": [
+      {
+        "concepto": "Real Casino de Madrid",
+        "importe": "11.320 €",
+        "unidad": "el primer año: 10.000 € de ingreso y 110 € al mes",
+        "temporada": "Título individual",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.realcasinodemadrid.es/como-hacerse-socio",
+        "fuente": "Real Casino de Madrid"
+      },
+      {
+        "concepto": "Forbes House, Madrid",
+        "importe": "8.800 €",
+        "unidad": "el primer año: 4.000 € de entrada y 4.800 € de cuota",
+        "temporada": "Membresía anual",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://forbeshouse.es/solicitud-membresia/",
+        "fuente": "Forbes House"
+      },
+      {
+        "concepto": "Vega Members Club, Madrid",
+        "importe": "4.400 €",
+        "unidad": "el primer año, IVA incluido: 2.000 € de entrada y 2.400 € de cuota",
+        "temporada": "Tarifa de apertura",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://vegamembers.club/",
+        "fuente": "Vega Members Club"
+      },
+      {
+        "concepto": "Soho House Barcelona",
+        "importe": "3.325 €",
+        "unidad": "el primer año: 2.800 € de cuota y 525 € de entrada, que se devuelven en crédito",
+        "temporada": "Acceso a una sola casa",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://apply.sohohouse.com/pricing",
+        "fuente": "Soho House Barcelona"
+      },
+      {
+        "concepto": "Soho Farmhouse Ibiza",
+        "importe": "3.325 €",
+        "unidad": "el primer año: 2.800 € de cuota y 525 € de entrada, que se devuelven en crédito",
+        "temporada": "Acceso a una sola casa",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://apply.sohohouse.com/pricing",
+        "fuente": "Soho Farmhouse Ibiza"
+      },
+      {
+        "concepto": "Club Matador, Madrid",
+        "importe": "3.290 €",
+        "unidad": "el primer año: 1.500 € de entrada y 1.790 € de cuota",
+        "temporada": "Socio general",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://clubmatador.com/admision/",
+        "fuente": "Club Matador"
+      },
+      {
+        "concepto": "Sala Supercar Club, Marbella",
+        "importe": "2.900 €",
+        "unidad": "al año, IVA incluido, si tienes tu propio deportivo",
+        "temporada": "Modalidad Owner",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.supercarclub.es/",
+        "fuente": "Sala Supercar Club"
+      },
+      {
+        "concepto": "Aethos Club Palma",
+        "importe": "2.200 €",
+        "unidad": "al año, impuestos incluidos, o 200 € al mes",
+        "temporada": "Aethos Member",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.aethos.com/clubs/palma-club",
+        "fuente": "Aethos Club Palma"
+      },
+      {
+        "concepto": "Little Beach House Barcelona, Garraf",
+        "importe": "1.825 €",
+        "unidad": "el primer año: 1.300 € de cuota y 525 € de entrada, que se devuelven en crédito",
+        "temporada": "Acceso a una sola casa",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://apply.sohohouse.com/pricing",
+        "fuente": "Little Beach House Barcelona"
+      },
+      {
+        "concepto": "Ateneo de Madrid",
+        "importe": "414 €",
+        "unidad": "el primer año: 60 € de entrada, 6 € de carnet y 348 € de cuota",
+        "temporada": "Mayores de 35 años",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://ateneodemadrid.com/nuevo-socio-ateneo-madrid/",
+        "fuente": "Ateneo de Madrid"
+      },
+      {
+        "concepto": "Círculo de Bellas Artes, Madrid",
+        "importe": "291 €",
+        "unidad": "el primer año: 39 € de inscripción y 21 € al mes",
+        "temporada": "Socio general",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.circulobellasartes.com/unete-al-circulo-socio/",
+        "fuente": "Círculo de Bellas Artes"
+      }
+    ]
+  },
+  "lugares_titulo": "Qué ofrece cada club y cómo se entra",
+  "lugares_intro": "Primero van los clubes que publican lo que cuestan y al final los que solo lo dicen si preguntas o no admiten solicitudes. Nadie paga por aparecer.",
+  "lugares": [
+    {
+      "grupo": "Madrid, con cuota publicada",
+      "id": "real-casino-de-madrid",
+      "nombre": "Real Casino de Madrid",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Club histórico de 1836, en Alcalá 15, con gimnasio, piscina, biblioteca y restaurante. Los 10.000 € compran un título de socio propietario que después puedes transmitir. Tu cónyuge entra con el mismo título y no paga cuota.",
+      "datos": [
+        [
+          "Precio",
+          "11.320 € el primer año: 10.000 € de ingreso y 110 € al mes"
+        ],
+        [
+          "Cómo se entra",
+          "Solicitud firmada por dos socios propietarios y visto bueno del Comité de Admisión"
+        ],
+        [
+          "Empresas",
+          "20.000 € por un título para un socio y hasta cuatro asociados"
+        ],
+        [
+          "Clubes con acuerdo",
+          "Más de 200"
+        ]
+      ],
+      "web": "https://www.realcasinodemadrid.es/"
+    },
+    {
+      "grupo": "Madrid, con cuota publicada",
+      "id": "forbes-house",
+      "nombre": "Forbes House",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Club de negocios de la revista Forbes, con restaurante, azotea, salones privados y un concierge para las reservas. Tiene modalidades para menores de 30 años, parejas y quienes viven fuera de Madrid.",
+      "datos": [
+        [
+          "Precio",
+          "8.800 € el primer año: 4.000 € de entrada y 4.800 € de cuota"
+        ],
+        [
+          "Cómo se entra",
+          "Formulario con foto y carta de presentación, que revisa el Comité de Admisiones"
+        ],
+        [
+          "Referencias",
+          "Dos socios, recomendadas pero no obligatorias"
+        ]
+      ],
+      "web": "https://forbeshouse.es/"
+    },
+    {
+      "grupo": "Madrid, con cuota publicada",
+      "id": "vega-members-club",
+      "nombre": "Vega Members Club",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Casi 1.000 m² en Lagasca 88, con salas de reuniones de día y música hasta las cuatro de la mañana. La tarifa de apertura es para los primeros socios. La normal suma 5.700 € el primer año: 2.500 € de entrada y 3.200 € de cuota.",
+      "datos": [
+        [
+          "Precio",
+          "4.400 € el primer año, IVA incluido: 2.000 € de entrada y 2.400 € de cuota"
+        ],
+        [
+          "Cómo se entra",
+          "Por invitación o con la recomendación de dos socios"
+        ],
+        [
+          "Edad mínima",
+          "25 años"
+        ],
+        [
+          "Mujeres y menores de 35",
+          "1.500 € al año y 1.000 € de entrada, en apertura"
+        ],
+        [
+          "Socio vitalicio",
+          "15.000 € en un solo pago, solo por invitación"
+        ],
+        [
+          "Invitados",
+          "Hasta tres"
+        ]
+      ],
+      "web": "https://vegamembers.club/"
+    },
+    {
+      "grupo": "Madrid, con cuota publicada",
+      "id": "club-matador",
+      "nombre": "Club Matador",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "El club cultural de la revista Matador, en Jorge Juan 5, con conciertos de jazz, cine, restaurante y bodega. Al enviar la solicitud entras en la lista de espera.",
+      "datos": [
+        [
+          "Precio",
+          "3.290 € el primer año: 1.500 € de entrada y 1.790 € de cuota"
+        ],
+        [
+          "Cómo se entra",
+          "Te presenta un socio fundador o dos socios generales"
+        ],
+        [
+          "Menores de 35",
+          "700 € de cuota y 750 € de entrada"
+        ],
+        [
+          "Si vives a más de 200 km",
+          "1.040 € de cuota y 1.500 € de entrada"
+        ],
+        [
+          "Pareja de un socio general",
+          "895 € de cuota, sin entrada"
+        ]
+      ],
+      "web": "https://clubmatador.com/"
+    },
+    {
+      "grupo": "Barcelona, Baleares y Marbella, con cuota publicada",
+      "id": "soho-house-barcelona",
+      "nombre": "Soho House Barcelona",
+      "tipo": "LocalBusiness",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Un edificio del siglo XVIII en el Barrio Gótico, con piscina en la azotea, gimnasio, spa, cine y 56 habitaciones. Con acceso a todas las casas del mundo, la cuota sube a 3.300 € al año.",
+      "datos": [
+        [
+          "Precio",
+          "3.325 € el primer año: 2.800 € de cuota y 525 € de entrada, que se devuelven en crédito"
+        ],
+        [
+          "Cómo se entra",
+          "Solicitud en la web, con foto y datos sobre tu trabajo e intereses"
+        ],
+        [
+          "Menores de 27",
+          "1.400 € al año y 300 € de entrada"
+        ],
+        [
+          "Invitados",
+          "Hasta tres"
+        ]
+      ],
+      "web": "https://www.sohohouse.com/es/houses/soho-house-barcelona"
+    },
+    {
+      "grupo": "Barcelona, Baleares y Marbella, con cuota publicada",
+      "id": "soho-farmhouse-ibiza",
+      "nombre": "Soho Farmhouse Ibiza",
+      "tipo": "LocalBusiness",
+      "zona": "Ibiza",
+      "municipio": "Santa Gertrudis",
+      "texto": "Una finca entre olivos en el interior de la isla, con dos piscinas climatizadas, gimnasio, terraza de yoga y 14 habitaciones.",
+      "datos": [
+        [
+          "Precio",
+          "3.325 € el primer año: 2.800 € de cuota y 525 € de entrada, que se devuelven en crédito"
+        ],
+        [
+          "Cómo se entra",
+          "Solicitud en la web de Soho House"
+        ],
+        [
+          "Invitados",
+          "Hasta tres"
+        ]
+      ],
+      "web": "https://www.sohohouse.com/es/houses/soho-farmhouse-ibiza"
+    },
+    {
+      "grupo": "Barcelona, Baleares y Marbella, con cuota publicada",
+      "id": "sala-supercar-club",
+      "nombre": "Sala Supercar Club",
+      "tipo": "LocalBusiness",
+      "zona": "Costa del Sol",
+      "municipio": "Marbella",
+      "texto": "Un club para conducir deportivos junto a Puerto Banús, con sala de socios y terraza. Si quieres usar los coches del club, la cuota empieza en 8.900 € al año y da 43 días en los modelos más sencillos. Cada día con un Ferrari o un Lamborghini descuenta nueve.",
+      "datos": [
+        [
+          "Precio",
+          "2.900 € al año, IVA incluido, si tienes tu propio deportivo"
+        ],
+        [
+          "Cómo se entra",
+          "Solicitud en la web; la modalidad Black, de 149.000 €, solo por invitación"
+        ],
+        [
+          "Cuota Gold",
+          "18.900 € al año"
+        ],
+        [
+          "Cuota Platinum",
+          "34.900 € al año"
+        ]
+      ],
+      "web": "https://www.supercarclub.es/"
+    },
+    {
+      "grupo": "Barcelona, Baleares y Marbella, con cuota publicada",
+      "id": "aethos-club-palma",
+      "nombre": "Aethos Club Palma",
+      "tipo": "LocalBusiness",
+      "zona": "Mallorca",
+      "municipio": "Palma",
+      "texto": "Espacio para trabajar y verse con gente, con gimnasio, salas de reuniones y cocineros invitados. La cuota abre también los salones de socios de los hoteles Aethos e incluye ocho noches de hotel el primer año.",
+      "datos": [
+        [
+          "Precio",
+          "2.200 € al año, impuestos incluidos, o 200 € al mes"
+        ],
+        [
+          "Compromiso",
+          "Un año, también si pagas por meses"
+        ],
+        [
+          "Descuento en habitaciones",
+          "20 %"
+        ]
+      ],
+      "web": "https://www.aethos.com/clubs/palma-club"
+    },
+    {
+      "grupo": "Barcelona, Baleares y Marbella, con cuota publicada",
+      "id": "little-beach-house-barcelona",
+      "nombre": "Little Beach House Barcelona",
+      "tipo": "LocalBusiness",
+      "zona": "Barcelona",
+      "municipio": "Garraf",
+      "texto": "La casa de playa de Soho House cerca de Barcelona. Tiene azotea, terraza, 17 habitaciones y spa al aire libre. Cierra en invierno y vuelve a abrir en primavera. Esta cuota solo sirve para esta casa.",
+      "datos": [
+        [
+          "Precio",
+          "1.825 € el primer año: 1.300 € de cuota y 525 € de entrada, que se devuelven en crédito"
+        ],
+        [
+          "Cómo se entra",
+          "Solicitud en la web de Soho House"
+        ]
+      ],
+      "web": "https://www.sohohouse.com/es/houses/little-beach-house-barcelona"
+    },
+    {
+      "grupo": "Clubes culturales, por menos de 500 €",
+      "id": "ateneo-de-madrid",
+      "nombre": "Ateneo de Madrid",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "La sociedad cultural de la calle del Prado, con biblioteca y salas solo para socios, como la Galería de Retratos y la Cacharrería.",
+      "datos": [
+        [
+          "Precio",
+          "414 € el primer año: 60 € de entrada, 6 € de carnet y 348 € de cuota"
+        ],
+        [
+          "Cómo se entra",
+          "Con el aval de tres socios; si no conoces a nadie, puedes escribir a la secretaría"
+        ],
+        [
+          "De 18 a 35 años",
+          "Sin entrada, 43,50 € al trimestre"
+        ],
+        [
+          "Invitados",
+          "Hasta tres"
+        ]
+      ],
+      "web": "https://ateneodemadrid.com/"
+    },
+    {
+      "grupo": "Clubes culturales, por menos de 500 €",
+      "id": "circulo-de-bellas-artes",
+      "nombre": "Círculo de Bellas Artes",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "No es un club cerrado: te das de alta en la web y no necesitas avales. Los socios tienen biblioteca, sala de billares y talleres de arte, y suben a la azotea sin cola y con un acompañante.",
+      "datos": [
+        [
+          "Precio",
+          "291 € el primer año: 39 € de inscripción y 21 € al mes"
+        ],
+        [
+          "Cómo se entra",
+          "Alta directa en la web"
+        ],
+        [
+          "Estudiantes",
+          "13 € al mes y 39 € de inscripción"
+        ]
+      ],
+      "web": "https://www.circulobellasartes.com/"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "club-metropolis",
+      "nombre": "Club Metrópolis",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "El club del edificio Metrópolis, en la esquina de Alcalá con Gran Vía. La terraza bajo la cúpula, La Cúpula, y dos de sus restaurantes son solo para socios. También hay un hotel.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Solicitud en su web"
+        ],
+        [
+          "Invitados",
+          "Hasta tres"
+        ]
+      ],
+      "web": "https://metropolismadrid.es/club-metropolis/"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "club-financiero-genova",
+      "nombre": "Club Financiero Génova",
+      "tipo": "LocalBusiness",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Club de empresarios con vistas a la plaza de Colón, piscina, gimnasio y simulador de golf. Para ser socio hay que tener cuatro acciones de la sociedad propietaria.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Cuatro acciones y aprobación de la Junta Directiva"
+        ],
+        [
+          "Clubes con acuerdo",
+          "Casi un centenar"
+        ]
+      ],
+      "web": "https://www.clubfinancierogenova.com/hazte-socio/"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "real-club-de-campo-villa-de-madrid",
+      "nombre": "Real Club de Campo Villa de Madrid",
+      "tipo": "SportsActivityLocation",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Golf, hípica, tenis y piscinas. Sus tarifas son públicas, pero no puedes apuntarte: la lista de espera está cerrada a nuevas solicitudes. En 2026 la inscripción costaba 4.100 € y la cuota de adulto, 950 € al año.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Lista de espera, cerrada a nuevas solicitudes"
+        ]
+      ],
+      "web": "https://www.ccvm.es/lista-de-espera"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "circulo-ecuestre",
+      "nombre": "Círculo Ecuestre",
+      "tipo": "LocalBusiness",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Fundado en 1856, ocupa un palacete modernista en la calle Balmes. Tiene restaurante, terraza, piscina climatizada y 16 habitaciones para socios.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Se pide información al club"
+        ],
+        [
+          "Clubes con acuerdo",
+          "Más de 250"
+        ],
+        [
+          "Socios de otro club asociado",
+          "Hasta 20 días al año"
+        ]
+      ],
+      "web": "https://www.circuloecuestre.es/"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "circulo-del-liceo",
+      "nombre": "Círculo del Liceo",
+      "tipo": "LocalBusiness",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Está en La Rambla 65, junto al Gran Teatre del Liceu. Ha tenido una media de más de mil socios a lo largo de su historia.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Se pide información al club"
+        ],
+        [
+          "Etiqueta",
+          "Chaqueta y corbata para ellos; no se admiten vaqueros ni zapatillas"
+        ]
+      ],
+      "web": "https://www.circulodelliceo.es/"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "real-club-de-tenis-barcelona",
+      "nombre": "Real Club de Tenis Barcelona-1899",
+      "tipo": "SportsActivityLocation",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "El club del Trofeo Conde de Godó, con 18 pistas de tierra batida, cinco de pádel y centro de bienestar.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Aval de cuatro socios con al menos tres años en el club y compra de un título"
+        ],
+        [
+          "Invitados",
+          "Siempre acompañados por el socio"
+        ]
+      ],
+      "web": "https://www.rctb1899.es/es/preguntas-frecuentes-faqs"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "sociedad-bilbaina",
+      "nombre": "Sociedad Bilbaina",
+      "tipo": "LocalBusiness",
+      "zona": "Bilbao",
+      "municipio": "Bilbao",
+      "texto": "Club con biblioteca, bar inglés, comedor y dos habitaciones, que también pueden reservar los socios de clubes con acuerdo.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Solicitud en la web, que pasa por la Comisión de Admisión"
+        ],
+        [
+          "Clubes con acuerdo",
+          "300, en España y otros países"
+        ]
+      ],
+      "web": "https://www.sociedadbilbaina.com/hazte-socio/"
+    },
+    {
+      "grupo": "Sin cuota publicada o sin plazas",
+      "id": "hrvn",
+      "nombre": "HRVN",
+      "tipo": "LocalBusiness",
+      "zona": "Mallorca",
+      "municipio": "Calvià",
+      "texto": "Club privado sobre el puerto deportivo de Puerto Portals. Da sus condiciones en persona. Los jueves desde las 18:00 abre a quien quiera conocerlo, con cita.",
+      "datos": [
+        [
+          "Cómo se entra",
+          "Solo por invitación, después de una visita"
+        ],
+        [
+          "Horario",
+          "De miércoles a sábado, desde las 17:00"
+        ]
+      ],
+      "web": "https://hrvn.com/en"
+    }
+  ],
+  "pasos_titulo": "Cómo entrar, paso a paso",
+  "pasos": [
+    {
+      "titulo": "Busca a quien te presente",
+      "texto": "Casi todos los clubes tradicionales lo piden. Son dos socios en el Real Casino de Madrid y Club Matador, tres en el Ateneo y cuatro en el Real Club de Tenis Barcelona."
+    },
+    {
+      "titulo": "Si no conoces a ningún socio, elige otro club",
+      "texto": "Soho House y Forbes House aceptan solicitudes sin aval. En HRVN, en Mallorca, puedes pedir una visita un jueves."
+    },
+    {
+      "titulo": "Prepara la solicitud",
+      "texto": "Suelen pedir una foto reciente, tu profesión y unas líneas sobre por qué quieres entrar. Después decide un comité, que puede decir que no."
+    },
+    {
+      "titulo": "Pregunta qué pasa con la entrada si te vas",
+      "texto": "En el Real Casino de Madrid el título se puede transmitir. En Vega, la entrada y las cuotas no se devuelven, salvo que el club decida lo contrario."
+    },
+    {
+      "titulo": "Mira cómo se renueva",
+      "texto": "En Vega la cuota se renueva sola cada año si no avisas. En Aethos el compromiso es de un año, aunque pagues por meses."
+    }
+  ],
+  "consejos": [
+    "Para trabajar y reunirte: Forbes House, Vega y Club Financiero Génova, en Madrid; Aethos Club, en Palma.",
+    "Si viajas mucho: el Real Casino de Madrid y el Círculo Ecuestre tienen acuerdos con más de 200 clubes de todo el mundo. Con Soho House puedes pagar por entrar en todas sus casas.",
+    "Si tienes menos de 35 años: Club Matador baja la cuota a 700 € y Vega a 1.500 € en apertura. En Soho House el precio reducido es para quienes entran antes de los 27.",
+    "Si ya eres socio de un club en otro país, pregunta antes de viajar: puede que tengas entrada en el Círculo Ecuestre, la Sociedad Bilbaina o el Real Casino con una carta de presentación.",
+    "Para conocer el ambiente sin ser socio: Casa Lista, el bistró de Vega, abre a todo el mundo, igual que el spa Cowshed de Soho House Barcelona."
+  ],
+  "faq": [
+    {
+      "p": "¿Cuánto cuesta ser socio del Casino de Madrid?",
+      "r": "El título individual del Real Casino de Madrid cuesta 10.000 €, en un solo pago, y la cuota es de 110 € al mes. El cónyuge no paga. El título se puede transmitir."
+    },
+    {
+      "p": "¿Cuánto cuesta Soho House Barcelona?",
+      "r": "2.800 € al año si solo quieres esa casa, o 3.300 € con acceso a todas. El primer año se suman 525 € de entrada, que recibes como crédito para gastar en las casas. Los menores de 27 años pagan 1.400 € o 1.650 €."
+    },
+    {
+      "p": "¿Cuánto cuesta el Club Metrópolis de Madrid?",
+      "r": "El club no publica la cuota en su web. Hay que pedirla con la solicitud de membresía."
+    },
+    {
+      "p": "¿Se puede entrar en un club privado sin conocer a ningún socio?",
+      "r": "Sí, en algunos. Soho House no exige aval y Forbes House solo recomienda las referencias. En el Círculo de Bellas Artes te das de alta directamente."
+    },
+    {
+      "p": "¿Puedo ir como invitado?",
+      "r": "Sí, con un socio. Vega, Club Metrópolis y Soho House dejan llevar hasta tres personas."
+    },
+    {
+      "p": "¿Cuál es el club privado más caro de España?",
+      "r": "Entre los clubes de esta guía que publican su cuota, el Real Casino de Madrid tiene la entrada más alta: 10.000 €. La cuota anual más cara es la modalidad Black del Sala Supercar Club, en Marbella: 149.000 €. Otros clubes no publican lo que cuestan."
+    }
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.realcasinodemadrid.es/como-hacerse-socio",
+      "nombre": "Real Casino de Madrid"
+    },
+    {
+      "url": "https://forbeshouse.es/solicitud-membresia/",
+      "nombre": "Forbes House"
+    },
+    {
+      "url": "https://vegamembers.club/",
+      "nombre": "Vega Members Club"
+    },
+    {
+      "url": "https://clubmatador.com/admision/",
+      "nombre": "Club Matador"
+    },
+    {
+      "url": "https://apply.sohohouse.com/pricing",
+      "nombre": "Soho House, calculadora de precios"
+    },
+    {
+      "url": "https://www.supercarclub.es/",
+      "nombre": "Sala Supercar Club"
+    },
+    {
+      "url": "https://www.aethos.com/clubs/palma-club",
+      "nombre": "Aethos Club Palma"
+    },
+    {
+      "url": "https://ateneodemadrid.com/nuevo-socio-ateneo-madrid/",
+      "nombre": "Ateneo de Madrid"
+    },
+    {
+      "url": "https://www.circulobellasartes.com/unete-al-circulo-socio/",
+      "nombre": "Círculo de Bellas Artes"
+    },
+    {
+      "url": "https://vegamembers.club/pdfs/VEGA-Club-Policies-Horizontal.pdf",
+      "nombre": "Vega Members Club, normas del club"
+    },
+    {
+      "url": "https://www.realcasinodemadrid.es/correspondencia-con-clubes",
+      "nombre": "Real Casino de Madrid, clubes con acuerdo"
+    },
+    {
+      "url": "https://www.clubfinancierogenova.com/wp-content/uploads/2024/12/EstatutosCFGActualizado.pdf",
+      "nombre": "Club Financiero Génova, estatutos"
+    },
+    {
+      "url": "https://www.ccvm.es/tarifas",
+      "nombre": "Real Club de Campo Villa de Madrid, tarifas 2026"
+    },
+    {
+      "url": "https://www.circuloecuestre.es/clubs-correspondientes",
+      "nombre": "Círculo Ecuestre, clubes con acuerdo"
+    },
+    {
+      "url": "https://www.sociedadbilbaina.com/clubs-intercambio/",
+      "nombre": "Sociedad Bilbaina, clubes de intercambio"
+    },
+    {
+      "url": "https://metropolismadrid.es/club-metropolis/",
+      "nombre": "Club Metrópolis"
+    },
+    {
+      "url": "https://www.clubfinancierogenova.com/hazte-socio/",
+      "nombre": "Club Financiero Génova"
+    },
+    {
+      "url": "https://www.ccvm.es/lista-de-espera",
+      "nombre": "Real Club de Campo Villa de Madrid"
+    },
+    {
+      "url": "https://www.circuloecuestre.es/",
+      "nombre": "Círculo Ecuestre"
+    },
+    {
+      "url": "https://www.circulodelliceo.es/",
+      "nombre": "Círculo del Liceo"
+    },
+    {
+      "url": "https://www.rctb1899.es/es/preguntas-frecuentes-faqs",
+      "nombre": "Real Club de Tenis Barcelona-1899"
+    },
+    {
+      "url": "https://www.sociedadbilbaina.com/hazte-socio/",
+      "nombre": "Sociedad Bilbaina"
+    },
+    {
+      "url": "https://hrvn.com/en",
+      "nombre": "HRVN"
+    }
+  ],
+  "relacionados": {
+    "rankings": [
+      "vida-nocturna",
+      "golf"
+    ],
+    "destinos": [
+      "madrid",
+      "barcelona",
+      "mallorca",
+      "ibiza",
+      "costa-del-sol"
+    ],
+    "fichas": [
+      "golf/club-de-campo-villa-de-madrid"
+    ]
+  },
+  "publicar": true,
+  "actualizado": "2026-12-29",
+  "publicado": "2026-12-29"
+}

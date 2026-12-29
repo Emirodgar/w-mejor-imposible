@@ -3749,7 +3749,7 @@ def build_guia(g):
     pasos_html = ''
     if pasos:
         li = ''.join(f'\n            <li><h3>{e(tr(p["titulo"]))}</h3><p>{e(tr(p["texto"]))}</p></li>' for p in pasos)
-        pasos_html = f'\n    <section class="wrap prose guia" id="pasos">\n        <h2>{e(ui("guide.steps"))}</h2>\n        <ol class="guia-pasos">{li}\n        </ol>\n    </section>'
+        pasos_html = f'\n    <section class="wrap prose guia" id="pasos">\n        <h2>{e(tr(g["pasos_titulo"]) if g.get("pasos_titulo") else ui("guide.steps"))}</h2>\n        <ol class="guia-pasos">{li}\n        </ol>\n    </section>'
 
     # condiciones por sitio
     res = g.get('reservas', [])
