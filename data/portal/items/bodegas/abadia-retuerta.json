@@ -106,5 +106,147 @@
         "https://www.yumping.com/enoturismo/abadia-retuerta--e1613"
       ]
     }
+  ],
+  "web_oficial": "https://abadia-retuerta.com/",
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 70,
+        "hasta": 200
+      },
+      "detalle": {
+        "es": "70 € con tres vinos, dos de ellos de pago; 90 € con los vinos de la Winemaker's Collection; 200 € la visita de tres horas con siete vinos."
+      },
+      "fuente": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Todas las visitas guiadas son privadas."
+      },
+      "fuente": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_privada": {
+      "valor": {
+        "desde": 70,
+        "hasta": 200
+      },
+      "detalle": {
+        "es": "Por persona."
+      },
+      "fuente": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "Todo el año."
+      },
+      "fuente": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "De 1 h 30 min a 3 horas."
+      },
+      "fuente": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "comer": {
+      "valor": "si",
+      "detalle": {
+        "es": "En la finca hay varios restaurantes, entre ellos Refectorio."
+      },
+      "fuente": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "hotel": {
+      "valor": "si",
+      "detalle": {
+        "es": "LeDomaine, en la abadía del siglo XII."
+      },
+      "fuente": "https://abadia-retuerta.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Gratis hasta 24 horas antes."
+      },
+      "detalle": {
+        "es": "Después se cobra el 100 %."
+      },
+      "fuente": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere una visita privada sin pagar un suplemento y, si puede, quedarse a dormir."
+      },
+      "diferencia": {
+        "es": "La visita es siempre privada: recorre en coche la finca y sus miradores, entra en la bodega y pasa por un monasterio del siglo XII."
+      },
+      "no_ideal": [
+        {
+          "es": "Si vas solo a catar: el recorrido por la finca ocupa buena parte de la visita."
+        },
+        {
+          "es": "Si quieres ver la abadía a toda costa: esa parte depende de la disponibilidad."
+        }
+      ],
+      "epoca": {
+        "es": "Las visitas funcionan todo el año. La de tres horas incluye aperitivo al aire libre y, con mal tiempo, se sirve dentro."
+      },
+      "alternativas": [
+        {
+          "ref": "bodegas/pago-de-carraovejas",
+          "motivo": {
+            "es": "A unos 30 km, con bocados de un restaurante con estrella Michelin."
+          }
+        },
+        {
+          "ref": "bodegas/marques-de-riscal",
+          "motivo": {
+            "es": "En Rioja Alavesa, otra bodega con hotel de lujo."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+        "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/inmersion-enologica/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, no hace falta alojarse en el hotel."
+      },
+      "reserva": {
+        "es": "Con el formulario de la web o por teléfono."
+      },
+      "condiciones": {
+        "es": "Si cancelas con menos de 24 horas, pagas el importe completo."
+      },
+      "telefono": "+34 983 687 600",
+      "email": "info@abadia-retuerta.es",
+      "url_reserva": "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+      "fuentes": [
+        "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/visita-abadia-retuerta/",
+        "https://abadia-retuerta.com/experiencias-unicas/en-torno-al-vino/inmersion-enologica/"
+      ]
+    }
   ]
 }

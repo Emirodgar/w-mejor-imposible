@@ -31,6 +31,13 @@
       "no_ideal": "¿Cuándo no es {n} la mejor elección?",
       "epoca": "¿Cuál es la mejor época para jugar en {n}?",
       "alternativas": "¿Qué alternativas parecidas hay a {n}?"
+    },
+    "bodega": {
+      "para_quien": "¿Para quién es especialmente recomendable {n}?",
+      "diferencia": "¿Qué diferencia a {n} de otras bodegas?",
+      "no_ideal": "¿Cuándo no es {n} la mejor elección?",
+      "epoca": "¿Cuándo conviene visitar {n}?",
+      "alternativas": "¿Qué alternativas parecidas hay a {n}?"
     }
   }
 }

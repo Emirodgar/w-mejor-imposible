@@ -1,7 +1,7 @@
 {
   "slug": "bodegas-visitas-y-catas",
   "titulo": "Cómo reservar una visita y cata en bodegas de lujo en España y cuánto cuesta",
-  "resumen": "Una visita con cata en una bodega de primer nivel cuesta desde 22 € (Barbadillo, Sanlúcar) hasta 200 € (Emilio Moro y Abadía Retuerta), según las tarifas oficiales consultadas el 20-11-2026. Lo habitual: 25-60 € por una visita con 3-5 vinos y 85-200 € por catas largas con maridaje o menú.",
+  "resumen": "Una visita con cata en una bodega de primer nivel cuesta desde 22 € (Barbadillo, Sanlúcar) hasta 200 € (Emilio Moro y Abadía Retuerta), según las tarifas oficiales consultadas en noviembre y diciembre de 2026. Lo habitual: 25-60 € por una visita con 3-5 vinos y 85-200 € por catas largas con maridaje o menú.",
   "pasos": [
     {
       "titulo": "Elige el tipo de experiencia",
@@ -29,68 +29,68 @@
     }
   ],
   "precios": {
-    "nota": "Importes tal cual figuran en las webs oficiales de cada bodega, consultadas el 20-11-2026. Solo se indica IVA incluido donde la web lo dice (Emilio Moro). En Pago de Carraovejas y Torres la web no aclara si el importe es por persona. Las tarifas pueden variar por temporada.",
+    "nota": "Importes tal cual figuran en las webs oficiales de cada bodega, consultadas en noviembre y diciembre de 2026. Solo se indica IVA incluido donde la web lo dice. En Torres la web no aclara si el importe es por persona. Las tarifas pueden variar por temporada.",
     "filas": [
       {
         "concepto": "Marqués de Riscal – Visita 1: bodega, viñedo y 3 vinos con embutido riojano (90 min)",
         "importe": "30 €",
         "unidad": "por persona (adulto); 11-17 años 14 €, 3-10 años 4 €, 0-2 años gratis",
-        "temporada": "Consultar web",
-        "fecha_dato": "consultada el 20-11-2026",
+        "temporada": "Solo 2026: no estará disponible en 2027",
+        "fecha_dato": "consultada el 30-12-2026",
         "fuente_url": "https://www.marquesderiscal.com/visitanos",
         "fuente": "Web oficial de Marqués de Riscal"
       },
       {
         "concepto": "Marqués de Riscal – Visita Sublimme: igual que la Visita 1 más Sublimme by Riscal (90 min)",
-        "importe": "31 €",
-        "unidad": "por persona (adulto); 11-17 años 14 €, 3-10 años 4 €",
-        "temporada": "Consultar web",
-        "fecha_dato": "consultada el 20-11-2026",
+        "importe": "35 €",
+        "unidad": "por persona (adulto); 11-17 años 16,35 €, 3-10 años 4,70 €",
+        "temporada": "Tarifa de 2027 (31 € en 2026)",
+        "fecha_dato": "consultada el 30-12-2026",
         "fuente_url": "https://www.marquesderiscal.com/visitanos",
         "fuente": "Web oficial de Marqués de Riscal"
       },
       {
         "concepto": "Marqués de Riscal – Visita 2: Finca Montico, Finca Torrea y Gran Reserva con queso y embutidos (1 h 45 min, solo mayores de 18)",
-        "importe": "45 €",
+        "importe": "50 €",
         "unidad": "por persona",
-        "temporada": "Consultar web",
-        "fecha_dato": "consultada el 20-11-2026",
+        "temporada": "Tarifa de 2027 (45 € en 2026)",
+        "fecha_dato": "consultada el 30-12-2026",
         "fuente_url": "https://www.marquesderiscal.com/visitanos",
         "fuente": "Web oficial de Marqués de Riscal"
       },
       {
         "concepto": "Marqués de Riscal – Visita 3: Limousin, XR y Barón de Chirel con queso, embutidos y jamón ibérico (1 h 45 min, solo mayores de 18)",
-        "importe": "60 €",
+        "importe": "65 €",
         "unidad": "por persona",
-        "temporada": "Consultar web",
-        "fecha_dato": "consultada el 20-11-2026",
+        "temporada": "Tarifa de 2027 (60 € en 2026)",
+        "fecha_dato": "consultada el 30-12-2026",
         "fuente_url": "https://www.marquesderiscal.com/visitanos",
         "fuente": "Web oficial de Marqués de Riscal"
       },
       {
         "concepto": "Pago de Carraovejas – Paisajes con Alma: 4 vinos con 4 bocados (2 h)",
         "importe": "85 €",
-        "unidad": "importe tal cual figura; la web no indica si es por persona",
+        "unidad": "por persona, impuestos incluidos",
         "temporada": "Miércoles a domingo, desde las 10:00",
-        "fecha_dato": "consultada el 20-11-2026",
+        "fecha_dato": "consultada el 30-12-2026",
         "fuente_url": "https://www.pagodecarraovejas.com/enoturismo/",
         "fuente": "Web oficial de Pago de Carraovejas"
       },
       {
         "concepto": "Pago de Carraovejas – Edición Cuesta de las Liebres: 8 vinos (2 h)",
         "importe": "110 €",
-        "unidad": "importe tal cual figura; la web no indica si es por persona",
+        "unidad": "por persona, impuestos incluidos",
         "temporada": "Viernes a martes, desde las 10:00",
-        "fecha_dato": "consultada el 20-11-2026",
+        "fecha_dato": "consultada el 30-12-2026",
         "fuente_url": "https://www.pagodecarraovejas.com/enoturismo/",
         "fuente": "Web oficial de Pago de Carraovejas"
       },
       {
-        "concepto": "Pago de Carraovejas – Grandes Crus de Alma: 7 vinos con 7 bocados, no es menú degustación (3 h)",
-        "importe": "135 €",
-        "unidad": "importe tal cual figura; la web no indica si es por persona",
-        "temporada": "Miércoles a domingo, desde las 10:00",
-        "fecha_dato": "consultada el 20-11-2026",
+        "concepto": "Pago de Carraovejas – Grandes Crus de Alma: 8 vinos con 8 bocados, no es menú degustación (3 h)",
+        "importe": "160 €",
+        "unidad": "por persona",
+        "temporada": "Tarifa de 2027, con 8 vinos y 8 bocados (135 € en 2026, con 7)",
+        "fecha_dato": "consultada el 30-12-2026",
         "fuente_url": "https://www.pagodecarraovejas.com/enoturismo/",
         "fuente": "Web oficial de Pago de Carraovejas"
       },
@@ -168,29 +168,29 @@
       },
       {
         "concepto": "González Byass (Tío Pepe) – Tío Pepe Experience: visita guiada y 2 vinos",
-        "importe": "26,90 €",
-        "unidad": "por adulto (duración no indicada)",
+        "importe": "29,90 €",
+        "unidad": "por adulto; 90 minutos",
         "temporada": "Consultar web",
-        "fecha_dato": "consultada el 20-11-2026",
-        "fuente_url": "https://www.tiopepe.com/gb-en/experiences",
+        "fecha_dato": "consultada el 30-12-2026",
+        "fuente_url": "https://www.tiopepe.com/es/experiencias",
         "fuente": "Web oficial de González Byass / Tío Pepe"
       },
       {
         "concepto": "González Byass (Tío Pepe) – Entre vinos y tapas: visita guiada, 4 vinos y tapas",
-        "importe": "36,50 €",
-        "unidad": "por adulto (duración no indicada)",
+        "importe": "39,90 €",
+        "unidad": "por adulto",
         "temporada": "Consultar web",
-        "fecha_dato": "consultada el 20-11-2026",
-        "fuente_url": "https://www.tiopepe.com/gb-en/experiences",
+        "fecha_dato": "consultada el 30-12-2026",
+        "fuente_url": "https://www.tiopepe.com/es/experiencias",
         "fuente": "Web oficial de González Byass / Tío Pepe"
       },
       {
         "concepto": "González Byass (Tío Pepe) – Premium VORS Tour: visita guiada, Tío Pepe Fino de bota y 4 VORS",
-        "importe": "57,00 €",
-        "unidad": "por adulto (duración no indicada)",
+        "importe": "60 €",
+        "unidad": "por adulto; 90 minutos",
         "temporada": "Consultar web",
-        "fecha_dato": "consultada el 20-11-2026",
-        "fuente_url": "https://www.tiopepe.com/gb-en/experiences",
+        "fecha_dato": "consultada el 30-12-2026",
+        "fuente_url": "https://www.tiopepe.com/es/experiencias",
         "fuente": "Web oficial de González Byass / Tío Pepe"
       },
       {
@@ -367,8 +367,8 @@
     {
       "concepto": "Pago de Carraovejas",
       "como": "Botón «Reservar o regalar» en cada experiencia de la web oficial.",
-      "antelacion": "No indicada.",
-      "politica": "No indicada."
+      "antelacion": "Reserva en línea hasta 24 horas antes; después, por teléfono.",
+      "politica": "Sin gastos hasta 48 horas antes; después no se devuelve el importe."
     },
     {
       "concepto": "Emilio Moro",
@@ -416,13 +416,13 @@
   "consejos": [
     "Reserva en la web oficial para ver el precio vigente: los directorios de terceros muestran importes distintos y a menudo antiguos.",
     "Si quieres comer en la bodega, busca la experiencia con menú: Emilio Moro (115 €, IVA incluido) o Codorníu con menú Ars Collecta (86,00 €).",
-    "En Jerez, las visitas de 22-37 € permiten probar varios estilos; los V.O.R.S. suben el precio a 57-60 €.",
+    "En Jerez, las visitas de 22-40 € permiten probar varios estilos; los V.O.R.S. suben el precio a 60 €.",
     "Para grupos de 10 o más, Barbadillo ofrece visitas privadas desde 30 € por persona.",
     "Elige idioma desde el principio: Barbadillo ofrece inglés a las 11:00 de martes a sábado.",
     "Pregunta si el precio incluye IVA cuando la web no lo diga."
   ],
   "errores_comunes": [
-    "Dar por hecho que el importe es por persona: en Pago de Carraovejas y Torres la web no lo especifica.",
+    "Dar por hecho que el importe es por persona: en Torres la web no lo especifica.",
     "Llegar sin reserva: Protos exige cita previa y Abadía Retuerta trabaja con franjas horarias.",
     "Cancelar tarde: Abadía Retuerta cobra el 100 % con menos de 24 horas y Protos con menos de 48 horas hábiles.",
     "Reservar una visita premium con menores: las visitas 2 y 3 de Riscal son solo para mayores de 18.",
@@ -431,15 +431,15 @@
   "faq": [
     {
       "p": "¿Cuánto cuesta visitar Marqués de Riscal?",
-      "r": "Según su web oficial, la Visita 1 cuesta 30 € por adulto (90 min, 3 vinos con embutido), la Visita 2, 45 € y la Visita 3, 60 € (1 h 45 min, solo mayores de 18). Consulta del 20-11-2026."
+      "r": "Según su web oficial, en 2027 la visita básica cuesta 35 € por adulto (90 min, 4 vinos), la Visita 2, 50 € y la Visita 3, 65 € (1 h 45 min, solo mayores de 18). Consulta del 30-12-2026."
     },
     {
       "p": "¿Cuánto cuesta una cata en Ribera del Duero?",
-      "r": "En Emilio Moro, de 38 € (visita y 3 vinos) a 200 € (4 h 30 min, 7 vinos y menú), IVA incluido. En Pago de Carraovejas, de 85 € a 135 €, según sus webs oficiales."
+      "r": "En Emilio Moro, de 38 € (visita y 3 vinos) a 200 € (4 h 30 min, 7 vinos y menú), IVA incluido. En Pago de Carraovejas, de 85 € a 160 € en 2027, según sus webs oficiales."
     },
     {
       "p": "¿Cuánto cuesta visitar una bodega en Jerez?",
-      "r": "Barbadillo cobra 22 € por adulto; Lustau, de 26 € a 60 €; González Byass, de 26,90 € a 57,00 € por adulto. Fuentes: webs oficiales, 20-11-2026."
+      "r": "Barbadillo cobra 22 € por adulto; Lustau, de 26 € a 60 €; González Byass, 29,90 € la visita básica y 60 € la de V.O.R.S. Fuentes: webs oficiales, noviembre y diciembre de 2026."
     },
     {
       "p": "¿Se puede cancelar una visita?",
@@ -541,6 +541,6 @@
     ]
   },
   "publicar": true,
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-12-30",
   "publicado": "2026-11-20"
 }

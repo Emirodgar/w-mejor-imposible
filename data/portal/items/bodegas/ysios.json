@@ -106,5 +106,129 @@
         "https://www.picuco.com/es-es/activities/visita-bodegas-ysios-laguardia"
       ]
     }
+  ],
+  "web_oficial": "https://bodegasysios.com/",
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 60,
+        "hasta": 130
+      },
+      "detalle": {
+        "es": "60 € con paseo por el viñedo y dos vinos; 130 € la cata de la gama completa, de dos horas."
+      },
+      "fuente": "https://visits.bodegasysios.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "En coche eléctrico por el viñedo para dos, o a medida para tu grupo."
+      },
+      "fuente": "https://visits.bodegasysios.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_privada": {
+      "valor": {
+        "desde": 450,
+        "hasta": 1250
+      },
+      "detalle": {
+        "es": "450 € para dos personas, con cata de todas las colecciones y aperitivos; 1.250 € la visita exclusiva para ti y los tuyos."
+      },
+      "fuente": "https://visits.bodegasysios.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "De lunes a domingo, a las 11:00 y a las 12:30."
+      },
+      "detalle": {
+        "es": "Horario de la visita al viñedo. Para otras horas, pregunta a la bodega."
+      },
+      "fuente": "https://visits.bodegasysios.com/enoexperiencia/?vinedo-carravacas-cata",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "De 1 h 30 min a 2 horas."
+      },
+      "fuente": "https://visits.bodegasysios.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Sí, con tarifa reducida."
+      },
+      "detalle": {
+        "es": "25 € de 9 a 17 años; los más pequeños, gratis."
+      },
+      "fuente": "https://visits.bodegasysios.com/enoexperiencia/?vinedo-carravacas-cata",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para amantes de la arquitectura y para parejas que buscan una visita privada."
+      },
+      "diferencia": {
+        "es": "El edificio de Santiago Calatrava, al pie de la Sierra de Cantabria, y una visita que empieza en un viñedo con cepas de más de 100 años."
+      },
+      "no_ideal": [
+        {
+          "es": "Si solo quieres una cata económica: la visita más barata cuesta 60 €."
+        },
+        {
+          "es": "Si buscas una bodega centenaria: Ysios abrió en 2001."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bodegas/marques-de-riscal",
+          "motivo": {
+            "es": "A pocos kilómetros, con el edificio de Frank Gehry y visitas desde 35 €."
+          }
+        },
+        {
+          "ref": "bodegas/marques-de-murrieta",
+          "motivo": {
+            "es": "En Logroño, con castillo, museo y catas de vinos históricos."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://visits.bodegasysios.com/",
+        "https://visits.bodegasysios.com/enoexperiencia/?vinedo-carravacas-cata"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, con reserva. También puedes ir solo al wine bar, desde 8 €."
+      },
+      "reserva": {
+        "es": "En la web de visitas, eligiendo fecha y número de personas, por teléfono o por correo."
+      },
+      "condiciones": {
+        "es": "Para grupos numerosos o si ningún horario te encaja, contacta con la bodega."
+      },
+      "telefono": "+34 945 600 640",
+      "email": "visitas.ysios@vinarchy.es",
+      "url_reserva": "https://visits.bodegasysios.com/",
+      "fuentes": [
+        "https://visits.bodegasysios.com/",
+        "https://visits.bodegasysios.com/enoexperiencia/?vinedo-carravacas-cata"
+      ]
+    }
   ]
 }

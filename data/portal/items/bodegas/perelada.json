@@ -106,5 +106,134 @@
         "https://www.winetourism.com/es/bodega/nou-celler-perelada/"
       ]
     }
+  ],
+  "web_oficial": "https://www.perelada.com/",
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 26,
+        "hasta": 49
+      },
+      "detalle": {
+        "es": "26 € de martes a jueves y 29 € de viernes a domingo, con tres vinos. Con el museo del castillo, 35 o 38 €. La visita al viñedo cuesta 46 € y la cata privada, 49 €."
+      },
+      "fuente": "https://perelada.com/es/visitas-bodega-perelada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Mínimo dos personas."
+      },
+      "fuente": "https://perelada.com/es/visitas-bodega-perelada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_privada": {
+      "valor": {
+        "desde": 98
+      },
+      "detalle": {
+        "es": "Por adulto; 20 € los niños. Incluye cuatro vinos premium y una copa de bienvenida en la viña."
+      },
+      "fuente": "https://perelada.com/es/visitas-bodega-perelada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "De martes a domingo."
+      },
+      "fuente": "https://perelada.com/es/visitas-bodega-perelada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "De 1 h 30 min a 3 horas."
+      },
+      "fuente": "https://perelada.com/es/visitas-bodega-perelada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "idiomas": {
+      "valor": {
+        "es": "Catalán, español, inglés y francés."
+      },
+      "fuente": "https://perelada.com/es/visitas-bodega-perelada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Sí, con tarifa reducida."
+      },
+      "detalle": {
+        "es": "De 12 a 17 años, 10 o 12 € según el día; gratis para los menores de 12."
+      },
+      "fuente": "https://perelada.com/es/visitas-bodega-perelada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien está en la Costa Brava y quiere juntar vino, arquitectura y patrimonio en una mañana."
+      },
+      "diferencia": {
+        "es": "Una bodega nueva, en buena parte subterránea, que se puede combinar con el castillo de Peralada, su biblioteca y su museo del vino."
+      },
+      "no_ideal": [
+        {
+          "es": "Si te interesa más el vino que el edificio: los visitantes dicen que la cata estándar no muestra sus mejores botellas. Elige la privada."
+        },
+        {
+          "es": "En lunes: no hay visitas."
+        }
+      ],
+      "epoca": {
+        "es": "De martes a jueves la visita cuesta 3 € menos. La que recorre también el viñedo solo se ofrece de febrero a mayo, de viernes a domingo."
+      },
+      "alternativas": [
+        {
+          "ref": "bodegas/gramona",
+          "motivo": {
+            "es": "En el Penedès, con visitas a medida y granja biodinámica."
+          }
+        },
+        {
+          "ref": "bodegas/ysios",
+          "motivo": {
+            "es": "En Rioja Alavesa, si lo que buscas es arquitectura."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://perelada.com/es/visitas-bodega-perelada"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, con reserva."
+      },
+      "reserva": {
+        "es": "En la web. La visita privada para más de dos personas y la cata privada se reservan por teléfono o por correo."
+      },
+      "condiciones": {
+        "es": "Los grupos son de 15 personas como máximo. La cata privada es solo para adultos y pide un mínimo de cuatro."
+      },
+      "telefono": "+34 972 538 001",
+      "email": "enoturisme@perelada.com",
+      "url_reserva": "https://perelada.com/es/visitas-bodega-perelada",
+      "fuentes": [
+        "https://perelada.com/es/visitas-bodega-perelada"
+      ]
+    }
   ]
 }

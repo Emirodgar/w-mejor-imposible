@@ -104,5 +104,136 @@
         "https://www.decanter.com/wine-news/former-king-of-spain-opens-new-tasting-rooms-at-marques-de-murrieta-5200"
       ]
     }
+  ],
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 75,
+        "hasta": 495
+      },
+      "detalle": {
+        "es": "75 € con tres vinos; 125 € con tres vinos y aperitivos; 215 € con seis vinos, entre ellos Castillo Ygay. Con menú de alta cocina, 295 o 495 €. IVA incluido."
+      },
+      "fuente": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Pagando todas las plazas de la visita."
+      },
+      "fuente": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "A las 10:30 y a las 15:00."
+      },
+      "detalle": {
+        "es": "La visita con aperitivos empieza a las 11:00."
+      },
+      "fuente": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "De 2 a 4 horas."
+      },
+      "fuente": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "comer": {
+      "valor": "si",
+      "detalle": {
+        "es": "Menú degustación con cuatro o siete vinos. Solo comidas, no cenas."
+      },
+      "fuente": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "hotel": {
+      "valor": "no",
+      "fuente": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "mascotas": {
+      "valor": "no",
+      "fuente": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Con 72 horas laborables de antelación."
+      },
+      "detalle": {
+        "es": "Diez días laborables si has reservado comida o un evento."
+      },
+      "fuente": "https://marquesdemurrieta.com/pages/politica-de-reservas-y-cancelaciones",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para aficionados que quieren probar grandes riojas, como Castillo Ygay o Dalmau, en un grupo pequeño."
+      },
+      "diferencia": {
+        "es": "El castillo de Ygay, convertido en museo, y una cata que incluye Castillo Ygay, de producción muy escasa."
+      },
+      "no_ideal": [
+        {
+          "es": "Con presupuesto ajustado: la visita más barata cuesta 75 €."
+        },
+        {
+          "es": "Sin coche: no hay transporte público hasta la bodega."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bodegas/muga",
+          "motivo": {
+            "es": "En Haro, con tonelería propia y visitas desde 30 €."
+          }
+        },
+        {
+          "ref": "bodegas/pago-de-carraovejas",
+          "motivo": {
+            "es": "En la Ribera del Duero, con cata maridada desde 85 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+        "https://marquesdemurrieta.com/pages/politica-de-reservas-y-cancelaciones"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, con reserva. También puedes ir solo al wine bar, de martes a sábado, con una consumición mínima de 9 €."
+      },
+      "reserva": {
+        "es": "En la web de visitas, con pago al reservar. Para grupos y visitas privadas, por correo."
+      },
+      "condiciones": {
+        "es": "Está a 5 km de Logroño y no llega el transporte público. No se admiten mascotas. Avisa de las alergias al reservar."
+      },
+      "email": "reservas@marquesdemurrieta.com",
+      "url_reserva": "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+      "fuentes": [
+        "https://reservasenoturismo.marquesdemurrieta.com/reserva/visitas",
+        "https://marquesdemurrieta.com/pages/politica-de-reservas-y-cancelaciones"
+      ]
+    }
   ]
 }

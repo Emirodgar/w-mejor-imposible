@@ -110,5 +110,153 @@
         "https://www.gastroranking.es/r/restaurante-marques-de-riscal_21483/"
       ]
     }
+  ],
+  "web_oficial": "https://www.marquesderiscal.com/",
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 35,
+        "hasta": 65
+      },
+      "detalle": {
+        "es": "Tarifas de 2027: 35 € la visita básica con cuatro vinos, 50 € con vinos de finca y gran reserva, y 65 € con Barón de Chirel."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Para grupos y con petición previa."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "Todos los días, festivos incluidos."
+      },
+      "detalle": {
+        "es": "En enero y febrero de 2027, de lunes a sábado de 10 a 19 h y domingos hasta las 15:30. De marzo a diciembre, todos los días de 10 a 19 h."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "De 90 minutos a 1 h 45 min."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "idiomas": {
+      "valor": {
+        "es": "Español, inglés, francés, alemán, chino y rumano."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Sí, en la visita básica."
+      },
+      "detalle": {
+        "es": "En 2027: 16,35 € de 11 a 17 años, 4,70 € de 3 a 10 y gratis hasta los 2. Las otras dos visitas son solo para mayores de 18."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "comer": {
+      "valor": "si",
+      "detalle": {
+        "es": "La Ciudad del Vino tiene varios restaurantes."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "hotel": {
+      "valor": "si",
+      "detalle": {
+        "es": "Hotel Marqués de Riscal, de Frank Gehry."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "mascotas": {
+      "valor": "no",
+      "detalle": {
+        "es": "Salvo perros guía."
+      },
+      "fuente": "https://www.marquesderiscal.com/visitanos",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere ver en un mismo sitio una bodega de 1858 y el hotel de Frank Gehry, con visita en varios idiomas y abierta todos los días."
+      },
+      "diferencia": {
+        "es": "Reúne bodega centenaria, hotel, restaurantes y spa en la misma finca. La visita se ofrece en seis idiomas."
+      },
+      "no_ideal": [
+        {
+          "es": "Si buscas un grupo pequeño: los visitantes citan grupos grandes en la visita estándar."
+        },
+        {
+          "es": "Si quieres ver el hotel por dentro sin alojarte: la visita es a la bodega."
+        }
+      ],
+      "epoca": {
+        "es": "En enero y febrero el domingo cierra a las 15:30. De marzo a diciembre abre todos los días hasta las 19 h."
+      },
+      "alternativas": [
+        {
+          "ref": "bodegas/ysios",
+          "motivo": {
+            "es": "A pocos kilómetros, con arquitectura de Santiago Calatrava y visitas al viñedo."
+          }
+        },
+        {
+          "ref": "bodegas/vivanco",
+          "motivo": {
+            "es": "En Briones, con un gran museo del vino y visitas desde 22 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.marquesderiscal.com/visitanos"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. Cualquiera puede comprar la entrada, sin alojarse en el hotel."
+      },
+      "reserva": {
+        "es": "En la web de la bodega, por teléfono o por correo. Si te alojas en el hotel, reserva la visita con su departamento de reservas, no por la web."
+      },
+      "condiciones": {
+        "es": "Las visitas de 50 y 65 € son solo para mayores de 18 años. No se admiten mascotas, salvo perros guía."
+      },
+      "telefono": "+34 945 180 888",
+      "email": "reservations.marquesderiscal@marriott.com",
+      "url_reserva": "https://visitas.marquesderiscal.com/muslinkIV/index.jsp?lang=1&nom_cache=BODEGA&property=BODEGA",
+      "fuentes": [
+        "https://www.marquesderiscal.com/visitanos"
+      ]
+    }
   ]
 }

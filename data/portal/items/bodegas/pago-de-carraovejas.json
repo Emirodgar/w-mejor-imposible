@@ -110,5 +110,142 @@
         "https://www.gastroranking.es/r/bodega-pago-de-carraovejas_280647/"
       ]
     }
+  ],
+  "web_oficial": "https://www.pagodecarraovejas.com/",
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 85,
+        "hasta": 160
+      },
+      "detalle": {
+        "es": "85 € con cuatro vinos y cuatro bocados; 110 € la cata de ocho vinos; 160 € en 2027 la más completa, con ocho vinos y ocho bocados. Impuestos incluidos."
+      },
+      "fuente": "https://www.pagodecarraovejas.com/enoturismo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "De miércoles a domingo, desde las 10:00."
+      },
+      "detalle": {
+        "es": "La cata Cuesta de las Liebres se ofrece de viernes a martes."
+      },
+      "fuente": "https://www.pagodecarraovejas.com/enoturismo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "De 2 a 3 horas."
+      },
+      "fuente": "https://www.pagodecarraovejas.com/enoturismo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "idiomas": {
+      "valor": {
+        "es": "Español e inglés."
+      },
+      "fuente": "https://www.pagodecarraovejas.com/condiciones-de-contratacion/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Sí, acompañados de un adulto."
+      },
+      "detalle": {
+        "es": "Con tarifa según la edad."
+      },
+      "fuente": "https://www.pagodecarraovejas.com/condiciones-de-contratacion/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "comer": {
+      "valor": "si",
+      "detalle": {
+        "es": "Visita y menú degustación en Ambivium: 265 €."
+      },
+      "fuente": "https://www.pagodecarraovejas.com/enoturismo/paisajes-con-alma/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Gratis hasta 48 horas antes."
+      },
+      "detalle": {
+        "es": "Después no se devuelve el importe."
+      },
+      "fuente": "https://www.pagodecarraovejas.com/condiciones-de-contratacion/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien da tanta importancia a la comida como al vino."
+      },
+      "diferencia": {
+        "es": "Los bocados de la cata los prepara Ambivium, el restaurante de la bodega, con una estrella Michelin. Se sirven durante el recorrido."
+      },
+      "no_ideal": [
+        {
+          "es": "Con presupuesto ajustado: la visita más barata cuesta 85 €."
+        },
+        {
+          "es": "Si viajas en lunes o martes: la mayoría de las visitas son de miércoles a domingo."
+        }
+      ],
+      "epoca": {
+        "es": "Desde enero de 2027, la visita más completa pasa de 135 a 160 € e incluye el vino Cuesta de las Liebres."
+      },
+      "alternativas": [
+        {
+          "ref": "bodegas/abadia-retuerta",
+          "motivo": {
+            "es": "También en el Duero, con visita privada en coche por la finca desde 70 €."
+          }
+        },
+        {
+          "ref": "bodegas/marques-de-murrieta",
+          "motivo": {
+            "es": "En Logroño, con menú de alta cocina y visita por 295 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.pagodecarraovejas.com/enoturismo/",
+        "https://www.pagodecarraovejas.com/condiciones-de-contratacion/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, con reserva previa."
+      },
+      "reserva": {
+        "es": "En el calendario de la web, por teléfono o por correo."
+      },
+      "antelacion": {
+        "es": "La web deja reservar hasta 24 horas antes. Con menos tiempo, llama a la bodega."
+      },
+      "condiciones": {
+        "es": "Si cancelas con menos de 48 horas o no te presentas, pierdes el importe. Avisa de alergias o movilidad reducida al reservar."
+      },
+      "telefono": "+34 648 466 707",
+      "email": "reservas@almacarraovejas.com",
+      "url_reserva": "https://www.pagodecarraovejas.com/enoturismo/",
+      "fuentes": [
+        "https://www.pagodecarraovejas.com/enoturismo/",
+        "https://www.pagodecarraovejas.com/condiciones-de-contratacion/"
+      ]
+    }
   ]
 }

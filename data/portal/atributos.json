@@ -27,7 +27,8 @@
   "alojamientos-historicos": "alojamiento",
   "restaurantes": "restaurante",
   "spas": "spa",
-  "golf": "golf"
+  "golf": "golf",
+  "bodegas": "bodega"
  },
  "grupos": {
   "alojamiento": [
@@ -84,6 +85,20 @@
    {"clave": "buggy_incluido", "tipo": "si_no", "etiqueta": "Buggy incluido en el green fee", "schema": "amenityFeature"},
    {"clave": "precio_palos", "tipo": "precio", "etiqueta": "Alquiler de palos"},
    {"clave": "vestimenta", "tipo": "texto", "etiqueta": "Vestimenta"},
+   {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
+  ],
+  "bodega": [
+   {"clave": "precio_visita", "tipo": "precio", "etiqueta": "Visita con cata, por persona", "schema": "priceRange"},
+   {"clave": "visita_privada", "tipo": "si_no", "etiqueta": "Visita privada", "schema": "amenityFeature"},
+   {"clave": "precio_privada", "tipo": "precio", "etiqueta": "Precio de la visita privada"},
+   {"clave": "dias_visita", "tipo": "texto", "etiqueta": "Días y horarios de visita"},
+   {"clave": "duracion", "tipo": "texto", "etiqueta": "Duración"},
+   {"clave": "idiomas", "tipo": "texto", "etiqueta": "Idiomas"},
+   {"clave": "menores", "tipo": "texto", "etiqueta": "Niños y adolescentes"},
+   {"clave": "comer", "tipo": "si_no", "etiqueta": "Se puede comer en la bodega", "schema": "amenityFeature"},
+   {"clave": "hotel", "tipo": "si_no", "etiqueta": "Hotel propio", "schema": "amenityFeature"},
+   {"clave": "accesible", "tipo": "si_no", "etiqueta": "Recorrido accesible", "schema": "amenityFeature"},
+   {"clave": "mascotas", "tipo": "si_no", "etiqueta": "Admite mascotas"},
    {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
   ]
  }

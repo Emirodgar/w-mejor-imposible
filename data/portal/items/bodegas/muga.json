@@ -103,5 +103,168 @@
         "https://www.elespanol.com/cocinillas/vinos/20260706/barrio-estacion-reinventa-nuevos-wine-bars-grandes-casas-rioja/1003744307621_0.html"
       ]
     }
+  ],
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 30,
+        "hasta": 60
+      },
+      "detalle": {
+        "es": "30 € con dos vinos; 60 € con curso de cata."
+      },
+      "fuente": "https://www.bodegasmuga.com/enoturismo-rioja/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Cuatro vinos con maridaje. Se paga un mínimo de seis personas."
+      },
+      "fuente": "https://www.bodegasmuga.com/enoturismo-rioja/visita-premium-plus/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_privada": {
+      "valor": {
+        "desde": 70
+      },
+      "detalle": {
+        "es": "Por persona, con un mínimo de seis: 420 € en total."
+      },
+      "fuente": "https://www.bodegasmuga.com/enoturismo-rioja/visita-premium-plus/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "De lunes a sábado."
+      },
+      "fuente": "https://www.bodegasmuga.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "90 minutos; la privada, hasta 2 h 30 min."
+      },
+      "fuente": "https://www.bodegasmuga.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "idiomas": {
+      "valor": {
+        "es": "Español e inglés."
+      },
+      "detalle": {
+        "es": "En la visita privada."
+      },
+      "fuente": "https://www.bodegasmuga.com/enoturismo-rioja/visita-premium-plus/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Desde los 12 años."
+      },
+      "detalle": {
+        "es": "El curso de cata y la visita privada son solo para mayores de 18."
+      },
+      "fuente": "https://www.bodegasmuga.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "detalle": {
+        "es": "Aparcamiento y acceso adaptado."
+      },
+      "fuente": "https://www.bodegasmuga.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "mascotas": {
+      "valor": "no",
+      "fuente": "https://www.bodegasmuga.com/faqs/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Gratis hasta 48 horas antes."
+      },
+      "detalle": {
+        "es": "La visita privada, hasta 72 horas antes."
+      },
+      "fuente": "https://www.bodegasmuga.com/enoturismo-rioja/visita-a-la-bodega/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere entender cómo se hace un rioja clásico, a buen precio."
+      },
+      "diferencia": {
+        "es": "Tiene tonelería propia: un maestro cubero y tres toneleros hacen en la bodega los depósitos y las barricas."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños pequeños: no se admiten menores de 12 años."
+        },
+        {
+          "es": "En domingo: la visita guiada es de lunes a sábado."
+        },
+        {
+          "es": "Para una visita privada en pareja: pagarías por seis, 420 €."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bodegas/vivanco",
+          "motivo": {
+            "es": "En Briones, a pocos kilómetros, con museo y apto para niños."
+          }
+        },
+        {
+          "ref": "bodegas/marques-de-murrieta",
+          "motivo": {
+            "es": "En Logroño, con castillo, museo y catas de vinos históricos."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.bodegasmuga.com/enoturismo-rioja/",
+        "https://www.bodegasmuga.com/enoturismo-rioja/visita-a-la-bodega/",
+        "https://www.bodegasmuga.com/enoturismo-rioja/visita-premium-plus/",
+        "https://www.bodegasmuga.com/faqs/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, siempre con cita previa."
+      },
+      "reserva": {
+        "es": "En la web, por teléfono o por correo."
+      },
+      "condiciones": {
+        "es": "Sé puntual: no se entra con la visita empezada. No se permite traducir a otras personas durante el recorrido ni llevar mascotas."
+      },
+      "telefono": "+34 941 306 060",
+      "email": "visitas@bodegasmuga.com",
+      "url_reserva": "https://www.bodegasmuga.com/enoturismo-rioja/visita-a-la-bodega/",
+      "fuentes": [
+        "https://www.bodegasmuga.com/enoturismo-rioja/",
+        "https://www.bodegasmuga.com/enoturismo-rioja/visita-a-la-bodega/",
+        "https://www.bodegasmuga.com/enoturismo-rioja/visita-premium-plus/",
+        "https://www.bodegasmuga.com/faqs/"
+      ]
+    }
   ]
 }

@@ -107,5 +107,136 @@
         "https://wanderlog.com/place/details/173610"
       ]
     }
+  ],
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 30,
+        "hasta": 82
+      },
+      "detalle": {
+        "es": "29,90 € con dos vinos; 39,90 € con cuatro vinos y tapas; 60 € con cuatro VORS, jereces de más de 30 años; 82 € con almuerzo."
+      },
+      "fuente": "https://www.tiopepe.com/es/experiencias",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "A medida para grupos."
+      },
+      "fuente": "https://www.tiopepe.com/es/experiencias",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "1 h 30 min la visita básica."
+      },
+      "fuente": "https://www.tiopepe.com/es/experiencias/experiencia-tio-pepe",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "idiomas": {
+      "valor": {
+        "es": "Español, inglés y alemán."
+      },
+      "fuente": "https://www.tiopepe.com/es/experiencias/experiencia-tio-pepe",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Sí, con descuento."
+      },
+      "detalle": {
+        "es": "21,90 € en la visita básica; gratis para los menores de 4 años."
+      },
+      "fuente": "https://www.tiopepe.com/es/experiencias/experiencia-tio-pepe",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "comer": {
+      "valor": "si",
+      "detalle": {
+        "es": "En el restaurante Pedro Nolasco."
+      },
+      "fuente": "https://www.tiopepe.com/es/experiencias",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "hotel": {
+      "valor": "si",
+      "detalle": {
+        "es": "Hotel Bodega Tío Pepe, con 27 habitaciones."
+      },
+      "fuente": "https://www.tiopepe.com/es/experiencias",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "fuente": "https://www.tiopepe.com/es/experiencias",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para una primera visita al jerez, en pareja o con niños, sin salir del centro de la ciudad."
+      },
+      "diferencia": {
+        "es": "Está en pleno Jerez y se recorre en parte en un pequeño tren. Puedes elegir entre muchas catas, desde dos vinos hasta los VORS de más de 30 años."
+      },
+      "no_ideal": [
+        {
+          "es": "Si prefieres un grupo pequeño: es una de las visitas más concurridas y los visitantes lo notan."
+        },
+        {
+          "es": "Si te interesan los jereces más viejos: no entran en la visita básica. Elige la VORS, de 60 €."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bodegas/vivanco",
+          "motivo": {
+            "es": "En La Rioja, también para todos los públicos y con museo."
+          }
+        },
+        {
+          "ref": "bodegas/gramona",
+          "motivo": {
+            "es": "En el Penedès, con visitas personalizadas y espumosos de larga crianza."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.tiopepe.com/es/experiencias",
+        "https://www.tiopepe.com/es/experiencias/experiencia-tio-pepe"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. Cualquiera puede comprar la entrada, sin alojarse en el hotel."
+      },
+      "reserva": {
+        "es": "En la web, eligiendo idioma, día y hora. Las catas técnicas y las visitas a medida se piden a la bodega."
+      },
+      "condiciones": {
+        "es": "El recorrido está adaptado a personas con movilidad reducida."
+      },
+      "telefono": "+34 956 357 016",
+      "url_reserva": "https://www.tiopepe.com/es/experiencias",
+      "fuentes": [
+        "https://www.tiopepe.com/es/experiencias",
+        "https://www.tiopepe.com/es/experiencias/experiencia-tio-pepe"
+      ]
+    }
   ]
 }

@@ -17,6 +17,11 @@
    "quien": "¿Se puede jugar en {n} sin ser socio?",
    "reserva": "¿Cómo se reserva una salida en {n}?",
    "condiciones": "¿Qué condiciones hay que conocer antes de jugar en {n}?"
+  },
+  "bodega": {
+   "quien": "¿Está abierta al público {n}?",
+   "reserva": "¿Cómo se reserva una visita a {n}?",
+   "condiciones": "¿Qué condiciones hay que conocer antes de visitar {n}?"
   }
  }
 }

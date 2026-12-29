@@ -106,5 +106,107 @@
         "https://www.theworlds50best.com/vineyards/the-list/21-30/gramona.html"
       ]
     }
+  ],
+  "web_oficial": "https://gramona.com/",
+  "atributos": {
+    "precio_visita": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web no publica tarifas: depende de la visita que pidas."
+      },
+      "fuente": "https://gramona.com/es/visitenos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "visita_privada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Todas las visitas son personalizadas."
+      },
+      "fuente": "https://gramona.com/es/visitenos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "idiomas": {
+      "valor": {
+        "es": "Catalán, español e inglés."
+      },
+      "fuente": "https://gramona.com/es/visitenos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "comer": {
+      "valor": "si",
+      "detalle": {
+        "es": "Menús de temporada con productos de su granja y su huerto."
+      },
+      "fuente": "https://gramona.com/es/visitenos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Sí: el formulario de reserva los contempla."
+      },
+      "fuente": "https://gramona.com/es/visitenos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para aficionados a los espumosos que quieren una visita a su medida."
+      },
+      "diferencia": {
+        "es": "No hay recorrido cerrado: puedes combinar viñedo, granja biodinámica, cava histórica, cata con sumiller y comida."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres reservar en el momento y con precio cerrado: hay que escribir a la bodega."
+        },
+        {
+          "es": "Si prefieres vinos tintos: la casa está especializada en espumosos."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bodegas/perelada",
+          "motivo": {
+            "es": "En la Costa Brava, con cavas propios, precio publicado y visitas desde 26 €."
+          }
+        },
+        {
+          "ref": "bodegas/gonzalez-byass-tio-pepe",
+          "motivo": {
+            "es": "En Jerez, otra casa histórica con crianzas muy largas."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://gramona.com/es/visitenos/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, siempre con cita."
+      },
+      "reserva": {
+        "es": "Con el formulario de la web, por correo o por teléfono. La bodega te propone una visita según el grupo y lo que te interese."
+      },
+      "condiciones": {
+        "es": "Pide el precio por escrito antes de confirmar."
+      },
+      "telefono": "+34 938 910 113",
+      "email": "visita@gramona.com",
+      "url_reserva": "https://gramona.com/es/visitenos/",
+      "fuentes": [
+        "https://gramona.com/es/visitenos/"
+      ]
+    }
   ]
 }

@@ -107,5 +107,129 @@
         "https://vivancoculturadevino.es/es/reservas/"
       ]
     }
+  ],
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 22,
+        "hasta": 75
+      },
+      "detalle": {
+        "es": "22 € la bodega con dos vinos; 35 € con el museo por libre; 40 € con las dos visitas guiadas; 75 € con menú en el restaurante."
+      },
+      "fuente": "https://vivancoculturadevino.es/es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dias_visita": {
+      "valor": {
+        "es": "La bodega se visita a las 11:00 y a las 13:00."
+      },
+      "detalle": {
+        "es": "Los días de más horario hay otro pase por la tarde. Los días de apertura cambian cada mes: consulta el calendario de 2027 en su web."
+      },
+      "fuente": "https://vivancoculturadevino.es/wp-content/uploads/2026/12/Calendario-Apertura-visitas-2027.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "duracion": {
+      "valor": {
+        "es": "1 h 15 min la bodega; unas 3 horas con el museo."
+      },
+      "fuente": "https://vivancoculturadevino.es/es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "menores": {
+      "valor": {
+        "es": "Sí."
+      },
+      "detalle": {
+        "es": "Hay un menú infantil con visita por 25 €."
+      },
+      "fuente": "https://vivancoculturadevino.es/es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "comer": {
+      "valor": "si",
+      "detalle": {
+        "es": "Menú de cocina riojana, de 13:30 a 15:30."
+      },
+      "fuente": "https://vivancoculturadevino.es/es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Gratis hasta 48 horas antes."
+      },
+      "fuente": "https://vivancoculturadevino.es/wp-content/uploads/2026/01/POLITICA-DE-CANCELACION-DE-RESERVAS.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para familias, para quien empieza con el vino y para quien disfruta de los museos."
+      },
+      "diferencia": {
+        "es": "Su Museo de la Cultura del Vino, de más de 4.000 m², con obras de Picasso y una gran colección de sacacorchos."
+      },
+      "no_ideal": [
+        {
+          "es": "Si buscas una bodega pequeña y familiar: el ambiente es de gran centro de visitas."
+        },
+        {
+          "es": "Si quieres una cata larga: la visita básica incluye dos vinos."
+        }
+      ],
+      "epoca": {
+        "es": "Mira el calendario antes de ir: los días y las horas de apertura cambian a lo largo del año."
+      },
+      "alternativas": [
+        {
+          "ref": "bodegas/muga",
+          "motivo": {
+            "es": "En Haro, a pocos kilómetros, con tonelería propia y visita por 30 €."
+          }
+        },
+        {
+          "ref": "bodegas/marques-de-riscal",
+          "motivo": {
+            "es": "En Elciego, con el hotel de Frank Gehry."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://vivancoculturadevino.es/es/reservas/",
+        "https://vivancoculturadevino.es/wp-content/uploads/2026/12/Calendario-Apertura-visitas-2027.pdf",
+        "https://vivancoculturadevino.es/wp-content/uploads/2026/01/POLITICA-DE-CANCELACION-DE-RESERVAS.pdf"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. También puedes ver solo el museo, por 22 €."
+      },
+      "reserva": {
+        "es": "En la web, por teléfono o por correo."
+      },
+      "condiciones": {
+        "es": "Se cancela sin gastos hasta 48 horas antes, por correo. Hay que salir del museo 30 minutos antes del cierre."
+      },
+      "telefono": "+34 941 322 323",
+      "email": "reservas@vivancoculturadevino.es",
+      "url_reserva": "https://vivancoculturadevino.es/es/reservas/",
+      "fuentes": [
+        "https://vivancoculturadevino.es/es/reservas/",
+        "https://vivancoculturadevino.es/wp-content/uploads/2026/12/Calendario-Apertura-visitas-2027.pdf",
+        "https://vivancoculturadevino.es/wp-content/uploads/2026/01/POLITICA-DE-CANCELACION-DE-RESERVAS.pdf"
+      ]
+    }
   ]
 }
