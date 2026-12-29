@@ -1,0 +1,831 @@
+{
+  "slug": "suites-mas-caras",
+  "solo_es": true,
+  "titulo": "Las suites más caras de España: precio por noche en 2027",
+  "resumen": "The Madrid Penthouse, en The Madrid Edition, cuesta 11.319 € la noche con impuestos. En esta lista solo la supera una villa: Rincón del Mar, en el Marbella Club, por 11.719 €. Son precios para dos en junio de 2027, en la web de cada hotel.",
+  "precios": {
+    "nota": "Es el alojamiento más caro que cada uno de estos 17 hoteles vende en su web para dos personas, sin contar los que solo se piden por teléfono o por correo. Van ordenados por precio con impuestos. El precio cambia con la fecha y la demanda.",
+    "filas": [
+      {
+        "concepto": "Rincón del Mar · Marbella Club",
+        "importe": "11.719 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://be.synxis.com/?adult=2&arrive=2027-06-16&chain=24447&child=0&currency=EUR&depart=2027-06-17&hotel=6841&level=hotel&locale=es-ES&productcurrency=EUR&rooms=1&src=30",
+        "fuente": "Marbella Club"
+      },
+      {
+        "concepto": "The Madrid Penthouse · The Madrid Edition",
+        "importe": "11.319 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=MADEB&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "The Madrid Edition"
+      },
+      {
+        "concepto": "Canalejas Two-Bedroom Suite · Four Seasons Hotel Madrid",
+        "importe": "10.901 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://reservations.fourseasons.com/choose-your-room?hotelCode=MAD166&checkIn=2027-06-16&checkOut=2027-06-17&adults=2&children=0",
+        "fuente": "Four Seasons Hotel Madrid"
+      },
+      {
+        "concepto": "Suite Presidencial · Mandarin Oriental Ritz, Madrid",
+        "importe": "unos 10.700 €",
+        "unidad": "por noche con el 10 % de IVA; la web muestra 9.725 € sin impuestos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://be.synxis.com/?adult=2&arrive=2027-06-16&chain=507&child=0&currency=EUR&depart=2027-06-17&hotel=65443&level=hotel&locale=es-ES&productcurrency=EUR&rooms=1",
+        "fuente": "Mandarin Oriental Ritz"
+      },
+      {
+        "concepto": "Penthouse · W Barcelona",
+        "importe": "10.122 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=BCNWH&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "W Barcelona"
+      },
+      {
+        "concepto": "Coya Suite · Puente Romano, Marbella",
+        "importe": "9.089 €",
+        "unidad": "por noche, con desayuno e IVA",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://be.synxis.com/?adult=2&arrive=2027-06-16&chain=24447&child=0&currency=EUR&depart=2027-06-17&hotel=6870&level=hotel&locale=es-ES&productcurrency=EUR&rooms=1",
+        "fuente": "Puente Romano"
+      },
+      {
+        "concepto": "Five Bedroom Residence · Six Senses Ibiza, Sant Joan de Labritja",
+        "importe": "8.870 €",
+        "unidad": "por noche con desayuno y cancelación flexible, impuestos incluidos",
+        "temporada": "Estancia del 14 al 19 de julio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/accommodation/?src=&Arrive=07/14/2027&Depart=07/19/2027&Rooms=1&Adult=2&Child=0",
+        "fuente": "Six Senses Ibiza"
+      },
+      {
+        "concepto": "Suites Miró y Sheridan · La Residencia, a Belmond Hotel, Deià",
+        "importe": "8.314 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&startDate=2027-06-16&endDate=2027-06-17&adults=2",
+        "fuente": "La Residencia, a Belmond Hotel"
+      },
+      {
+        "concepto": "Grand Sea-View Suite · Four Seasons Resort Mallorca at Formentor, Pollença",
+        "importe": "8.196 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Estancia del 16 al 20 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://reservations.fourseasons.com/choose-your-room?hotelCode=PMI941&checkIn=2027-06-16&checkOut=2027-06-20&adults=2&children=0",
+        "fuente": "Four Seasons Resort Mallorca at Formentor"
+      },
+      {
+        "concepto": "Villa Magna Three Bedroom Suite · Rosewood Villa Magna, Madrid",
+        "importe": "unos 8.140 €",
+        "unidad": "por noche con desayuno y el 10 % de IVA; la web muestra 7.400 € sin impuestos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.rosewoodhotels.com/en/villa-magna/reservations/room-availability?hotelId=villa-magna&numRooms=1&adults=2&checkInDate=2027-06-16&checkOutDate=2027-06-17&childrenCountPerRoom=0&adultsPerRoom=2",
+        "fuente": "Rosewood Villa Magna"
+      },
+      {
+        "concepto": "Barcelona Suite · The Barcelona Edition",
+        "importe": "7.895 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=BCNEB&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "The Barcelona Edition"
+      },
+      {
+        "concepto": "Two Bedroom Palace Suite · El Palace Barcelona",
+        "importe": "5.314,50 €",
+        "unidad": "por noche, IVA incluido; la tasa turística va aparte",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://hotelpalacebarcelona.booking-channel.com/availability.html?id_hotel=SYN2799&start=2027-06-16&end=2027-06-17&guests[0][adults]=2#monoHotelAvail/EUR",
+        "fuente": "El Palace Barcelona"
+      },
+      {
+        "concepto": "The Duke’s Royal Suite · Santo Mauro, Madrid",
+        "importe": "5.174 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=MADLC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "Santo Mauro"
+      },
+      {
+        "concepto": "Alfonso XIII Suite · Hotel Alfonso XIII, Sevilla",
+        "importe": "4.593 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=SVQLC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "Hotel Alfonso XIII"
+      },
+      {
+        "concepto": "Maria Cristina Royal · Hotel Maria Cristina, San Sebastián",
+        "importe": "4.201 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=EASLC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "Hotel Maria Cristina"
+      },
+      {
+        "concepto": "Royal Suite · The Ritz-Carlton Tenerife, Abama, Guía de Isora",
+        "importe": "3.400 €",
+        "unidad": "por noche, impuestos incluidos",
+        "temporada": "Estancia del 16 al 19 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=TFSRZ&fromDate=06/16/2027&toDate=06/19/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "The Ritz-Carlton Tenerife, Abama"
+      },
+      {
+        "concepto": "Royal Suite · Castillo Hotel Son Vida, Palma",
+        "importe": "unos 3.235 €",
+        "unidad": "por noche con el 10 % de IVA; la web muestra 2.941 € sin impuestos",
+        "temporada": "Noche del 16 al 17 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PMILC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "Castillo Hotel Son Vida"
+      }
+    ]
+  },
+  "lugares_titulo": "Qué tiene cada suite",
+  "lugares_intro": "Una por hotel, de mayor a menor precio con impuestos. En el Marbella Club y Six Senses Ibiza, lo más caro es una villa o una residencia. Al final van las que no tienen precio en la web, que pueden costar más. Nadie paga por aparecer.",
+  "lugares": [
+    {
+      "grupo": "Más de 10.000 € por noche",
+      "id": "rincon-del-mar",
+      "nombre": "Rincón del Mar · Marbella Club",
+      "tipo": "Accommodation",
+      "zona": "Costa del Sol",
+      "municipio": "Marbella",
+      "texto": "Más que una suite, es una villa de cinco dormitorios dentro del hotel. Es el precio más alto de la lista, y también el espacio más grande de los que se reservan en la web.",
+      "datos": [
+        [
+          "Precio",
+          "11.719 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "700 m²"
+        ],
+        [
+          "Dormitorios",
+          "5"
+        ]
+      ],
+      "web": "https://www.marbellaclub.com/"
+    },
+    {
+      "grupo": "Más de 10.000 € por noche",
+      "id": "the-madrid-penthouse",
+      "nombre": "The Madrid Penthouse · The Madrid Edition",
+      "tipo": "Suite",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "El ático del Edition tiene piscina privada y vistas a la ciudad. Es la suite más cara de la lista si dejas aparte las villas. En el mismo hotel, The Opera Penthouse Suite cuesta 7.007 €.",
+      "datos": [
+        [
+          "Precio",
+          "11.319 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ],
+        [
+          "Piscina",
+          "Privada"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/madeb-the-madrid-edition/overview/"
+    },
+    {
+      "grupo": "Más de 10.000 € por noche",
+      "id": "canalejas-two-bedroom",
+      "nombre": "Canalejas Two-Bedroom Suite · Four Seasons Hotel Madrid",
+      "tipo": "Suite",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "La suite más grande del Four Seasons que se reserva por internet, en el complejo de Canalejas. La siguiente, Penthouse Suite with Terraces, baja a 6.441 €.",
+      "datos": [
+        [
+          "Precio",
+          "10.901 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "172 m²"
+        ],
+        [
+          "Dormitorios",
+          "2"
+        ]
+      ],
+      "web": "https://www.fourseasons.com/madrid/"
+    },
+    {
+      "grupo": "Más de 10.000 € por noche",
+      "id": "suite-presidencial-ritz",
+      "nombre": "Suite Presidencial · Mandarin Oriental Ritz",
+      "tipo": "Suite",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "La suite presidencial de un dormitorio del Ritz. Con desayuno cuesta 9.838 €, también sin impuestos. Si sois más, la Three Bedroom Grand Suite tiene 163 m² y sale por 7.960 € más impuestos.",
+      "datos": [
+        [
+          "Precio",
+          "unos 10.700 € por noche con el 10 % de IVA; la web muestra 9.725 € sin impuestos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "115 m²"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz"
+    },
+    {
+      "grupo": "Más de 10.000 € por noche",
+      "id": "penthouse-w-barcelona",
+      "nombre": "Penthouse · W Barcelona",
+      "tipo": "Suite",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "La suite presidencial del hotel con forma de vela, junto a la playa de la Barceloneta. La sigue la Loft Suite, de dos dormitorios, por 3.193 € más impuestos.",
+      "datos": [
+        [
+          "Precio",
+          "10.122 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "3"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/bcnwh-w-barcelona/overview/"
+    },
+    {
+      "grupo": "De 7.000 a 10.000 € por noche",
+      "id": "coya-suite",
+      "nombre": "Coya Suite · Puente Romano",
+      "tipo": "Suite",
+      "zona": "Costa del Sol",
+      "municipio": "Marbella",
+      "texto": "Un ático sobre el club Coya, con bar, comedor y sala de juegos privados. El dormitorio da a una terraza con jacuzzi.",
+      "datos": [
+        [
+          "Precio",
+          "9.089 € por noche, con desayuno e IVA"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "más de 220 m²"
+        ],
+        [
+          "Terraza",
+          "Con jacuzzi"
+        ]
+      ],
+      "web": "https://www.puenteromano.com/"
+    },
+    {
+      "grupo": "De 7.000 a 10.000 € por noche",
+      "id": "five-bedroom-residence",
+      "nombre": "Five Bedroom Residence · Six Senses Ibiza",
+      "tipo": "Accommodation",
+      "zona": "Ibiza",
+      "municipio": "Sant Joan de Labritja",
+      "texto": "Una residencia con piscina privada y vistas al mar para diez personas. La suite más cara del hotel es la Cave Royale: 313 m², un dormitorio, bañera exterior y una puerta secreta al estudio de grabación, desde 7.452 €. Son precios de julio, porque del 16 al 20 de junio no había habitaciones.",
+      "datos": [
+        [
+          "Precio",
+          "8.870 € por noche con desayuno y cancelación flexible, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Estancia del 14 al 19 de julio de 2027"
+        ],
+        [
+          "Tamaño",
+          "464 m²"
+        ],
+        [
+          "Dormitorios",
+          "5"
+        ]
+      ],
+      "web": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/"
+    },
+    {
+      "grupo": "De 7.000 a 10.000 € por noche",
+      "id": "suites-miro-y-sheridan",
+      "nombre": "Suites Miró y Sheridan · La Residencia, a Belmond Hotel",
+      "tipo": "Suite",
+      "zona": "Mallorca",
+      "municipio": "Deià",
+      "texto": "Dos suites al mismo precio, con vistas al pueblo de Deià y a la montaña. La Matthew Williamson Suite tiene 69 m², piscina privada grande y cuesta 6.939 €.",
+      "datos": [
+        [
+          "Precio",
+          "8.314 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "125 m² la Miró y 119 m² la Sheridan"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca"
+    },
+    {
+      "grupo": "De 7.000 a 10.000 € por noche",
+      "id": "grand-sea-view-formentor",
+      "nombre": "Grand Sea-View Suite · Four Seasons Resort Mallorca at Formentor",
+      "tipo": "Suite",
+      "zona": "Mallorca",
+      "municipio": "Pollença",
+      "texto": "La suite con vistas al mar más cara que el hotel vende en su web. Con vistas a los pinos, la Grand Pine-View Suite cuesta 4.607 €. El precio es el de una estancia de cuatro noches.",
+      "datos": [
+        [
+          "Precio",
+          "8.196 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Estancia del 16 al 20 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "79–85 m²"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.fourseasons.com/mallorca/"
+    },
+    {
+      "grupo": "De 7.000 a 10.000 € por noche",
+      "id": "villa-magna-three-bedroom",
+      "nombre": "Villa Magna Three Bedroom Suite · Rosewood Villa Magna",
+      "tipo": "Suite",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Tres dormitorios con vistas al paseo de la Castellana, para un máximo de ocho personas.",
+      "datos": [
+        [
+          "Precio",
+          "unos 8.140 € por noche con desayuno y el 10 % de IVA; la web muestra 7.400 € sin impuestos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "150 m²"
+        ],
+        [
+          "Dormitorios",
+          "3"
+        ]
+      ],
+      "web": "https://www.rosewoodhotels.com/en/villa-magna"
+    },
+    {
+      "grupo": "De 7.000 a 10.000 € por noche",
+      "id": "barcelona-suite-edition",
+      "nombre": "Barcelona Suite · The Barcelona Edition",
+      "tipo": "Suite",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Un ático con vistas a la ciudad, junto al mercado de Santa Caterina. El otro ático del hotel, la Santa Caterina Suite, tiene terraza y cuesta 7.464 €.",
+      "datos": [
+        [
+          "Precio",
+          "7.895 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/bcneb-the-barcelona-edition/overview/"
+    },
+    {
+      "grupo": "De 3.000 a 7.000 € por noche",
+      "id": "palace-suite-el-palace",
+      "nombre": "Two Bedroom Palace Suite · El Palace Barcelona",
+      "tipo": "Suite",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Puedes elegir entre la suite dedicada a Ronnie Wood y la de Josephine Baker, al mismo precio.",
+      "datos": [
+        [
+          "Precio",
+          "5.314,50 € por noche, IVA incluido; la tasa turística va aparte"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "2"
+        ]
+      ],
+      "web": "https://www.hotelpalacebarcelona.com/"
+    },
+    {
+      "grupo": "De 3.000 a 7.000 € por noche",
+      "id": "dukes-royal-suite",
+      "nombre": "The Duke’s Royal Suite · Santo Mauro",
+      "tipo": "Suite",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Dos dormitorios con vistas al jardín, en un antiguo palacio de Chamberí. La Almagro Suite, con balcón, cuesta 3.724 € más impuestos.",
+      "datos": [
+        [
+          "Precio",
+          "5.174 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "2"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/madlc-santo-mauro-a-luxury-collection-hotel-madrid/overview/"
+    },
+    {
+      "grupo": "De 3.000 a 7.000 € por noche",
+      "id": "alfonso-xiii-suite",
+      "nombre": "Alfonso XIII Suite · Hotel Alfonso XIII",
+      "tipo": "Suite",
+      "zona": "Sevilla",
+      "municipio": "Sevilla",
+      "texto": "La suite con vistas al jardín del hotel. Si prefieres ver la Giralda, la presidencial Reales Alcázares cuesta 2.032 €, menos de la mitad.",
+      "datos": [
+        [
+          "Precio",
+          "4.593 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/svqlc-hotel-alfonso-xiii-a-luxury-collection-hotel-seville/overview/"
+    },
+    {
+      "grupo": "De 3.000 a 7.000 € por noche",
+      "id": "maria-cristina-royal",
+      "nombre": "Maria Cristina Royal · Hotel Maria Cristina",
+      "tipo": "Suite",
+      "zona": "San Sebastián",
+      "municipio": "San Sebastián",
+      "texto": "En la última planta, en esquina, con terraza y vistas al río Urumea. Las suites Bette Davis y Eduardo Chillida cuestan 2.898 € más impuestos.",
+      "datos": [
+        [
+          "Precio",
+          "4.201 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/easlc-hotel-maria-cristina-a-luxury-collection-hotel-san-sebastian/overview/"
+    },
+    {
+      "grupo": "De 3.000 a 7.000 € por noche",
+      "id": "royal-suite-abama",
+      "nombre": "Royal Suite · The Ritz-Carlton Tenerife, Abama",
+      "tipo": "Suite",
+      "zona": "Tenerife",
+      "municipio": "Guía de Isora",
+      "texto": "Un ático de dos dormitorios con vistas al océano. El precio es la media de una estancia de tres noches, que suma 10.201 €.",
+      "datos": [
+        [
+          "Precio",
+          "3.400 € por noche, impuestos incluidos"
+        ],
+        [
+          "Fechas",
+          "Estancia del 16 al 19 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "2"
+        ]
+      ],
+      "web": "https://www.ritzcarlton.com/en/hotels/tfsrz-the-ritz-carlton-abama/overview/"
+    },
+    {
+      "grupo": "De 3.000 a 7.000 € por noche",
+      "id": "royal-suite-son-vida",
+      "nombre": "Royal Suite · Castillo Hotel Son Vida",
+      "tipo": "Suite",
+      "zona": "Mallorca",
+      "municipio": "Palma",
+      "texto": "Balcón y vistas a la bahía de Palma. La Palma Suite, en planta alta y con las mismas vistas, cuesta 2.856 € más impuestos.",
+      "datos": [
+        [
+          "Precio",
+          "unos 3.235 € por noche con el 10 % de IVA; la web muestra 2.941 € sin impuestos"
+        ],
+        [
+          "Fechas",
+          "Noche del 16 al 17 de junio de 2027"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/pmilc-castillo-hotel-son-vida-a-luxury-collection-hotel-mallorca/overview/"
+    },
+    {
+      "grupo": "Solo por teléfono o bajo petición",
+      "id": "royal-suite-four-seasons-madrid",
+      "nombre": "Royal Suite · Four Seasons Hotel Madrid",
+      "tipo": "Suite",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "La más grande del hotel. Tampoco tienen precio en la web la Presidential Suite, de 300 m², ni la Ambassador Two-Bedroom Suite.",
+      "datos": [
+        [
+          "Tamaño",
+          "400 m²"
+        ]
+      ],
+      "web": "https://www.fourseasons.com/madrid/"
+    },
+    {
+      "grupo": "Solo por teléfono o bajo petición",
+      "id": "presidential-dos-dormitorios-ritz",
+      "nombre": "Two-Bedroom Royal y Two-Bedroom Presidential · Mandarin Oriental Ritz",
+      "tipo": "Suite",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Las versiones de dos dormitorios de las suites principales del Ritz. El hotel da el precio por correo.",
+      "datos": [
+        [
+          "Tamaño",
+          "185–187 m²"
+        ],
+        [
+          "Dormitorios",
+          "2"
+        ]
+      ],
+      "web": "https://www.mandarinoriental.com/es-es/madrid/hotel-ritz"
+    },
+    {
+      "grupo": "Solo por teléfono o bajo petición",
+      "id": "royal-suite-formentor",
+      "nombre": "Royal Suite · Four Seasons Resort Mallorca at Formentor",
+      "tipo": "Suite",
+      "zona": "Mallorca",
+      "municipio": "Pollença",
+      "texto": "La suite mayor del hotel, con vistas al mar. Se reserva en el +34 971 626 686.",
+      "datos": [
+        [
+          "Tamaño",
+          "126 m²"
+        ],
+        [
+          "Dormitorios",
+          "1"
+        ]
+      ],
+      "web": "https://www.fourseasons.com/mallorca/"
+    },
+    {
+      "grupo": "Solo por teléfono o bajo petición",
+      "id": "the-south-mansion",
+      "nombre": "The South Mansion · Six Senses Ibiza",
+      "tipo": "Accommodation",
+      "zona": "Ibiza",
+      "municipio": "Sant Joan de Labritja",
+      "texto": "Una mansión con piscina privada para 20 personas. Se pide con un formulario, igual que The Cliffhanger, de cinco dormitorios y 1.049 m².",
+      "datos": [
+        [
+          "Tamaño",
+          "2.029 m²"
+        ],
+        [
+          "Dormitorios",
+          "10"
+        ]
+      ],
+      "web": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/accommodation/the-south-mansion/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Mira si el precio lleva impuestos",
+      "texto": "El Mandarin Oriental Ritz y el Rosewood Villa Magna muestran el precio sin IVA. En una suite de 9.725 €, el 10 % son unos 970 € más."
+    },
+    {
+      "titulo": "Prueba con más noches",
+      "texto": "Algunos hoteles piden una estancia mínima en temporada. En el Four Seasons de Formentor casi no hay suites para una sola noche de junio."
+    },
+    {
+      "titulo": "Llama si buscas la suite más grande",
+      "texto": "Las mayores del Four Seasons Madrid, el Ritz y Formentor no se reservan en la web."
+    },
+    {
+      "titulo": "Lee la cancelación antes de pagar",
+      "texto": "La Coya Suite pide depósito y se cancela gratis hasta 30 días antes. En Six Senses Ibiza, la tarifa flexible de la Cave Royale cuesta 828 € más por noche que la anticipada."
+    }
+  ],
+  "consejos": [
+    "Para viajar en grupo: Rincón del Mar y la residencia de Six Senses Ibiza tienen cinco dormitorios; el Penthouse del W Barcelona y la Villa Magna Three Bedroom Suite, tres.",
+    "Con piscina privada: The Madrid Penthouse, en Madrid; la residencia de Six Senses Ibiza, y la Matthew Williamson Suite de La Residencia, en Deià.",
+    "Con vistas al mar: Grand Sea-View Suite, en Formentor; Cave Royale, en Ibiza, y Royal Suite, en Abama.",
+    "Para dormir en un hotel histórico por menos de 5.000 €: el Alfonso XIII, en Sevilla, o el Maria Cristina, en San Sebastián."
+  ],
+  "faq": [
+    {
+      "p": "¿Cuál es la suite más cara de España?",
+      "r": "Entre los hoteles de esta lista, The Madrid Penthouse, en The Madrid Edition: 11.319 € la noche del 16 de junio de 2027, con impuestos. Si cuentas las villas de hotel, Rincón del Mar, en el Marbella Club, cuesta 11.719 €. Algunas suites mayores solo dan precio por teléfono y pueden superarlas."
+    },
+    {
+      "p": "¿Cuánto cuesta la suite presidencial del Ritz de Madrid?",
+      "r": "La Suite Presidencial de un dormitorio, de 115 m², cuesta 9.725 € sin impuestos la noche del 16 de junio de 2027. Con el 10 % de IVA son unos 10.700 €. La versión de dos dormitorios se pide al hotel."
+    },
+    {
+      "p": "¿Cuál es la suite más cara de Barcelona?",
+      "r": "Entre los hoteles de esta lista, el Penthouse del W Barcelona, con tres dormitorios: 10.122 € la noche del 16 de junio de 2027, impuestos incluidos."
+    },
+    {
+      "p": "¿Cuánto cuesta la Royal Suite del Four Seasons Madrid?",
+      "r": "El hotel no publica el precio. Tiene 400 m² y se reserva por teléfono. La más cara que vende en su web es la Canalejas Two-Bedroom Suite, por 10.901 € con impuestos."
+    },
+    {
+      "p": "¿El precio es por persona o por suite?",
+      "r": "Por suite y noche, para dos personas. Las de varios dormitorios admiten más huéspedes, pero el precio puede cambiar al añadirlos."
+    }
+  ],
+  "fuentes": [
+    {
+      "url": "https://be.synxis.com/?adult=2&arrive=2027-06-16&chain=24447&child=0&currency=EUR&depart=2027-06-17&hotel=6841&level=hotel&locale=es-ES&productcurrency=EUR&rooms=1&src=30",
+      "nombre": "Marbella Club, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=MADEB&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "The Madrid Edition, reservas"
+    },
+    {
+      "url": "https://reservations.fourseasons.com/choose-your-room?hotelCode=MAD166&checkIn=2027-06-16&checkOut=2027-06-17&adults=2&children=0",
+      "nombre": "Four Seasons Hotel Madrid, reservas"
+    },
+    {
+      "url": "https://be.synxis.com/?adult=2&arrive=2027-06-16&chain=507&child=0&currency=EUR&depart=2027-06-17&hotel=65443&level=hotel&locale=es-ES&productcurrency=EUR&rooms=1",
+      "nombre": "Mandarin Oriental Ritz, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=BCNWH&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "W Barcelona, reservas"
+    },
+    {
+      "url": "https://be.synxis.com/?adult=2&arrive=2027-06-16&chain=24447&child=0&currency=EUR&depart=2027-06-17&hotel=6870&level=hotel&locale=es-ES&productcurrency=EUR&rooms=1",
+      "nombre": "Puente Romano, reservas"
+    },
+    {
+      "url": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/accommodation/?src=&Arrive=07/14/2027&Depart=07/19/2027&Rooms=1&Adult=2&Child=0",
+      "nombre": "Six Senses Ibiza, reservas"
+    },
+    {
+      "url": "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&startDate=2027-06-16&endDate=2027-06-17&adults=2",
+      "nombre": "La Residencia, a Belmond Hotel, reservas"
+    },
+    {
+      "url": "https://reservations.fourseasons.com/choose-your-room?hotelCode=PMI941&checkIn=2027-06-16&checkOut=2027-06-20&adults=2&children=0",
+      "nombre": "Four Seasons Resort Mallorca at Formentor, reservas"
+    },
+    {
+      "url": "https://www.rosewoodhotels.com/en/villa-magna/reservations/room-availability?hotelId=villa-magna&numRooms=1&adults=2&checkInDate=2027-06-16&checkOutDate=2027-06-17&childrenCountPerRoom=0&adultsPerRoom=2",
+      "nombre": "Rosewood Villa Magna, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=BCNEB&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "The Barcelona Edition, reservas"
+    },
+    {
+      "url": "https://hotelpalacebarcelona.booking-channel.com/availability.html?id_hotel=SYN2799&start=2027-06-16&end=2027-06-17&guests[0][adults]=2#monoHotelAvail/EUR",
+      "nombre": "El Palace Barcelona, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=MADLC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "Santo Mauro, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=SVQLC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "Hotel Alfonso XIII, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=EASLC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "Hotel Maria Cristina, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=TFSRZ&fromDate=06/16/2027&toDate=06/19/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "The Ritz-Carlton Tenerife, Abama, reservas"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=PMILC&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "Castillo Hotel Son Vida, reservas"
+    },
+    {
+      "url": "https://www.sixsenses.com/en/hotels-resorts/europe/spain/ibiza/accommodation/the-south-mansion/",
+      "nombre": "Six Senses Ibiza, The South Mansion"
+    }
+  ],
+  "relacionados": {
+    "rankings": [
+      "hoteles-de-lujo"
+    ],
+    "destinos": [
+      "madrid",
+      "costa-del-sol",
+      "barcelona",
+      "mallorca",
+      "ibiza",
+      "sevilla"
+    ],
+    "fichas": [
+      "hoteles-de-lujo/four-seasons-madrid",
+      "hoteles-de-lujo/mandarin-oriental-ritz-madrid",
+      "hoteles-de-lujo/marbella-club-hotel",
+      "hoteles-de-lujo/la-residencia-deia",
+      "hoteles-de-lujo/four-seasons-formentor"
+    ]
+  },
+  "publicar": true,
+  "actualizado": "2026-12-29",
+  "publicado": "2026-12-29"
+}
