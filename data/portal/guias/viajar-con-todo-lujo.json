@@ -1,0 +1,398 @@
+{
+  "slug": "viajar-con-todo-lujo",
+  "solo_es": true,
+  "titulo": "Viajar con todo lujo: cuánto cuesta un viaje por España",
+  "resumen": "Una semana en Mallorca y Barcelona con todo lujo cuesta 70.812 € para dos personas. Incluye suites frente al mar, jet privado, Ferrari, Rolls-Royce, helicóptero y dos cenas de tres estrellas Michelin. Tres de cada cuatro euros se van en las suites: con habitaciones dobles y sin jet ni coches, la misma ruta baja a unos 10.700 €, vuelos aparte.",
+  "precios": {
+    "nota": "La suma usa el precio que publica cada empresa. Los de Barcelona corresponden a una noche entre semana de la misma semana, y los del jet, los coches y el helicóptero son estimados o de partida: pide un presupuesto cerrado antes de reservar. La tasa turística puede ir aparte: hasta 4,40 € por persona y noche en Mallorca y 13 € en Barcelona, unos 87 € en total.",
+    "filas": [
+      {
+        "concepto": "Total para dos personas",
+        "importe": "70.812 €",
+        "unidad": "7 días y 6 noches",
+        "temporada": "35.406 € por persona; no incluye el viaje hasta Mallorca, la vuelta a casa ni el resto de comidas"
+      },
+      {
+        "concepto": "Suite en Formentor, Mallorca",
+        "importe": "32.784 €",
+        "unidad": "4 noches a 8.196 €, impuestos incluidos",
+        "temporada": "Grand Sea-View Suite, del 16 al 20 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://reservations.fourseasons.com/choose-your-room?hotelCode=PMI941&checkIn=2027-06-16&checkOut=2027-06-20&adults=2&children=0",
+        "fuente": "Four Seasons Resort Mallorca at Formentor"
+      },
+      {
+        "concepto": "Suite en Barcelona",
+        "importe": "20.244 €",
+        "unidad": "2 noches a 10.122 €, impuestos incluidos",
+        "temporada": "Penthouse del W Barcelona; es el precio de la noche del 16 de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=BCNWH&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+        "fuente": "W Barcelona"
+      },
+      {
+        "concepto": "Jet privado de Palma a Barcelona",
+        "importe": "6.200 €",
+        "unidad": "el avión completo, solo ida",
+        "temporada": "Cessna Citation CJ2, 6 plazas; precio estimado",
+        "fecha_dato": "estimaciones calculadas el 12-11-2026 según la página",
+        "fuente_url": "https://www.lunajets.com/en/private-jet-charter/fly-between-palma-and-barcelona",
+        "fuente": "LunaJets"
+      },
+      {
+        "concepto": "Ferrari en Mallorca",
+        "importe": "4.996 €",
+        "unidad": "4 días, desde 1.249 € al día",
+        "temporada": "Ferrari Portofino",
+        "fecha_dato": "consultado el 20-11-2026",
+        "fuente_url": "https://rentlux.es/alquiler-coches-lujo-mallorca/",
+        "fuente": "Rentlux"
+      },
+      {
+        "concepto": "Rolls-Royce en Barcelona",
+        "importe": "2.500 €",
+        "unidad": "1 día",
+        "temporada": "Rolls-Royce Cullinan",
+        "fecha_dato": "consultado el 20-11-2026",
+        "fuente_url": "https://jancars.com/",
+        "fuente": "Jan Cars"
+      },
+      {
+        "concepto": "Cena en Voro",
+        "importe": "1.460 €",
+        "unidad": "2 personas: menú de 340 € y maridaje de 390 €",
+        "temporada": "Tres estrellas Michelin; precios de 2027",
+        "fecha_dato": "consultado el 9-12-2026",
+        "fuente_url": "https://vororestaurant.com/menus/",
+        "fuente": "Voro"
+      },
+      {
+        "concepto": "Cena en Disfrutar",
+        "importe": "1.010 €",
+        "unidad": "2 personas: menú de 325 € y maridaje de 180 €",
+        "temporada": "Tres estrellas Michelin; precio del menú hasta el 7 de agosto de 2027",
+        "fecha_dato": "consultado el 9-12-2026",
+        "fuente_url": "https://www.disfrutarbarcelona.com/?lang=es",
+        "fuente": "Disfrutar"
+      },
+      {
+        "concepto": "Masajes en Formentor",
+        "importe": "600 €",
+        "unidad": "2 masajes de 90 minutos a 300 €",
+        "temporada": "En el spa del hotel; puede variar según la temporada",
+        "fecha_dato": "consultado el 28-12-2026",
+        "fuente_url": "https://www.fourseasons.com/es-es/mallorca/spa/massages/",
+        "fuente": "Four Seasons Formentor"
+      },
+      {
+        "concepto": "Paseo en helicóptero por Barcelona",
+        "importe": "500 €",
+        "unidad": "2 personas, desde 250 € cada una",
+        "temporada": "25 minutos",
+        "fecha_dato": "consultado el 20-11-2026",
+        "fuente_url": "https://coptering.com/vive-lo-extraordinario/tours/",
+        "fuente": "Coptering"
+      },
+      {
+        "concepto": "Golf en Alcanada",
+        "importe": "428 €",
+        "unidad": "2 salidas de 18 hoyos a 190 € y un buggy de 48 €",
+        "temporada": "Tarifa de junio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+        "fuente": "Club de Golf Alcanada"
+      },
+      {
+        "concepto": "Casa Batlló antes de abrir",
+        "importe": "90 €",
+        "unidad": "2 entradas a 45 €",
+        "temporada": "Entrada de 8:30 a 8:45",
+        "fecha_dato": "consultado el 20-11-2026",
+        "fuente_url": "https://www.casabatllo.es/en/online-tickets/",
+        "fuente": "Casa Batlló"
+      }
+    ]
+  },
+  "lugares_titulo": "El viaje, día a día",
+  "lugares_intro": "La ruta está pensada para llegar un miércoles de junio, porque Voro no abre los fines de semana ese mes. Nadie paga por aparecer.",
+  "lugares": [
+    {
+      "grupo": "Cuatro noches en Mallorca",
+      "id": "dia-1-formentor",
+      "nombre": "Llegada a Formentor",
+      "tipo": "Etapa",
+      "zona": "Día 1 · Miércoles",
+      "municipio": "Pollença",
+      "texto": "Recoges el Ferrari y subes al Four Seasons, un hotel de 1929 con playa delante y muelle privado. Tu suite mira al mar. Si prefieres que conduzcan por ti, el hotel organiza una limusina desde el aeropuerto de Palma, a una hora.",
+      "datos": [
+        [
+          "Dormir",
+          "Four Seasons Resort Mallorca at Formentor"
+        ],
+        [
+          "Ten en cuenta",
+          "De mediados de mayo a mediados de octubre hay restricciones de tráfico en la carretera de la península"
+        ]
+      ],
+      "web": "https://www.fourseasons.com/mallorca/"
+    },
+    {
+      "grupo": "Cuatro noches en Mallorca",
+      "id": "dia-2-voro",
+      "nombre": "Masaje y cena en Voro",
+      "tipo": "Etapa",
+      "zona": "Día 2 · Jueves",
+      "municipio": "Capdepera",
+      "texto": "Mañana de playa, masaje de hora y media en el spa del hotel y cena en Canyamel, en el levante de la isla. Voro es el primer tres estrellas Michelin de Mallorca y sirve un único menú, Devoro.",
+      "datos": [
+        [
+          "Cena",
+          "Menú Devoro con el maridaje de 390 €; también hay uno de 190 €"
+        ],
+        [
+          "Ten en cuenta",
+          "En junio abre de lunes a viernes y no admite menores de 16 años"
+        ]
+      ],
+      "web": "https://vororestaurant.com/"
+    },
+    {
+      "grupo": "Cuatro noches en Mallorca",
+      "id": "dia-3-alcanada",
+      "nombre": "Golf junto al faro",
+      "tipo": "Etapa",
+      "zona": "Día 3 · Viernes",
+      "municipio": "Alcúdia",
+      "texto": "Un recorrido de 18 hoyos frente a la bahía de Alcúdia, con el faro de Alcanada a la vista casi todo el tiempo. Lo diseñó Robert Trent Jones Jr.",
+      "datos": [
+        [
+          "Hándicap",
+          "Hasta 33 para hombres y 35 para mujeres"
+        ],
+        [
+          "Ten en cuenta",
+          "Sin licencia española se paga un seguro de 3 € al día"
+        ]
+      ],
+      "web": "https://www.golf-alcanada.com/es/"
+    },
+    {
+      "grupo": "Cuatro noches en Mallorca",
+      "id": "dia-4-libre",
+      "nombre": "Un día sin planes",
+      "tipo": "Etapa",
+      "zona": "Día 4 · Sábado",
+      "municipio": "Pollença",
+      "texto": "Playa, piscina y una suite de más de 8.000 € la noche: merece un día sin salir del hotel.",
+      "datos": [
+        [
+          "Dormir",
+          "Four Seasons Resort Mallorca at Formentor"
+        ]
+      ],
+      "web": "https://www.fourseasons.com/mallorca/"
+    },
+    {
+      "grupo": "Dos noches en Barcelona",
+      "id": "dia-5-jet",
+      "nombre": "En jet a Barcelona",
+      "tipo": "Etapa",
+      "zona": "Día 5 · Domingo",
+      "municipio": "Barcelona",
+      "texto": "Devuelves el coche en Palma y vuelas en un avión para vosotros solos: 45 minutos. Duermes en el ático del W, el hotel con forma de vela junto a la playa de la Barceloneta.",
+      "datos": [
+        [
+          "Dormir",
+          "Penthouse del W Barcelona, con tres dormitorios"
+        ],
+        [
+          "Vuelo",
+          "Cessna Citation CJ2, de 6 plazas"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/bcnwh-w-barcelona/overview/"
+    },
+    {
+      "grupo": "Dos noches en Barcelona",
+      "id": "dia-6-disfrutar",
+      "nombre": "Gaudí, helicóptero y Disfrutar",
+      "tipo": "Etapa",
+      "zona": "Día 6 · Lunes",
+      "municipio": "Barcelona",
+      "texto": "Entras en Casa Batlló antes que el resto del público, ves la ciudad desde el aire y te mueves en un Rolls-Royce. Por la noche, Disfrutar, número uno del mundo en The World’s 50 Best en 2024.",
+      "datos": [
+        [
+          "Cena",
+          "Menú Classic o Festival, los dos a 325 €; reserva cuatro o cinco horas"
+        ],
+        [
+          "Ten en cuenta",
+          "El helicóptero depende del tiempo que haga"
+        ]
+      ],
+      "web": "https://www.disfrutarbarcelona.com/"
+    },
+    {
+      "grupo": "Dos noches en Barcelona",
+      "id": "dia-7-vuelta",
+      "nombre": "Vuelta a casa",
+      "tipo": "Etapa",
+      "zona": "Día 7 · Martes",
+      "municipio": "Barcelona",
+      "texto": "Desayuno frente al mar y vuelo de vuelta. Si te queda tiempo antes, el Passeig de Gràcia reúne las grandes marcas.",
+      "datos": [
+        [
+          "Compras",
+          "Si vives fuera de la Unión Europea, puedes pedir la devolución del IVA"
+        ]
+      ],
+      "web": "https://www.marriott.com/en-us/hotels/bcnwh-w-barcelona/overview/"
+    }
+  ],
+  "pasos_titulo": "Cómo gastar menos sin cambiar de ruta",
+  "pasos": [
+    {
+      "titulo": "Cambia las vistas de la suite",
+      "texto": "En Formentor, la Grand Pine-View Suite, con vistas a los pinos, cuesta 4.607 € la noche. En cuatro noches ahorras 14.356 €, más del doble de lo que cuesta el jet."
+    },
+    {
+      "titulo": "Duerme en una doble",
+      "texto": "El mismo Four Seasons tenía habitaciones desde 1.840 € para mayo de 2027. En Barcelona, el Hotel Neri, en dos palacios del centro, costaba 553 €."
+    },
+    {
+      "titulo": "Vuela en línea regular",
+      "texto": "Palma y Barcelona están a 45 minutos. El jet te ahorra colas, pero son 6.200 € por un trayecto muy corto."
+    },
+    {
+      "titulo": "Elige el maridaje sencillo",
+      "texto": "En Voro hay uno de 190 € por persona en lugar de 390 €. Para dos son 400 € menos."
+    },
+    {
+      "titulo": "Alquila el coche solo un día",
+      "texto": "El Ferrari cuesta desde 1.249 € al día y pasará buena parte del viaje aparcado. Con un solo día ahorras 3.747 €."
+    }
+  ],
+  "consejos": [
+    "Empieza por Disfrutar: abre las reservas con hasta 12 meses de antelación y suele tener lista de espera.",
+    "Confirma con el Four Seasons las fechas de la temporada: cierra en invierno.",
+    "Si viajáis seis, el jet cuesta lo mismo y el ático del W tiene tres dormitorios. Pregunta al hotel el precio para más huéspedes.",
+    "Para alquilar el Ferrari, Rentlux pide más de 25 años y dos de carné. Pregunta también por la fianza y los kilómetros.",
+    "Si cancelas en Disfrutar con menos de 15 días, pagas 150 € por persona."
+  ],
+  "faq": [
+    {
+      "p": "¿Cuánto cuesta viajar con todo lujo por España?",
+      "r": "Una semana en Mallorca y Barcelona, con suites, jet privado, coches de lujo y dos cenas de tres estrellas, suma 70.812 € para dos personas en junio de 2027. Son 35.406 € por persona."
+    },
+    {
+      "p": "¿En qué se va más dinero?",
+      "r": "En dormir. Las dos suites suman 53.028 €, el 75 % del total. El jet, los coches y el helicóptero son 14.196 €, y las dos cenas, 2.470 €."
+    },
+    {
+      "p": "¿Cuánto cuesta el mismo viaje sin tanto gasto?",
+      "r": "Unos 10.700 € para dos. Es la suma de habitaciones dobles en el Four Seasons de Formentor y en el Hotel Neri con precios de mayo de 2027, los mismos restaurantes sin maridaje, el golf sin buggy, dos masajes de una hora y la entrada normal a Casa Batlló. Vuelos y coche van aparte."
+    },
+    {
+      "p": "¿Qué no está incluido en el precio?",
+      "r": "El viaje hasta Mallorca, la vuelta desde Barcelona, los desayunos y las demás comidas, la gasolina, las fianzas, las propinas, las compras y la tasa turística, si el hotel la cobra aparte."
+    },
+    {
+      "p": "¿Cuánto cuesta un jet privado de Palma a Barcelona?",
+      "r": "Unos 6.200 € por el avión completo, con seis plazas y solo ida, según la estimación de LunaJets. Un avión mayor, de ocho plazas, sube a 10.700 €."
+    },
+    {
+      "p": "¿Se puede gastar aún más?",
+      "r": "Sí. La Royal Suite de Formentor solo da precio por teléfono, y un yate con tripulación en Baleares cuesta desde unos 25.000 € a la semana, más gastos e IVA."
+    }
+  ],
+  "fuentes": [
+    {
+      "url": "https://reservations.fourseasons.com/choose-your-room?hotelCode=PMI941&checkIn=2027-06-16&checkOut=2027-06-20&adults=2&children=0",
+      "nombre": "Four Seasons Resort Mallorca at Formentor"
+    },
+    {
+      "url": "https://www.marriott.com/reservation/availabilitySearch.mi?propertyCode=BCNWH&fromDate=06/16/2027&toDate=06/17/2027&numberOfRooms=1&numberOfGuests=2&currency=EUR&isSearch=true",
+      "nombre": "W Barcelona"
+    },
+    {
+      "url": "https://www.lunajets.com/en/private-jet-charter/fly-between-palma-and-barcelona",
+      "nombre": "LunaJets"
+    },
+    {
+      "url": "https://rentlux.es/alquiler-coches-lujo-mallorca/",
+      "nombre": "Rentlux"
+    },
+    {
+      "url": "https://jancars.com/",
+      "nombre": "Jan Cars"
+    },
+    {
+      "url": "https://vororestaurant.com/menus/",
+      "nombre": "Voro"
+    },
+    {
+      "url": "https://www.disfrutarbarcelona.com/?lang=es",
+      "nombre": "Disfrutar"
+    },
+    {
+      "url": "https://www.fourseasons.com/es-es/mallorca/spa/massages/",
+      "nombre": "Four Seasons Formentor"
+    },
+    {
+      "url": "https://coptering.com/vive-lo-extraordinario/tours/",
+      "nombre": "Coptering"
+    },
+    {
+      "url": "https://www.golf-alcanada.com/es/tarifas-y-ofertas/",
+      "nombre": "Club de Golf Alcanada"
+    },
+    {
+      "url": "https://www.casabatllo.es/en/online-tickets/",
+      "nombre": "Casa Batlló"
+    },
+    {
+      "url": "https://reservations.fourseasons.com/choose-your-room?hotelCode=PMI941&checkIn=2027-05-12&checkOut=2027-05-13&adults=2&children=0",
+      "nombre": "Four Seasons Formentor, habitación doble"
+    },
+    {
+      "url": "https://be.synxis.com/?hotel=55924&chain=8565&arrive=2027-05-12&depart=2027-05-13&rooms=1&adult=2&child=0&currency=EUR&locale=es-ES",
+      "nombre": "Hotel Neri, habitación doble"
+    },
+    {
+      "url": "https://illessostenibles.travel/en/its-calculator",
+      "nombre": "Govern de les Illes Balears, tasa turística"
+    },
+    {
+      "url": "https://atc.gencat.cat/ca/tributs/ieet/quota-tributaria/",
+      "nombre": "Agència Tributària de Catalunya, tasa turística"
+    }
+  ],
+  "relacionados": {
+    "rankings": [
+      "hoteles-de-lujo",
+      "restaurantes",
+      "golf",
+      "spas"
+    ],
+    "guias": [
+      "suites-mas-caras",
+      "helicopteros-y-jets",
+      "coches-de-lujo-y-circuitos",
+      "tasa-turistica-hoteles-lujo",
+      "amarres-y-yates"
+    ],
+    "fichas": [
+      "hoteles-de-lujo/four-seasons-formentor",
+      "restaurantes/voro",
+      "restaurantes/disfrutar",
+      "golf/club-de-golf-alcanada"
+    ],
+    "destinos": [
+      "mallorca",
+      "barcelona"
+    ]
+  },
+  "publicar": true,
+  "actualizado": "2026-12-29",
+  "publicado": "2026-12-29"
+}

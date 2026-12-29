@@ -132,7 +132,7 @@ def _full_guias():
             if pr.get('nota'):
                 out += [pr['nota'], '']
             for r in pr['filas']:
-                out.append(f"- {r['concepto']}: {r['importe']} ({r['unidad']}; {r['temporada']}). Dato: {r['fecha_dato']}. Fuente: {r['fuente']} ({r['fuente_url']})")
+                out.append(f"- {r['concepto']}: {r['importe']} ({r['unidad']}; {r['temporada']})." + (f" Dato: {r['fecha_dato']}. Fuente: {r['fuente']} ({r['fuente_url']})" if r.get('fuente_url') else ''))
             out.append('')
         if g.get('reservas'):
             out += ['#### Condiciones de reserva por sitio', '']

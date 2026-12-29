@@ -2935,7 +2935,7 @@ def build_dest(d):
         li = ''.join(f'\n            <li><a href="{u("/eventos/" + x["id"] + "/")}">{e(x["nombre"])}</a> <span class="muted">{e(fechas_evento(x))} · {e(tr(x["lugar"]))}</span></li>' for x in evs_d[:8])
         ev_html = (f'\n    <section class="wrap prose" id="eventos">\n        <h2>{e(ui("dest.guide.events", n=name))}</h2>\n        <ul class="guia-lista">{li}\n        </ul>'
                    f'\n        <p><a href="{u("/eventos/")}">{e(ui("nav.events"))} <span aria-hidden="true">→</span></a></p>\n    </section>')
-    sections += dest_datos(d, name) + ev_html + guias_block(guias_rel(dest=d['slug'], limite=8))
+    sections += dest_datos(d, name) + ev_html + guias_block(guias_rel(dest=d['slug'], limite=20))
     mp = (f'<div class="map live" id="plan-map" role="region" aria-label="{e(ui("dest.guide.map_aria", n=name))}" '
           f'data-points="{e(json.dumps(pts, ensure_ascii=False))}"></div>') if pts else ''
     about = ''
@@ -3708,7 +3708,7 @@ def build_guia(g):
         rows = ''
         for f in filas:
             detalle = ' · '.join(x for x in (tr(f['unidad']) if f.get('unidad') else '', tr(f['temporada']) if f.get('temporada') else '') if x)
-            fuente = f'<a href="{e(f["fuente_url"])}" rel="noopener">{e(f.get("fuente") or ui("ev.source"))} <span aria-hidden="true">↗</span></a>'
+            fuente = f'<a href="{e(f["fuente_url"])}" rel="noopener">{e(f.get("fuente") or ui("ev.source"))} <span aria-hidden="true">↗</span></a>' if f.get('fuente_url') else ''
             if f.get('fecha_dato'):
                 fuente += f'<span class="muted">{e(tr(f["fecha_dato"]))}</span>'
             rows += (f'\n                <tr><th scope="row">{e(tr(f["concepto"]))}</th><td class="guia-imp">{e(f["importe"])}</td>'
@@ -3796,6 +3796,10 @@ def build_guia(g):
     for ref in rel.get('fichas', []):
         if ref in ITEMS:
             links.append((item_url(ref), ITEMS[ref]['nombre']))
+    for sl in rel.get('guias', []):
+        x = load(f'guias/{sl}.json')
+        if x.get('publicar'):
+            links.append((u(f'/guias/{sl}/'), tr(x['titulo'])))
     rel_html = ''
     if links:
         btns = ''.join(f'<a class="ev-btn" href="{h}">{e(n)} <span aria-hidden="true">→</span></a>' for h, n in links)
