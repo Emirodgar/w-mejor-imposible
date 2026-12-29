@@ -679,23 +679,23 @@
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/madrid/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/barcelona/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/costa-del-sol/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/mallorca/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/ibiza/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/girona/</loc>
@@ -707,7 +707,7 @@
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/valencia/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/jerez-cadiz/</loc>
@@ -752,6 +752,10 @@
   <url>
     <loc>https://mejorimposible.es/guias/amarres-y-yates/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/guias/beach-clubs/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/guias/bodegas-visitas-y-catas/</loc>
@@ -950,6 +954,22 @@
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
+    <loc>https://mejorimposible.es/destinos/madrid/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/destinos/barcelona/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/destinos/costa-del-sol/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/destinos/mallorca/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://mejorimposible.es/listas/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
@@ -1020,25 +1040,5 @@
   <url>
     <loc>https://mejorimposible.es/observatorio/indice-mejor-imposible/</loc>
     <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/madrid/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/barcelona/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/costa-del-sol/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/mallorca/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/beach-clubs/</loc>
-    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
