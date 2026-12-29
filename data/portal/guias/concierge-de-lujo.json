@@ -1,0 +1,643 @@
+{
+  "slug": "concierge-de-lujo",
+  "solo_es": true,
+  "titulo": "Concierge de lujo en España: servicios y precios",
+  "resumen": "Un concierge de lujo cuesta en España desde 100 € por conseguir una mesa, 250 € al día en Ibiza o 450 € al mes con cuota. Los servicios completos pasan de 6.000 € mensuales. También los hay gratis, en tu hotel, con algunas tarjetas o en el puerto. Estos son los que publican lo que cobran.",
+  "precios": {
+    "nota": "Es lo que cobra el concierge por su trabajo. El restaurante, el barco, el chófer o el hotel se pagan aparte. Cuando la web no aclara si el IVA está incluido, no lo indicamos: pregúntalo antes de aceptar.",
+    "filas": [
+      {
+        "concepto": "Sauvage Experience · Plan Gold",
+        "importe": "Desde 450 €",
+        "unidad": "al mes, más IVA",
+        "temporada": "De lunes a viernes, de 10 a 18 h; sin permanencia",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://www.sauvageexperience.com/concierge",
+        "fuente": "Sauvage Experience"
+      },
+      {
+        "concepto": "Sauvage Experience · Plan Platinum",
+        "importe": "Desde 950 €",
+        "unidad": "al mes, más IVA",
+        "temporada": "24 horas, todos los días; sin permanencia",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://www.sauvageexperience.com/concierge",
+        "fuente": "Sauvage Experience"
+      },
+      {
+        "concepto": "Vivofácil Essence",
+        "importe": "605 €",
+        "unidad": "al mes, IVA incluido",
+        "temporada": "6.050 € si pagas el año entero",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://vivofacilessence.com/precios",
+        "fuente": "Vivofácil Essence"
+      },
+      {
+        "concepto": "BBS Management · cuota mensual, Baleares",
+        "importe": "2.800 €",
+        "unidad": "al mes, más IVA",
+        "temporada": "Hasta 15 horas de coordinación y reservas ilimitadas",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://bbs-mgmt.com/mallorca/concierge/",
+        "fuente": "BBS Management"
+      },
+      {
+        "concepto": "BBS Management · servicio completo, Baleares",
+        "importe": "6.500 €",
+        "unidad": "al mes, más IVA",
+        "temporada": "Contrato anual",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://bbs-mgmt.com/mallorca/concierge/",
+        "fuente": "BBS Management"
+      },
+      {
+        "concepto": "DM Concierge · cuota básica",
+        "importe": "25.000 €",
+        "unidad": "al año",
+        "temporada": "Solo con solicitud previa; un mes de prueba, 3.500 €",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://dmconcierge.eu/",
+        "fuente": "DM Concierge"
+      },
+      {
+        "concepto": "Loux Ibiza",
+        "importe": "250 €",
+        "unidad": "al día",
+        "temporada": "Itinerario, reservas y ayuda por WhatsApp a cualquier hora",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://www.louxibiza.com/concierge-service",
+        "fuente": "Loux Ibiza"
+      },
+      {
+        "concepto": "Privé Club · concierge personal, Ibiza y Barcelona",
+        "importe": "425 €",
+        "unidad": "al día, IVA incluido",
+        "temporada": "Gestiones ilimitadas",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://priveclub2026.com/servicios/",
+        "fuente": "Privé Club"
+      },
+      {
+        "concepto": "Cloud9 · concierge a distancia, Ibiza",
+        "importe": "600 €",
+        "unidad": "por noche",
+        "temporada": "Por WhatsApp o teléfono",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://cloud9concierge.co/destination/ibiza",
+        "fuente": "Cloud9 Concierge"
+      },
+      {
+        "concepto": "Cloud9 · concierge en persona, Ibiza",
+        "importe": "1.000 €",
+        "unidad": "por noche",
+        "temporada": "Te acompaña durante la estancia",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://cloud9concierge.co/destination/ibiza",
+        "fuente": "Cloud9 Concierge"
+      },
+      {
+        "concepto": "BBS Management · viaje corto, Baleares",
+        "importe": "1.800 €",
+        "unidad": "por viaje, más IVA",
+        "temporada": "De 3 a 6 noches",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://bbs-mgmt.com/mallorca/concierge/",
+        "fuente": "BBS Management"
+      },
+      {
+        "concepto": "BBS Management · viaje largo, Baleares",
+        "importe": "3.200 €",
+        "unidad": "por viaje, más IVA",
+        "temporada": "De 7 a 14 noches",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://bbs-mgmt.com/mallorca/concierge/",
+        "fuente": "BBS Management"
+      },
+      {
+        "concepto": "Americans on Ibiza · mesa en restaurante",
+        "importe": "100 €",
+        "unidad": "por reserva",
+        "temporada": "Mismo precio aunque el local figure completo",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://www.americansonibiza.com/services/restaurants/",
+        "fuente": "Americans on Ibiza"
+      },
+      {
+        "concepto": "Privé Club · mesa en restaurante",
+        "importe": "180 €",
+        "unidad": "por reserva, IVA incluido",
+        "temporada": "Si no consiguen la mesa, no cobran",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://priveclub2026.com/servicios/",
+        "fuente": "Privé Club"
+      },
+      {
+        "concepto": "Faith Ibiza · reserva suelta",
+        "importe": "150 €",
+        "unidad": "por reserva, más IVA",
+        "temporada": "500 € más IVA si el sitio está completo",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://faithibiza.com/t-c/",
+        "fuente": "Faith Ibiza"
+      },
+      {
+        "concepto": "Meet & Assist de Aena · llegada",
+        "importe": "149,45 €",
+        "unidad": "una persona",
+        "temporada": "Precio en Ibiza y Barcelona",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://serviciosvip.aena.es/vip/es/aeropuertos/ibiza/servicios-asistencia-pasajeros/meet-and-assist",
+        "fuente": "Aena"
+      },
+      {
+        "concepto": "Meet & Assist de Aena · salida o conexión",
+        "importe": "249,30 €",
+        "unidad": "una persona",
+        "temporada": "Precio en Ibiza y Barcelona",
+        "fecha_dato": "consultado el 30-12-2026",
+        "fuente_url": "https://serviciosvip.aena.es/vip/es/aeropuertos/ibiza/servicios-asistencia-pasajeros/meet-and-assist",
+        "fuente": "Aena"
+      }
+    ]
+  },
+  "lugares_titulo": "Quién ofrece concierge y cómo cobra",
+  "lugares_intro": "Solo aparecen servicios que explican en público cuánto cobran o que son gratis. Muchas otras firmas dan el precio solo a quien lo pide. Nadie paga por aparecer.",
+  "lugares": [
+    {
+      "grupo": "Con cuota mensual o anual",
+      "id": "sauvage-experience",
+      "nombre": "Sauvage Experience",
+      "tipo": "Concierge",
+      "zona": "Madrid, Marbella, Ibiza y Barcelona",
+      "municipio": "Madrid, Marbella, Ibiza y Barcelona",
+      "texto": "Pensado para quien tiene una segunda residencia en España. El Plan Gold cubre el horario de oficina y el Platinum, cualquier hora del año. Los dos incluyen asistencia en casa y personal.",
+      "datos": [
+        [
+          "Precio",
+          "Desde 450 € o 950 € al mes, más IVA"
+        ],
+        [
+          "Permanencia",
+          "No tiene"
+        ],
+        [
+          "Para",
+          "Segundas residencias y empresas"
+        ]
+      ],
+      "web": "https://www.sauvageexperience.com/concierge"
+    },
+    {
+      "grupo": "Con cuota mensual o anual",
+      "id": "vivofacil-essence",
+      "nombre": "Vivofácil Essence",
+      "tipo": "Concierge",
+      "zona": "Toda España",
+      "municipio": "Toda España",
+      "texto": "Mezcla el concierge de viajes con la ayuda en casa: salas VIP, chófer sin coche, preparación de la segunda vivienda, médico o fisioterapeuta a domicilio. Atiende también al cónyuge, padres, suegros e hijos menores de 30 años.",
+      "datos": [
+        [
+          "Precio",
+          "605 € al mes o 6.050 € al año"
+        ],
+        [
+          "Incluye",
+          "30 horas de servicios presenciales"
+        ],
+        [
+          "Horario",
+          "24 horas, todos los días"
+        ]
+      ],
+      "web": "https://vivofacilessence.com/precios"
+    },
+    {
+      "grupo": "Con cuota mensual o anual",
+      "id": "bbs-management",
+      "nombre": "BBS Management",
+      "tipo": "Concierge",
+      "zona": "Baleares",
+      "municipio": "Baleares",
+      "texto": "Un gestor con nombre y apellidos para Mallorca, Ibiza, Menorca y Formentera. Dice no cobrar comisión a los proveedores: pasa cada factura a su coste. También se contrata para un solo viaje.",
+      "datos": [
+        [
+          "Cuota",
+          "De 2.800 a 6.500 € al mes, más IVA"
+        ],
+        [
+          "Un viaje",
+          "1.800 € hasta 6 noches; 3.200 € de 7 a 14, más IVA"
+        ],
+        [
+          "Urgencias",
+          "24 horas, todos los días"
+        ]
+      ],
+      "web": "https://bbs-mgmt.com/mallorca/concierge/"
+    },
+    {
+      "grupo": "Con cuota mensual o anual",
+      "id": "dm-concierge",
+      "nombre": "DM Concierge",
+      "tipo": "Concierge",
+      "zona": "Ibiza y Europa",
+      "municipio": "Ibiza y Europa",
+      "texto": "Un servicio europeo con Ibiza entre sus seis destinos principales, junto a París, Mónaco o Londres. Para quien viaja todo el año y quiere un solo interlocutor.",
+      "datos": [
+        [
+          "Precio",
+          "25.000 o 50.000 € al año"
+        ],
+        [
+          "Prueba",
+          "Un mes por 3.500 €, que se descuenta de la cuota"
+        ],
+        [
+          "Acceso",
+          "Con solicitud previa"
+        ]
+      ],
+      "web": "https://dmconcierge.eu/"
+    },
+    {
+      "grupo": "Por día o por viaje",
+      "id": "loux-ibiza",
+      "nombre": "Loux Ibiza",
+      "tipo": "Concierge",
+      "zona": "Ibiza",
+      "municipio": "Ibiza",
+      "texto": "Una tarifa diaria que incluye preparar el itinerario, hacer las reservas y cambiar los planes sobre la marcha. También alquila villas y barcos.",
+      "datos": [
+        [
+          "Precio",
+          "250 € al día"
+        ],
+        [
+          "Cómo se paga",
+          "Con un depósito al aceptar la propuesta"
+        ],
+        [
+          "Horario",
+          "WhatsApp, 24 horas"
+        ]
+      ],
+      "web": "https://www.louxibiza.com/concierge-service"
+    },
+    {
+      "grupo": "Por día o por viaje",
+      "id": "prive-club",
+      "nombre": "Privé Club",
+      "tipo": "Concierge",
+      "zona": "Ibiza y Barcelona",
+      "municipio": "Ibiza y Barcelona",
+      "texto": "Funciona con tarifa cerrada, por día o por gestión. Lo que contrates a terceros, como el restaurante, el barco o el chef, se paga aparte.",
+      "datos": [
+        [
+          "Concierge personal",
+          "425 € al día"
+        ],
+        [
+          "Una mesa",
+          "180 €; sin mesa no hay cargo"
+        ],
+        [
+          "Alojamiento",
+          "Desde 180 €; un 8 % si pasa de 2.250 €"
+        ],
+        [
+          "Ten en cuenta",
+          "Su web no indica la razón social: pídela, junto con la factura"
+        ]
+      ],
+      "web": "https://priveclub2026.com/servicios/"
+    },
+    {
+      "grupo": "Por día o por viaje",
+      "id": "cloud9-concierge",
+      "nombre": "Cloud9 Concierge",
+      "tipo": "Concierge",
+      "zona": "Ibiza",
+      "municipio": "Ibiza",
+      "texto": "Trabaja en Ibiza y Mykonos, con teléfono de contacto en Grecia. Puedes elegir un concierge a distancia o una persona que te acompañe en la isla.",
+      "datos": [
+        [
+          "A distancia",
+          "600 € por noche"
+        ],
+        [
+          "En persona",
+          "1.000 € por noche"
+        ],
+        [
+          "Itinerario de tres días",
+          "800 €"
+        ]
+      ],
+      "web": "https://cloud9concierge.co/destination/ibiza"
+    },
+    {
+      "grupo": "Por reserva",
+      "id": "americans-on-ibiza",
+      "nombre": "Americans on Ibiza",
+      "tipo": "Concierge",
+      "zona": "Ibiza",
+      "municipio": "Ibiza",
+      "texto": "Pensado para viajeros de Estados Unidos: atiende en inglés y por WhatsApp. Consigue mesa en sitios como Zuma, Blue Marlin o Beso Beach.",
+      "datos": [
+        [
+          "Una mesa",
+          "100 €, sea cual sea el restaurante"
+        ],
+        [
+          "Traslados",
+          "Desde 90 € por trayecto"
+        ],
+        [
+          "Cómo se paga",
+          "Por adelantado; la cuenta del restaurante va aparte"
+        ]
+      ],
+      "web": "https://www.americansonibiza.com/services/restaurants/"
+    },
+    {
+      "grupo": "Por reserva",
+      "id": "faith-ibiza",
+      "nombre": "Faith Ibiza",
+      "tipo": "Concierge",
+      "zona": "Ibiza",
+      "municipio": "Ibiza",
+      "texto": "Del grupo de O Beach. Es una empresa británica que hace de intermediaria y publica sus tarifas en las condiciones de contratación.",
+      "datos": [
+        [
+          "Una reserva",
+          "150 € más IVA"
+        ],
+        [
+          "Si está completo",
+          "500 € más IVA"
+        ],
+        [
+          "Reservas ilimitadas",
+          "Desde 1.000 € más IVA"
+        ]
+      ],
+      "web": "https://faithibiza.com/t-c/"
+    },
+    {
+      "grupo": "Sin pagar al concierge",
+      "id": "balearic-experience",
+      "nombre": "Balearic Experience",
+      "tipo": "Concierge",
+      "zona": "Mallorca",
+      "municipio": "Mallorca",
+      "texto": "No cobra cuota: gana un margen que pacta con los proveedores. Coordina villa, yate, helicóptero, chófer y chef en una sola propuesta.",
+      "datos": [
+        [
+          "Concierge",
+          "Sin cuota aparte"
+        ],
+        [
+          "Un día privado",
+          "Desde 550 € más IVA"
+        ],
+        [
+          "Una semana completa",
+          "De 15.000 a 60.000 €"
+        ]
+      ],
+      "web": "https://www.balearicexperience.com/concierge"
+    },
+    {
+      "grupo": "Sin pagar al concierge",
+      "id": "marina-ibiza",
+      "nombre": "Marina Ibiza",
+      "tipo": "Concierge",
+      "zona": "Ibiza",
+      "municipio": "Ibiza",
+      "texto": "El puerto pone un concierge gratuito a disposición de sus clientes: mesas VIP, coche con conductor, lavandería o un DJ para una fiesta a bordo.",
+      "datos": [
+        [
+          "Precio",
+          "Gratis para clientes del puerto"
+        ]
+      ],
+      "web": "https://illesbalears.travel/en/ibiza/rest-your-mind-with-marina-ibizas-concierge-service"
+    },
+    {
+      "grupo": "Sin pagar al concierge",
+      "id": "bbva-visa-infinite",
+      "nombre": "Visa Infinite de BBVA",
+      "tipo": "Concierge",
+      "zona": "Toda España",
+      "municipio": "Toda España",
+      "texto": "La tarjeta para grandes patrimonios incluye un concierge a cualquier hora y no tiene comisión de emisión ni de mantenimiento.",
+      "datos": [
+        [
+          "Precio",
+          "Sin cuota anual"
+        ],
+        [
+          "Acceso",
+          "A través del banquero privado"
+        ],
+        [
+          "También incluye",
+          "Salas VIP para ti y un acompañante"
+        ]
+      ],
+      "web": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-infinite-patrimonios.html"
+    },
+    {
+      "grupo": "Sin pagar al concierge",
+      "id": "race-unlimited",
+      "nombre": "RACE Unlimited",
+      "tipo": "Concierge",
+      "zona": "Toda España",
+      "municipio": "Toda España",
+      "texto": "La opción sencilla: reservan restaurante, buscan entradas o piden un taxi. No es un servicio de lujo, pero está incluido en la cuota del club.",
+      "datos": [
+        [
+          "Precio",
+          "Incluido con RACE Unlimited, desde 20,90 € al mes"
+        ],
+        [
+          "Dónde",
+          "Solo en España"
+        ]
+      ],
+      "web": "https://www.race.es/servicio-de-concierge"
+    },
+    {
+      "grupo": "En el aeropuerto",
+      "id": "aena-meet-and-assist",
+      "nombre": "Meet & Assist de Aena",
+      "tipo": "Concierge",
+      "zona": "Ibiza, Barcelona y otros aeropuertos",
+      "municipio": "Ibiza, Barcelona y otros aeropuertos",
+      "texto": "Una persona te espera, te acompaña por el aeropuerto y está contigo hasta tres horas. Es el servicio oficial, sin intermediarios.",
+      "datos": [
+        [
+          "Llegada",
+          "149,45 € una persona; unos 183 € dos"
+        ],
+        [
+          "Salida o conexión",
+          "249,30 € una persona; unos 306 € dos"
+        ],
+        [
+          "Antelación",
+          "72 horas como mínimo"
+        ],
+        [
+          "Niños",
+          "Gratis hasta 5 años, acompañados"
+        ]
+      ],
+      "web": "https://serviciosvip.aena.es/vip/es/aeropuertos/ibiza/servicios-asistencia-pasajeros/meet-and-assist"
+    }
+  ],
+  "pasos_titulo": "Cómo elegir concierge",
+  "pasos": [
+    {
+      "titulo": "Pregunta antes en tu hotel",
+      "texto": "En un cinco estrellas, el conserje reserva mesas, entradas y traslados para los huéspedes. Escríbele en cuanto tengas la reserva, sin esperar a llegar."
+    },
+    {
+      "titulo": "Cuenta cuántas gestiones necesitas",
+      "texto": "Para una o dos mesas sale mejor pagar por reserva. En Privé Club, a partir de la tercera del mismo día ya compensa la tarifa diaria."
+    },
+    {
+      "titulo": "Aclara cómo gana dinero",
+      "texto": "Algunos cobran una tarifa y otros, un margen de los proveedores. Los dos modelos son válidos, pero con el segundo conviene comparar el precio final del barco o la villa."
+    },
+    {
+      "titulo": "Pide el presupuesto por escrito",
+      "texto": "Debe separar la tarifa del concierge, los servicios de terceros y el IVA. Pide también el nombre de la empresa y qué pasa si cancelas."
+    },
+    {
+      "titulo": "Paga con tarjeta",
+      "texto": "Evita adelantar grandes cantidades por transferencia a alguien con quien no has trabajado nunca."
+    }
+  ],
+  "consejos": [
+    "Para una sola cena difícil: Americans on Ibiza, por 100 €, o Privé Club, por 180 €, que no cobra si no hay mesa.",
+    "Para una semana en Ibiza sin organizar nada: Loux, 1.750 € por siete días.",
+    "Para una segunda residencia: Sauvage Experience o Vivofácil Essence.",
+    "Para un viaje en familia por Baleares: BBS Management, 3.872 € con IVA de 7 a 14 noches.",
+    "Para salir del aeropuerto sin complicaciones: Meet & Assist de Aena."
+  ],
+  "faq": [
+    {
+      "p": "¿Cuánto cuesta un concierge de lujo en España?",
+      "r": "Por una reserva, de 100 a 180 €. Por día, de 250 a 1.000 €. Con cuota mensual, desde 450 € más IVA, y los servicios completos llegan a 6.500 € al mes o más."
+    },
+    {
+      "p": "¿Qué hace un concierge personal?",
+      "r": "Reserva restaurantes, clubes y entradas, organiza traslados, barcos y chefs, y resuelve los cambios durante el viaje. Algunos se ocupan también de tu casa: limpieza, compra, reparaciones o médico a domicilio."
+    },
+    {
+      "p": "¿El concierge puede conseguir mesa en un restaurante completo?",
+      "r": "A veces, pero nadie puede garantizarlo. Privé Club no cobra si no lo consigue. Americans on Ibiza pide el pago por adelantado, así que pregunta antes si te lo devuelven."
+    },
+    {
+      "p": "¿Hay concierge gratis?",
+      "r": "Sí. El de tu hotel, el de Marina Ibiza para sus clientes y el de algunas tarjetas, como la Visa Infinite de BBVA para grandes patrimonios. Balearic Experience tampoco cobra cuota, porque gana un margen de los proveedores."
+    },
+    {
+      "p": "¿La tarjeta Platinum de American Express incluye concierge?",
+      "r": "La página de la tarjeta en España, que cuesta 65 € al mes, no lo menciona entre sus ventajas. Confírmalo con American Express antes de pedirla por ese motivo."
+    },
+    {
+      "p": "¿Qué se paga aparte?",
+      "r": "Casi todo lo que contratas a través de él: la cuenta del restaurante, el barco, la villa, el coche o el chef. La tarifa cubre solo la gestión."
+    }
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.sauvageexperience.com/concierge",
+      "nombre": "Sauvage Experience"
+    },
+    {
+      "url": "https://vivofacilessence.com/precios",
+      "nombre": "Vivofácil Essence"
+    },
+    {
+      "url": "https://bbs-mgmt.com/mallorca/concierge/",
+      "nombre": "BBS Management"
+    },
+    {
+      "url": "https://dmconcierge.eu/",
+      "nombre": "DM Concierge"
+    },
+    {
+      "url": "https://www.louxibiza.com/concierge-service",
+      "nombre": "Loux Ibiza"
+    },
+    {
+      "url": "https://priveclub2026.com/servicios/",
+      "nombre": "Privé Club"
+    },
+    {
+      "url": "https://cloud9concierge.co/destination/ibiza",
+      "nombre": "Cloud9 Concierge"
+    },
+    {
+      "url": "https://www.americansonibiza.com/services/restaurants/",
+      "nombre": "Americans on Ibiza"
+    },
+    {
+      "url": "https://faithibiza.com/t-c/",
+      "nombre": "Faith Ibiza, condiciones"
+    },
+    {
+      "url": "https://www.balearicexperience.com/concierge",
+      "nombre": "Balearic Experience"
+    },
+    {
+      "url": "https://illesbalears.travel/en/ibiza/rest-your-mind-with-marina-ibizas-concierge-service",
+      "nombre": "Turismo de las Illes Balears, Marina Ibiza"
+    },
+    {
+      "url": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-infinite-patrimonios.html",
+      "nombre": "BBVA, Visa Infinite"
+    },
+    {
+      "url": "https://www.race.es/servicio-de-concierge",
+      "nombre": "RACE"
+    },
+    {
+      "url": "https://serviciosvip.aena.es/vip/es/aeropuertos/ibiza/servicios-asistencia-pasajeros/meet-and-assist",
+      "nombre": "Aena, Meet & Assist"
+    },
+    {
+      "url": "https://www.aena.es/doc/detalleprensa/260801-guia-tarifas-aena-agosto-2026.pdf",
+      "nombre": "Aena, guía de tarifas 2026"
+    },
+    {
+      "url": "https://www.americanexpress.com/es-es/tarjetas/tarjetas-de-cargo/tarjeta-platinum/",
+      "nombre": "American Express, tarjeta Platinum"
+    }
+  ],
+  "relacionados": {
+    "rankings": [],
+    "guias": [
+      "viajar-con-todo-lujo",
+      "chef-privado",
+      "beach-clubs",
+      "villas-de-lujo-alquiler",
+      "helicopteros-y-jets",
+      "clubes-privados"
+    ],
+    "destinos": [
+      "ibiza",
+      "mallorca",
+      "barcelona",
+      "madrid",
+      "costa-del-sol"
+    ]
+  },
+  "publicar": true,
+  "actualizado": "2026-12-30",
+  "publicado": "2026-12-30"
+}
