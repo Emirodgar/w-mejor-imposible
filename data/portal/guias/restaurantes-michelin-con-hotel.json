@@ -1,0 +1,1542 @@
+{
+  "slug": "restaurantes-michelin-con-hotel",
+  "solo_es": true,
+  "titulo": "Restaurantes con estrella Michelin y hotel en España",
+  "resumen": "En 81 restaurantes con estrella Michelin puedes cenar y dormir en el mismo sitio. Cinco tienen tres estrellas: ABaC y Lasarte, en Barcelona; Akelarre, en San Sebastián; Atrio, en Cáceres, y Voro, en Mallorca. Una noche con menú sale desde 200,99 € por persona en Els Casals, en Sagàs.",
+  "precios": {
+    "nota": "Son las escapadas con cena que publican precio en su web. En los demás, la mesa y la habitación se pagan por separado. Comprueba si las bebidas están incluidas.",
+    "filas": [
+      {
+        "concepto": "Oba- · Pack Noche",
+        "importe": "215 €",
+        "unidad": "por persona: cena Cuaderno Medio, noche y desayuno",
+        "temporada": "Sin fecha límite publicada",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://obarestaurante.es/escapada-gastronomica",
+        "fuente": "Oba-, escapada gastronómica"
+      },
+      {
+        "concepto": "Els Casals · noche y Petit Menú",
+        "importe": "200,99 €",
+        "unidad": "por persona; 242,99 € con vinos",
+        "temporada": "Sin fecha límite publicada",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://elscasals.cat/",
+        "fuente": "Els Casals"
+      },
+      {
+        "concepto": "Els Casals · noche y menú La Terra",
+        "importe": "230,99 €",
+        "unidad": "por persona; 293,99 € con vinos",
+        "temporada": "Sin fecha límite publicada",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://elscasals.cat/",
+        "fuente": "Els Casals"
+      },
+      {
+        "concepto": "El Batán · media pensión gourmet",
+        "importe": "desde 465 €",
+        "unidad": "para dos: noche, comida o cena en El Batán y desayuno",
+        "temporada": "Tarifa 2027",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://www.elbatan.es/hotel/",
+        "fuente": "Hospedería El Batán, tarifas"
+      },
+      {
+        "concepto": "Echaurren · Escapada El Portal",
+        "importe": "590 – 820 €",
+        "unidad": "para dos: noche, desayuno y menú degustación en El Portal",
+        "temporada": "Bono válido un año",
+        "fecha_dato": "consultada el 28-12-2026",
+        "fuente_url": "https://echaurren.com/producto/experiencia-escapada-el-portal-de-echaurren/",
+        "fuente": "Echaurren"
+      }
+    ]
+  },
+  "lugares_titulo": "Los 81 restaurantes, por estrellas y zona",
+  "lugares_intro": "Las estrellas son las de la Guía Michelin España 2027. El alojamiento está en el mismo edificio, en la misma finca o a un paso. Dentro de cada grupo van por orden alfabético y nadie paga por aparecer.",
+  "lugares": [
+    {
+      "grupo": "Tres estrellas",
+      "id": "abac",
+      "nombre": "ABaC",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "La cocina de Jordi Cruz, en una casa centenaria con jardín al pie del Tibidabo. El hotel tiene spa y piscina climatizada.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "ABaC Restaurant & Hotel, 15 habitaciones"
+        ]
+      ],
+      "web": "https://www.abacbarcelona.com/en/"
+    },
+    {
+      "grupo": "Tres estrellas",
+      "id": "akelarre",
+      "nombre": "Akelarre",
+      "tipo": "Restaurant",
+      "zona": "San Sebastián",
+      "municipio": "San Sebastián",
+      "texto": "Pedro Subijana cocina frente al Cantábrico, en el monte Igueldo. El hotel comparte edificio y tiene spa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Akelarre Hotel, 22 habitaciones"
+        ],
+        [
+          "Temporada",
+          "El restaurante cierra del 20 de diciembre al 25 de febrero"
+        ]
+      ],
+      "web": "https://akelarre.net/"
+    },
+    {
+      "grupo": "Tres estrellas",
+      "id": "atrio",
+      "nombre": "Atrio",
+      "tipo": "Restaurant",
+      "zona": "Cáceres",
+      "municipio": "Cáceres",
+      "texto": "Restaurante y hotel en la plaza de San Mateo, en el casco antiguo de Cáceres, con bodega propia y obras de arte en las habitaciones.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Atrio Cáceres, 14 habitaciones"
+        ]
+      ],
+      "web": "https://atriocaceres.com/"
+    },
+    {
+      "grupo": "Tres estrellas",
+      "id": "lasarte",
+      "nombre": "Lasarte",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "El restaurante de Martín Berasategui en Barcelona, dentro de un palacete de finales del siglo XIX en el paseo de Gràcia.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Monument Hotel, 84 habitaciones"
+        ]
+      ],
+      "web": "https://www.monumenthotel.com/"
+    },
+    {
+      "grupo": "Tres estrellas",
+      "id": "voro",
+      "nombre": "Voro",
+      "tipo": "Restaurant",
+      "zona": "Canyamel, Mallorca",
+      "municipio": "Canyamel",
+      "texto": "El tres estrellas de Mallorca, en un complejo con spa y otros tres restaurantes.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Cap Vermell Grand Hotel, 142 habitaciones"
+        ]
+      ],
+      "web": "https://www.capvermellgrandhotel.com/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "alevante",
+      "nombre": "Alevante",
+      "tipo": "Restaurant",
+      "zona": "Chiclana de la Frontera, Cádiz",
+      "municipio": "Chiclana de la Frontera",
+      "texto": "La cocina del mar de Ángel León fuera de Aponiente, en un hotel de Sancti Petri.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Palacio de Sancti Petri, Gran Meliá"
+        ]
+      ],
+      "web": "https://guide.michelin.com/es/es/andalucia/chiclana-de-la-frontera_1446717/restaurante/alevante"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "aleia",
+      "nombre": "Aleia",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Menú degustación en la planta noble de un edificio modernista del paseo de Gràcia, con piscina en la terraza.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Casa Fuster"
+        ]
+      ],
+      "web": "https://www.hotelcasafuster.com/en/gastronomy/aleia-restaurant/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "amelia-by-paulo-airaudo",
+      "nombre": "Amelia by Paulo Airaudo",
+      "tipo": "Restaurant",
+      "zona": "San Sebastián",
+      "municipio": "San Sebastián",
+      "texto": "Veinte plazas y cocina abierta. Paulo Airaudo define su menú como un omakase italiano, con el mar como eje.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel María Cristina"
+        ]
+      ],
+      "web": "https://www.ameliarestaurant.com/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "deessa",
+      "nombre": "Deessa",
+      "tipo": "Restaurant",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Menú degustación en el Ritz de Madrid, junto al Museo del Prado.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Mandarin Oriental Ritz, Madrid"
+        ]
+      ],
+      "web": "https://www.mandarinoriental.com/es/madrid/hotel-ritz/dine/deessa"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "el-portal-de-echaurren",
+      "nombre": "El Portal de Echaurren",
+      "tipo": "Restaurant",
+      "zona": "Ezcaray, La Rioja",
+      "municipio": "Ezcaray",
+      "texto": "Francis Paniego cocina en la casa de su familia, un hotel centenario de Ezcaray con cuatro restaurantes.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Echaurren Relais & Châteaux"
+        ],
+        [
+          "Escapada",
+          "Noche, desayuno y menú degustación para dos, de 590 a 820 €"
+        ]
+      ],
+      "web": "https://echaurren.com/restaurante-el-portal-de-echaurren/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "el-rincon-de-juan-carlos",
+      "nombre": "El Rincón de Juan Carlos",
+      "tipo": "Restaurant",
+      "zona": "Adeje, Tenerife",
+      "municipio": "Adeje",
+      "texto": "Los hermanos Padrón, en la quinta planta de un hotel de La Caleta de Adeje.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Royal Hideaway Corales Beach"
+        ],
+        [
+          "Temporada",
+          "Cierra sábados y domingos"
+        ]
+      ],
+      "web": "https://elrincondejuancarlos.com/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "enoteca-paco-perez",
+      "nombre": "Enoteca Paco Pérez",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "La cocina de Paco Pérez en Barcelona, en el hotel de la Vila Olímpica.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Arts Barcelona"
+        ],
+        [
+          "Temporada",
+          "Cerrado temporalmente por la reforma del hotel, prevista hasta mayo de 2027"
+        ]
+      ],
+      "web": "https://www.enotecapacoperez.com/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "la-boscana",
+      "nombre": "La Boscana",
+      "tipo": "Restaurant",
+      "zona": "Bellvís, Lleida",
+      "municipio": "Bellvís",
+      "texto": "Joel Castañé cocina el paisaje de Lleida en una finca con huerto y frutales.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Palau Masia, en la misma finca, 5 habitaciones"
+        ],
+        [
+          "Temporada",
+          "Cerrado hasta el 31 de marzo"
+        ]
+      ],
+      "web": "https://laboscana.net/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "les-cols",
+      "nombre": "Les Cols",
+      "tipo": "Restaurant",
+      "zona": "Olot, Girona",
+      "municipio": "Olot",
+      "texto": "Fina Puigdevall, en una masía de Olot con huerto propio. Se duerme en pabellones, con el desayuno servido allí mismo.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Les Cols Pavellons"
+        ]
+      ],
+      "web": "https://www.lescols.com/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "m-b",
+      "nombre": "M.B",
+      "tipo": "Restaurant",
+      "zona": "Guía de Isora, Tenerife",
+      "municipio": "Guía de Isora",
+      "texto": "Erlantz Gorostiza lleva la cocina de Martín Berasategui en un resort con spa del sur de Tenerife.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "The Ritz-Carlton Tenerife, Abama"
+        ],
+        [
+          "Temporada",
+          "Solo cenas, de miércoles a sábado"
+        ]
+      ],
+      "web": "https://www.ritzcarlton.com/es/hotels/tfsrz-the-ritz-carlton-abama/dining/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "miramar",
+      "nombre": "Miramar",
+      "tipo": "Restaurant",
+      "zona": "Llançà, Girona",
+      "municipio": "Llançà",
+      "texto": "Paco Pérez, en el paseo marítimo de Llançà. Las suites están en el piso de arriba, frente al mar.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Miramar Suites, 5 suites"
+        ]
+      ],
+      "web": "https://www.restaurantmiramar.com/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "pepe-vieira",
+      "nombre": "Pepe Vieira",
+      "tipo": "Restaurant",
+      "zona": "Raxó, Pontevedra",
+      "municipio": "Poio",
+      "texto": "Cocina gallega de vanguardia sobre las Rías Baixas, con hotel propio.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Pepe Vieira Hotel"
+        ]
+      ],
+      "web": "https://pepevieira.com/"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "smoked-room",
+      "nombre": "Smoked Room",
+      "tipo": "Restaurant",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Un comedor pequeño dedicado al fuego y al humo, en el paseo de la Castellana, con entrada independiente.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hyatt Regency Hesperia Madrid"
+        ]
+      ],
+      "web": "https://guide.michelin.com/es/es/comunidad-de-madrid/madrid/restaurante/smoked-room"
+    },
+    {
+      "grupo": "Dos estrellas",
+      "id": "villa-retiro",
+      "nombre": "Villa Retiro",
+      "tipo": "Restaurant",
+      "zona": "Xerta, Tarragona",
+      "municipio": "Xerta",
+      "texto": "Fran López, en un hotel de cinco estrellas de 1890 con jardines y piscina, en las Terres de l'Ebre.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Villa Retiro, 19 habitaciones"
+        ],
+        [
+          "Escapada",
+          "Publica una noche con menú y desayuno; pregunta el precio"
+        ]
+      ],
+      "web": "https://hotelvillaretiro.com/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "as-garzas",
+      "nombre": "As Garzas",
+      "tipo": "Restaurant",
+      "zona": "Malpica de Bergantiños, A Coruña",
+      "municipio": "Malpica de Bergantiños",
+      "texto": "Cocina marinera frente al mar, en la Costa da Morte. Las habitaciones están en la parte alta de la casa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "4 habitaciones propias"
+        ]
+      ],
+      "web": "https://www.asgarzas.com/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "ayalga-villa-rosario",
+      "nombre": "Ayalga Villa Rosario",
+      "tipo": "Restaurant",
+      "zona": "Ribadesella, Asturias",
+      "municipio": "Ribadesella",
+      "texto": "Cocina asturiana marinera junto a la playa de Santa Marina.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Villa Rosario"
+        ]
+      ],
+      "web": "https://www.ayalgavillarosario.com/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "canfranc-express",
+      "nombre": "Canfranc Express",
+      "tipo": "Restaurant",
+      "zona": "Canfranc, Huesca",
+      "municipio": "Canfranc",
+      "texto": "Eduardo Salanova sirve cocina aragonesa en un antiguo vagón, en la estación internacional convertida en hotel.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Canfranc Estación, a Royal Hideaway Hotel"
+        ],
+        [
+          "Temporada",
+          "Solo comidas, de miércoles a sábado; desde 12 años"
+        ]
+      ],
+      "web": "https://www.barcelo.com/es-es/canfranc-estacion-a-royal-hideaway-hotel/gastronomia/canfranc-express/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "casa-arcas",
+      "nombre": "Casa Arcas",
+      "tipo": "Restaurant",
+      "zona": "Villanova, Huesca",
+      "municipio": "Villanova",
+      "texto": "Un pequeño hotel de montaña en el valle de Benasque.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Casa Arcas, 12 habitaciones"
+        ],
+        [
+          "Ten en cuenta",
+          "Reservar habitación no garantiza mesa"
+        ]
+      ],
+      "web": "https://hotelvalledebenasque.com/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "casa-ruben",
+      "nombre": "Casa Rubén",
+      "tipo": "Restaurant",
+      "zona": "Tella, Huesca",
+      "municipio": "Tella-Sin",
+      "texto": "Rubén Coronas actualiza la cocina tradicional cerca de Ordesa. Para dormir hay apartamentos.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Apartamentos Casa Rubén"
+        ],
+        [
+          "Temporada",
+          "Solo comidas; de marzo a octubre, de jueves a lunes"
+        ]
+      ],
+      "web": "https://restauranteordesa.es"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "el-choko-de-remigio",
+      "nombre": "El Choko de Remigio",
+      "tipo": "Restaurant",
+      "zona": "Tudela, Navarra",
+      "municipio": "Tudela",
+      "texto": "Menú de temporada con la huerta como base, en la plaza de los Fueros de Tudela.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Remigio"
+        ]
+      ],
+      "web": "https://hotelremigio.com/el-choko-de-remigio/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "hospederia-el-batan",
+      "nombre": "Hospedería El Batán",
+      "tipo": "Restaurant",
+      "zona": "Tramacastilla, Teruel",
+      "municipio": "Tramacastilla",
+      "texto": "María José Meda cocina su territorio en un hotel rural de la sierra de Albarracín, junto al Guadalaviar.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hospedería El Batán"
+        ],
+        [
+          "Escapada",
+          "Noche, cena o comida gourmet y desayuno para dos, desde 465 € en 2027"
+        ]
+      ],
+      "web": "https://www.elbatan.es/restaurantes/restaurante-el-batan/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "itzuli",
+      "nombre": "Itzuli",
+      "tipo": "Restaurant",
+      "zona": "San Sebastián",
+      "municipio": "Donostia-San Sebastián",
+      "texto": "Menús degustación de Iñigo Lavado en un hotel pequeño del monte Igueldo.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Luze Boutique San Sebastián"
+        ]
+      ],
+      "web": "https://guide.michelin.com/es/es/pais-vasco/es-donostia-san-sebastian/restaurante/itzuli"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "ola-martin-berasategui",
+      "nombre": "Ola Martín Berasategui",
+      "tipo": "Restaurant",
+      "zona": "Bilbao",
+      "municipio": "Bilbao",
+      "texto": "Tres menús de temporada con dirección de Martín Berasategui, en el Casco Viejo de Bilbao.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Tayko Bilbao, 61 habitaciones"
+        ]
+      ],
+      "web": "https://taykohotels.com/bilbao/gastronomia/ola-restaurante/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "pico-velasco",
+      "nombre": "Pico Velasco",
+      "tipo": "Restaurant",
+      "zona": "Carasa, Cantabria",
+      "municipio": "Voto",
+      "texto": "Cocina tradicional actualizada de Ignacio Solana, en una casona del siglo XVII junto a la ría del Asón.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Pico Velasco Hotel Boutique, 11 habitaciones"
+        ]
+      ],
+      "web": "https://picovelasco.com/restaurante/"
+    },
+    {
+      "grupo": "Una estrella · Norte y Aragón",
+      "id": "regueiro",
+      "nombre": "Regueiro",
+      "tipo": "Restaurant",
+      "zona": "Tox, Asturias",
+      "municipio": "Navia",
+      "texto": "Diego Fernández cocina en una aldea de Navia con ideas de Tailandia, India y México.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "6 habitaciones propias"
+        ],
+        [
+          "Temporada",
+          "Comidas de miércoles a domingo; cenas, viernes y sábado"
+        ]
+      ],
+      "web": "https://restauranteregueiro.es/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "calena",
+      "nombre": "Caleña",
+      "tipo": "Restaurant",
+      "zona": "Ávila",
+      "municipio": "Ávila",
+      "texto": "Diego Sanz, en un anexo acristalado del jardín del hotel, junto a la muralla de Ávila.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "La Casa del Presidente"
+        ]
+      ],
+      "web": "https://guide.michelin.com/es/es/castilla-y-leon/avila/restaurante/calena"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "cebo",
+      "nombre": "CEBO",
+      "tipo": "Restaurant",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Javier Sanz y Juan Sahuquillo, en un hotel de la Carrera de San Jerónimo.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Urban"
+        ],
+        [
+          "Temporada",
+          "Cierra en agosto y festivos"
+        ]
+      ],
+      "web": "https://www.cebomadrid.com/es"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "coto-de-quevedo-evolucion",
+      "nombre": "Coto de Quevedo Evolución",
+      "tipo": "Restaurant",
+      "zona": "Torre de Juan Abad, Ciudad Real",
+      "municipio": "Torre de Juan Abad",
+      "texto": "José Antonio Medina, en un hotel rural del Campo de Montiel con huerto y piscina.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Coto de Quevedo, 12 habitaciones"
+        ]
+      ],
+      "web": "https://cotodequevedo.com/restaurantes/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "el-doncel",
+      "nombre": "El Doncel",
+      "tipo": "Restaurant",
+      "zona": "Sigüenza, Guadalajara",
+      "municipio": "Sigüenza",
+      "texto": "Enrique Pérez cocina en una casona del siglo XVIII del casco histórico de Sigüenza.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel El Doncel, 14 habitaciones"
+        ]
+      ],
+      "web": "https://eldoncel.com/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "el-molino-de-alcuneza",
+      "nombre": "El Molino de Alcuneza",
+      "tipo": "Restaurant",
+      "zona": "Sigüenza, Guadalajara",
+      "municipio": "Sigüenza",
+      "texto": "Samuel Moreno, en un antiguo molino harinero con spa y piscina.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Molino de Alcuneza, 17 habitaciones"
+        ]
+      ],
+      "web": "https://www.molinodealcuneza.com/restaurante-gastronomico/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "la-sociedad-gastronomika",
+      "nombre": "La Sociedad Gastronomika",
+      "tipo": "Restaurant",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Menú de raíz vasca, un proyecto de Eneko Atxa en el barrio de los Jerónimos.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Mercer Madrid, 61 habitaciones"
+        ]
+      ],
+      "web": "https://mercermadrid.com/es/restaurantes-y-bares/la-sociedad-gastronomika"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "lera",
+      "nombre": "Lera",
+      "tipo": "Restaurant",
+      "zona": "Castroverde de Campos, Zamora",
+      "municipio": "Castroverde de Campos",
+      "texto": "Luis Lera cocina sobre todo caza, en un pueblo de Tierra de Campos.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Habitaciones propias"
+        ],
+        [
+          "Ten en cuenta",
+          "La mesa y la habitación se reservan por separado"
+        ]
+      ],
+      "web": "https://restaurantelera.es/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "oba",
+      "nombre": "Oba-",
+      "tipo": "Restaurant",
+      "zona": "Casas-Ibáñez, Albacete",
+      "municipio": "Casas-Ibáñez",
+      "texto": "Javier Sanz y Juan Sahuquillo cocinan la Manchuela. El hotel está en el mismo edificio.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Cañitas Maite Gastronómico"
+        ],
+        [
+          "Escapada",
+          "Cena, noche y desayuno, 215 € por persona"
+        ]
+      ],
+      "web": "https://obarestaurante.es/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "refectorio",
+      "nombre": "Refectorio",
+      "tipo": "Restaurant",
+      "zona": "Sardón de Duero, Valladolid",
+      "municipio": "Sardón de Duero",
+      "texto": "Marc Segarra cocina en el antiguo refectorio de una abadía convertida en hotel, entre viñedos de la Ribera del Duero.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Abadía Retuerta LeDomaine, 30 habitaciones"
+        ]
+      ],
+      "web": "https://abadia-retuerta.com/gastronomia/refectorio/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "retama",
+      "nombre": "Retama",
+      "tipo": "Restaurant",
+      "zona": "Torrenueva, Ciudad Real",
+      "municipio": "Torrenueva",
+      "texto": "Miguel Ángel Expósito actualiza la cocina manchega en un hotel con golf, spa y pista de aterrizaje.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel La Caminera Club de Campo"
+        ]
+      ],
+      "web": "https://www.hotellacaminera.com/gastronomia"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "sollo",
+      "nombre": "Sollo",
+      "tipo": "Restaurant",
+      "zona": "Fuengirola, Málaga",
+      "municipio": "Fuengirola",
+      "texto": "La cocina de Diego Gallegos, en un hotel con spa y piscinas de la Reserva del Higuerón.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Higuerón Hotel Curio Collection by Hilton"
+        ]
+      ],
+      "web": "https://www.sollo.es/"
+    },
+    {
+      "grupo": "Una estrella · Castilla, Madrid y Málaga",
+      "id": "taller-arzuaga",
+      "nombre": "Taller Arzuaga",
+      "tipo": "Restaurant",
+      "zona": "Quintanilla de Onésimo, Valladolid",
+      "municipio": "Quintanilla de Onésimo",
+      "texto": "Cocina castellana con caza de la propia finca, en el hotel de una bodega de la Ribera del Duero con spa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel & Spa Arzuaga, 96 habitaciones"
+        ]
+      ],
+      "web": "http://www.tallerarzuaga.com/"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "angle",
+      "nombre": "Angle",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Menú degustación con la firma de Jordi Cruz, en el Eixample, con entrada independiente.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Cram"
+        ]
+      ],
+      "web": "https://anglebarcelona.com"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "audrey-s",
+      "nombre": "Audrey's",
+      "tipo": "Restaurant",
+      "zona": "Calp, Alicante",
+      "municipio": "Calp",
+      "texto": "Rafa Soler parte de la cocina local, en la primera planta de un hotel con spa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "AR Diamante Beach Spa Hotel & Convention Centre"
+        ]
+      ],
+      "web": "https://www.ar-hotels.com/en/restaurants-calpe/audreys.html"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "beat",
+      "nombre": "Beat",
+      "tipo": "Restaurant",
+      "zona": "Calp, Alicante",
+      "municipio": "Calp",
+      "texto": "José Manuel Miguel une producto mediterráneo y técnica francesa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "The Cookbook Hotel"
+        ]
+      ],
+      "web": "https://guide.michelin.com/es/es/comunidad-valenciana/calp/restaurante/beat"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "caelis",
+      "nombre": "Caelis",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Romain Fornell, en un hotel de Via Laietana con piscina en la azotea.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Ohla Barcelona, 74 habitaciones"
+        ]
+      ],
+      "web": "https://www.caelis.com"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "candlelight",
+      "nombre": "Candlelight",
+      "tipo": "Restaurant",
+      "zona": "S'Agaró, Girona",
+      "municipio": "S'Agaró",
+      "texto": "Oriol Fernández cocina producto cercano en un clásico de la Costa Brava, con spa y dos piscinas.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hostal de La Gavina, 76 habitaciones"
+        ]
+      ],
+      "web": "https://www.lagavina.com/gastronomia/"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "casa-nova",
+      "nombre": "Casa Nova",
+      "tipo": "Restaurant",
+      "zona": "Sant Martí Sarroca, Barcelona",
+      "municipio": "Sant Martí Sarroca",
+      "texto": "Andrés Torres, en una finca del Penedès con huerta propia. Las suites tienen jacuzzi.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Alojamiento rural propio, 3 suites"
+        ]
+      ],
+      "web": "https://casanovarest.com"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "citrus-del-tancat",
+      "nombre": "Citrus del Tancat",
+      "tipo": "Restaurant",
+      "zona": "Alcanar, Tarragona",
+      "municipio": "Alcanar",
+      "texto": "El restaurante de una finca con naranjos, jardines y dos piscinas, en Les Cases d'Alcanar.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Tancat de Codorniu"
+        ]
+      ],
+      "web": "https://www.tancatdecodorniu.com/es/hotel/gastronomia/"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "dos-palillos",
+      "nombre": "Dos Palillos",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Cocina creativa con Japón, China y el sudeste asiático como referencia, en el Raval. El hotel está en el portal de al lado.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Casa Camper Barcelona"
+        ]
+      ],
+      "web": "https://www.dospalillos.com"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "els-casals",
+      "nombre": "Els Casals",
+      "tipo": "Restaurant",
+      "zona": "Sagàs, Barcelona",
+      "municipio": "Sagàs",
+      "texto": "Oriol Rovira cocina lo que produce su finca. Se duerme en una masovería del siglo XVIII.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "9 habitaciones propias"
+        ],
+        [
+          "Escapada",
+          "Noche y menú, de 200,99 a 293,99 € por persona"
+        ]
+      ],
+      "web": "https://elscasals.cat/"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "emporium",
+      "nombre": "Emporium",
+      "tipo": "Restaurant",
+      "zona": "Castelló d'Empúries, Girona",
+      "municipio": "Castelló d'Empúries",
+      "texto": "Hotel familiar de Castelló d'Empúries, con cocina entre mar y montaña.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Restaurant Empòrium"
+        ]
+      ],
+      "web": "https://www.emporiumhotel.com"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "esperit-roca",
+      "nombre": "Esperit Roca",
+      "tipo": "Restaurant",
+      "zona": "Sant Julià de Ramis, Girona",
+      "municipio": "Sant Julià de Ramis",
+      "texto": "Los hermanos Roca, en un castillo cercano a Girona. El hotel está en lo alto de la misma montaña, con spa y piscina.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Esperit Roca, 15 habitaciones"
+        ]
+      ],
+      "web": "https://hotelesperitroca.com/"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "l-o",
+      "nombre": "L'Ó",
+      "tipo": "Restaurant",
+      "zona": "Sant Fruitós de Bages, Barcelona",
+      "municipio": "Sant Fruitós de Bages",
+      "texto": "Ivan Margalef, en el recinto del monasterio de Sant Benet.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Món Sant Benet"
+        ]
+      ],
+      "web": "https://monsantbenet.com/ca/restaurants/"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "la-fonda-xesc",
+      "nombre": "La Fonda Xesc",
+      "tipo": "Restaurant",
+      "zona": "Gombrèn, Girona",
+      "municipio": "Gombrèn",
+      "texto": "Cocina catalana de la tierra en una fonda del Ripollès con habitaciones sencillas.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Fonda Xesc, 14 habitaciones"
+        ]
+      ],
+      "web": "https://www.fondaxesc.com"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "moments",
+      "nombre": "Moments",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Raül Balam dirige la cocina con el asesoramiento de su madre, Carme Ruscalleda.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Mandarin Oriental Barcelona"
+        ]
+      ],
+      "web": "https://www.mandarinoriental.com/es/barcelona/passeig-de-gracia/dine/moments"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "nazario-cano",
+      "nombre": "Nazario Cano",
+      "tipo": "Restaurant",
+      "zona": "Moraira, Alicante",
+      "municipio": "Moraira",
+      "texto": "El restaurante gastronómico del chef Nazario Cano, en un hotel con spa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Ritual de Terra Resort & Spa Moraira"
+        ],
+        [
+          "Temporada",
+          "Cerrado por temporada"
+        ]
+      ],
+      "web": "https://www.ritualdeterra.com/moraira-hotel/eat-drink/"
+    },
+    {
+      "grupo": "Una estrella · Cataluña y Comunidad Valenciana",
+      "id": "quirat",
+      "nombre": "Quirat",
+      "tipo": "Restaurant",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "El restaurante de un hotel con spa y azotea junto a Montjuïc.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "InterContinental Barcelona"
+        ]
+      ],
+      "web": "https://quiratrestaurant.com/"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "andreu-genestra",
+      "nombre": "Andreu Genestra",
+      "tipo": "Restaurant",
+      "zona": "Llucmajor, Mallorca",
+      "municipio": "Llucmajor",
+      "texto": "Andreu Genestra cocina en la finca histórica de sa Torre.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Zoëtry Mallorca"
+        ],
+        [
+          "Temporada",
+          "Reabre el 19 de marzo de 2027; solo cenas"
+        ]
+      ],
+      "web": "https://andreugenestra.com/el-restaurante/"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "aquiara",
+      "nombre": "Aquiara",
+      "tipo": "Restaurant",
+      "zona": "Ciutadella, Menorca",
+      "municipio": "Ciutadella de Menorca",
+      "texto": "José María Borrás, en un hotel solo para adultos con más de 70 hectáreas, cerca de Ciutadella.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Morvedra Nou, 26 suites"
+        ]
+      ],
+      "web": "https://annuahotels.com/en/boutique-hotels-menorca/morvedra-nou/aquiara-by-jose-maria-borras"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "brula",
+      "nombre": "Brula",
+      "tipo": "Restaurant",
+      "zona": "Ibiza",
+      "municipio": "Eivissa",
+      "texto": "Óscar Molina trabaja con el fuego en un cinco estrellas de la ciudad de Ibiza.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Ibiza Gran Hotel"
+        ]
+      ],
+      "web": "https://brulaibiza.com/"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "can-simoneta-gastronomic",
+      "nombre": "Can Simoneta Gastronòmic",
+      "tipo": "Restaurant",
+      "zona": "Canyamel, Mallorca",
+      "municipio": "Capdepera",
+      "texto": "En un hotel sobre un acantilado, solo para mayores de 16 años.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Can Simoneta, 26 habitaciones"
+        ]
+      ],
+      "web": "https://www.cansimoneta.com/es/restaurant/can-simoneta-gastronomic"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "dins-santi-taura",
+      "nombre": "DINS Santi Taura",
+      "tipo": "Restaurant",
+      "zona": "Palma",
+      "municipio": "Palma",
+      "texto": "Santi Taura, en un hotel de La Calatrava con piscina en la azotea, para mayores de 16 años.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "El Llorenç Parc de la Mar, 33 habitaciones"
+        ]
+      ],
+      "web": "https://www.elllorenc.com/"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "es-fum",
+      "nombre": "Es Fum",
+      "tipo": "Restaurant",
+      "zona": "Palmanova, Mallorca",
+      "municipio": "Calvià",
+      "texto": "Cocina creativa de Miguel Navarro, con terraza al Mediterráneo.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "The St. Regis Mardavall Mallorca Resort"
+        ]
+      ],
+      "web": "https://guide.michelin.com/es/es/islas-baleares/palmanova/restaurante/es-fum"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "estragon",
+      "nombre": "Estragón",
+      "tipo": "Restaurant",
+      "zona": "Santa Eulària, Ibiza",
+      "municipio": "Santa Eulària des Riu",
+      "texto": "Álvaro Sanz ofrece dos menús degustación en un hotel de cinco estrellas con spa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Insotel Fenicia Prestige Suites & Spa"
+        ],
+        [
+          "Temporada",
+          "Cerrado; vuelve en 2027"
+        ]
+      ],
+      "web": "https://estragonibiza.com/"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "marc-fosh",
+      "nombre": "Marc Fosh",
+      "tipo": "Restaurant",
+      "zona": "Palma",
+      "municipio": "Palma",
+      "texto": "Cocina mediterránea en un antiguo convento del siglo XVII, para mayores de 16 años.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Convent de la Missió"
+        ]
+      ],
+      "web": "http://www.conventdelamissio.com/es/"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "sa-clastra",
+      "nombre": "Sa Clastra",
+      "tipo": "Restaurant",
+      "zona": "Es Capdellà, Mallorca",
+      "municipio": "Es Capdellà",
+      "texto": "En un edificio histórico con torres y 132 hectáreas en la Serra de Tramuntana, con spa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Castell Son Claret, 43 habitaciones"
+        ]
+      ],
+      "web": "https://www.castellsonclaret.com/"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "unic",
+      "nombre": "Unic",
+      "tipo": "Restaurant",
+      "zona": "Playa d'en Bossa, Ibiza",
+      "municipio": "Sant Josep de sa Talaia",
+      "texto": "David Grussaute cocina el Mediterráneo con base francesa, en Playa d'en Bossa.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Migjorn Ibiza Suites & Spa"
+        ]
+      ],
+      "web": "https://www.migjornibiza.com/servicios/restaurante-unic"
+    },
+    {
+      "grupo": "Una estrella · Baleares",
+      "id": "zaranda",
+      "nombre": "Zaranda",
+      "tipo": "Restaurant",
+      "zona": "Palma",
+      "municipio": "Palma",
+      "texto": "En un hotel sobre las antiguas murallas de Palma, con piscina en la azotea.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Es Princep, 68 habitaciones"
+        ]
+      ],
+      "web": "https://www.esprincep.com/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "bevi-by-lopesan",
+      "nombre": "Bevir by Lopesan",
+      "tipo": "Restaurant",
+      "zona": "Meloneras, Gran Canaria",
+      "municipio": "San Bartolomé de Tirajana",
+      "texto": "Germán Ortega reinterpreta la cocina canaria en un gran resort de Meloneras.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Lopesan Costa Meloneras"
+        ]
+      ],
+      "web": "https://www.lopesan.com/es/hoteles/espana/gran-canaria/meloneras/costa-meloneras/gastronomia"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "crater-identidad-canaria",
+      "nombre": "Cráter Identidad Canaria",
+      "tipo": "Restaurant",
+      "zona": "Adeje, Tenerife",
+      "municipio": "Adeje",
+      "texto": "Cocina canaria en un hotel de villas, algunas con piscina privada.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Royal Hideaway Corales Villas"
+        ]
+      ],
+      "web": "https://www.barcelo.com/es-co/royal-hideaway-corales-villas/gastronomia/crater/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "donaire",
+      "nombre": "Donaire",
+      "tipo": "Restaurant",
+      "zona": "Adeje, Tenerife",
+      "municipio": "Adeje",
+      "texto": "Jesús Camacho, formado como pastelero, en la cuarta planta de un hotel de suites.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel GF Victoria"
+        ],
+        [
+          "Escapada",
+          "El hotel ofrece estancia con cena en Donaire; pregunta el precio"
+        ]
+      ],
+      "web": "https://restaurantedonaire.com/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "haydee-by-victor-suarez",
+      "nombre": "Haydée by Víctor Suárez",
+      "tipo": "Restaurant",
+      "zona": "Adeje, Tenerife",
+      "municipio": "Adeje",
+      "texto": "Cocina canaria de Víctor Suárez en primera línea de la playa del Duque.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Gran Tacande Wellness & Relax"
+        ]
+      ],
+      "web": "https://www.dreamplacehotels.com/es/hotel-gran-tacande/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "il-bocconcino-by-royal-hideaway",
+      "nombre": "Il Bocconcino by Royal Hideaway",
+      "tipo": "Restaurant",
+      "zona": "Adeje, Tenerife",
+      "municipio": "Adeje",
+      "texto": "Cocina italiana contemporánea con producto de la isla, en La Caleta.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Royal Hideaway Corales Resort"
+        ]
+      ],
+      "web": "https://www.barcelo.com/en-gb/royal-hideaway-corales-resort/gastrocorales/il-bocconcino/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "kamezi",
+      "nombre": "Kamezí",
+      "tipo": "Restaurant",
+      "zona": "Playa Blanca, Lanzarote",
+      "municipio": "Yaiza",
+      "texto": "Rubén Cuesta sirve un menú de producto local en un complejo de villas del sur de Lanzarote.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Kamezí Boutique Villas"
+        ]
+      ],
+      "web": "https://guide.michelin.com/es/es/canarias/playa-blanca/restaurante/kamezi"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "lava",
+      "nombre": "Lava",
+      "tipo": "Restaurant",
+      "zona": "Puerto de la Cruz, Tenerife",
+      "municipio": "Puerto de la Cruz",
+      "texto": "Erlantz Gorostiza firma la cocina en el histórico hotel del Puerto de la Cruz.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Gran Hotel Taoro, 199 habitaciones"
+        ]
+      ],
+      "web": "https://granhoteltaoro.com/es/lava/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "muxgo",
+      "nombre": "Muxgo",
+      "tipo": "Restaurant",
+      "zona": "Las Palmas de Gran Canaria",
+      "municipio": "Las Palmas de Gran Canaria",
+      "texto": "Borja Marrero cocina con lo que da su finca ecológica.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Santa Catalina, a Royal Hideaway Hotel"
+        ]
+      ],
+      "web": "https://muxgo.es/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "nub",
+      "nombre": "Nub",
+      "tipo": "Restaurant",
+      "zona": "Adeje, Tenerife",
+      "municipio": "Adeje",
+      "texto": "Cocina de raíces en un hotel de Costa Adeje con suites, casas y villas.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Bahía del Duque"
+        ]
+      ],
+      "web": "https://www.nubrestaurante.com/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "poemas-by-hermanos-padron",
+      "nombre": "Poemas by Hermanos Padrón",
+      "tipo": "Restaurant",
+      "zona": "Las Palmas de Gran Canaria",
+      "municipio": "Las Palmas de Gran Canaria",
+      "texto": "Cocina creativa asesorada por los hermanos Padrón, en un hotel histórico de la ciudad.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Santa Catalina, a Royal Hideaway Hotel"
+        ]
+      ],
+      "web": "https://www.barcelo.com/es-es/santa-catalina-a-royal-hideaway-hotel/gastronomia/poemas-by-hermanos-padron/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "san-ho",
+      "nombre": "San-Hô",
+      "tipo": "Restaurant",
+      "zona": "Adeje, Tenerife",
+      "municipio": "Adeje",
+      "texto": "Japón, Perú y Canarias en la misma carta, en La Caleta.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Royal Hideaway Corales Resort"
+        ]
+      ],
+      "web": "https://www.barcelo.com/es-ww/royal-hideaway-corales-resort/gastrocorales/san-ho/"
+    },
+    {
+      "grupo": "Una estrella · Canarias",
+      "id": "taste-1973",
+      "nombre": "Taste 1973",
+      "tipo": "Restaurant",
+      "zona": "Playa de las Américas, Tenerife",
+      "municipio": "Arona",
+      "texto": "Cocina de autor de Diego Schattenhofer con producto canario, en un hotel frente al mar.",
+      "datos": [
+        [
+          "Dónde se duerme",
+          "Hotel Europe Villa Cortés"
+        ]
+      ],
+      "web": "https://www.europe-hotels.org/villa-cortes/taste-1973/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Reserva primero la mesa",
+      "texto": "Tener habitación no siempre la garantiza: Casa Arcas lo avisa en su web, y en Lera las dos reservas van por separado."
+    },
+    {
+      "titulo": "Comprueba que el restaurante abre esa noche",
+      "texto": "El hotel puede estar abierto y el restaurante cerrado. Canfranc Express solo sirve comidas y M.B solo cenas, de miércoles a sábado."
+    },
+    {
+      "titulo": "Compara la escapada con la reserva por separado",
+      "texto": "Echaurren, Oba-, Els Casals y El Batán publican un precio con noche y menú. Mira si incluye las bebidas."
+    },
+    {
+      "titulo": "Pregunta por el cierre anual",
+      "texto": "Akelarre cierra del 20 de diciembre al 25 de febrero, y La Boscana hasta el 31 de marzo."
+    }
+  ],
+  "consejos": [
+    "Para una escapada rural con pocas habitaciones: Casa Nova (3 suites), As Garzas (4 habitaciones), La Boscana (5) y Regueiro (6).",
+    "Entre viñedos: Refectorio, en Abadía Retuerta, y Taller Arzuaga, los dos en la Ribera del Duero.",
+    "Frente al mar: Miramar, en Llançà; Akelarre, en San Sebastián, y As Garzas, en la Costa da Morte.",
+    "Para cenar en varios sin cambiar de hotel: Royal Hideaway Corales, en Tenerife, reúne El Rincón de Juan Carlos, Il Bocconcino y San-Hô.",
+    "Si no duermes en la misma casa, algunos tienen alojamiento propio cerca: Casa Marcial, el hotel Narbasu; El Celler de Can Roca, Casa Cacao, y Culler de Pau, Dormideira, con noche, desayuno y dos menús por 560 € para dos entre semana, de noviembre a mayo."
+  ],
+  "faq": [
+    {
+      "p": "¿Qué restaurantes con tres estrellas Michelin tienen hotel en España?",
+      "r": "Cinco: ABaC y Lasarte, en Barcelona; Akelarre, en San Sebastián; Atrio, en Cáceres, y Voro, en Mallorca."
+    },
+    {
+      "p": "¿Cuánto cuesta dormir y cenar en un restaurante con estrella Michelin?",
+      "r": "Entre los que publican un precio conjunto, desde 200,99 € por persona en Els Casals y 215 € en Oba-. Para dos, El Batán pide desde 465 € en 2027 y Echaurren, de 590 a 820 €."
+    },
+    {
+      "p": "¿Tiene hotel El Celler de Can Roca?",
+      "r": "No en la misma casa. Los hermanos Roca tienen Casa Cacao, en Girona, y el Hotel Esperit Roca, en Sant Julià de Ramis, con otro restaurante que tiene una estrella."
+    },
+    {
+      "p": "¿Reservar habitación asegura mesa en el restaurante?",
+      "r": "No siempre. Casa Arcas avisa de que no, y Lera gestiona las dos reservas por separado. Confírmalo antes de pagar la habitación."
+    }
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/01/6b0f0b6f21efa077488b4586.html",
+      "nombre": "Listado completo de estrellas de la Guía Michelin España 2027"
+    },
+    {
+      "url": "https://obarestaurante.es/escapada-gastronomica",
+      "nombre": "Oba-, escapada gastronómica"
+    },
+    {
+      "url": "https://elscasals.cat/",
+      "nombre": "Els Casals, precios"
+    },
+    {
+      "url": "https://www.elbatan.es/hotel/",
+      "nombre": "Hospedería El Batán, tarifas"
+    },
+    {
+      "url": "https://echaurren.com/producto/experiencia-escapada-el-portal-de-echaurren/",
+      "nombre": "Echaurren, Escapada El Portal"
+    },
+    {
+      "url": "https://www.cullerdepau.com/",
+      "nombre": "Culler de Pau, oferta Dormideira"
+    },
+    {
+      "url": "https://akelarre.net/horarios-y-cierres/",
+      "nombre": "Akelarre, horarios y cierres"
+    },
+    {
+      "url": "https://restaurantelera.es/pages/preguntas-mas-frecuentes",
+      "nombre": "Lera, preguntas frecuentes"
+    },
+    {
+      "url": "https://casamarcial.es/",
+      "nombre": "Casa Marcial"
+    },
+    {
+      "url": "https://cellercanroca.com/",
+      "nombre": "El Celler de Can Roca"
+    }
+  ],
+  "relacionados": {
+    "rankings": [
+      "restaurantes",
+      "hoteles-de-lujo"
+    ],
+    "destinos": [
+      "barcelona",
+      "mallorca",
+      "tenerife",
+      "san-sebastian",
+      "girona",
+      "madrid"
+    ],
+    "fichas": [
+      "hoteles-de-lujo/atrio",
+      "hoteles-de-lujo/abadia-retuerta-ledomaine"
+    ]
+  },
+  "publicar": true,
+  "actualizado": "2026-12-28",
+  "publicado": "2026-12-28"
+}

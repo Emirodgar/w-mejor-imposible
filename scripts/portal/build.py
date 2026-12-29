@@ -3834,7 +3834,7 @@ def build_guia(g):
     faq_ld = {"@type": "FAQPage", "@id": page_url + '#faq', "mainEntity": [{"@type": "Question", "name": tr(f['p']), "acceptedAnswer": {"@type": "Answer", "text": tr(f['r'])}} for f in faq]} if faq else None
     lista_ld = {"@type": "ItemList", "@id": page_url + '#lugares', "name": tr(g.get('lugares_titulo', titulo)), "numberOfItems": len(lugares), "itemListOrder": "https://schema.org/ItemListUnordered",
                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": page_url + '#' + x['id'],
-                                     "item": {"@type": "LocalBusiness", "name": x['nombre'], **({"url": x['web']} if x.get('web') else {}),
+                                     "item": {"@type": x.get('tipo', 'LocalBusiness'), "name": x['nombre'], **({"url": x['web']} if x.get('web') else {}),
                                               "address": {"@type": "PostalAddress", "addressLocality": x['municipio'], "addressCountry": "ES"}}}
                                     for i, x in enumerate(lugares)]} if lugares else None
     lds = [webpage('WebPage', path, titulo, recorta(resumen), **({"dateModified": upd} if upd else {})), article] + [x for x in (lista_ld, howto, faq_ld) if x] + [bc_ld(crumb)]
