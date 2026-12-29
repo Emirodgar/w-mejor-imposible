@@ -1,6 +1,15 @@
 {
   "cambios": [
     {
+      "fecha": "2026-12-30",
+      "titulo": {
+        "es": "Bodegas: orden según la lista de 2026"
+      },
+      "texto": {
+        "es": "El TOP10 de bodegas parte ya de The 50 Best Vineyards 2026. Ysios es la segunda del mundo. Muga sube al quinto puesto de nuestra lista y Marqués de Murrieta, al séptimo. Abadía Retuerta pasa al décimo."
+      }
+    },
+    {
       "fecha": "2026-12-02",
       "titulo": {
         "es": "Guía Michelin 2027: Voro sube a tres estrellas"

@@ -110,18 +110,18 @@
         "es": "Los 100 mejores viñedos del mundo"
       },
       "ultima": {
-        "ym": "2025-11"
+        "ym": "2026-11"
       },
       "proxima": {
-        "texto": "18 de noviembre de 2026 (Santiago de Chile)"
+        "texto": "Sin fecha fija; posible noviembre de 2027"
       },
-      "url": "https://www.theworlds50best.com/vineyards",
+      "url": "https://www.the50.com/stories/News/the-50-best-vineyards-2026-the-1-50-list.html",
       "categorias": [
         "bodegas"
       ],
       "mes": 11,
-      "confianza": "alta",
-      "nota_interna": "Ceremonia del 18 de noviembre de 2026; la lista 51-100 sale unos días antes. Al salir, actualizar el ranking de bodegas."
+      "confianza": "media",
+      "nota_interna": "Lista 2026 publicada el 18 de noviembre de 2026 (51-100, el día 9); ranking actualizado el 30 de diciembre. Al salir la de 2027, actualizar el ranking de bodegas."
     },
     {
       "id": "world-spa-awards",

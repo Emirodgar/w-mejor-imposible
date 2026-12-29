@@ -8,14 +8,15 @@
     "es": "finca Ygay"
   },
   "por_que": {
-    "es": "Puesto 48 en 2025, en Logroño."
+    "es": "Puesto 40 en 2026, subiendo desde el 48, en Logroño."
   },
   "ficha": {
     "denominacion": "D.O.Ca. Rioja",
-    "puesto": "World's 50 Best Vineyards 2025: n.º 48"
+    "puesto": "The 50 Best Vineyards 2026: n.º 40"
   },
   "cerca": [],
   "fuentes": [
+    "https://www.the50.com/stories/News/the-50-best-vineyards-2026-the-1-50-list.html",
     "https://forbes.es/economia/831109/ysios-tio-pepe-pago-de-carraovejas-vivanco-y-marques-de-murrieta-entre-los-50-mejores-vinedos-y-bodegas/",
     "https://www.the50.com/vineyards/best-in-the-world/the-list/marques-de-murrieta-estate.html",
     "https://www.the50.com/stories/News/the-worlds-50-best-vineyards-2025-the-list.html"
@@ -30,6 +31,9 @@
   "contexto": [
     {
       "es": "Marqués de Murrieta vincula su origen a 1852, año en que se elaboró el primer rioja con influencia de roble de Burdeos, y la ficha de 50 Best habla de 170 años de historia. Ocupó el puesto 48 en The World's 50 Best Vineyards 2025."
+    },
+    {
+      "es": "En The 50 Best Vineyards 2026 ocupa el puesto 40."
     },
     {
       "es": "La finca Ygay está a pocos kilómetros de Logroño, al sur de la Rioja Alta. Tiene 300 hectáreas de viñedo y es una de las mayores fincas de viñedo único de La Rioja. De ella sale Capellanía, un blanco de viura de viñas de 70 años en la parte más alta de la finca."
