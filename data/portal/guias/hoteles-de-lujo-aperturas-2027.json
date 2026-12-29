@@ -1,0 +1,548 @@
+{
+  "slug": "hoteles-de-lujo-aperturas-2027",
+  "solo_es": true,
+  "titulo": "Hoteles de lujo que abren en España en 2027",
+  "resumen": "El primero es Casa Alameda 1700, en Cádiz, que admite huéspedes desde el 14 de enero. En primavera llegan el Six Senses de Ávila y dos cinco estrellas a Ibiza, y en junio, Hotel Sor en Madrid y Casa dels Artistes en Barcelona. Estos son los 13 con apertura anunciada, con su fecha y el precio de los que ya se pueden reservar.",
+  "precios": {
+    "nota": "Es lo que cuesta una habitación sencilla para dos personas en la fecha indicada, según la web de cada hotel. En Son Valentí, que solo tiene suites, es la Suite del Pati. En Cádiz es el precio de partida que publica Meliá. Las fechas no son las mismas, así que los precios sirven para orientarte más que para comparar.",
+    "filas": [
+      {
+        "concepto": "Casa Alameda 1700, Cádiz",
+        "importe": "195 €",
+        "unidad": "la noche, precio de partida",
+        "temporada": "Sin fecha concreta",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.melia.com/es/hoteles/espana/cadiz/hotel-casa-alameda-1119",
+        "fuente": "Meliá"
+      },
+      {
+        "concepto": "Sa Coma, Mallorca",
+        "importe": "445,50 €",
+        "unidad": "la noche",
+        "temporada": "Del 11 al 13 de mayo de 2027, mínimo dos noches",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://fournais.com/es/sacoma/",
+        "fuente": "Fournais, motor de reservas"
+      },
+      {
+        "concepto": "ZEST, Ibiza",
+        "importe": "321,30 €",
+        "unidad": "la noche, con desayuno",
+        "temporada": "11 de mayo de 2027, tarifa no reembolsable",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://zesthotelresort.com/",
+        "fuente": "ZEST, motor de reservas"
+      },
+      {
+        "concepto": "Only YOU Ibiza Palmyra",
+        "importe": "213,25 €",
+        "unidad": "la noche, sin desayuno",
+        "temporada": "11 de mayo de 2027, tarifa no reembolsable y tasa turística aparte",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://www.onlyyouhotels.com/hoteles/only-you-hotel-ibiza-palmyra/",
+        "fuente": "Only YOU, motor de reservas"
+      },
+      {
+        "concepto": "Hotel Sor, Madrid",
+        "importe": "462 €",
+        "unidad": "la noche, sin desayuno",
+        "temporada": "15 de junio de 2027, tarifa no reembolsable",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://hotelsormadrid.com/",
+        "fuente": "Hotel Sor, motor de reservas"
+      },
+      {
+        "concepto": "Son Valentí, Mallorca",
+        "importe": "1.039,50 €",
+        "unidad": "la noche",
+        "temporada": "Del 13 al 16 de julio de 2027",
+        "fecha_dato": "consultado el 29-12-2026",
+        "fuente_url": "https://fournais.com/es/sonvalenti/",
+        "fuente": "Fournais, motor de reservas"
+      }
+    ]
+  },
+  "lugares_titulo": "Los 13 hoteles, por fecha de apertura",
+  "lugares_intro": "Las fechas son las que anuncia cada hotel o su cadena y pueden cambiar. Nadie paga por aparecer.",
+  "lugares": [
+    {
+      "grupo": "Del invierno a la primavera",
+      "id": "casa-alameda-1700",
+      "nombre": "Casa Alameda 1700 Meliá Collection",
+      "tipo": "Hotel",
+      "zona": "Cádiz",
+      "municipio": "Cádiz",
+      "texto": "Una casa palacio barroca de 1700 en la Alameda Apodaca, frente a la bahía. Meliá lo presenta como el primer cinco estrellas del centro histórico de Cádiz. Tiene piscina en la última planta, spa con sauna y baño turco, y una junior suite con patio andaluz privado.",
+      "datos": [
+        [
+          "Apertura",
+          "Reservas para dormir desde el 14 de enero de 2027"
+        ],
+        [
+          "Categoría",
+          "5 estrellas"
+        ],
+        [
+          "Precio",
+          "Desde 195 € la noche"
+        ]
+      ],
+      "web": "https://www.melia.com/es/hoteles/espana/cadiz/hotel-casa-alameda-1119"
+    },
+    {
+      "grupo": "Del invierno a la primavera",
+      "id": "sa-coma-banyalbufar",
+      "nombre": "Sa Coma",
+      "tipo": "Hotel",
+      "zona": "Mallorca",
+      "municipio": "Banyalbufar",
+      "texto": "Un hotel para moverse, en plena Serra de Tramuntana: rutas a pie, carretera en bici, yoga y baños en el mar. Las habitaciones miran al Mediterráneo. Es del grupo familiar danés Fournais.",
+      "datos": [
+        [
+          "Apertura",
+          "1 de marzo de 2027"
+        ],
+        [
+          "Precio",
+          "445,50 € la noche en mayo, habitación Clásica Tramuntana"
+        ],
+        [
+          "Estancia mínima",
+          "Dos noches en las fechas de mayo consultadas"
+        ]
+      ],
+      "web": "https://fournais.com/es/sacoma/"
+    },
+    {
+      "grupo": "Del invierno a la primavera",
+      "id": "lanserhof-marbella",
+      "nombre": "Lanserhof Marbella",
+      "tipo": "Hotel",
+      "zona": "Costa del Sol",
+      "municipio": "Casares",
+      "texto": "El primer hotel médico de Lanserhof en el sur de Europa, en los terrenos de Finca Cortesín. Es un sitio para hacerte pruebas médicas, descansar y seguir un programa de salud, más que para unos días de playa.",
+      "datos": [
+        [
+          "Apertura",
+          "Principios de 2027, sin día anunciado"
+        ],
+        [
+          "Tamaño",
+          "71 habitaciones y suites, y 2.900 m² de zona médica"
+        ],
+        [
+          "Reservas",
+          "Aún cerradas; puedes dejar tu correo para que te avisen"
+        ]
+      ],
+      "web": "https://lanserhof.com/en/lanserhof-marbella"
+    },
+    {
+      "grupo": "Del invierno a la primavera",
+      "id": "zest-hotel-resort-ibiza",
+      "nombre": "ZEST Hotel & Resort",
+      "tipo": "Hotel",
+      "zona": "Ibiza",
+      "municipio": "Sant Antoni de Portmany",
+      "texto": "Un resort en lo alto de Cap Negret, en la costa oeste, con jardín o azotea privados desde la habitación más sencilla. Las siete villas tienen piscina propia y entre tres y cinco dormitorios. Cala Gracioneta y Cala Gració quedan a unos minutos.",
+      "datos": [
+        [
+          "Apertura",
+          "Abril de 2027"
+        ],
+        [
+          "Categoría",
+          "5 estrellas"
+        ],
+        [
+          "Precio",
+          "321,30 € la noche del 11 de mayo, con desayuno"
+        ],
+        [
+          "En el hotel",
+          "Cinco restaurantes y bares, spa y tres pistas de pádel"
+        ]
+      ],
+      "web": "https://zesthotelresort.com/"
+    },
+    {
+      "grupo": "Del invierno a la primavera",
+      "id": "six-senses-quexigal-palace",
+      "nombre": "Six Senses Quexigal Palace",
+      "tipo": "Hotel",
+      "zona": "Cerca de Madrid",
+      "municipio": "Cebreros (Ávila)",
+      "texto": "Una finca real de 1563, obra de Juan de Herrera, el arquitecto de El Escorial. Felipe II la compró para el recreo de la corte. El spa ocupa la antigua bodega abovedada y la coctelería, una pajarera. También hay una villa de cinco dormitorios con servicio.",
+      "datos": [
+        [
+          "Apertura",
+          "Primavera de 2027"
+        ],
+        [
+          "Tamaño",
+          "61 alojamientos, con 25 suites y una suite real con jardines"
+        ],
+        [
+          "Reservas",
+          "Consultas por correo; sin precios publicados"
+        ]
+      ],
+      "web": "https://www.sixsenses.com/en/new-openings/quexigal-palace/"
+    },
+    {
+      "grupo": "Del invierno a la primavera",
+      "id": "el-foro-sevilla",
+      "nombre": "El Foro, a Luxury Collection Hotel",
+      "tipo": "Hotel",
+      "zona": "Sevilla",
+      "municipio": "Sevilla",
+      "texto": "El segundo hotel de The Luxury Collection en la ciudad, después del Alfonso XIII. Está en Los Remedios, junto al Guadalquivir, y forma parte de Vera Sevilla, el proyecto que recupera la antigua fábrica de tabacos.",
+      "datos": [
+        [
+          "Apertura",
+          "Primavera de 2027"
+        ],
+        [
+          "Dirección",
+          "Calle Juan Sebastián Elcano, 3"
+        ],
+        [
+          "Reservas",
+          "Aún cerradas; solo atiende grupos y eventos"
+        ]
+      ],
+      "web": "https://www.elforo-sevilla.com/"
+    },
+    {
+      "grupo": "Del invierno a la primavera",
+      "id": "only-you-ibiza-palmyra",
+      "nombre": "Only YOU Hotel Ibiza Palmyra",
+      "tipo": "Hotel",
+      "zona": "Ibiza",
+      "municipio": "Sant Antoni de Portmany",
+      "texto": "El primer hotel de vacaciones de Only YOU, en el paseo marítimo de la bahía de Sant Antoni y a unos 25 minutos en coche del aeropuerto. Tiene piscina con coctelería y una azotea para comer y tomar algo.",
+      "datos": [
+        [
+          "Apertura",
+          "Primera noche a la venta: 30 de abril de 2027"
+        ],
+        [
+          "Categoría",
+          "5 estrellas"
+        ],
+        [
+          "Precio",
+          "213,25 € la noche del 11 de mayo, sin desayuno"
+        ]
+      ],
+      "web": "https://www.onlyyouhotels.com/hoteles/only-you-hotel-ibiza-palmyra/"
+    },
+    {
+      "grupo": "En junio",
+      "id": "calamo-menorca",
+      "nombre": "Cálamo",
+      "tipo": "Hotel",
+      "zona": "Menorca",
+      "municipio": "Ciutadella de Menorca",
+      "texto": "Diecisiete suites con ambiente de casa particular, entre libros, arte y objetos de colección. Cala Turqueta está a pocos minutos. Es de Annua, el grupo de Morvedra Nou y Son Xotano.",
+      "datos": [
+        [
+          "Apertura",
+          "1 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "17 suites"
+        ]
+      ],
+      "web": "https://annuahotels.com/en/boutique-hotels-menorca/calamo"
+    },
+    {
+      "grupo": "En junio",
+      "id": "hotel-sor-madrid",
+      "nombre": "Hotel Sor",
+      "tipo": "Hotel",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Un antiguo convento de Las Salesas convertido en hotel por el arquitecto Isay Weinfeld. El claustro es ahora un jardín y se cena en la antigua iglesia. Pertenece a Small Luxury Hotels of the World.",
+      "datos": [
+        [
+          "Apertura",
+          "Reservas para dormir desde junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "40 habitaciones, de 24 a 62 m²"
+        ],
+        [
+          "Precio",
+          "462 € la noche del 15 de junio"
+        ],
+        [
+          "Dirección",
+          "Calle de Pelayo, 39 bis"
+        ]
+      ],
+      "web": "https://hotelsormadrid.com/"
+    },
+    {
+      "grupo": "En junio",
+      "id": "casa-dels-artistes",
+      "nombre": "Casa dels Artistes",
+      "tipo": "Hotel",
+      "zona": "Barcelona",
+      "municipio": "Barcelona",
+      "texto": "Un hotel dentro de otro: ocupa las plantas altas del Hotel Arts, en primera línea de mar. Lo ha diseñado Ken Fulk, y la planta 40 reúne la piscina, los restaurantes y los bares. Las obras del Hotel Arts siguen hasta mayo de 2027.",
+      "datos": [
+        [
+          "Apertura",
+          "Junio de 2027, sin día anunciado"
+        ],
+        [
+          "Tamaño",
+          "60 suites, dos de ellas áticos"
+        ],
+        [
+          "Reservas",
+          "Aún sin precios publicados"
+        ]
+      ],
+      "web": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/"
+    },
+    {
+      "grupo": "En junio",
+      "id": "son-valenti",
+      "nombre": "Son Valentí",
+      "tipo": "Hotel",
+      "zona": "Mallorca",
+      "municipio": "Banyalbufar",
+      "texto": "El hermano tranquilo de Sa Coma: trece suites distintas en las casas de una finca de 200 hectáreas. Tiene spa, gimnasio y dos restaurantes, Falca para comer y Braó para cenar. También se alquila entero.",
+      "datos": [
+        [
+          "Apertura",
+          "15 de junio de 2027"
+        ],
+        [
+          "Tamaño",
+          "13 suites"
+        ],
+        [
+          "Precio",
+          "1.039,50 € la noche en julio, Suite del Pati"
+        ]
+      ],
+      "web": "https://fournais.com/es/sonvalenti/"
+    },
+    {
+      "grupo": "En verano o sin mes anunciado",
+      "id": "guadalmina-marbella",
+      "nombre": "Guadalmina, a Luxury Collection Hotel",
+      "tipo": "Hotel",
+      "zona": "Costa del Sol",
+      "municipio": "Marbella",
+      "texto": "Un hotel frente al mar que Marriott suma a The Luxury Collection. Tendrá un beach club, spa y dos piscinas, una solo para adultos.",
+      "datos": [
+        [
+          "Apertura",
+          "Tercer trimestre de 2027"
+        ],
+        [
+          "Tamaño",
+          "227 habitaciones, 23 con piscina privada"
+        ],
+        [
+          "Para comer",
+          "Ocho restaurantes y bares"
+        ],
+        [
+          "Reservas",
+          "Aún sin precios publicados"
+        ]
+      ],
+      "web": "https://news.marriott.com/news/2026/12/02/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-"
+    },
+    {
+      "grupo": "En verano o sin mes anunciado",
+      "id": "radisson-collection-madrid",
+      "nombre": "Radisson Collection Madrid",
+      "tipo": "Hotel",
+      "zona": "Madrid",
+      "municipio": "Madrid",
+      "texto": "Ocupará el edificio Generali, en Alcalá 21, a un paso de la Puerta del Sol. Está previsto un restaurante con bar en la primera planta, otro en la azotea del piso 13 y un spa.",
+      "datos": [
+        [
+          "Apertura",
+          "2027, sin mes; la cadena lo anunció en noviembre de 2024"
+        ],
+        [
+          "Tamaño",
+          "154 habitaciones y suites"
+        ]
+      ],
+      "web": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Madrid-welcomes-the-exceptional-as-Radisson-Collection-debuts-in-the-heart-of-the-capital"
+    }
+  ],
+  "pasos_titulo": "Cómo reservar en un hotel que aún no ha abierto",
+  "pasos": [
+    {
+      "titulo": "Deja margen con la fecha",
+      "texto": "Las aperturas se retrasan a menudo. Six Senses Quexigal Palace se anunció para finales de 2026 y ahora se espera en primavera de 2027. Para un viaje importante, elige una fecha unas semanas posterior al estreno."
+    },
+    {
+      "titulo": "Paga la tarifa con cancelación",
+      "texto": "Cuesta algo más, pero puedes echarte atrás. En ZEST, el 11 de mayo son 357 € en lugar de 321,30 €. En Hotel Sor, la diferencia es de 51 €."
+    },
+    {
+      "titulo": "Pregunta qué estará abierto",
+      "texto": "El spa, la piscina o el segundo restaurante pueden llegar más tarde que las habitaciones. Pide que te lo confirmen por correo."
+    },
+    {
+      "titulo": "Pregunta qué pasa si se retrasa",
+      "texto": "Antes de pagar, aclara si te devuelven el dinero o te cambian de hotel, y no compres vuelos sin cambio hasta tener la fecha confirmada."
+    },
+    {
+      "titulo": "Mira las ofertas de estreno",
+      "texto": "ZEST descuenta un 15 % con su oferta de apertura y Hotel Sor, un 10 % por reservar con antelación."
+    }
+  ],
+  "consejos": [
+    "Para una escapada en invierno: Casa Alameda 1700, en Cádiz, es el primero en abrir.",
+    "Para descansar cerca de Madrid: Six Senses Quexigal Palace, en Cebreros.",
+    "Para un viaje en pareja con pocos huéspedes alrededor: Son Valentí, con 13 suites, o Cálamo, con 17.",
+    "Para ir en grupo o con niños: las villas de ZEST, de tres a cinco dormitorios, o la villa de Six Senses Quexigal Palace.",
+    "Para cuidarte con médicos: Lanserhof Marbella."
+  ],
+  "faq": [
+    {
+      "p": "¿Qué hotel de lujo abre primero en 2027?",
+      "r": "Casa Alameda 1700 Meliá Collection, en Cádiz. Meliá permite reservar desde el 14 de enero de 2027."
+    },
+    {
+      "p": "¿Cuándo abre Six Senses en España?",
+      "r": "Six Senses Quexigal Palace abre en primavera de 2027 en Cebreros, en la provincia de Ávila. La marca no ha dado el día ni los precios."
+    },
+    {
+      "p": "¿Qué hoteles de lujo abren en Madrid en 2027?",
+      "r": "Hotel Sor admite reservas desde junio, en Las Salesas. Radisson Collection Madrid está anunciado para 2027, sin mes. The Hoxton prepara un hotel en la plaza de Santa Ana, pero su web no dice cuándo abre."
+    },
+    {
+      "p": "¿Qué hoteles de lujo abren en Ibiza en 2027?",
+      "r": "ZEST Hotel & Resort, en abril, y Only YOU Hotel Ibiza Palmyra, con la primera noche a la venta el 30 de abril. Los dos son de cinco estrellas y están en Sant Antoni."
+    },
+    {
+      "p": "¿Abre el Four Seasons de Sevilla en 2027?",
+      "r": "No. Four Seasons lo anuncia para 2028, en la plaza Nueva."
+    },
+    {
+      "p": "¿Por qué no aparecen otros hoteles?",
+      "r": "Hacienda La Boticaria, cerca de Sevilla, reabre el 17 de marzo de 2027, pero es de cuatro estrellas. Palacio Centelles, en Valencia, será de cinco, aunque su web no da fecha de apertura."
+    }
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.melia.com/es/hoteles/espana/cadiz/hotel-casa-alameda-1119",
+      "nombre": "Casa Alameda 1700 Meliá Collection"
+    },
+    {
+      "url": "https://fournais.com/es/sacoma/",
+      "nombre": "Sa Coma"
+    },
+    {
+      "url": "https://lanserhof.com/en/lanserhof-marbella",
+      "nombre": "Lanserhof Marbella"
+    },
+    {
+      "url": "https://zesthotelresort.com/",
+      "nombre": "ZEST Hotel & Resort"
+    },
+    {
+      "url": "https://www.sixsenses.com/en/new-openings/quexigal-palace/",
+      "nombre": "Six Senses Quexigal Palace"
+    },
+    {
+      "url": "https://www.elforo-sevilla.com/",
+      "nombre": "El Foro, a Luxury Collection Hotel"
+    },
+    {
+      "url": "https://www.onlyyouhotels.com/hoteles/only-you-hotel-ibiza-palmyra/",
+      "nombre": "Only YOU Hotel Ibiza Palmyra"
+    },
+    {
+      "url": "https://annuahotels.com/en/boutique-hotels-menorca/calamo",
+      "nombre": "Cálamo"
+    },
+    {
+      "url": "https://hotelsormadrid.com/",
+      "nombre": "Hotel Sor"
+    },
+    {
+      "url": "https://fournais.com/es/sonvalenti/",
+      "nombre": "Son Valentí"
+    },
+    {
+      "url": "https://news.marriott.com/news/2026/12/02/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-",
+      "nombre": "Marriott, aperturas de lujo para 2027"
+    },
+    {
+      "url": "https://forbes.es/forbestravel/1077524/marriott-amplia-su-cartera-de-lujo-en-espana-y-europa-con-cinco-aperturas/",
+      "nombre": "Forbes, anuncio de Marriott sobre Guadalmina y Casa dels Artistes"
+    },
+    {
+      "url": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/",
+      "nombre": "Hotel Arts Barcelona, calendario de obras"
+    },
+    {
+      "url": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Madrid-welcomes-the-exceptional-as-Radisson-Collection-debuts-in-the-heart-of-the-capital",
+      "nombre": "Radisson, anuncio del hotel de Madrid"
+    },
+    {
+      "url": "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/",
+      "nombre": "Six Senses, aperturas de 2027"
+    },
+    {
+      "url": "https://fournais.com/es/",
+      "nombre": "Fournais, fechas de apertura"
+    },
+    {
+      "url": "https://slh.com/hotels/hotel-sor-madrid",
+      "nombre": "Small Luxury Hotels, Hotel Sor"
+    },
+    {
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/six-senses-quexigal-palace-to-recreate-a-magical-16-century-royal-village-near-madrid-spain",
+      "nombre": "IHG, primer anuncio de Quexigal"
+    },
+    {
+      "url": "https://press.fourseasons.com/news-releases/2026/new-four-seasons-in-sevilla-4",
+      "nombre": "Four Seasons, hotel de Sevilla"
+    },
+    {
+      "url": "https://www.azzhoteles.com/es/azz-hacienda-la-boticaria/",
+      "nombre": "AZZ Hoteles, Hacienda La Boticaria"
+    },
+    {
+      "url": "https://thehoxton.com/es/madrid/",
+      "nombre": "The Hoxton, Madrid"
+    },
+    {
+      "url": "https://www.atirhospitality.com/palacio-centelles/",
+      "nombre": "Atir Hospitality, Palacio Centelles"
+    }
+  ],
+  "relacionados": {
+    "rankings": [
+      "hoteles-de-lujo"
+    ],
+    "destinos": [
+      "madrid",
+      "barcelona",
+      "mallorca",
+      "ibiza",
+      "costa-del-sol",
+      "sevilla",
+      "jerez-cadiz"
+    ]
+  },
+  "publicar": true,
+  "actualizado": "2026-12-29",
+  "publicado": "2026-12-29"
+}
