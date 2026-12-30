@@ -44,6 +44,17 @@
     "fuente": "https://www.belmond.com/"
   },
   "atributos": {
+    "precio_noche": {
+      "valor": {
+        "desde": 2594
+      },
+      "detalle": {
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Superior Junior Suite, la opción más asequible libre esa noche, impuestos incluidos. A principios de abril hay noches desde 1.542 €."
+      },
+      "fuente": "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&startDate=2027-05-12&endDate=2027-05-13",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
     "habitaciones": {
       "valor": 67,
       "detalle": {
@@ -103,9 +114,13 @@
       "fecha": "2026-12-09"
     },
     "traslado_privado": {
-      "valor": "sin_confirmar",
+      "valor": "si",
+      "detalle": {
+        "es": "Lo organiza el conserje; el aeropuerto de Palma está a unos 40 minutos."
+      },
+      "fuente": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca/faqs",
       "verificacion": "publica",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-30"
     },
     "spa": {
       "valor": "si",
@@ -239,6 +254,26 @@
         "https://belmond.com/hotels/europe/mallorca/deia/belmond-la-residencia",
         "https://www.belmond.com/hotels/europe/mallorca/deia/belmond-la-residencia/about",
         "https://www.hospitalitynet.org/news/4135988/belmond-unveils-its-2027-vision-for-slow-luxury-setting-the-standard-for-how-legends-are-reimagined"
+      ]
+    }
+  ],
+  "web_oficial": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "En la web de Belmond, donde el calendario muestra el precio de cada noche, o por teléfono: 900 751 035 para reservas."
+      },
+      "condiciones": {
+        "es": "El aparcacoches es gratis para los huéspedes. Con niños, comprueba qué habitaciones admiten cama supletoria. La cala está a unos 20 minutos a pie, y la vuelta es cuesta arriba."
+      },
+      "telefono": "+34 971 639 011",
+      "email": "reservations.lrs@belmond.com",
+      "url_reserva": "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&startDate=2027-05-12&endDate=2027-05-13",
+      "fuentes": [
+        "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca",
+        "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca/faqs",
+        "https://www.belmond.com/en/booking/select-accommodation?productId=LRS&startDate=2027-05-12&endDate=2027-05-13"
       ]
     }
   ]

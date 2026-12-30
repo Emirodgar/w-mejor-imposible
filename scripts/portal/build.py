@@ -942,7 +942,7 @@ def build_hoteles_ciudad(c):
         extra += [f'{h.get("l_temporada") or T["l_temporada"]}: {h["temporada"]}'] if h.get('temporada') else []
         edad = h.get('solo_adultos')
         extra += [f'{T["l_edad"]}: {edad}' if edad[0].isdigit() else edad[0].upper() + edad[1:]] if edad else []
-        extra += [T['precio'].format(p=miles(h['precio']))] if h['precio'] else []
+        extra += [(h.get('precio_frase') or T['precio']).format(p=miles(h['precio']))] if h['precio'] else []
         ex = ''.join(f'\n                <p class="muted">{e(x)}{"" if x.endswith(".") else "."}</p>' for x in extra)
         pie = (f'<a href="{item_url(h["ref"])}">{e(T["ver_ficha"].format(n=h["titulo"]))}</a>' if it
                else f'<a href="{e(h.get("web_oficial") or h["web_alt"])}" rel="noopener">{e(T["web" if h.get("web_oficial") else "web_alt"].format(n=h["titulo"]))} <span aria-hidden="true">↗</span></a>')

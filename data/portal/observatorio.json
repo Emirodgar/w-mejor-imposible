@@ -73,7 +73,7 @@
   "h5": "{no} de los {n} restaurantes que aclaran si admiten niños fijan una edad mínima.",
   "metodo": "Cada dato se ha comprobado en la web oficial del hotel o del restaurante, o en su sistema de reservas, con fecha. No usamos agencias, foros ni reseñas. Cuando la web no lo dice, lo marcamos como «sin confirmar» en lugar de suponerlo.",
   "limites": "La muestra son las fichas de nuestros rankings y los restaurantes con tres estrellas Michelin: no es todo el lujo de España. «Sin confirmar» no significa que el servicio no exista, sino que la web oficial no lo dice. Las cifras se recalculan cada vez que añadimos o revisamos un dato.",
-  "h6": "Una noche de hotel: entre los {n} alojamientos con precio comprobado para la noche del 12 de mayo de 2027, la mediana es de {med} €; el más asequible empieza en {min} € y el más caro en {max} €."
+  "h6": "Una noche de hotel: entre los {n} alojamientos con precio comprobado para la noche del 12 de mayo de 2027 (la del 19 en Mandarin Oriental Barcelona), la mediana es de {med} €; el más asequible empieza en {min} € y el más caro en {max} €."
  },
  "prensa": {
   "titulo": "Prensa: datos sobre el lujo en España",
@@ -111,7 +111,7 @@
     "corto": "Noche de hotel",
     "titulo": "Una noche de hotel, habitación doble",
     "frase": "Noche de hotel: {n} alojamientos con precio comprobado; mediana de {med} €, de {min} a {max} €.",
-    "nota": "Noche del miércoles 12 al jueves 13 de mayo de 2027, 2 adultos, habitación doble más asequible en el motor de reservas oficial. Unos precios incluyen impuestos y desayuno y otros no: lo indica cada fila."
+    "nota": "Noche del miércoles 12 al jueves 13 de mayo de 2027, 2 adultos, habitación doble más asequible en el motor de reservas oficial. Mandarin Oriental Barcelona no tenía habitaciones ese día y se toma la noche del 19. Unos precios incluyen impuestos y desayuno y otros no: lo indica cada fila."
    }
   ],
   "n_rango": "{n} precios, de {min} a {max} €",
@@ -152,7 +152,7 @@
    "mascota": "Con mascota",
    "adultos": "Solo adultos"
   },
-  "nota": "Precios «desde» comprobados en las webs oficiales, sin bebidas en los restaurantes. Los hoteles se calculan con una habitación doble por cada dos personas y el precio de la noche del 12 de mayo de 2027; en otras fechas puede variar.",
+  "nota": "Precios «desde» comprobados en las webs oficiales, sin bebidas en los restaurantes. Los hoteles se calculan con una habitación doble por cada dos personas y el precio de la noche del 12 de mayo de 2027 (la del 19 en Mandarin Oriental Barcelona); en otras fechas puede variar.",
   "js": {
    "col_lugar": "Lugar",
    "col_calc": "Cálculo",

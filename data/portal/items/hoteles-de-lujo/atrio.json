@@ -45,6 +45,17 @@
   },
   "web_oficial": "https://atriocaceres.com/",
   "atributos": {
+    "precio_noche": {
+      "valor": {
+        "desde": 550
+      },
+      "detalle": {
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: habitación más asequible del hotel, impuestos incluidos. Es el mismo precio casi todas las noches de enero, abril y mayo."
+      },
+      "fuente": "https://reservas.atriocaceres.com/es/hotel/atriocaceres?tab=LACASA",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
     "habitaciones": {
       "valor": 14,
       "detalle": {
@@ -210,6 +221,28 @@
       ],
       "fuentes": [
         "https://guide.michelin.com/es/es/extremadura/caceres/restaurante/atrio"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. El restaurante tiene su propia página de reservas, y Torre de Sande, su casa de comidas, también."
+      },
+      "reserva": {
+        "es": "En la web se eligen por separado el hotel y las suites del Palacio Paredes Saavedra. La mesa del restaurante se reserva aparte."
+      },
+      "condiciones": {
+        "es": "La tarifa más barata no se devuelve. Con cancelación gratuita, la Doble Superior costaba 50 € más a finales de diciembre de 2026. Entrada a las 15:00 y salida a las 12:00."
+      },
+      "telefono": "+34 927 242 928",
+      "email": "info@atriocaceres.com",
+      "url_reserva": "https://reservas.atriocaceres.com/es/hotel/atriocaceres?tab=LACASA",
+      "fuentes": [
+        "https://reservas.atriocaceres.com/es/hotel/atriocaceres?tab=LACASA",
+        "https://atriocaceres.com/",
+        "https://atriocaceres.com/reservas-restaurante-atrio/"
       ]
     }
   ]

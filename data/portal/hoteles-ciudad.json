@@ -374,7 +374,8 @@
      "resumen": "El único hotel de Barcelona con dos Llaves Michelin. Interiores de Patricia Urquiola, spa con piscina cubierta y terraza de temporada en la azotea.",
      "fuentes": [],
      "spa": "The Spa, también para no huéspedes",
-     "piscina": "Cubierta de 12 metros y de temporada en la azotea"
+     "piscina": "Cubierta de 12 metros y de temporada en la azotea",
+     "precio_frase": "Desde {p} € sin impuestos la noche del 19 al 20 de mayo de 2027, dos personas; qué incluye la tarifa, en su ficha"
     },
     {
      "nombre": "Neri",
@@ -938,7 +939,7 @@
     },
     {
      "p": "¿Cuánto cuesta una noche en un hotel de lujo de Mallorca?",
-     "r": "Como referencia, {{Four Seasons Resort Mallorca at Formentor}} pedía desde 1.840 € por la noche del 12 al 13 de mayo de 2027, dos personas, según su motor de reservas el 10 de diciembre de 2026."
+     "r": "Para la noche del 12 al 13 de mayo de 2027, dos personas, {{Four Seasons Resort Mallorca at Formentor}} pedía desde 1.840 € y {{La Residencia, A Belmond Hotel, Mallorca}}, desde 2.594 € con impuestos. Lo consultamos en sus motores de reserva el 10 y el 30 de diciembre de 2026."
     }
    ],
    "hoteles": [

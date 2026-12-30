@@ -46,13 +46,15 @@
   "web_oficial": "https://www.hoteltorredelmarques.com/",
   "atributos": {
     "precio_noche": {
-      "valor": "sin_confirmar",
+      "valor": {
+        "desde": 373
+      },
       "detalle": {
-        "es": "El motor oficial aún no tiene abiertas las fechas de mayo de 2027."
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: habitación más asequible, impuestos incluidos. Los viernes de mayo, desde 459 €, y casi todos los sábados, desde 481 €."
       },
       "fuente": "https://reservas.hoteltorredelmarques.com/es/hotel/torredelmarques",
       "verificacion": "publica",
-      "fecha": "2026-12-10"
+      "fecha": "2026-12-30"
     },
     "habitaciones": {
       "valor": 18,
@@ -227,6 +229,70 @@
       ],
       "fuentes": [
         "https://www.hoteltorredelmarques.com/"
+      ]
+    },
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para parejas que buscan naturaleza, spa y una escapada tranquila en el Matarraña turolense."
+      },
+      "diferencia": {
+        "es": "Una casa del siglo XVIII con 18 habitaciones en una finca de unas 130 hectáreas de olivos, almendros y viñedos, con bodega y un spa que se puede reservar en privado. Las habitaciones no tienen televisión."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se busca ocio o vida nocturna."
+        },
+        {
+          "es": "Para varios días con niños pequeños: hay pocas actividades infantiles y el spa es para mayores de 16 años, salvo en horario reservado."
+        },
+        {
+          "es": "Sin coche: está a unas tres horas de Barcelona y de Valencia y el último tramo es una pista forestal."
+        }
+      ],
+      "epoca": {
+        "es": "Entre el 3 de enero y el 17 de marzo de 2027 no hay noches a la venta en su web. Desde el 18 de marzo, las noches de domingo a jueves suelen ser más baratas. La piscina exterior está climatizada y su bar abre del 5 de junio al 20 de septiembre."
+      },
+      "alternativas": [
+        {
+          "ref": "alojamientos-historicos/la-torre-del-visco",
+          "motivo": {
+            "es": "Casa del siglo XV en el mismo Matarraña, con finca ecológica, 16 habitaciones y precio más bajo; admite mascotas."
+          }
+        },
+        {
+          "ref": "hoteles-de-lujo/terra-dominicata",
+          "motivo": {
+            "es": "Hotel con bodega en el Priorat, solo para adultos y con spa al aire libre; tres Llaves."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.hoteltorredelmarques.com/",
+        "https://reservas.hoteltorredelmarques.com/es/hotel/torredelmarques"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "El restaurante, La Atalaya del Tastavins, tiene su propia web de reservas. Para el spa, pregunta al hotel."
+      },
+      "reserva": {
+        "es": "En la web, por teléfono o por correo. El circuito del spa y los masajes se reservan aparte."
+      },
+      "condiciones": {
+        "es": "La tarifa estándar se cancela gratis hasta 3 días antes; después se cobra la primera noche. Entrada a las 15:00 y salida a las 12:00. El spa es para mayores de 16 años."
+      },
+      "telefono": "+34 978 870 600",
+      "email": "reservations@hoteltorredelmarques.com",
+      "url_reserva": "https://reservas.hoteltorredelmarques.com/es/hotel/torredelmarques",
+      "fuentes": [
+        "https://reservas.hoteltorredelmarques.com/es/hotel/torredelmarques",
+        "https://www.hoteltorredelmarques.com/wellness/",
+        "https://www.hoteltorredelmarques.com/servicios/",
+        "https://www.restaurantelaatalayadeltastavins.com/"
       ]
     }
   ]

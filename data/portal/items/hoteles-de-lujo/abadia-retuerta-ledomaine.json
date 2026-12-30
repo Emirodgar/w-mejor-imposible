@@ -272,5 +272,29 @@
         "https://www.vinetur.com/20260818105746/abadia-retuerta-arranca-la-vendimia-bajo-el-impulso-de-su-30-aniversario.html"
       ]
     }
+  ],
+  "web_oficial": "https://abadia-retuerta.com/hotel/",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. Puedes comer o cenar en Refectorio y en Vinoteca, y en verano en Calicata. El spa vende jornadas para quien no se aloja. Los desayunos y el resto de los espacios son solo para huéspedes."
+      },
+      "reserva": {
+        "es": "En la web, por teléfono o por correo. Si viajas con mascota, contacta antes con el hotel: solo algunas habitaciones la admiten."
+      },
+      "condiciones": {
+        "es": "La cancelación depende de la tarifa y de la temporada: léela antes de pagar. El desayuno a la carta está incluido. Al spa se entra desde los 16 años, y desde los 12 con un adulto, de 11 a 13 h."
+      },
+      "telefono": "+34 983 687 600",
+      "email": "reservations@ledomaine.es",
+      "url_reserva": "https://abadia-retuerta.com/hotel/",
+      "fuentes": [
+        "https://abadia-retuerta.com/hotel/",
+        "https://abadia-retuerta.com/hotel/servicios/",
+        "https://abadia-retuerta.com/santuario-wellness-spa/",
+        "https://abadia-retuerta.com/contacto/"
+      ]
+    }
   ]
 }

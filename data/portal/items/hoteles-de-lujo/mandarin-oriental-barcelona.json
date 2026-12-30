@@ -46,13 +46,15 @@
   ],
   "atributos": {
     "precio_noche": {
-      "valor": "sin_confirmar",
-      "detalle": {
-        "es": "El motor oficial no tiene disponibilidad para esa noche."
+      "valor": {
+        "desde": 1045
       },
-      "fuente": "https://be.synxis.com/?hotel=23895&chain=507&arrive=2027-05-12&depart=2027-05-13&rooms=1&adult=2&child=0&currency=EUR&locale=es-ES",
+      "detalle": {
+        "es": "Noche del 19 al 20 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Habitación Jardín Deluxe, solo alojamiento, sin impuestos. Con desayuno, 1.125 €. Para la noche del 12 al 13 no hay habitaciones."
+      },
+      "fuente": "https://be.synxis.com/?chain=507&hotel=23895&arrive=2027-05-19&depart=2027-05-20&adult=2&rooms=1&locale=es-ES&currency=EUR",
       "verificacion": "publica",
-      "fecha": "2026-12-10"
+      "fecha": "2026-12-30"
     },
     "suite_destacada": {
       "valor": {
@@ -233,6 +235,31 @@
       "fuentes": [
         "https://therooftopguide.com/rooftop-bars-in-barcelona/mandarin-oriental-barcelona.html",
         "https://www.therooftopguide.com/rooftop-pools/best-rooftop-pools-at-hotels-in-barcelona.html"
+      ]
+    }
+  ],
+  "web_oficial": "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. El spa admite a quien no se aloja, con reserva, y sus restaurantes y bares también se reservan aparte."
+      },
+      "reserva": {
+        "es": "En la web, por teléfono o por correo. Para el spa, llama al +34 931 518 751."
+      },
+      "condiciones": {
+        "es": "Algunas tarifas se pagan por adelantado y tienen otra política de cancelación. Entrada a las 15:00 y salida a las 12:00. Si viajas con mascota, avisa antes de llegar."
+      },
+      "telefono": "+34 931 518 890",
+      "email": "mobcn-reservations@mohg.com",
+      "url_reserva": "https://be.synxis.com/?chain=507&hotel=23895&arrive=2027-05-19&depart=2027-05-20&adult=2&rooms=1&locale=es-ES&currency=EUR",
+      "fuentes": [
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia",
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/stay",
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/wellness",
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/dine",
+        "https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia/contact-us"
       ]
     }
   ]

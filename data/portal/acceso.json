@@ -27,6 +27,11 @@
    "quien": "¿Se puede rodar en {n} con tu coche?",
    "reserva": "¿Cómo se reserva en {n}?",
    "condiciones": "¿Qué condiciones hay que cumplir en {n}?"
+  },
+  "alojamiento": {
+   "quien": "¿Se puede ir a {n} sin alojarse?",
+   "reserva": "¿Cómo se reserva habitación en {n}?",
+   "condiciones": "¿Qué condiciones hay que conocer antes de reservar en {n}?"
   }
  }
 }
