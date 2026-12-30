@@ -28,7 +28,8 @@
   "restaurantes": "restaurante",
   "spas": "spa",
   "golf": "golf",
-  "bodegas": "bodega"
+  "bodegas": "bodega",
+  "motor": "circuito"
  },
  "grupos": {
   "alojamiento": [
@@ -98,6 +99,20 @@
    {"clave": "comer", "tipo": "si_no", "etiqueta": "Se puede comer en la bodega", "schema": "amenityFeature"},
    {"clave": "hotel", "tipo": "si_no", "etiqueta": "Hotel propio", "schema": "amenityFeature"},
    {"clave": "accesible", "tipo": "si_no", "etiqueta": "Recorrido accesible", "schema": "amenityFeature"},
+   {"clave": "mascotas", "tipo": "si_no", "etiqueta": "Admite mascotas"},
+   {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
+  ],
+  "circuito": [
+   {"clave": "precio_tanda", "tipo": "precio", "etiqueta": "Rodar con tu coche", "schema": "priceRange"},
+   {"clave": "precio_curso", "tipo": "precio", "etiqueta": "Curso de conducción, por persona"},
+   {"clave": "precio_deportivo", "tipo": "precio", "etiqueta": "Conducir un deportivo"},
+   {"clave": "precio_visita", "tipo": "precio", "etiqueta": "Visita guiada, por persona"},
+   {"clave": "precio_exclusiva", "tipo": "precio", "etiqueta": "Alquilar el circuito para ti"},
+   {"clave": "fechas", "tipo": "texto", "etiqueta": "Fechas"},
+   {"clave": "edad", "tipo": "texto", "etiqueta": "Edad mínima"},
+   {"clave": "necesitas", "tipo": "texto", "etiqueta": "Qué necesitas"},
+   {"clave": "seguro", "tipo": "texto", "etiqueta": "Seguro"},
+   {"clave": "copiloto", "tipo": "si_no", "etiqueta": "Puedes llevar acompañante"},
    {"clave": "mascotas", "tipo": "si_no", "etiqueta": "Admite mascotas"},
    {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
   ]

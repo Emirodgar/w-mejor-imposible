@@ -105,5 +105,148 @@
         "https://www.circuitodenavarra.com/calendar/trackdays"
       ]
     }
+  ],
+  "web_oficial": "https://www.circuitodenavarra.com/es",
+  "atributos": {
+    "precio_tanda": {
+      "valor": {
+        "desde": 180,
+        "hasta": 275
+      },
+      "detalle": {
+        "es": "Tarifas de 2027: medio día, 180 o 190 €; día completo, 255 €. Pagando allí, 20 € más. Los socios tienen un 15 % de descuento."
+      },
+      "fuente": "https://www.circuitodenavarra.com/es/activities/cdn-trackdays",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_deportivo": {
+      "valor": {
+        "desde": 79
+      },
+      "detalle": {
+        "es": "Desde 79 € con un Porsche Boxster y desde 149 € con un Ferrari 488. Lo organiza Formula GT."
+      },
+      "fuente": "https://navarragtexperience.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "fechas": {
+      "valor": {
+        "es": "Un día al mes para coches."
+      },
+      "detalle": {
+        "es": "Próximas: 16 de enero, 13 de febrero y 7 de marzo de 2027."
+      },
+      "fuente": "https://www.circuitodenavarra.com/es/calendar/trackdays/car",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años, con carné."
+      },
+      "detalle": {
+        "es": "Desde los 16 con licencia federativa."
+      },
+      "fuente": "https://www.circuitodenavarra.com/es/trackdays/car-trackday-guide",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "necesitas": {
+      "valor": {
+        "es": "Casco, anilla de remolque y ropa que cubra las piernas."
+      },
+      "fuente": "https://www.circuitodenavarra.com/es/trackdays/car-trackday-guide",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "seguro": {
+      "valor": {
+        "es": "Obligatorio: 20 € al día."
+      },
+      "detalle": {
+        "es": "También para el acompañante. El anual cuesta 100 €."
+      },
+      "fuente": "https://www.circuitodenavarra.com/es/trackdays/car-trackday-guide",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "copiloto": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con casco y seguro."
+      },
+      "fuente": "https://www.circuitodenavarra.com/es/trackdays/car-trackday-guide",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere rodar a menudo y busca calendario fijo, precios claros y grupos por tipo de coche."
+      },
+      "diferencia": {
+        "es": "El propio circuito organiza una jornada de coches al mes y publica las tarifas de todo el año."
+      },
+      "no_ideal": [
+        {
+          "es": "Con un coche eléctrico: no se admiten en las tandas."
+        },
+        {
+          "es": "Si solo quieres probar una tanda: se vende medio día como mínimo."
+        },
+        {
+          "es": "Si pensabas dormir allí antes de la tanda: esos días no se puede pasar la noche en el circuito."
+        }
+      ],
+      "epoca": {
+        "es": "Reserva con tiempo: el mismo día, si quedan plazas, cuesta 20 € más."
+      },
+      "alternativas": [
+        {
+          "ref": "motor/motorland-aragon",
+          "motivo": {
+            "es": "Trazado de MotoGP, con comida incluida, desde 260 €."
+          }
+        },
+        {
+          "ref": "motor/circuito-del-jarama-race",
+          "motivo": {
+            "es": "Si prefieres un curso con instructor, desde 210 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.circuitodenavarra.com/es/activities/cdn-trackdays",
+        "https://www.circuitodenavarra.com/es/trackdays/car-trackday-guide",
+        "https://www.circuitodenavarra.com/es/calendar/trackdays/car",
+        "https://www.circuitodenavarra.com/es/circuit/membership"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, una vez al mes, con casi cualquier coche en regla."
+      },
+      "reserva": {
+        "es": "En el calendario de la web. Si quedan plazas, también el mismo día."
+      },
+      "condiciones": {
+        "es": "Llega entre 60 y 90 minutos antes. La charla de seguridad es obligatoria. Solo se adelanta fuera de las curvas y de las frenadas."
+      },
+      "telefono": "+34 948 640 350",
+      "url_reserva": "https://www.circuitodenavarra.com/es/calendar/trackdays/car",
+      "fuentes": [
+        "https://www.circuitodenavarra.com/es/activities/cdn-trackdays",
+        "https://www.circuitodenavarra.com/es/trackdays/car-trackday-guide",
+        "https://www.circuitodenavarra.com/es/calendar/trackdays/car",
+        "https://www.circuitodenavarra.com/es/circuit/membership"
+      ]
+    }
   ]
 }

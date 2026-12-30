@@ -108,5 +108,104 @@
         "https://www.motor16.com/las-ultimas-noticias/seguro-moto-circuito-tanda-jerez/"
       ]
     }
+  ],
+  "web_oficial": "https://circuitodejerez.com/",
+  "atributos": {
+    "precio_visita": {
+      "valor": {
+        "desde": 13
+      },
+      "detalle": {
+        "es": "Menores de 18 años, 9 €; menores de 7, gratis."
+      },
+      "fuente": "https://circuitodejerez.com/museo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_tanda": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "No hay tandas de coches con fecha publicada. El precio lo pone cada organizador."
+      },
+      "fuente": "https://circuitodejerez.com/tandas-deportivas-para-coches-2024/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "fechas": {
+      "valor": {
+        "es": "Visitas: martes, jueves y sábados, a las 10 y a las 12 h."
+      },
+      "detalle": {
+        "es": "No hay visitas los días de competición a puerta cerrada."
+      },
+      "fuente": "https://circuitodejerez.com/museo/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para aficionados a MotoGP y para quien quiere conocer un gran circuito por dentro sin conducir."
+      },
+      "diferencia": {
+        "es": "La visita entra en control de carreras y en la sala de prensa, sube al podio y al mirador conocido como el OVNI, y puede incluir el Museo del Motor."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres rodar ya con tu coche: no hay fechas de coches publicadas para 2027."
+        },
+        {
+          "es": "Si vas sin cita: la visita se pide al menos 24 horas antes."
+        }
+      ],
+      "epoca": {
+        "es": "En invierno hay muchas jornadas de moto: de enero a abril de 2027 ya hay diez publicadas."
+      },
+      "alternativas": [
+        {
+          "ref": "motor/ascari-race-resort",
+          "motivo": {
+            "es": "A unos 90 km, en Ronda, un club privado para socios."
+          }
+        },
+        {
+          "ref": "motor/circuit-ricardo-tormo",
+          "motivo": {
+            "es": "También sede de MotoGP, con tandas para tu coche desde 70 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://circuitodejerez.com/museo/",
+        "https://circuitodejerez.com/tandas-deportivas-para-coches-2024/",
+        "https://circuitodejerez.com/tandas-deportivas-para-motocicletas/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, cuando hay tandas de coches, pero ahora no hay ninguna con fecha. Para motos hay jornadas todo el invierno."
+      },
+      "reserva": {
+        "es": "La visita se pide con el formulario de la web. Las tandas se reservan con cada organizador, no con el circuito."
+      },
+      "antelacion": {
+        "es": "Pide la visita al menos 24 horas antes."
+      },
+      "condiciones": {
+        "es": "El museo se ve con la visita guiada. Por libre solo abre los días de evento en que abre la tienda."
+      },
+      "telefono": "+34 956 151 100",
+      "url_reserva": "https://circuitodejerez.com/museo/",
+      "fuentes": [
+        "https://circuitodejerez.com/museo/",
+        "https://circuitodejerez.com/tandas-deportivas-para-coches-2024/",
+        "https://circuitodejerez.com/tandas-deportivas-para-motocicletas/"
+      ]
+    }
   ]
 }

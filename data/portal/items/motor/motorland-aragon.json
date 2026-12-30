@@ -111,5 +111,117 @@
         "https://www.motor16.com/las-ultimas-noticias/gp-aragon-trafico-motorland/"
       ]
     }
+  ],
+  "web_oficial": "https://www.motorlandaragon.com/es",
+  "atributos": {
+    "precio_tanda": {
+      "valor": {
+        "desde": 260,
+        "hasta": 390
+      },
+      "detalle": {
+        "es": "260 € la tarde, 310 € la mañana y 390 € el día completo, con siete tandas de 25 minutos. Con licencia de la federación aragonesa, 90 € menos. Comida del piloto incluida."
+      },
+      "fuente": "https://fada.es/tandas-motorland-aragon",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_visita": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Se pide al circuito."
+      },
+      "fuente": "https://www.motorlandaragon.com/es/experiencias/programa-visita-motorland",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "fechas": {
+      "valor": {
+        "es": "Próxima jornada de coches publicada: 31 de enero de 2027."
+      },
+      "fuente": "https://www.motorlandaragon.com/es/eventos/tandas-para-cochesfada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "copiloto": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con un seguro de 20 €."
+      },
+      "fuente": "https://fada.es/tandas-motorland-aragon",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "mascotas": {
+      "valor": "no",
+      "detalle": {
+        "es": "Salvo perros de asistencia."
+      },
+      "fuente": "https://www.motorlandaragon.com/es/faqs-preguntas-frecuentes",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere un día entero de pista en un circuito de MotoGP, con comida incluida."
+      },
+      "diferencia": {
+        "es": "Siete tandas de 25 minutos en un trazado de más de 5 km, con 50 metros de desnivel y una recta de un kilómetro."
+      },
+      "no_ideal": [
+        {
+          "es": "Si no quieres conducir mucho para llegar: el aeropuerto más cercano, Zaragoza, está a 120 km."
+        },
+        {
+          "es": "Si vas solo y buscas una visita guiada: están pensadas para grupos."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "motor/circuit-de-calafat",
+          "motivo": {
+            "es": "En la costa de Tarragona, más barato: día completo por 190 €."
+          }
+        },
+        {
+          "ref": "motor/circuito-de-navarra",
+          "motivo": {
+            "es": "Con tandas todos los meses y día completo por 255 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://fada.es/tandas-motorland-aragon",
+        "https://www.motorlandaragon.com/es/eventos/tandas-para-cochesfada",
+        "https://www.motorlandaragon.com/es/experiencias/programa-visita-motorland",
+        "https://www.motorlandaragon.com/es/faqs-preguntas-frecuentes"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, en las jornadas para coches. La próxima publicada la organiza la Federación Aragonesa de Automovilismo."
+      },
+      "reserva": {
+        "es": "Las tandas, en la web de la federación. La visita guiada, por correo a marketing@motorlandaragon.com."
+      },
+      "condiciones": {
+        "es": "Se rueda en dos grupos, según las prestaciones del coche, con box compartido. Los días de pista sin privacidad también puedes entrar a mirar."
+      },
+      "telefono": "+34 978 835 548",
+      "email": "info@motorlandaragon.com",
+      "url_reserva": "https://fada.es/tandas-motorland-aragon",
+      "fuentes": [
+        "https://fada.es/tandas-motorland-aragon",
+        "https://www.motorlandaragon.com/es/eventos/tandas-para-cochesfada",
+        "https://www.motorlandaragon.com/es/experiencias/programa-visita-motorland",
+        "https://www.motorlandaragon.com/es/faqs-preguntas-frecuentes"
+      ]
+    }
   ]
 }

@@ -108,5 +108,118 @@
         "https://www.dgt.es/comunicacion/notas-de-prensa/20251113-medidas-especiales-y-mapas-aumentar-la-fluidez-carreteras-a-cheste"
       ]
     }
+  ],
+  "web_oficial": "https://www.circuitricardotormo.com/",
+  "atributos": {
+    "precio_tanda": {
+      "valor": {
+        "desde": 70,
+        "hasta": 250
+      },
+      "detalle": {
+        "es": "70 € una tanda de 30 minutos; 250 € las cuatro, solo en venta anticipada. El box cuesta 165 € más, con 100 € de fianza."
+      },
+      "fuente": "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años."
+      },
+      "detalle": {
+        "es": "También para el acompañante. Los pilotos federados pueden ser menores."
+      },
+      "fuente": "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "necesitas": {
+      "valor": {
+        "es": "Carné B y casco."
+      },
+      "detalle": {
+        "es": "El casco puede ser abierto solo si es de automovilismo."
+      },
+      "fuente": "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "seguro": {
+      "valor": {
+        "es": "Obligatorio: 15 € por persona."
+      },
+      "detalle": {
+        "es": "Se paga en el circuito, también por el acompañante."
+      },
+      "fuente": "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "copiloto": {
+      "valor": "si",
+      "detalle": {
+        "es": "Solo en el asiento delantero."
+      },
+      "fuente": "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere probar su propio coche en un circuito de MotoGP sin pagar una jornada entera."
+      },
+      "diferencia": {
+        "es": "Se puede comprar una sola tanda de 30 minutos, por 70 €. En Navarra o Calafat se paga medio día como mínimo."
+      },
+      "no_ideal": [
+        {
+          "es": "Con un descapotable o un monoplaza: no se admiten en las tandas generales."
+        },
+        {
+          "es": "Si quieres seguro para tu coche: los daños corren de tu cuenta."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "motor/circuito-de-albacete",
+          "motivo": {
+            "es": "A unos 115 km, para alquilar la pista en exclusiva."
+          }
+        },
+        {
+          "ref": "motor/circuit-de-calafat",
+          "motivo": {
+            "es": "Junto al mar, con medio día de pista por 129 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, en las jornadas de tandas que convoca el circuito."
+      },
+      "reserva": {
+        "es": "En la web del circuito. Si quedan plazas, se venden el mismo día en la oficina de carrera."
+      },
+      "condiciones": {
+        "es": "Tasa de alcohol 0,0. No puedes llevar pasajeros detrás ni objetos sueltos. El horario definitivo se envía al cerrar la inscripción."
+      },
+      "telefono": "+34 962 525 220",
+      "email": "info@circuitricardotormo.com",
+      "url_reserva": "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/",
+      "fuentes": [
+        "https://www.circuitricardotormo.com/experiencias/tandas-de-coches/"
+      ]
+    }
   ]
 }

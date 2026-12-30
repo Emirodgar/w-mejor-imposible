@@ -107,5 +107,118 @@
         "https://www.yumping.com/conducir-un-ferrari/lets-driving-circuito-del-jarama--e19693778"
       ]
     }
+  ],
+  "web_oficial": "https://www.jarama.org/",
+  "atributos": {
+    "precio_curso": {
+      "valor": {
+        "desde": 210,
+        "hasta": 380
+      },
+      "detalle": {
+        "es": "210 € el de perfeccionamiento y el avanzado; 380 € el deportivo, con vueltas al circuito. Los socios del RACE pagan 30 € menos."
+      },
+      "fuente": "https://www.jarama.org/particulares/cursos-de-conduccion/curso-deportivo",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_deportivo": {
+      "valor": {
+        "desde": 79
+      },
+      "detalle": {
+        "es": "Desde 79 € con un Porsche Boxster y desde 149 € con un Ferrari 488. Lo organiza Formula GT."
+      },
+      "fuente": "https://www.jaramaexperience.com/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_visita": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Se pide presupuesto al circuito."
+      },
+      "fuente": "https://www.jarama.org/particulares/experiencias-jarama/visita-guiada",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "fechas": {
+      "valor": {
+        "es": "Cursos los fines de semana."
+      },
+      "detalle": {
+        "es": "Próximo curso deportivo publicado: 10 de enero de 2027."
+      },
+      "fuente": "https://www.jarama.org/particulares/cursos-de-conduccion/curso-deportivo",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para conductores de Madrid que quieren aprender en serio, de un curso de seguridad a uno deportivo."
+      },
+      "diferencia": {
+        "es": "La escuela del RACE te presta el coche: practicas en pista deslizante y luego das vueltas al circuito."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres ir directo al curso deportivo: la escuela pide haber hecho antes los niveles anteriores."
+        },
+        {
+          "es": "Si buscas una tanda libre con tu coche: la web del circuito no las ofrece."
+        }
+      ],
+      "epoca": {
+        "es": "El curso de perfeccionamiento se programa todos los sábados y domingos. El deportivo, solo algunos días."
+      },
+      "alternativas": [
+        {
+          "ref": "motor/circuito-de-navarra",
+          "motivo": {
+            "es": "Con tandas mensuales para tu coche, desde 180 €."
+          }
+        },
+        {
+          "ref": "motor/parcmotor-castelloli",
+          "motivo": {
+            "es": "También con escuela, y curso deportivo de ocho horas por 315 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.jarama.org/particulares/cursos-de-conduccion",
+        "https://www.jarama.org/particulares/cursos-de-conduccion/curso-deportivo",
+        "https://www.jarama.org/particulares/cursos-de-conduccion/curso-avanzado",
+        "https://www.jarama.org/particulares/experiencias-jarama/visita-guiada",
+        "https://www.jarama.org/particulares/experiencias-jarama/karting"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "No en tandas propias del circuito. Sí puedes hacer un curso con los coches de la escuela o conducir un deportivo."
+      },
+      "reserva": {
+        "es": "Los cursos, por teléfono, correo o WhatsApp con la escuela. La visita guiada, en el 916 570 875 o en eventos@jarama.org."
+      },
+      "condiciones": {
+        "es": "Los grupos de los cursos de perfeccionamiento y avanzado son de diez alumnos como máximo. El karting pide 11 años y 1,50 m de altura."
+      },
+      "telefono": "+34 916 589 072",
+      "email": "escuela.conduccion@jarama.org",
+      "url_reserva": "https://www.jarama.org/particulares/cursos-de-conduccion",
+      "fuentes": [
+        "https://www.jarama.org/particulares/cursos-de-conduccion",
+        "https://www.jarama.org/particulares/cursos-de-conduccion/curso-deportivo",
+        "https://www.jarama.org/particulares/cursos-de-conduccion/curso-avanzado",
+        "https://www.jarama.org/particulares/experiencias-jarama/visita-guiada",
+        "https://www.jarama.org/particulares/experiencias-jarama/karting"
+      ]
+    }
   ]
 }

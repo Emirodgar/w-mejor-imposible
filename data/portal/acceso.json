@@ -22,6 +22,11 @@
    "quien": "¿Está abierta al público {n}?",
    "reserva": "¿Cómo se reserva una visita a {n}?",
    "condiciones": "¿Qué condiciones hay que conocer antes de visitar {n}?"
+  },
+  "circuito": {
+   "quien": "¿Se puede rodar en {n} con tu coche?",
+   "reserva": "¿Cómo se reserva en {n}?",
+   "condiciones": "¿Qué condiciones hay que cumplir en {n}?"
   }
  }
 }

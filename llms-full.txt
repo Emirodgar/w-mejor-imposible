@@ -3391,6 +3391,8 @@ El motociclismo llegó en 1992. El Gran Premio de Europa se disputó de 1992 a 1
 
 Ficha: Año: 1991; Longitud: 4,657
 
+Web oficial: https://www.circuitcat.com/es/
+
 Fuentes: https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya
 
 #### 2. Ascari Race Resort (Ronda · Málaga)
@@ -3405,6 +3407,8 @@ Está en la provincia de Málaga, a unos 10 km de Ronda. El fundador, Klaas Zwar
 Entre 2006 y 2008 acogió la serie EuroBOSS, y varias marcas europeas lo han usado para presentar modelos. En 2013 fue sede del lanzamiento mundial de Gran Turismo 6, que incluye el trazado. En marzo de 2022 pasó a manos de dos empresas, una suiza y otra argentina.
 
 Ficha: Año: 2003; Longitud: 5,425
+
+Web oficial: https://ascari.es/
 
 Fuentes: https://en.wikipedia.org/wiki/Ascari_Race_Resort, https://en.andalucia.org/ronda-sports-ascari-race-resort/
 
@@ -3421,6 +3425,8 @@ Está junto a la autovía Jerez-Arcos (salida 3), cerca de Jerez de la Frontera,
 
 Ficha: Año: 1985; Longitud: 4,428
 
+Web oficial: https://circuitodejerez.com/
+
 Fuentes: https://en.wikipedia.org/wiki/Circuito_de_Jerez, https://www.circuitodejerez.com
 
 #### 4. Circuit Ricardo Tormo (Cheste · Valencia)
@@ -3435,6 +3441,8 @@ Tiene cuatro configuraciones. El circuito de Gran Premio mide 4,005 km y tiene 1
 Es sede del Gran Premio de la Comunitat Valenciana de MotoGP, que se disputó de 1999 a 2023 y desde 2025. En 2020 acogió el Gran Premio de Europa. En 2021 celebró el ePrix de Valencia y, salvo en 2024, ha sido sede de los test de pretemporada de Fórmula E desde 2017.
 
 Ficha: Año: 1999; Longitud: 4,005
+
+Web oficial: https://www.circuitricardotormo.com/
 
 Fuentes: https://en.wikipedia.org/wiki/Circuit_Ricardo_Tormo, https://www.circuitricardotormo.com/
 
@@ -3451,6 +3459,8 @@ Está en San Sebastián de los Reyes, a unos 32 km al norte de Madrid. En 2026 r
 
 Ficha: Año: 1967; Longitud: 3,850
 
+Web oficial: https://www.jarama.org/
+
 Fuentes: https://en.wikipedia.org/wiki/Circuito_del_Jarama
 
 #### 6. MotorLand Aragón (Alcañiz · Teruel)
@@ -3465,6 +3475,8 @@ Acoge el Mundial de Superbike desde 2011. El Gran Premio de Aragón de MotoGP se
 El complejo incluye circuito de kárting y circuitos de tierra, entre ellos uno off-road. Su web oficial menciona además un parque tecnológico (Technopark) y visitas guiadas. Para noviembre de 2026 anuncia jornadas de pista para coches y motos y el Campeonato de España de Rallycross.
 
 Ficha: Año: 2009; Longitud: 5,345
+
+Web oficial: https://www.motorlandaragon.com/es
 
 Fuentes: https://en.wikipedia.org/wiki/MotorLand_Arag%C3%B3n, https://www.motorlandaragon.com
 
@@ -3481,6 +3493,8 @@ Su web oficial indica que ofrece jornadas de pista para coches y motos, kárting
 
 Ficha: Año: 2010; Longitud: 4,313
 
+Web oficial: https://www.circuitodenavarra.com/es
+
 Fuentes: https://en.wikipedia.org/wiki/Circuito_de_Navarra, https://www.circuitodenavarra.com
 
 #### 8. Circuito de Albacete (Albacete · Castilla-La Mancha)
@@ -3495,6 +3509,8 @@ Acogió el Campeonato del Mundo de Superbike de 1992 a 1999. Por su pista pasaro
 Entre 2012 y 2019 fue sede del Mundial Junior de Moto3 del CEV.
 
 Ficha: Año: 1990; Longitud: 3,550
+
+Web oficial: https://www.circuitoalbacete.es/
 
 Fuentes: https://en.wikipedia.org/wiki/Circuito_de_Albacete
 
@@ -3511,12 +3527,16 @@ En 2024 cumplió 50 años. Han entrenado allí pilotos como Ángel Nieto, Sito P
 
 Ficha: Año: 1974
 
+Web oficial: https://circuitcalafat.com/
+
 Fuentes: https://en.wikipedia.org/wiki/Circuit_de_Calafat, https://www.circuitcalafat.com, https://www.diaridetarragona.com/deportes/circuit-calafat-50-aniversario-acto-mural-placa-JH22430548
 
-#### 10. Parcmotor Castellolí (Castellolí · Barcelona)
+#### 10. Kini MotorPark Castellolí (Castellolí · Barcelona)
 URL: https://mejorimposible.es/ranking/motor/parcmotor-castelloli/
 
 Circuito reversible de unos 4,1 km, terminado en 2009 por iniciativa del Circuit de Catalunya y la Generalitat, y homologado por las federaciones internacionales de motociclismo y automovilismo.
+
+Desde septiembre de 2025 se llama Kini MotorPark. Parcmotor Castellolí es su nombre anterior.
 
 Parcmotor Castellolí es un complejo de 100 hectáreas dedicado al motor, con fines de entrenamiento, iniciación y competición. Su circuito de velocidad ocupa 27 hectáreas y tiene un trazado reversible de casi 4.200 m, homologado por las federaciones internacionales de motociclismo y automovilismo.
 
@@ -3526,7 +3546,9 @@ El proyecto data de 2001. La primera instalación, el circuito de motocross, se 
 
 Ficha: Año: 2009; Longitud: 4,14
 
-Fuentes: https://patrimonicultural.diba.cat/print/pdf/node/46658, https://www.lapmeta.com/es/track/variation/426
+Web oficial: https://kinimotorpark.com/es/
+
+Fuentes: https://kinimotorpark.com/es/actividades/parcmotor-inicia-una-nueva-etapa-ahora-somos-kini-motor-park, https://patrimonicultural.diba.cat/print/pdf/node/46658, https://www.lapmeta.com/es/track/variation/426
 
 ### Las 10 mejores zonas de compras de lujo de España
 URL: https://mejorimposible.es/ranking/compras-de-lujo/

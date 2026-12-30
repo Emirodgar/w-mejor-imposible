@@ -105,5 +105,72 @@
         "https://www.trackdays.co.uk/tracks/ascari/"
       ]
     }
+  ],
+  "web_oficial": "https://ascari.es/",
+  "atributos": {
+    "precio_tanda": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "El club no publica tarifas."
+      },
+      "fuente": "https://en.andalucia.org/listing/ascari-race-resort/9743101/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para aficionados que buscan un circuito privado y discreto, como socios o invitados."
+      },
+      "diferencia": {
+        "es": "Es un club de socios, no un circuito abierto al público. Sus 26 curvas se inspiran en circuitos de todo el mundo."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres reservar una tanda suelta: no hay venta al público."
+        },
+        {
+          "es": "Si necesitas conocer el precio antes de llamar: no se publica."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "motor/circuito-de-jerez-angel-nieto",
+          "motivo": {
+            "es": "A unos 90 km, abierto al público, con visita guiada por 13 €."
+          }
+        },
+        {
+          "ref": "motor/circuito-de-navarra",
+          "motivo": {
+            "es": "Con tandas propias para tu coche y precios publicados."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://en.andalucia.org/listing/ascari-race-resort/9743101/",
+        "https://ascari.es/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "No por libre. Es un club privado: se rueda como socio, como invitado o en jornadas organizadas por marcas y empresas."
+      },
+      "reserva": {
+        "es": "No hay reserva en línea. La web del club pide contraseña, así que hay que contactar con ellos."
+      },
+      "condiciones": {
+        "es": "Las decide el club en cada caso. Pide por escrito el precio y lo que incluye."
+      },
+      "fuentes": [
+        "https://en.andalucia.org/listing/ascari-race-resort/9743101/",
+        "https://ascari.es/"
+      ]
+    }
   ]
 }

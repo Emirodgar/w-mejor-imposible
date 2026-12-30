@@ -38,6 +38,13 @@
       "no_ideal": "¿Cuándo no es {n} la mejor elección?",
       "epoca": "¿Cuándo conviene visitar {n}?",
       "alternativas": "¿Qué alternativas parecidas hay a {n}?"
+    },
+    "circuito": {
+      "para_quien": "¿Para quién es especialmente recomendable {n}?",
+      "diferencia": "¿Qué diferencia a {n} de otros circuitos?",
+      "no_ideal": "¿Cuándo no es {n} la mejor elección?",
+      "epoca": "¿Cuándo conviene ir a {n}?",
+      "alternativas": "¿Qué alternativas parecidas hay a {n}?"
     }
   }
 }

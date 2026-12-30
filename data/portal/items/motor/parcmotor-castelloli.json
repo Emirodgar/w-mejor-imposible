@@ -1,7 +1,7 @@
 {
   "id": "motor/parcmotor-castelloli",
   "categoria": "motor",
-  "nombre": "Parcmotor Castellolí",
+  "nombre": "Kini MotorPark Castellolí",
   "lugar": "Castellolí · Barcelona",
   "zona": "cataluna",
   "foto": {
@@ -16,6 +16,7 @@
   },
   "cerca": [],
   "fuentes": [
+    "https://kinimotorpark.com/es/actividades/parcmotor-inicia-una-nueva-etapa-ahora-somos-kini-motor-park",
     "https://patrimonicultural.diba.cat/print/pdf/node/46658",
     "https://www.lapmeta.com/es/track/variation/426"
   ],
@@ -26,6 +27,9 @@
   },
   "geo_fuente": "Parcmotor Castellolí, Can n'Alzina, Castellolí, Anoia, Barcelona, Catalunya, 08719, España",
   "contexto": [
+    {
+      "es": "Desde septiembre de 2025 se llama Kini MotorPark. Parcmotor Castellolí es su nombre anterior."
+    },
     {
       "es": "Parcmotor Castellolí es un complejo de 100 hectáreas dedicado al motor, con fines de entrenamiento, iniciación y competición. Su circuito de velocidad ocupa 27 hectáreas y tiene un trazado reversible de casi 4.200 m, homologado por las federaciones internacionales de motociclismo y automovilismo."
     },
@@ -100,6 +104,139 @@
         "https://racingcircuits.info/europe/spain/parcmotor-castelloli.html",
         "https://barcelonasecreta.com/en/karting-circuit-karting-barcelona-catalonia/",
         "https://events.ktm.com/ktm-x-bow-trackdays-2026/pages/parc"
+      ]
+    }
+  ],
+  "web_oficial": "https://kinimotorpark.com/es/",
+  "atributos": {
+    "precio_curso": {
+      "valor": {
+        "desde": 165,
+        "hasta": 315
+      },
+      "detalle": {
+        "es": "165 € el de seguridad, de cuatro horas; 219 € el de derrapes; 315 € el deportivo, de ocho horas. Los da la escuela Fast Parcmotor."
+      },
+      "fuente": "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-conduccion-deportiva-coches/conduccion-deportiva-n1-8h/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_tanda": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Lo pone cada organizador."
+      },
+      "fuente": "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/tandas-de-moto-y-coche",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "fechas": {
+      "valor": {
+        "es": "Cursos: 17 de enero, 14 y 20 de febrero de 2027."
+      },
+      "detalle": {
+        "es": "Seguridad, deportivo y derrapes, en ese orden."
+      },
+      "fuente": "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-conduccion-deportiva-coches/conduccion-deportiva-n1-8h/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "necesitas": {
+      "valor": {
+        "es": "Carné B o licencia federativa, casco homologado y cinturón."
+      },
+      "detalle": {
+        "es": "Con las ventanillas cerradas durante la tanda."
+      },
+      "fuente": "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/normativa-tandas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "seguro": {
+      "valor": {
+        "es": "Obligatorio."
+      },
+      "detalle": {
+        "es": "Con licencia federativa o con un seguro de un día."
+      },
+      "fuente": "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/normativa-tandas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "mascotas": {
+      "valor": "no",
+      "detalle": {
+        "es": "No pueden entrar en el paddock."
+      },
+      "fuente": "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/normativa-tandas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien vive en Barcelona y quiere aprender a conducir mejor o rodar en pista sin ir lejos."
+      },
+      "diferencia": {
+        "es": "Un trazado en forma de ocho, con puente y pendientes de hasta el 9 %. En el mismo recinto hay motocross, trial y pista 4x4."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres reservar y pagar directamente al circuito: las tandas las venden varios organizadores."
+        },
+        {
+          "es": "Con un coche ruidoso: el límite es de 95 decibelios."
+        },
+        {
+          "es": "Con todoterreno o monovolumen: no se admiten en la pista de velocidad."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "motor/circuit-de-barcelona-catalunya",
+          "motivo": {
+            "es": "A unos 50 km, circuito de Fórmula 1, para coches de competición."
+          }
+        },
+        {
+          "ref": "motor/circuit-de-calafat",
+          "motivo": {
+            "es": "En la costa de Tarragona, con tandas desde 129 € y precio publicado."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/tandas-de-moto-y-coche",
+        "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/normativa-tandas",
+        "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-conduccion-deportiva-coches/conduccion-deportiva-n1-8h/",
+        "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-de-conduccion-segura-coches/conduccion-segura-basico-4h/",
+        "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-conduccion-deportiva-coches/drift-n1-4h/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, con alguno de los organizadores de tandas que figuran en la web del circuito."
+      },
+      "reserva": {
+        "es": "Las tandas, directamente con el organizador. Los cursos, en la web de la escuela Fast Parcmotor."
+      },
+      "condiciones": {
+        "es": "Solo entran las personas que el organizador haya apuntado en la lista. Los coches de carreras sin matricular necesitan ganchos delante y detrás."
+      },
+      "telefono": "+34 616 500 600",
+      "email": "info@kinimotorpark.com",
+      "url_reserva": "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/tandas-de-moto-y-coche",
+      "fuentes": [
+        "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/tandas-de-moto-y-coche",
+        "https://kinimotorpark.com/es/instalaciones-innovadoras/circuito-de-velocidad/normativa-tandas",
+        "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-conduccion-deportiva-coches/conduccion-deportiva-n1-8h/",
+        "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-de-conduccion-segura-coches/conduccion-segura-basico-4h/",
+        "https://fastparcmotor.com/es/cursos-de-conduccion/cursos-conduccion-deportiva-coches/drift-n1-4h/"
       ]
     }
   ]

@@ -100,5 +100,105 @@
         "https://soymotero.net/opinion/senores-politicos-digan-la-verdad-sobre-el-circuito-de-albacete/"
       ]
     }
+  ],
+  "web_oficial": "https://www.circuitoalbacete.es/",
+  "atributos": {
+    "precio_exclusiva": {
+      "valor": {
+        "desde": 3930,
+        "hasta": 9801
+      },
+      "detalle": {
+        "es": "3.930,08 € un día laborable para dos coches o motos como máximo. Para grupos de hasta 20 coches, de 7.812,44 a 9.801 €, según el día. IVA, médico y ambulancia incluidos."
+      },
+      "fuente": "https://www.circuitoalbacete.es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_tanda": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "El circuito no vende tandas sueltas en su web."
+      },
+      "fuente": "https://www.circuitoalbacete.es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "necesitas": {
+      "valor": {
+        "es": "Casco y cinturón."
+      },
+      "fuente": "https://www.circuitoalbacete.es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "mascotas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Atadas, y nunca en el pit lane."
+      },
+      "fuente": "https://www.circuitoalbacete.es/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere un circuito entero para probar su coche en privado, solo o con un grupo de amigos."
+      },
+      "diferencia": {
+        "es": "Publica lo que cuesta alquilarlo. Dos coches pueden tener la pista para ellos un día laborable por unos 3.930 €."
+      },
+      "no_ideal": [
+        {
+          "es": "Si vas solo y quieres unas vueltas: aquí se alquila el circuito, no la tanda."
+        },
+        {
+          "es": "Si no quieres papeleo: hay que aportar seguros de responsabilidad civil y de accidentes."
+        }
+      ],
+      "epoca": {
+        "es": "Para grupos de hasta 20 coches, el fin de semana cuesta menos en enero, febrero, noviembre y diciembre: 7.812,44 € en lugar de 9.801 €."
+      },
+      "alternativas": [
+        {
+          "ref": "motor/circuit-ricardo-tormo",
+          "motivo": {
+            "es": "Cerca de Valencia, con tandas sueltas para tu coche por 70 €."
+          }
+        },
+        {
+          "ref": "motor/circuito-del-jarama-race",
+          "motivo": {
+            "es": "Cerca de Madrid, con cursos en los que te prestan el coche."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.circuitoalbacete.es/reservas/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí, alquilando la pista. Si no quieres alquilarla, busca una jornada de un organizador privado."
+      },
+      "reserva": {
+        "es": "Mira en el calendario de la web qué días están libres y llama o escribe al circuito."
+      },
+      "condiciones": {
+        "es": "La pista abre de 10 a 14 y de 15 a 18 h. Al reservar se entregan los seguros y la lista de pilotos."
+      },
+      "telefono": "+34 967 242 510",
+      "email": "circuito@circuitoalbacete.es",
+      "url_reserva": "https://www.circuitoalbacete.es/reservas/",
+      "fuentes": [
+        "https://www.circuitoalbacete.es/reservas/"
+      ]
+    }
   ]
 }

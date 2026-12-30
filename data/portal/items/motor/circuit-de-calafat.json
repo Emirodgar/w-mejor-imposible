@@ -105,5 +105,122 @@
         "https://circuitcalafat.com/en/faq/"
       ]
     }
+  ],
+  "web_oficial": "https://circuitcalafat.com/",
+  "atributos": {
+    "precio_tanda": {
+      "valor": {
+        "desde": 129,
+        "hasta": 190
+      },
+      "detalle": {
+        "es": "129 € la mañana o la tarde y 190 € el día completo, con box compartido y cronometraje."
+      },
+      "fuente": "https://circuitcalafat.com/actividades/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "fechas": {
+      "valor": {
+        "es": "Todo el año, según calendario."
+      },
+      "detalle": {
+        "es": "Próximas tandas de coches: 2 y 3 de enero de 2027."
+      },
+      "fuente": "https://circuitcalafat.com/actividades/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "seguro": {
+      "valor": {
+        "es": "Obligatorio: 20 € por persona y día."
+      },
+      "detalle": {
+        "es": "También para el copiloto."
+      },
+      "fuente": "https://circuitcalafat.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "copiloto": {
+      "valor": "si",
+      "detalle": {
+        "es": "25 €, además del seguro."
+      },
+      "fuente": "https://circuitcalafat.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Gratis con 10 días de antelación."
+      },
+      "detalle": {
+        "es": "Entre 5 y 10 días antes, el importe se guarda seis meses para otra fecha."
+      },
+      "fuente": "https://circuitcalafat.com/preguntas-frecuentes/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para estrenarse en pista con el coche propio, gastar poco y combinarlo con unos días de playa."
+      },
+      "diferencia": {
+        "es": "Entran 30 coches por jornada como máximo y todas las vueltas se cronometran. Además tiene pista de rallycross, la única permanente de España según el circuito."
+      },
+      "no_ideal": [
+        {
+          "es": "Con un fórmula: no se admite en las tandas de coches."
+        },
+        {
+          "es": "Con escape libre: se controla el ruido antes de entrar en pista."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "motor/motorland-aragon",
+          "motivo": {
+            "es": "A unos 90 km, con un trazado de MotoGP, desde 260 €."
+          }
+        },
+        {
+          "ref": "motor/circuit-ricardo-tormo",
+          "motivo": {
+            "es": "En Valencia, con tandas sueltas de 30 minutos por 70 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://circuitcalafat.com/preguntas-frecuentes/",
+        "https://circuitcalafat.com/actividades/",
+        "https://circuitcalafat.com/cursos/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. Las tandas están abiertas a turismos particulares y a motos."
+      },
+      "reserva": {
+        "es": "En el calendario de la web, que lleva a la plataforma Superlaps. Apuntarse en el circuito cuesta 10 € más."
+      },
+      "condiciones": {
+        "es": "El tiempo perdido por banderas rojas o averías no se recupera. Hay monitor profesional para quien lo pida."
+      },
+      "telefono": "+34 977 486 193",
+      "email": "info@circuitcalafat.com",
+      "url_reserva": "https://circuitcalafat.com/calendario/",
+      "fuentes": [
+        "https://circuitcalafat.com/preguntas-frecuentes/",
+        "https://circuitcalafat.com/actividades/",
+        "https://circuitcalafat.com/cursos/"
+      ]
+    }
   ]
 }

@@ -110,5 +110,120 @@
         "https://www.moncloa.com/2026/06/13/retenciones-ap7-gp-barcelona-montmelo-3384659/"
       ]
     }
+  ],
+  "web_oficial": "https://www.circuitcat.com/es/",
+  "atributos": {
+    "precio_tanda": {
+      "valor": {
+        "desde": 276,
+        "hasta": 1185
+      },
+      "detalle": {
+        "es": "Solo coches de competición: 276 € una hora, 678,50 € medio día y hasta 1.184,50 € el día completo en verano. IVA, box y cronometraje incluidos."
+      },
+      "fuente": "https://www.circuitcat.com/es/experiencias/racing-tests/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_visita": {
+      "valor": {
+        "desde": 16
+      },
+      "detalle": {
+        "es": "Más gastos de gestión. De 6 a 15 años, la mitad. Dura hora y media."
+      },
+      "fuente": "https://www.circuitcat.com/es/experiencias/visitas-guiadas-circuito/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "16 años para pilotar."
+      },
+      "detalle": {
+        "es": "Entre 16 y 18, con autorización de los padres."
+      },
+      "fuente": "https://www.circuitcat.com/es/experiencias/racing-tests/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "necesitas": {
+      "valor": {
+        "es": "Casco y mono ignífugo."
+      },
+      "fuente": "https://www.circuitcat.com/es/experiencias/racing-tests/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "copiloto": {
+      "valor": "si",
+      "detalle": {
+        "es": "Con un seguro de 12 € por coche y día."
+      },
+      "fuente": "https://www.circuitcat.com/es/experiencias/racing-tests/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere pisar un circuito de Fórmula 1 cerca de Barcelona, en una visita o con un coche de competición."
+      },
+      "diferencia": {
+        "es": "Es un circuito de Fórmula 1 y MotoGP. La visita sube al podio y entra en dirección de carrera y en la sala de prensa."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres rodar con tu coche de calle: las jornadas del propio circuito son para coches de competición."
+        },
+        {
+          "es": "Con presupuesto ajustado: una hora de pista cuesta 276 €."
+        }
+      ],
+      "epoca": {
+        "es": "De marzo a octubre la pista abre una hora más, hasta las 18 h, y el día completo cuesta más."
+      },
+      "alternativas": [
+        {
+          "ref": "motor/parcmotor-castelloli",
+          "motivo": {
+            "es": "A unos 50 km, con tandas para coches de calle y escuela de conducción."
+          }
+        },
+        {
+          "ref": "motor/circuit-de-calafat",
+          "motivo": {
+            "es": "En la costa de Tarragona, con tandas para tu coche desde 129 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.circuitcat.com/es/experiencias/",
+        "https://www.circuitcat.com/es/experiencias/racing-tests/",
+        "https://www.circuitcat.com/es/experiencias/visitas-guiadas-circuito/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "En las jornadas Racing Tests, solo con coches de competición: GT, turismos o LMP3. Si tu coche es de calle, busca las tandas privadas que se celebran en el circuito."
+      },
+      "reserva": {
+        "es": "La visita guiada se compra en la web. Para rodar, contacta con el circuito."
+      },
+      "condiciones": {
+        "es": "Las visitas son a las 10 y a las 12 h, solo algunos días: mira el calendario. Cada coche puede tener hasta cinco pilotos al día."
+      },
+      "url_reserva": "https://www.circuitcat.com/es/experiencias/visitas-guiadas-circuito/",
+      "fuentes": [
+        "https://www.circuitcat.com/es/experiencias/",
+        "https://www.circuitcat.com/es/experiencias/racing-tests/",
+        "https://www.circuitcat.com/es/experiencias/visitas-guiadas-circuito/"
+      ]
+    }
   ]
 }
