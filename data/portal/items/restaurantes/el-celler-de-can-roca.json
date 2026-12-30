@@ -203,5 +203,26 @@
         "https://cellercanroca.com/informacion-sobre-las-reservas/"
       ]
     }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "Solo en la web, para mesas de 2 a 12 personas. Si el día está completo, apúntate a su lista de espera: hay una para cada fecha."
+      },
+      "antelacion": {
+        "es": "Hasta 11 meses antes. El día 1 de cada mes, a medianoche, se abren fechas nuevas."
+      },
+      "condiciones": {
+        "es": "No se paga por adelantado, pero hay que dejar una tarjeta. Reconfirma 10 días antes o anularán la reserva. Cancelar más tarde cuesta 100 € por persona."
+      },
+      "telefono": "+34 972 222 157",
+      "email": "restaurant@cellercanroca.com",
+      "url_reserva": "https://cellercanroca.com/informacion-sobre-las-reservas/",
+      "fuentes": [
+        "https://cellercanroca.com/faqs/",
+        "https://cellercanroca.com/informacion-sobre-la-reserva-y-politica-de-cancelacion/"
+      ]
+    }
   ]
 }

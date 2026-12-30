@@ -203,5 +203,24 @@
         "https://www.mugaritz.com/preguntas-frecuentes/"
       ]
     }
+  ],
+  "web_oficial": "https://www.mugaritz.com/",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "Con el formulario de la web. La reserva vale cuando el restaurante la confirma por correo. Si no hay sitio, tiene lista de espera."
+      },
+      "condiciones": {
+        "es": "Se adelantan 145 € por persona (temporada 2026), que se descuentan de la cuenta y no se devuelven. Puedes cambiar la fecha o ceder la reserva; los cambios en el número de personas, hasta 48 horas antes."
+      },
+      "telefono": "+34 943 522 455",
+      "email": "reservas@mugaritz.com",
+      "url_reserva": "https://reservas.mugaritz.com/reservas-detalles/nueva-reserva",
+      "fuentes": [
+        "https://www.mugaritz.com/preguntas-frecuentes/",
+        "https://reservas.mugaritz.com/reservas-detalles/nueva-reserva"
+      ]
+    }
   ]
 }

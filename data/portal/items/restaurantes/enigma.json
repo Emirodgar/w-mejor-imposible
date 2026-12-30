@@ -48,5 +48,141 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://enigmaconcept.es/"
-  }
+  },
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 280
+      },
+      "detalle": {
+        "es": "Menú de 20 a 25 pases, IVA incluido y bebidas aparte. Selección de vinos, 160 o 350 €; de bebidas sin alcohol, 90 €."
+      },
+      "fuente": "https://enigmaconcept.es/es/menu/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reservado": {
+      "valor": "si",
+      "detalle": {
+        "es": "La Cava, sala privada; hay otra semiprivada para seis."
+      },
+      "fuente": "https://enigmaconcept.es/es/eventos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "capacidad_reservado": {
+      "valor": 8,
+      "detalle": {
+        "es": "En la sala privada."
+      },
+      "fuente": "https://enigmaconcept.es/es/eventos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "privatizable": {
+      "valor": "si",
+      "detalle": {
+        "es": "Hasta 35 personas sentadas o 60 de pie; con presupuesto a medida."
+      },
+      "fuente": "https://enigmaconcept.es/es/eventos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dietas": {
+      "valor": "no",
+      "detalle": {
+        "es": "No acepta reservas de vegetarianos, veganos ni pescetarianos. Las alergias se estudian si se avisa al reservar."
+      },
+      "fuente": "https://enigmaconcept.es/es/informacion/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "ninos": {
+      "valor": "no",
+      "detalle": {
+        "es": "Por norma, no admite menores de 14 años; si tienen experiencia en alta cocina, se puede consultar."
+      },
+      "fuente": "https://enigmaconcept.es/es/informacion/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "codigo_vestimenta": {
+      "valor": {
+        "es": "Elegante informal"
+      },
+      "detalle": {
+        "es": "Sin pantalón corto, camiseta de tirantes ni chanclas."
+      },
+      "fuente": "https://enigmaconcept.es/es/informacion/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para comensales con curiosidad que comen de todo y quieren probar unos 25 bocados distintos en una noche."
+      },
+      "diferencia": {
+        "es": "Es el único restaurante de Albert Adrià en España. El menú cambia mes a mes con el mercado. Dos estrellas Michelin y n.º 29 en The World's 50 Best 2026."
+      },
+      "no_ideal": [
+        {
+          "es": "Si no comes carne o pescado: no aceptan la reserva."
+        },
+        {
+          "es": "Para el fin de semana: cierra sábados y domingos."
+        },
+        {
+          "es": "Con niños menores de 14 años."
+        }
+      ],
+      "epoca": {
+        "es": "Cena de lunes a jueves; los viernes, solo comida. Cierra por vacaciones del 24 de diciembre de 2026 al 18 de enero de 2027."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/disfrutar",
+          "motivo": {
+            "es": "Con raíces en elBulli, tres estrellas y menú de 325 €."
+          }
+        },
+        {
+          "ref": "restaurantes/cocina-hermanos-torres",
+          "motivo": {
+            "es": "Tres estrellas y las cocinas en medio de la sala."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://enigmaconcept.es/es/informacion/",
+        "https://enigmaconcept.es/es/menu/",
+        "https://enigmaconcept.es/es/reserva/",
+        "https://enigmaconcept.es/es/eventos/",
+        "https://enigmaconcept.es/es/mesa-dom-perignon/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "En la web. Si no hay mesa, apúntate a la lista de espera o pregunta por WhatsApp si ha habido cancelaciones de última hora."
+      },
+      "condiciones": {
+        "es": "Se cancela gratis hasta 72 horas antes; después cobran 280 € por persona. Desde cinco comensales se pagan 140 € por persona al reservar, que se descuentan de la cuenta."
+      },
+      "telefono": "+34 616 696 322",
+      "email": "info@enigmaconcept.es",
+      "url_reserva": "https://enigmaconcept.es/es/reserva/",
+      "fuentes": [
+        "https://enigmaconcept.es/es/informacion/",
+        "https://enigmaconcept.es/es/menu/",
+        "https://enigmaconcept.es/es/reserva/",
+        "https://enigmaconcept.es/es/eventos/",
+        "https://enigmaconcept.es/es/mesa-dom-perignon/"
+      ]
+    }
+  ]
 }

@@ -35,7 +35,7 @@
       "es": "Según la web del restaurante, la primera estrella llegó en 1978, la segunda en 1982 y la tercera en 2007. Michelin presenta a Subijana como uno de los padres de la nueva cocina vasca, que sigue renovando sin perder las raíces tradicionales."
     },
     {
-      "es": "La web indica un cierre anual del 19 de diciembre al 25 de febrero. Para grupos de 10 o más ofrece, previa petición, una demostración de cocina de hora y media antes del menú."
+      "es": "La web indica un cierre anual del 20 de diciembre al 25 de febrero. Para grupos de 10 o más ofrece, previa petición, una demostración de cocina de hora y media antes del menú."
     }
   ],
   "atributos": {
@@ -85,5 +85,70 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://akelarre.net/"
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para una celebración frente al mar y para quien quiere conocer la nueva cocina vasca con uno de sus creadores."
+      },
+      "diferencia": {
+        "es": "Tres estrellas desde 2007 en el monte Igueldo, con vistas al Cantábrico. El menú Akeŕa recorre los 50 años de Pedro Subijana en la casa, y se puede dormir en el hotel, de 22 habitaciones."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños: el menú no se adapta para ellos."
+        },
+        {
+          "es": "En invierno: cierra más de dos meses."
+        },
+        {
+          "es": "Si quieres elegir entre varios menús: la web solo publica uno, de 395 €."
+        }
+      ],
+      "epoca": {
+        "es": "Cierra del 20 de diciembre al 25 de febrero. De junio a octubre descansa domingo y lunes; el resto del año, domingo por la noche, lunes y martes. El precio del menú suele subir antes del verano."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/arzak",
+          "motivo": {
+            "es": "También con tres estrellas, y con menú de 315 €."
+          }
+        },
+        {
+          "ref": "restaurantes/martin-berasategui",
+          "motivo": {
+            "es": "A pocos kilómetros, otra casa vasca de tres estrellas."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://akelarre.net/reservar-akelarre/",
+        "https://akelarre.net/horarios-y-cierres/",
+        "https://akelarre.net/menu/",
+        "https://akelarre.net/restaurante/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "Con el formulario de la web, por teléfono o por correo."
+      },
+      "condiciones": {
+        "es": "Abre a mediodía, de 13:00 a 14:00, y por la noche, de 20:15 a 21:00. El menú no se adapta para niños: la experiencia está pensada para adultos."
+      },
+      "telefono": "+34 943 311 209",
+      "email": "restaurante@akelarre.net",
+      "url_reserva": "https://akelarre.net/reservar-akelarre/",
+      "fuentes": [
+        "https://akelarre.net/reservar-akelarre/",
+        "https://akelarre.net/horarios-y-cierres/",
+        "https://akelarre.net/menu/",
+        "https://akelarre.net/restaurante/"
+      ]
+    }
+  ]
 }

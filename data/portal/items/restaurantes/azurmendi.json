@@ -207,5 +207,26 @@
         "https://azurmendi.restaurant/reservar/"
       ]
     }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "Con el formulario de la web; confirman por correo en un máximo de 48 horas. La mesa Dom Pérignon se reserva por teléfono o por correo."
+      },
+      "antelacion": {
+        "es": "Con menos de 24 horas, hay que llamar."
+      },
+      "condiciones": {
+        "es": "Para anular hay que avisar con 72 horas. No entran menores de 10 años; para los demás niños no hay menú infantil, pero pueden elegir platos sueltos a 49,50 €."
+      },
+      "telefono": "+34 944 558 359",
+      "email": "reservas@azurmendi.restaurant",
+      "url_reserva": "https://azurmendi.restaurant/reservar/",
+      "fuentes": [
+        "https://azurmendi.restaurant/reservar/",
+        "https://azurmendi.restaurant/menus/"
+      ]
+    }
   ]
 }

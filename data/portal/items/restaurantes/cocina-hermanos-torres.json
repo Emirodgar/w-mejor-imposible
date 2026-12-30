@@ -90,5 +90,62 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://cocinahermanostorres.com/es/descubrir/"
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien disfruta viendo cocinar y para grupos de hasta diez personas que quieren un reservado."
+      },
+      "diferencia": {
+        "es": "Las cocinas están en medio de la sala y las mesas, alrededor. El reservado tiene baño, guardarropa y entrada propia desde la calle."
+      },
+      "no_ideal": [
+        {
+          "es": "Si prefieres comer a la carta: la web solo ofrece el menú degustación, de 330 €."
+        },
+        {
+          "es": "Si quieres confirmación inmediata: primero envías la petición y luego te contestan."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "restaurantes/abac",
+          "motivo": {
+            "es": "También con tres estrellas; menú de 315 €."
+          }
+        },
+        {
+          "ref": "restaurantes/lasarte",
+          "motivo": {
+            "es": "Tres estrellas, con un menú de mediodía de 245 € entre semana."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://cocinahermanostorres.com/es/reservar/",
+        "https://cocinahermanostorres.com/es/descubrir/",
+        "https://cocinahermanostorres.com/es/contacto/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "Con el formulario de la web o por teléfono, de 10:00 a 12:00 y de 18:00 a 20:00. La mesa no queda reservada hasta que el restaurante confirma."
+      },
+      "condiciones": {
+        "es": "Hay aparcacoches en la puerta. El restaurante también puede recogerte donde le digas; el transporte lo pagas tú."
+      },
+      "telefono": "+34 934 100 020",
+      "email": "info@cocinahermanostorres.com",
+      "url_reserva": "https://cocinahermanostorres.com/es/reservar/",
+      "fuentes": [
+        "https://cocinahermanostorres.com/es/reservar/",
+        "https://cocinahermanostorres.com/es/descubrir/",
+        "https://cocinahermanostorres.com/es/contacto/"
+      ]
+    }
+  ]
 }

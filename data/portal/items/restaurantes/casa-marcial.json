@@ -98,5 +98,71 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://casamarcial.es/"
-  }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para una escapada a los Picos de Europa con una comida larga de mar y montaña como centro del viaje."
+      },
+      "diferencia": {
+        "es": "Tres estrellas en la casa donde nacieron los hermanos Manzano, que abrieron el restaurante en 1993. El menú va del Cantábrico a la montaña y cuesta 270 €, menos que la mayoría de los tres estrellas del ranking."
+      },
+      "no_ideal": [
+        {
+          "es": "Para cenar entre semana: solo da cenas los sábados."
+        },
+        {
+          "es": "Con bebés o niños pequeños."
+        },
+        {
+          "es": "Si en la mesa cada uno quiere un menú: se sirve el mismo para todos."
+        }
+      ],
+      "epoca": {
+        "es": "Abre de miércoles a domingo a mediodía, y los sábados también por la noche. Su web no publica cierres anuales."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/cenador-de-amos",
+          "motivo": {
+            "es": "También con tres estrellas, y con menú desde 297 €."
+          }
+        },
+        {
+          "ref": "restaurantes/azurmendi",
+          "motivo": {
+            "es": "Tres estrellas y menú de 350 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://casamarcial.es/reservas/",
+        "https://casamarcial.es/menu-el-cachuchu/",
+        "https://casamarcial.es/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "En la web; la confirmación llega en un máximo de 48 horas."
+      },
+      "antelacion": {
+        "es": "Para el mismo día, solo por teléfono, de 10:00 a 13:00 y de 17:00 a 20:00."
+      },
+      "condiciones": {
+        "es": "Hay que indicar todas las alergias al reservar. Los niños deben tener más de nueve años y no se puede entrar con carrito, sandalias ni pantalón corto."
+      },
+      "telefono": "+34 985 840 991",
+      "email": "reservas@casamarcial.com",
+      "url_reserva": "https://casamarcial.es/reservas/",
+      "fuentes": [
+        "https://casamarcial.es/reservas/",
+        "https://casamarcial.es/menu-el-cachuchu/",
+        "https://casamarcial.es/"
+      ]
+    }
+  ]
 }

@@ -45,5 +45,82 @@
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
     "fuente": "https://www.restauranteelkano.com/"
-  }
+  },
+  "atributos": {
+    "precio_menu": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web no publica precios: la propuesta cambia cada día."
+      },
+      "fuente": "https://www.restauranteelkano.com/propuesta-gastronomica/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para amantes del pescado que prefieren un gran producto a la brasa a un menú muy elaborado."
+      },
+      "diferencia": {
+        "es": "Pescado y marisco a la parrilla según lo que entra cada día, con el rodaballo como plato mítico. Con una estrella Michelin, es el n.º 33 del mundo en The World's 50 Best 2026."
+      },
+      "no_ideal": [
+        {
+          "es": "Para cenar: solo abre a mediodía."
+        },
+        {
+          "es": "Si quieres saber cuánto vas a pagar: la web no publica precios."
+        },
+        {
+          "es": "Si no te gusta el pescado."
+        }
+      ],
+      "epoca": {
+        "es": "En 2027 cierra hasta el 18 de enero, del 21 al 31 de marzo y del 10 al 17 de octubre. Los domingos no abre."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/etxebarri",
+          "motivo": {
+            "es": "Otra gran parrilla vasca, n.º 1 del mundo en 2026, con menú de 300 €."
+          }
+        },
+        {
+          "ref": "restaurantes/akelarre",
+          "motivo": {
+            "es": "Alta cocina frente al mar, con tres estrellas."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.restauranteelkano.com/",
+        "https://www.restauranteelkano.com/reservas/",
+        "https://www.restauranteelkano.com/propuesta-gastronomica/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "En el calendario de la web, por correo o por teléfono, de lunes a sábado de 10:00 a 17:00. La reserva vale cuando el restaurante la confirma."
+      },
+      "antelacion": {
+        "es": "Conviene reservar pronto: el 30 de diciembre de 2026 ya no quedaba mesa del 19 al 23 de enero, los primeros días tras las vacaciones, pero sí del 25 al 28."
+      },
+      "condiciones": {
+        "es": "Solo da comidas, de lunes a sábado, de 13:00 a 15:15."
+      },
+      "telefono": "+34 943 140 024",
+      "email": "reservas@restauranteelkano.com",
+      "url_reserva": "https://www.restauranteelkano.com/reservas/",
+      "fuentes": [
+        "https://www.restauranteelkano.com/",
+        "https://www.restauranteelkano.com/reservas/",
+        "https://www.restauranteelkano.com/propuesta-gastronomica/"
+      ]
+    }
+  ]
 }

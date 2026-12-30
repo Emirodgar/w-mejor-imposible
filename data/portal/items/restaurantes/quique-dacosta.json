@@ -204,5 +204,23 @@
         "https://quiquedacosta.es/contacto/"
       ]
     }
+  ],
+  "web_oficial": "https://quiquedacosta.es/",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "En la web o por teléfono. Indica alergias y gustos al reservar."
+      },
+      "condiciones": {
+        "es": "La tarjeta queda como garantía, con 150 € por persona que solo se cobran si no vas o avisas tarde. Los cambios se piden por correo al menos cinco días antes. Puedes ceder la reserva a otra persona."
+      },
+      "telefono": "+34 965 784 179",
+      "url_reserva": "https://quiquedacosta.es/",
+      "fuentes": [
+        "https://quiquedacosta.es/preguntas-frecuentes/",
+        "https://quiquedacosta.es/"
+      ]
+    }
   ]
 }

@@ -51,11 +51,11 @@
         "desde": 315
       },
       "detalle": {
-        "es": "Menú degustación, IVA incluido; la armonía de vinos cuesta 220 € más."
+        "es": "Menú degustación, con IVA y sin bebidas. El que va armonizado con vinos cuesta 365 €, más 220 € de los vinos. El menú a la carta, de cuatro pases, 285 €."
       },
-      "fuente": "https://www.arzak.es/reserva/",
+      "fuente": "https://www.arzak.es/es/reserva",
       "verificacion": "publica",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-30"
     }
   },
   "opiniones": [
@@ -153,6 +153,28 @@
       ],
       "fuentes": [
         "https://www.arzak.es/es/reserva"
+      ]
+    }
+  ],
+  "web_oficial": "https://www.arzak.es/es/inicio",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "Se pide con el formulario de la web, y el restaurante contesta en un máximo de tres días. El calendario muestra los días de apertura, no las mesas libres."
+      },
+      "antelacion": {
+        "es": "Con menos de 72 horas, además del formulario hay que llamar al +34 943 278 465."
+      },
+      "condiciones": {
+        "es": "El menú se elige en la mesa. El que incluye vinos se sirve solo a mesa completa."
+      },
+      "telefono": "+34 943 278 465",
+      "email": "informacion@arzak.es",
+      "url_reserva": "https://www.arzak.es/es/reserva",
+      "fuentes": [
+        "https://www.arzak.es/es/reserva",
+        "https://www.arzak.es/es/contacto"
       ]
     }
   ]

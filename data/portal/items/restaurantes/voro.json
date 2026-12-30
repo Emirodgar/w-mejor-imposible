@@ -200,5 +200,22 @@
         "https://vororestaurant.com/reservar/"
       ]
     }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "En la web, comprando un tique por persona que se descuenta de la cuenta. Para más de seis personas, por correo. Si no hay mesa, tiene lista de espera."
+      },
+      "condiciones": {
+        "es": "Se devuelve el dinero si cancelas por correo con 48 horas. Una vez reconfirmada, la reserva no se puede cambiar. La mesa se guarda 20 minutos. Solo mayores de 16 años."
+      },
+      "telefono": "+34 871 811 350",
+      "email": "voro@capvermell.com",
+      "url_reserva": "https://vororestaurant.com/condiciones-de-reserva/",
+      "fuentes": [
+        "https://vororestaurant.com/condiciones-de-reserva/"
+      ]
+    }
   ]
 }

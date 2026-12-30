@@ -44,5 +44,99 @@
     "origen": "propia",
     "fuente": "https://www.restauranteskina.com/"
   },
-  "web_oficial": "https://www.restauranteskina.com/"
+  "web_oficial": "https://www.restauranteskina.com/",
+  "atributos": {
+    "precio_menu": {
+      "valor": {
+        "desde": 349
+      },
+      "detalle": {
+        "es": "Menú Evolución de noviembre de 2026, IVA incluido. Con maridaje, 499 €. El Grand Cru, con vinos escogidos, 599 €."
+      },
+      "fuente": "https://www.restauranteskina.com/wp-content/uploads/2026/11/Menu-Restaurante-SKINA-NOVIEMBRE.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "dietas": {
+      "valor": "si",
+      "detalle": {
+        "es": "Adapta el menú a alergias, intolerancias y restricciones si se avisa con antelación."
+      },
+      "fuente": "https://www.restauranteskina.com/reservar/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "ninos": {
+      "valor": "si",
+      "detalle": {
+        "es": "No lo recomienda para menores de 12 años; los recibe si toman uno de sus menús."
+      },
+      "fuente": "https://www.restauranteskina.com/reservar/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para una cena especial en Marbella y para aficionados al vino."
+      },
+      "diferencia": {
+        "es": "Dos estrellas Michelin en el casco antiguo de Marbella. Su menú Grand Cru se construye alrededor de vinos muy buscados, como Egon Müller o Vega Sicilia."
+      },
+      "no_ideal": [
+        {
+          "es": "Con niños menores de 12 años: el restaurante no lo recomienda."
+        },
+        {
+          "es": "Para comer entre semana: a mediodía solo abre viernes y sábado."
+        },
+        {
+          "es": "Si buscas una cena informal: el menú más barato cuesta 349 €."
+        }
+      ],
+      "epoca": {
+        "es": "Da cenas de martes a sábado y comidas los viernes y sábados. Cierra domingos y lunes."
+      },
+      "alternativas": [
+        {
+          "ref": "restaurantes/noor",
+          "motivo": {
+            "es": "Tres estrellas y menú desde 195 €."
+          }
+        },
+        {
+          "ref": "restaurantes/aponiente",
+          "motivo": {
+            "es": "Tres estrellas y un menú dedicado al mar."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.restauranteskina.com/reservar/",
+        "https://www.restauranteskina.com/wp-content/uploads/2026/11/Menu-Restaurante-SKINA-NOVIEMBRE.pdf",
+        "https://www.restauranteskina.com/contacto/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "En la web o por teléfono, con una tarjeta para confirmarla."
+      },
+      "condiciones": {
+        "es": "Si falta alguien sin avisar, se cobra su menú. La mesa se guarda 30 minutos. Hay aparcacoches."
+      },
+      "telefono": "+34 952 765 277",
+      "email": "info@restauranteskina.com",
+      "url_reserva": "https://www.restauranteskina.com/reservar/",
+      "fuentes": [
+        "https://www.restauranteskina.com/reservar/",
+        "https://www.restauranteskina.com/wp-content/uploads/2026/11/Menu-Restaurante-SKINA-NOVIEMBRE.pdf",
+        "https://www.restauranteskina.com/contacto/"
+      ]
+    }
+  ]
 }

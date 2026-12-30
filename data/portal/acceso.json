@@ -32,6 +32,11 @@
    "quien": "¿Se puede ir a {n} sin alojarse?",
    "reserva": "¿Cómo se reserva habitación en {n}?",
    "condiciones": "¿Qué condiciones hay que conocer antes de reservar en {n}?"
+  },
+  "restaurante": {
+   "reserva": "¿Cómo se reserva mesa en {n}?",
+   "antelacion": "¿Con cuánta antelación hay que reservar en {n}?",
+   "condiciones": "¿Qué condiciones tiene la reserva en {n}?"
   }
  }
 }
