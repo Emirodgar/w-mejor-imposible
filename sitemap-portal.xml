@@ -719,7 +719,7 @@
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/san-sebastian/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/destinos/sevilla/</loc>
@@ -754,6 +754,10 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://mejorimposible.es/guias/beach-clubs/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://mejorimposible.es/guias/bodegas-visitas-y-catas/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -766,8 +770,16 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://mejorimposible.es/guias/clubes-privados/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://mejorimposible.es/guias/coches-de-lujo-y-circuitos/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/guias/concierge-de-lujo/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/guias/entradas-vip-grandes-eventos/</loc>
@@ -776,6 +788,10 @@
   <url>
     <loc>https://mejorimposible.es/guias/helicopteros-y-jets/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/guias/hoteles-de-lujo-aperturas-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/guias/lujo-con-privacidad/</loc>
@@ -794,6 +810,14 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://mejorimposible.es/guias/restaurantes-michelin-con-hotel/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/guias/suites-mas-caras/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://mejorimposible.es/guias/tasa-turistica-hoteles-lujo/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
@@ -804,6 +828,10 @@
   <url>
     <loc>https://mejorimposible.es/guias/temporadas-y-cierres-alta-cocina/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/guias/viajar-con-todo-lujo/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mejorimposible.es/guias/villas-de-lujo-alquiler/</loc>
@@ -950,6 +978,22 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://mejorimposible.es/destinos/madrid/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/destinos/barcelona/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/destinos/costa-del-sol/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mejorimposible.es/destinos/mallorca/hoteles-de-lujo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://mejorimposible.es/listas/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
@@ -1019,50 +1063,6 @@
   </url>
   <url>
     <loc>https://mejorimposible.es/observatorio/indice-mejor-imposible/</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/madrid/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/barcelona/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/costa-del-sol/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/destinos/mallorca/hoteles-de-lujo/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/beach-clubs/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/restaurantes-michelin-con-hotel/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/suites-mas-caras/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/clubes-privados/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/hoteles-de-lujo-aperturas-2027/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/viajar-con-todo-lujo/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://mejorimposible.es/guias/concierge-de-lujo/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
