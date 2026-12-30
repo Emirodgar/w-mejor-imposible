@@ -48,6 +48,17 @@
   },
   "web_oficial": "https://hotelvellafarga.com/",
   "atributos": {
+    "precio_noche": {
+      "valor": {
+        "desde": 232
+      },
+      "detalle": {
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Habitación doble con desayuno, sin reembolso (232,20 €). Con cancelación gratuita hasta el 10 de mayo, 258 €. La tasa turística, de 1,98 € por persona, va aparte."
+      },
+      "fuente": "https://hotelvellafarga.com/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
     "villas": {
       "valor": "si",
       "detalle": {
@@ -193,6 +204,28 @@
       "fuentes": [
         "https://www.relaischateaux.com/es/restaurant/restaurant-de-la-vella-farga/",
         "https://www.relaischateaux.com/es/hotel/la-vella-farga/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. El restaurante abre a mediodía y por la noche. También venden un plan de día, de 10 a 18 h, con masaje, almuerzo y piscina climatizada."
+      },
+      "reserva": {
+        "es": "La habitación se reserva en la web. Para el restaurante, llama al hotel."
+      },
+      "condiciones": {
+        "es": "El restaurante sirve comidas de 13:30 a 16:00 y cenas de 20:30 a 23:00. En el plan de día, las bebidas se pagan aparte."
+      },
+      "telefono": "+34 973 299 212",
+      "email": "frontdesk@hotelvellafarga.com",
+      "url_reserva": "https://hotelvellafarga.com/reservas/",
+      "fuentes": [
+        "https://hotelvellafarga.com/reservas/",
+        "https://hotelvellafarga.com/restaurante/",
+        "https://hotelvellafarga.com/producto/dia-en-la-vella-farga/"
       ]
     }
   ]

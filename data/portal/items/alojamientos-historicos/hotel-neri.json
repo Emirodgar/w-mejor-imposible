@@ -49,14 +49,14 @@
   "atributos": {
     "precio_noche": {
       "valor": {
-        "desde": 553
+        "desde": 464
       },
       "detalle": {
-        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Habitación Clásica, solo alojamiento, prepago no reembolsable, impuestos incluidos."
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Habitación Classic de 23 m², impuestos incluidos. Es una oferta para reservas hechas antes del 1 de febrero; sin ella, 595 €. La tasa turística, de 14,30 € por persona, va aparte."
       },
-      "fuente": "https://be.synxis.com/?hotel=55924&chain=8565&arrive=2027-05-12&depart=2027-05-13&rooms=1&adult=2&child=0&currency=EUR&locale=es-ES",
+      "fuente": "https://reservations.hotelneri.com/es/hotel/hotelneri?datein=12-05-2027&dateout=13-05-2027&adults=2",
       "verificacion": "publica",
-      "fecha": "2026-12-10"
+      "fecha": "2026-12-30"
     },
     "habitaciones": {
       "valor": 22,
@@ -88,9 +88,13 @@
       "fecha": "2026-12-09"
     },
     "traslado_privado": {
-      "valor": "sin_confirmar",
+      "valor": "si",
+      "detalle": {
+        "es": "Al aeropuerto, la estación, el puerto o la ciudad, si lo pides con 24 horas."
+      },
+      "fuente": "https://hotelneri.com/en/directory",
       "verificacion": "publica",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-30"
     },
     "spa": {
       "valor": "sin_confirmar",
@@ -204,6 +208,69 @@
       ],
       "fuentes": [
         "https://hotelneri.com/en/directory"
+      ]
+    },
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para parejas que quieren dormir en pleno Barrio Gótico, en un hotel pequeño con encanto histórico."
+      },
+      "diferencia": {
+        "es": "Dos edificios históricos, uno de origen medieval, frente a la plaza de Sant Felip Neri, entre la catedral y el Palau de la Generalitat. Tiene 22 habitaciones, terraza con tapas en la cuarta planta y es miembro de Relais & Châteaux desde 2012."
+      },
+      "no_ideal": [
+        {
+          "es": "Si se llega con mucho equipaje: los taxis no llegan a la puerta por las calles peatonales."
+        },
+        {
+          "es": "Si se reserva la categoría de entrada esperando amplitud: hay habitaciones pequeñas para su precio, desde 464 € la noche en mayo de 2027, con oferta."
+        },
+        {
+          "es": "Si se buscan instalaciones de resort, como una piscina grande."
+        }
+      ],
+      "epoca": {
+        "es": "La piscina de la azotea cierra de diciembre a abril y el resto del año abre de 9:00 a 21:00, así que para usarla hay que ir entre mayo y noviembre. El restaurante abre todos los días."
+      },
+      "alternativas": [
+        {
+          "ref": "hoteles-de-lujo/mandarin-oriental-barcelona",
+          "motivo": {
+            "es": "Gran hotel en el Passeig de Gràcia, con spa y piscina cubierta."
+          }
+        },
+        {
+          "ref": "alojamientos-historicos/hotel-orfila",
+          "motivo": {
+            "es": "El mismo concepto en Madrid: palacete pequeño de Relais & Châteaux con jardín."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://hotelneri.com/en/directory"
+      ]
+    }
+  ],
+  "web_oficial": "https://www.hotelneri.com/",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. Su restaurante, «a», abre todos los días, y también la terraza de la plaza de Sant Felip Neri."
+      },
+      "reserva": {
+        "es": "En la web, por teléfono o por correo. El restaurante tiene su propio número: +34 933 177 442."
+      },
+      "condiciones": {
+        "es": "Entrada a las 15:00 y salida a las 12:00. Salir más tarde se paga aparte y depende de la ocupación. Guardan el equipaje gratis."
+      },
+      "telefono": "+34 937 378 315",
+      "email": "hola@hotelneri.com",
+      "url_reserva": "https://reservations.hotelneri.com/es/hotel/hotelneri?datein=12-05-2027&dateout=13-05-2027&adults=2",
+      "fuentes": [
+        "https://www.hotelneri.com/",
+        "https://hotelneri.com/en/directory",
+        "https://reservations.hotelneri.com/es/hotel/hotelneri?datein=12-05-2027&dateout=13-05-2027&adults=2"
       ]
     }
   ]

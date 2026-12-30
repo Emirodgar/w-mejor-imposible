@@ -47,6 +47,17 @@
     }
   ],
   "atributos": {
+    "precio_noche": {
+      "valor": {
+        "desde": 567
+      },
+      "detalle": {
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Habitación Superior, solo alojamiento, sin reembolso, impuestos incluidos. Con cancelación gratuita hasta el 10 de mayo, 630 €. El desayuno para dos suma 69,66 €."
+      },
+      "fuente": "https://reservations.hotelorfila.com/es/hotel/hotelorfila?datein=12-05-2027&dateout=13-05-2027&adults=2",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
     "suite_destacada": {
       "valor": {
         "es": "Family Suite"
@@ -194,6 +205,30 @@
       "fuentes": [
         "https://hotelorfila.com/restaurante-jardin-de-orfila/",
         "https://www.vinetur.com/20260624103202/el-jardin-de-orfila-amplia-su-oferta-con-seis-momentos-distintos-a-lo-largo-del-dia.html"
+      ]
+    }
+  ],
+  "web_oficial": "https://hotelorfila.com/",
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Sí. El restaurante El Jardín de Orfila se reserva aparte y ofrece también brunch y té de la tarde."
+      },
+      "reserva": {
+        "es": "Habitación y mesa se reservan en la web. También por teléfono, por correo o por WhatsApp en el +34 626 128 414."
+      },
+      "condiciones": {
+        "es": "El hotel no está adaptado para personas con movilidad reducida. El traslado privado se pide en recepción."
+      },
+      "telefono": "+34 917 027 770",
+      "email": "bookings@hotelorfila.com",
+      "url_reserva": "https://reservations.hotelorfila.com/es/hotel/hotelorfila?datein=12-05-2027&dateout=13-05-2027&adults=2",
+      "fuentes": [
+        "https://hotelorfila.com/contacto/",
+        "https://hotelorfila.com/mapa-y-acceso/",
+        "https://hotelorfila.com/reservas-jardin-de-orfila/",
+        "https://reservations.hotelorfila.com/es/hotel/hotelorfila?datein=12-05-2027&dateout=13-05-2027&adults=2"
       ]
     }
   ]

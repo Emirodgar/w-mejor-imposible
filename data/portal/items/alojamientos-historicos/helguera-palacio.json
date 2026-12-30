@@ -45,8 +45,19 @@
     "origen": "propia",
     "fuente": "https://palaciohelguera.com/en/"
   },
-  "web_oficial": "https://palaciohelguera.com/en/",
+  "web_oficial": "https://www.palaciohelguera.com/",
   "atributos": {
+    "precio_noche": {
+      "valor": {
+        "desde": 336
+      },
+      "detalle": {
+        "es": "Noche del 12 al 13 de mayo de 2027, 2 adultos, en el motor de reservas oficial: Deluxe de 20 m², abuhardillada, con desayuno, cancelación gratuita hasta el 7 de mayo e impuestos incluidos. El palacio la recomienda para una persona; la junior suite, para dos, cuesta 480 €."
+      },
+      "fuente": "https://reservations.palaciohelguera.com/hotel/palaciohelguera.com?locale=es-ES&datein=12-05-2027&dateout=13-05-2027&adults=2",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
     "habitaciones": {
       "valor": 11,
       "fuente": "https://www.palaciohelguera.com/habitaciones",
@@ -203,6 +214,29 @@
       ],
       "fuentes": [
         "https://www.relaischateaux.com/es/hotel/helguera-palacio-boutique-antique-hotel/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Al restaurante Trastámara y al Chiki Bar, con mesa reservada. El hotel es solo para adultos."
+      },
+      "reserva": {
+        "es": "Habitación y mesa se reservan en la web. También puedes llamar o escribir al palacio."
+      },
+      "condiciones": {
+        "es": "El edificio no tiene ascensor: pide planta baja si te cuestan las escaleras. La sauna y el baño turco son de uso privado y se reservan aparte. El aparcamiento es gratuito."
+      },
+      "telefono": "+34 942 945 051",
+      "email": "info@palaciohelguera.com",
+      "url_reserva": "https://reservations.palaciohelguera.com/hotel/palaciohelguera.com?locale=es-ES&datein=12-05-2027&dateout=13-05-2027&adults=2",
+      "fuentes": [
+        "https://www.palaciohelguera.com/",
+        "https://www.palaciohelguera.com/gastronomia",
+        "https://www.palaciohelguera.com/experiencias",
+        "https://reservations.palaciohelguera.com/hotel/palaciohelguera.com?locale=es-ES&datein=12-05-2027&dateout=13-05-2027&adults=2"
       ]
     }
   ]
