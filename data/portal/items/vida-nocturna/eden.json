@@ -44,5 +44,167 @@
     "origen": "propia",
     "fuente": "https://www.edenibiza.com/"
   },
-  "web_oficial": "https://www.edenibiza.com/"
+  "web_oficial": "https://www.edenibiza.com/",
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 25,
+        "hasta": 50
+      },
+      "detalle": {
+        "es": "Según la fiesta. Es la horquilla habitual que da Clubtickets, punto de venta oficial; las fechas de 2027 aún no están publicadas."
+      },
+      "fuente": "https://www.clubtickets.com/clubbing/eden-ibiza",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "De 0:00 a 6:00"
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "Pasaporte o documento oficial con foto"
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin bañador, chanclas ni camiseta de tirantes"
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta_vip": {
+      "valor": {
+        "es": "Sin pantalón corto, chándal, zapatillas deportivas ni gorra"
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "no",
+      "detalle": {
+        "es": "No se puede entrar con bolsos grandes."
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reentrada": {
+      "valor": "no",
+      "detalle": {
+        "es": "Para volver a entrar hay que comprar otra entrada."
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Privado, para clientes con mesa"
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Ni las entradas ni las mesas se devuelven"
+      },
+      "fuente": "https://www.edenibiza.com/faq/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien se aloja en Sant Antoni y busca una noche de techno o trance con entradas más baratas que en los grandes clubes."
+      },
+      "diferencia": {
+        "es": "Tiene un sistema de sonido Incubus Gold de Void y una segunda sala con entrada propia."
+      },
+      "no_ideal": [
+        {
+          "es": "Si puedes cambiar de planes: no devuelven entradas ni mesas."
+        },
+        {
+          "es": "Si llevas equipaje: no hay guardarropa."
+        },
+        {
+          "es": "Si quieres cenar en la mesa: no sirven comida."
+        }
+      ],
+      "epoca": {
+        "es": "Las fechas de 2027 aún no están publicadas. Para entrar con más calma, llega a medianoche."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/amnesia-ibiza",
+          "motivo": {
+            "es": "A mitad de camino entre Sant Antoni e Ibiza, con dos salas y más historia."
+          }
+        },
+        {
+          "ref": "vida-nocturna/unvrs",
+          "motivo": {
+            "es": "El club n.º 1 del mundo en 2026, camino de la ciudad de Ibiza."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.edenibiza.com/faq/",
+        "https://www.edenibiza.com/vip/",
+        "https://www.edenibiza.com/about/",
+        "https://www.clubtickets.com/clubbing/eden-ibiza"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada o mesa."
+      },
+      "reserva": {
+        "es": "Las entradas se compran en la web o en la puerta, si quedan. Las mesas, en la web, por chat, por correo o por WhatsApp en el +34 679 601 576."
+      },
+      "condiciones": {
+        "es": "Las mesas son para 2 a 10 personas y se pagan por adelantado; el importe se gasta en bebidas."
+      },
+      "telefono": "+34 971 804 847",
+      "email": "vip@edenibiza.com",
+      "url_reserva": "https://www.edenibiza.com/party-calendar/",
+      "fuentes": [
+        "https://www.edenibiza.com/faq/",
+        "https://www.edenibiza.com/vip/",
+        "https://www.edenibiza.com/about/",
+        "https://www.clubtickets.com/clubbing/eden-ibiza"
+      ]
+    }
+  ]
 }

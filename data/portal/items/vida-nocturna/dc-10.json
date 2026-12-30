@@ -28,7 +28,7 @@
   "geo_fuente": "DC-10, Carretera Sant Jordi - Ses Salines, Sant Jordi de ses Salines, Sant Josep de sa Tal",
   "contexto": [
     {
-      "es": "DC-10 está en la carretera de las Salinas, en el término de Sant Josep de sa Talaia, junto al aeropuerto de Ibiza. Su aforo es de unas 1.500 personas según DJ Mag. Nació en los años noventa como un bar musical pequeño y hoy funciona como club de house y techno, con tres espacios: La Terrace, la sala principal y el jardín al aire libre."
+      "es": "DC-10 está en la carretera de las Salinas, en el término de Sant Josep de sa Talaia, junto al aeropuerto de Ibiza. Su aforo es de unas 1.500 personas según DJ Mag. Nació en 1989 como un bar musical pequeño y hoy funciona como club de house y techno, con tres espacios: La Terrace, la sala principal y el jardín al aire libre."
     },
     {
       "es": "En 1999 se unieron al local dos promotores italianos y crearon Circoloco, la noche de los lunes que sigue vinculada al club. Para 2026 su web anuncia las fiestas Circoloco y Solid Grooves en la temporada que empezó a principios de junio. Las entradas se venden en la plataforma oficial que enlaza la web."
@@ -104,6 +104,97 @@
         "https://www.ibiza-spotlight.com/magazine/2025/07/ibiza-virgins-guide-ibiza-on-budget",
         "https://www.ibiza-spotlight.com/night/2024/06/ibiza-virgins-guide-disco-bus",
         "https://electronicgroove.com/?p=177712"
+      ]
+    }
+  ],
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 98
+      },
+      "detalle": {
+        "es": "Circoloco de Año Nuevo, el 1 de enero de 2027 (97,69 €). Es la única fecha a la venta; el verano puede tener otro precio."
+      },
+      "fuente": "https://dice.fm/venue/dc-10-dxwq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "1 de enero de 2027"
+      },
+      "detalle": {
+        "es": "La temporada de verano de 2027 aún no está publicada."
+      },
+      "fuente": "https://dc10ibiza.com/calendario-eventos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para amantes del house y el techno que van por la música y no por la mesa VIP."
+      },
+      "diferencia": {
+        "es": "Lo fundaron en 1989 dos hermanos junto a la pista del aeropuerto, y los aviones pasan muy bajo sobre el local. Circoloco es su fiesta desde 1999."
+      },
+      "no_ideal": [
+        {
+          "es": "Si buscas mesa y servicio de botella: su web no los ofrece."
+        },
+        {
+          "es": "Si quieres grabar la noche: el club pide dejar el móvil."
+        },
+        {
+          "es": "Si necesitas fechas de verano ya: aún no hay calendario de 2027."
+        }
+      ],
+      "epoca": {
+        "es": "En 2026 la temporada empezó a principios de junio. Para el invierno, abre el día de Año Nuevo."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/amnesia-ibiza",
+          "motivo": {
+            "es": "Un club histórico de la isla, con techno y minimal y entradas desde 50 €."
+          }
+        },
+        {
+          "ref": "vida-nocturna/nitsa",
+          "motivo": {
+            "es": "Techno y house todo el año, con entradas desde 22 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://dc10ibiza.com/",
+        "https://dc10ibiza.com/calendario-eventos/",
+        "https://dc10ibiza.com/nuestra-historia/",
+        "https://dc10ibiza.com/contacto/",
+        "https://dice.fm/venue/dc-10-dxwq"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "reserva": {
+        "es": "Las entradas se compran en DICE, la plataforma que enlaza la web oficial."
+      },
+      "condiciones": {
+        "es": "El club pide no usar el móvil en la pista."
+      },
+      "telefono": "+34 871 751 650",
+      "email": "info@dc10ibiza.com",
+      "url_reserva": "https://dice.fm/venue/dc-10-dxwq",
+      "fuentes": [
+        "https://dc10ibiza.com/",
+        "https://dc10ibiza.com/calendario-eventos/",
+        "https://dc10ibiza.com/nuestra-historia/",
+        "https://dc10ibiza.com/contacto/",
+        "https://dice.fm/venue/dc-10-dxwq"
       ]
     }
   ]

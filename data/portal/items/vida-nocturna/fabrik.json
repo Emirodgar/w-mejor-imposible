@@ -110,5 +110,200 @@
         "https://xceed.me/es/madrid/club/fabrik-madrid"
       ]
     }
+  ],
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 45
+      },
+      "detalle": {
+        "es": "Fatima Hajji, 16 de enero de 2027. Incluye una o dos consumiciones si entras antes de medianoche."
+      },
+      "fuente": "https://ticketclub.es/es/plans/fatima-hajji-all-night-long-en-fabrik-704923",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_vip": {
+      "valor": {
+        "desde": 90
+      },
+      "detalle": {
+        "es": "Con dos consumiciones, entrada rápida y sello de salida. Misma noche."
+      },
+      "fuente": "https://ticketclub.es/es/plans/fatima-hajji-all-night-long-en-fabrik-704923",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": {
+        "desde": 800
+      },
+      "detalle": {
+        "es": "Palco para 8 personas con dos botellas, misma noche. Frente a la cabina, desde 1.200 €."
+      },
+      "fuente": "https://ticketclub.es/es/plans/fatima-hajji-all-night-long-en-fabrik-704923",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "Todo el año, sobre todo los sábados"
+      },
+      "detalle": {
+        "es": "Hay fechas publicadas hasta julio de 2027."
+      },
+      "fuente": "https://fabrikmadrid.com/reservas",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "Suele abrir entre las 18:00 y las 22:00"
+      },
+      "detalle": {
+        "es": "Depende del evento."
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "DNI o pasaporte original"
+      },
+      "detalle": {
+        "es": "No vale el carné de conducir."
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Cambia con cada evento"
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "si",
+      "detalle": {
+        "es": "3 € por prenda, en efectivo."
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reentrada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Dos horas y media después de abrir. El sello cuesta 13 €, 12 € para socios, e incluye una consumición."
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Gratis al enseñar la entrada"
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Sin reembolso"
+      },
+      "detalle": {
+        "es": "Solo la entrada de reembolso flexible se devuelve, hasta 48 horas antes."
+      },
+      "fuente": "https://fabrikmadrid.com/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para fans del techno que quieren una fiesta de gran formato cerca de Madrid sin esperar al verano."
+      },
+      "diferencia": {
+        "es": "Es uno de los pocos clubes del ranking con hotel propio, y dormir en él incluye la entrada. Abre todo el año."
+      },
+      "no_ideal": [
+        {
+          "es": "Si no quieres salir de Madrid: está en un polígono de Humanes."
+        },
+        {
+          "es": "Si prefieres una sala pequeña: caben 6.000 personas."
+        },
+        {
+          "es": "Si puedes cambiar de planes: la entrada normal no se devuelve."
+        }
+      ],
+      "epoca": {
+        "es": "Abre casi todos los sábados. Las citas grandes de 2027 son Nexus, el 12 de junio, el aniversario, el 5 de julio, y Code Summer Festival, el 10 de julio."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/nitsa",
+          "motivo": {
+            "es": "Techno y house en un club de ciudad, con entradas desde 22 €."
+          }
+        },
+        {
+          "ref": "vida-nocturna/pelicano",
+          "motivo": {
+            "es": "Dos plantas en plena ciudad y entradas desde 10 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://fabrikmadrid.com/faqs",
+        "https://fabrikmadrid.com/reservas",
+        "https://fabrikmadrid.com/eventos",
+        "https://ticketclub.es/es/plans/fatima-hajji-all-night-long-en-fabrik-704923"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada. Si te alojas en el hotel de FABRIK, la entrada va incluida."
+      },
+      "reserva": {
+        "es": "Las entradas oficiales solo se venden en Ticketclub y Fever. Los reservados se piden en la web, fecha a fecha."
+      },
+      "condiciones": {
+        "es": "Hay autobuses desde Madrid y Fuenlabrada en todos los eventos, desde la hora de apertura hasta la 1:00, más o menos. La vuelta empieza hacia las 4:30."
+      },
+      "telefono": "+34 916 156 402",
+      "email": "info@fabrikmadrid.com",
+      "url_reserva": "https://fabrikmadrid.com/eventos",
+      "fuentes": [
+        "https://fabrikmadrid.com/faqs",
+        "https://fabrikmadrid.com/reservas",
+        "https://fabrikmadrid.com/eventos",
+        "https://ticketclub.es/es/plans/fatima-hajji-all-night-long-en-fabrik-704923"
+      ]
+    }
   ]
 }

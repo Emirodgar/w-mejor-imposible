@@ -108,5 +108,193 @@
         "https://www.amnesia.es/en/faqs"
       ]
     }
+  ],
+  "web_oficial": "https://www.amnesia.es/",
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 50
+      },
+      "detalle": {
+        "es": "Venta anticipada para Pyramid IMS, el 23 de abril de 2027."
+      },
+      "fuente": "https://sales.ticketing.cm.com/Pyramid-Amnesia-IMS-23April2027",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_vip": {
+      "valor": {
+        "desde": 90
+      },
+      "detalle": {
+        "es": "Entrada anticipada al balcón, misma noche. El pase VIP de balcón con una copa cuesta 150 €."
+      },
+      "fuente": "https://sales.ticketing.cm.com/Pyramid-Amnesia-IMS-23April2027",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": {
+        "desde": 2000
+      },
+      "detalle": {
+        "es": "Hasta 10 personas, misma noche. Las zonas más caras cuestan 8.000 €."
+      },
+      "fuente": "https://tables.cm.com/amnesia-ibiza/es/01a1f954-bbbe-709b-824d-d0c87b2b0184/packages",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "23 de abril de 2027"
+      },
+      "detalle": {
+        "es": "Es la única fecha de 2027 a la venta por ahora."
+      },
+      "fuente": "https://www.amnesia.es/en/calendar/ibiza/2027/all",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "Original"
+      },
+      "detalle": {
+        "es": "Vale el DNI, el pasaporte o el carné de conducir. No sirven fotos ni copias."
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin bañador, chanclas ni camisetas de equipos"
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta_vip": {
+      "valor": {
+        "es": "Sin pantalón corto, ropa deportiva, tirantes ni gorra"
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "si",
+      "detalle": {
+        "es": "También guarda mochilas y maletas en la tienda de la entrada."
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reentrada": {
+      "valor": "no",
+      "detalle": {
+        "es": "Para volver a entrar hay que comprar otra entrada."
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Gratis, junto a la entrada"
+      },
+      "detalle": {
+        "es": "Los clientes con mesa tienen uno propio."
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "detalle": {
+        "es": "Hay un equipo que ayuda a quien lo necesite."
+      },
+      "fuente": "https://www.amnesia.es/en/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere vivir uno de los clubes históricos de Ibiza y elegir entre dos salas en la misma noche."
+      },
+      "diferencia": {
+        "es": "Medio siglo de historia, dos salas con ambientes distintos y una experiencia VIP que enseña la cabina del DJ y los camerinos."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres salir a tomar el aire y volver: no se puede reentrar con la misma entrada."
+        },
+        {
+          "es": "En invierno: no hay fechas publicadas hasta el 23 de abril."
+        },
+        {
+          "es": "Si vas en pantalón corto y quieres zona VIP: no te dejarán pasar."
+        }
+      ],
+      "epoca": {
+        "es": "La primera fecha de 2027 es el 23 de abril. En 2026 la temporada fue del 9 de mayo al 10 de octubre."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/unvrs",
+          "motivo": {
+            "es": "Muy cerca, el n.º 1 del mundo en 2026 y mucho más nuevo."
+          }
+        },
+        {
+          "ref": "vida-nocturna/pacha-ibiza",
+          "motivo": {
+            "es": "El otro gran clásico de la isla, junto al puerto."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.amnesia.es/en/faqs",
+        "https://www.amnesia.es/en/calendar/ibiza/2027/all",
+        "https://sales.ticketing.cm.com/Pyramid-Amnesia-IMS-23April2027",
+        "https://tables.cm.com/amnesia-ibiza/es/01a1f954-bbbe-709b-824d-d0c87b2b0184/packages"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada, reserva VIP o plaza en la lista de invitados."
+      },
+      "reserva": {
+        "es": "Las entradas y las mesas se compran en la web, en la página de cada fiesta. También hay taquilla en la puerta. Para mesas, puedes llamar, escribir un correo o un WhatsApp al +34 616 339 348."
+      },
+      "condiciones": {
+        "es": "El código QR llega 24 horas antes. La entrada es personal: si compras varias, el titular tiene que estar en la puerta. Si anulas una mesa con menos de 48 horas, pierdes lo pagado."
+      },
+      "telefono": "+34 971 198 041",
+      "email": "vip@amnesia.es",
+      "url_reserva": "https://www.amnesia.es/en/calendar/ibiza/2027/all",
+      "fuentes": [
+        "https://www.amnesia.es/en/faqs",
+        "https://www.amnesia.es/en/calendar/ibiza/2027/all",
+        "https://sales.ticketing.cm.com/Pyramid-Amnesia-IMS-23April2027",
+        "https://tables.cm.com/amnesia-ibiza/es/01a1f954-bbbe-709b-824d-d0c87b2b0184/packages"
+      ]
+    }
   ]
 }

@@ -29,7 +29,8 @@
   "spas": "spa",
   "golf": "golf",
   "bodegas": "bodega",
-  "motor": "circuito"
+  "motor": "circuito",
+  "vida-nocturna": "club"
  },
  "grupos": {
   "alojamiento": [
@@ -114,6 +115,22 @@
    {"clave": "seguro", "tipo": "texto", "etiqueta": "Seguro"},
    {"clave": "copiloto", "tipo": "si_no", "etiqueta": "Puedes llevar acompañante"},
    {"clave": "mascotas", "tipo": "si_no", "etiqueta": "Admite mascotas"},
+   {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
+  ],
+  "club": [
+   {"clave": "precio_entrada", "tipo": "precio", "etiqueta": "Entrada, desde", "schema": "priceRange"},
+   {"clave": "precio_vip", "tipo": "precio", "etiqueta": "Entrada VIP, desde"},
+   {"clave": "precio_mesa", "tipo": "precio", "etiqueta": "Mesa VIP, desde"},
+   {"clave": "abre", "tipo": "texto", "etiqueta": "Cuándo abre"},
+   {"clave": "horario", "tipo": "texto", "etiqueta": "Horario"},
+   {"clave": "edad", "tipo": "texto", "etiqueta": "Edad mínima"},
+   {"clave": "documento", "tipo": "texto", "etiqueta": "Documento"},
+   {"clave": "vestimenta", "tipo": "texto", "etiqueta": "Vestimenta"},
+   {"clave": "vestimenta_vip", "tipo": "texto", "etiqueta": "Vestimenta en la zona VIP"},
+   {"clave": "guardarropa", "tipo": "si_no", "etiqueta": "Guardarropa"},
+   {"clave": "reentrada", "tipo": "si_no", "etiqueta": "Se puede salir y volver a entrar"},
+   {"clave": "aparcamiento", "tipo": "texto", "etiqueta": "Aparcamiento"},
+   {"clave": "accesible", "tipo": "si_no", "etiqueta": "Accesible en silla de ruedas"},
    {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
   ]
  }

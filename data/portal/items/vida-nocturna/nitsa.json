@@ -29,7 +29,7 @@
   "geo_fuente": "Sala Apolo, Carrer Nou de la Rambla, les Hortes de Sant Bertran, el Poble-sec, Sants-Montj",
   "contexto": [
     {
-      "es": "Nitsa es una noche de música electrónica de Barcelona que se celebra en la sala Apolo, en la avenida del Paral·lel. Nació en 1993 o 1994 en una sala pequeña de la plaza Joan Llongueras, en la parte alta de la ciudad, y se trasladó a Apolo en 1996. DJ Mag la presenta como la más antigua de su tipo en Barcelona y le atribuye 1.000 personas de aforo."
+      "es": "Nitsa es una noche de música electrónica de Barcelona que se celebra en la sala Apolo, en la avenida del Paral·lel. Nació en 1993 en una sala pequeña de la plaza Joan Llongueras, en la parte alta de la ciudad, y se trasladó a Apolo en 1996. DJ Mag la presenta como la más antigua de su tipo en Barcelona y le atribuye 1.000 personas de aforo."
     },
     {
       "es": "Se celebra los viernes y sábados, aproximadamente de 00:30 a 06:00, en la sala principal de Apolo. La sala vecina, que fue La [2], se reformó en 2017 y pasó a llamarse Astin, que es Nitsa escrito al revés."
@@ -99,6 +99,152 @@
       "fuentes": [
         "https://djmag.com/top100clubs/2024/58/nitsa",
         "https://www.technoairlines.com/club/nitsa-barcelona"
+      ]
+    }
+  ],
+  "web_oficial": "https://sala-apolo.com/es/clubs/nitsa",
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 22
+      },
+      "detalle": {
+        "es": "John Talabot, 8 de enero de 2027, más gastos de gestión. La segunda tanda cuesta 25 €."
+      },
+      "fuente": "https://sala-apolo.com/es/evento/nitsa-john-talabot-20270108-7818",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "Todo el año, viernes y sábados"
+      },
+      "detalle": {
+        "es": "Algunas noches abre como Astin, en la segunda sala."
+      },
+      "fuente": "https://sala-apolo.com/es/clubs/nitsa",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "De 0:30 a 6:00"
+      },
+      "fuente": "https://sala-apolo.com/es/clubs/nitsa",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://sala-apolo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "Con foto"
+      },
+      "fuente": "https://sala-apolo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin camisetas de equipos ni disfraces"
+      },
+      "fuente": "https://sala-apolo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "si",
+      "detalle": {
+        "es": "2 € por pieza."
+      },
+      "fuente": "https://sala-apolo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Sin aparcamiento propio"
+      },
+      "fuente": "https://sala-apolo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "detalle": {
+        "es": "Hay ascensor y sillas; se piden al personal de la puerta."
+      },
+      "fuente": "https://sala-apolo.com/es/faqs",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien va a Barcelona por la música electrónica y prefiere un club de ciudad a una gran discoteca de playa."
+      },
+      "diferencia": {
+        "es": "Nació en 1993 y por su cabina han pasado Aphex Twin, Jeff Mills o Carl Craig. Los palcos son de acceso libre: no hay zona VIP."
+      },
+      "no_ideal": [
+        {
+          "es": "Si buscas mesa reservada o servicio de botella: no los hay."
+        },
+        {
+          "es": "Si quieres llegar temprano: abre a las 0:30."
+        }
+      ],
+      "epoca": {
+        "es": "Abre todo el año. En la agenda de Apolo ves cada semana quién pincha."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/fabrik",
+          "motivo": {
+            "es": "Una sala para 6.000 personas, con mesas VIP."
+          }
+        },
+        {
+          "ref": "vida-nocturna/dc-10",
+          "motivo": {
+            "es": "Con Circoloco y el mismo gusto por el techno y el house."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://sala-apolo.com/es/faqs",
+        "https://sala-apolo.com/es/clubs/nitsa",
+        "https://sala-apolo.com/es/evento/nitsa-john-talabot-20270108-7818"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada. No hay lista de invitados."
+      },
+      "reserva": {
+        "es": "Las entradas se compran por internet desde la agenda de Apolo. En taquilla solo se venden el mismo día, y normalmente no quedan si se han agotado por internet."
+      },
+      "condiciones": {
+        "es": "No se devuelve el dinero si no puedes ir. El carné digital Plastic Club da descuentos."
+      },
+      "telefono": "+34 933 010 090",
+      "email": "nitsaclub@nitsa.com",
+      "url_reserva": "https://sala-apolo.com/es/agenda",
+      "fuentes": [
+        "https://sala-apolo.com/es/faqs",
+        "https://sala-apolo.com/es/clubs/nitsa",
+        "https://sala-apolo.com/es/evento/nitsa-john-talabot-20270108-7818"
       ]
     }
   ]

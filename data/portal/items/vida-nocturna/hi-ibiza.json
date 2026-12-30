@@ -110,5 +110,184 @@
         "https://lavozdeibiza.com/actualidad/ibiza-en-el-top-100-clubs-2026-de-dj-mag-las-posiciones-de-cada-club-en-el-ranking/"
       ]
     }
+  ],
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 40,
+        "hasta": 150
+      },
+      "detalle": {
+        "es": "Según la fiesta y la hora. Es la horquilla que da Clubtickets, su taquilla oficial; las fechas de 2027 aún no están a la venta."
+      },
+      "fuente": "https://www.clubtickets.com/clubbing/hi-ibiza",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La lista de precios llega por correo al pedir la mesa."
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "De 23:30 a 6:30"
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "DNI o pasaporte original"
+      },
+      "detalle": {
+        "es": "Si no eres europeo, solo pasaporte. No vale el carné de conducir."
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin chanclas, tirantes, bañador ni camisetas de equipos"
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta_vip": {
+      "valor": {
+        "es": "Los hombres, con pantalón largo"
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "no",
+      "detalle": {
+        "es": "No se puede entrar con mochilas ni bolsos grandes."
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reentrada": {
+      "valor": "no",
+      "detalle": {
+        "es": "Para volver a entrar hay que comprar otra entrada."
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Público, de pago"
+      },
+      "detalle": {
+        "es": "Con mesa se puede pedir aparcacoches."
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Mesas: gratis hasta 24 horas antes"
+      },
+      "detalle": {
+        "es": "En aperturas, cierres y fiestas especiales, 72 horas."
+      },
+      "fuente": "https://www.hiibiza.com/contact-faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere ver a DJ de primer nivel y moverse entre varias salas en la misma noche."
+      },
+      "diferencia": {
+        "es": "Fue el n.º 1 del mundo de DJ Mag de 2022 a 2025. Tiene tres pistas, dos jardines, un bar en la azotea y una galería de arte digital."
+      },
+      "no_ideal": [
+        {
+          "es": "Si llevas mochila: no hay guardarropa ni taquillas."
+        },
+        {
+          "es": "Si quieres saber el precio de la mesa sin pedirlo: no se publica."
+        },
+        {
+          "es": "En invierno: solo se admiten solicitudes de mesa para la temporada de 2027."
+        }
+      ],
+      "epoca": {
+        "es": "Las fechas de 2027 aún no están publicadas. Si vas con mesa, el club recomienda llegar antes de la 1:30."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/ushuaia-ibiza",
+          "motivo": {
+            "es": "Al lado y de la misma empresa: al aire libre y de tarde, de 17:00 a 23:00."
+          }
+        },
+        {
+          "ref": "vida-nocturna/unvrs",
+          "motivo": {
+            "es": "De la misma empresa, n.º 1 del mundo en 2026."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.hiibiza.com/contact-faq",
+        "https://www.hiibiza.com/vip-tables/request",
+        "https://www.hiibiza.com/about",
+        "https://www.clubtickets.com/clubbing/hi-ibiza"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada. La entrada de Ushuaïa no sirve aquí, tampoco si te alojas en su hotel."
+      },
+      "reserva": {
+        "es": "Las entradas se compran en la web o en la puerta, donde son más caras. Las mesas se piden con un formulario, ya abierto para 2027."
+      },
+      "condiciones": {
+        "es": "La entrada para antes de la 1:00 obliga a pagar la diferencia si llegas más tarde."
+      },
+      "telefono": "+34 971 129 418",
+      "url_reserva": "https://www.hiibiza.com/vip-tables/request",
+      "fuentes": [
+        "https://www.hiibiza.com/contact-faq",
+        "https://www.hiibiza.com/vip-tables/request",
+        "https://www.hiibiza.com/about",
+        "https://www.clubtickets.com/clubbing/hi-ibiza"
+      ]
+    }
   ]
 }

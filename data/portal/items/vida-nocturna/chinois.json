@@ -110,5 +110,184 @@
         "https://edm.com/interviews/inside-chinois-ibiza-club/"
       ]
     }
+  ],
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 35
+      },
+      "detalle": {
+        "es": "Defected, 8 de mayo de 2027. Sube a 40 € cuando se agota la primera tanda."
+      },
+      "fuente": "https://chinois.com/events/2027-05-08-defected-08-05-20271",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_vip": {
+      "valor": {
+        "desde": 120
+      },
+      "detalle": {
+        "es": "Con tres copas, entrada VIP y terraza VIP. Misma noche."
+      },
+      "fuente": "https://chinois.com/events/2027-05-08-defected-08-05-20271",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "El consumo mínimo cambia cada noche y se ve en el plano al reservar."
+      },
+      "fuente": "https://chinois.com/vip-tables",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "Del 1 de mayo al 2 de octubre de 2027"
+      },
+      "detalle": {
+        "es": "Sábados con Defected. Es lo publicado hasta ahora."
+      },
+      "fuente": "https://chinois.com/events",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "De 23:30 a 6:00"
+      },
+      "fuente": "https://chinois.com/getting-here",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://chinois.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "Original, con foto"
+      },
+      "fuente": "https://chinois.com/getting-here",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Elegante informal, con zapato cerrado"
+      },
+      "detalle": {
+        "es": "Sin gorras, ropa de playa ni camisetas deportivas."
+      },
+      "fuente": "https://chinois.com/getting-here",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta_vip": {
+      "valor": {
+        "es": "Pantalón largo"
+      },
+      "fuente": "https://chinois.com/vip-tables",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Limitado en temporada alta"
+      },
+      "detalle": {
+        "es": "El club recomienda ir en taxi."
+      },
+      "fuente": "https://chinois.com/getting-here",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Mesas: gratis hasta 72 horas antes"
+      },
+      "detalle": {
+        "es": "Entre 72 y 24 horas solo se cambia de fecha; después se pierde el depósito."
+      },
+      "fuente": "https://chinois.com/vip-tables",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien prefiere un club de tamaño medio, con la pista cerca de la mesa, a una gran sala."
+      },
+      "diferencia": {
+        "es": "Está dentro del Ibiza Gran Hotel, un cinco estrellas de Marina Botafoch, y su aforo es de unas 1.000 personas, de los más pequeños del ranking."
+      },
+      "no_ideal": [
+        {
+          "es": "Si no te gusta el house: los sábados de 2027 son de Defected."
+        },
+        {
+          "es": "Si vas en zapatillas abiertas o con gorra: no se admiten."
+        },
+        {
+          "es": "Fuera de mayo a octubre: no hay fechas publicadas."
+        }
+      ],
+      "epoca": {
+        "es": "La residencia de Defected va del 1 de mayo al 2 de octubre de 2027, todos los sábados."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/pacha-ibiza",
+          "motivo": {
+            "es": "También junto al puerto de Ibiza, mucho más grande."
+          }
+        },
+        {
+          "ref": "vida-nocturna/dc-10",
+          "motivo": {
+            "es": "Otro club de aforo medio, con house y techno y ambiente más informal."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://chinois.com/faq",
+        "https://chinois.com/vip-tables",
+        "https://chinois.com/getting-here",
+        "https://chinois.com/events",
+        "https://chinois.com/events/2027-05-08-defected-08-05-20271"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada o mesa. La puerta puede negar el paso por la ropa."
+      },
+      "reserva": {
+        "es": "Las entradas se compran en la web. Las mesas se eligen en un plano en 3D y se paga la mitad del consumo mínimo por adelantado. También se reservan por WhatsApp."
+      },
+      "condiciones": {
+        "es": "Lo que pagas por la mesa se gasta en bebidas. Lleva el documento original."
+      },
+      "telefono": "+34 699 859 226",
+      "email": "reservations@chinois.com",
+      "url_reserva": "https://chinois.com/events",
+      "fuentes": [
+        "https://chinois.com/faq",
+        "https://chinois.com/vip-tables",
+        "https://chinois.com/getting-here",
+        "https://chinois.com/events",
+        "https://chinois.com/events/2027-05-08-defected-08-05-20271"
+      ]
+    }
   ]
 }

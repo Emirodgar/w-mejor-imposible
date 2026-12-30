@@ -110,5 +110,163 @@
         "https://www.ibiza-spotlight.com/night/venue/unvrs"
       ]
     }
+  ],
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 25,
+        "hasta": 100
+      },
+      "detalle": {
+        "es": "Según la fiesta y la hora. Es la horquilla que da Clubtickets, su taquilla oficial; las fechas de 2027 aún no están a la venta."
+      },
+      "fuente": "https://www.clubtickets.com/clubbing/unvrs-ibiza",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web solo muestra un formulario, sin precios."
+      },
+      "fuente": "https://www.unvrs.com/vip-tables/request",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "Desde las 23:30"
+      },
+      "detalle": {
+        "es": "Algunas fiestas empiezan antes."
+      },
+      "fuente": "https://www.clubtickets.com/clubbing/unvrs-ibiza",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://www.unvrs.com/terms-and-conditions",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "Original"
+      },
+      "detalle": {
+        "es": "DNI o pasaporte; si no eres europeo, solo pasaporte."
+      },
+      "fuente": "https://www.unvrs.com/terms-and-conditions",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin chanclas, tirantes, bañador ni camisetas de equipos"
+      },
+      "fuente": "https://www.unvrs.com/terms-and-conditions",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "no",
+      "detalle": {
+        "es": "Solo se admiten bolsos de mano."
+      },
+      "fuente": "https://www.unvrs.com/terms-and-conditions",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Aparcacoches para clientes VIP"
+      },
+      "fuente": "https://www.unvrs.com/about",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Mesas: gratis hasta 24 horas antes"
+      },
+      "detalle": {
+        "es": "En aperturas y cierres, 72 horas."
+      },
+      "fuente": "https://www.unvrs.com/refund-policy",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere ver el club más votado del mundo y espectáculos a escala de un gran pabellón."
+      },
+      "diferencia": {
+        "es": "Fue el primer local en llegar al n.º 1 de DJ Mag en su año de debut. El escenario cambia cada noche y unas galerías bajo la pista, las Catacumbas, llevan a los clientes VIP de un lado a otro."
+      },
+      "no_ideal": [
+        {
+          "es": "Si prefieres un club íntimo: aquí todo es a lo grande."
+        },
+        {
+          "es": "Si llevas mochila: no hay guardarropa."
+        },
+        {
+          "es": "Si necesitas precio o fecha ya: 2027 aún no está a la venta."
+        }
+      ],
+      "epoca": {
+        "es": "La web anuncia la temporada para el verano de 2027, sin fechas todavía. En 2026 abrió las siete noches de la semana."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/hi-ibiza",
+          "motivo": {
+            "es": "De la misma empresa, n.º 1 del mundo de 2022 a 2025."
+          }
+        },
+        {
+          "ref": "vida-nocturna/amnesia-ibiza",
+          "motivo": {
+            "es": "Muy cerca, con cincuenta años de historia y fecha en abril."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.unvrs.com/terms-and-conditions",
+        "https://www.unvrs.com/about",
+        "https://www.unvrs.com/refund-policy",
+        "https://www.unvrs.com/vip-tables/request",
+        "https://www.clubtickets.com/clubbing/unvrs-ibiza"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada. Los menores no entran ni con sus padres."
+      },
+      "reserva": {
+        "es": "Las entradas se venden en Clubtickets. Las mesas se piden en la web, con el formulario ya abierto para 2027."
+      },
+      "condiciones": {
+        "es": "Si necesitas asistencia por movilidad reducida, avisa a contact@unvrs.com con 72 horas."
+      },
+      "email": "contact@unvrs.com",
+      "url_reserva": "https://www.unvrs.com/vip-tables/request",
+      "fuentes": [
+        "https://www.unvrs.com/terms-and-conditions",
+        "https://www.unvrs.com/about",
+        "https://www.unvrs.com/refund-policy",
+        "https://www.unvrs.com/vip-tables/request",
+        "https://www.clubtickets.com/clubbing/unvrs-ibiza"
+      ]
+    }
   ]
 }

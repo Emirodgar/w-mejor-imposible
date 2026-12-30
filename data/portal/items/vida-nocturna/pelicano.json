@@ -45,5 +45,126 @@
     "origen": "propia",
     "fuente": "https://salapelicano.com/"
   },
-  "web_oficial": "https://salapelicano.com/"
+  "web_oficial": "https://salapelicano.com/",
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 10
+      },
+      "detalle": {
+        "es": "Tardeos, sin consumición. Por la noche, desde 12 € con una consumición la mayoría de los días."
+      },
+      "fuente": "https://salapelicano.com/eventos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "Hay palcos para 4 y para 6 personas, con entrada, botella y refrescos. El precio sale al elegir el evento."
+      },
+      "fuente": "https://salapelicano.com/reservas/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "Todo el año, jueves, viernes y sábados"
+      },
+      "fuente": "https://salapelicano.com/la-sala/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "Desde medianoche; los tardeos, a las 18:30"
+      },
+      "detalle": {
+        "es": "Algunas sesiones abren más tarde."
+      },
+      "fuente": "https://salapelicano.com/eventos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://salapelicano.com/eventos/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "En el mismo edificio"
+      },
+      "fuente": "https://salapelicano.com/la-sala/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para salir en A Coruña con precios asequibles, en un tardeo o hasta la madrugada."
+      },
+      "diferencia": {
+        "es": "Tiene dos plantas con dos pistas, terraza y un escenario para conciertos. Es el n.º 81 del mundo de DJ Mag, el único club gallego de nuestro ranking."
+      },
+      "no_ideal": [
+        {
+          "es": "Si buscas playa y piscina: es una sala de ciudad."
+        },
+        {
+          "es": "De domingo a miércoles: normalmente no abre."
+        }
+      ],
+      "epoca": {
+        "es": "Abre todo el año. Los sábados suele haber tardeo de 18:30 a 23:30 y, después, sesión de noche."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/fabrik",
+          "motivo": {
+            "es": "Más grande y centrado en la electrónica."
+          }
+        },
+        {
+          "ref": "vida-nocturna/nitsa",
+          "motivo": {
+            "es": "Un club de techno y house con más de treinta años."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://salapelicano.com/eventos/",
+        "https://salapelicano.com/reservas/",
+        "https://salapelicano.com/la-sala/",
+        "https://salapelicano.com/contacto/"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada."
+      },
+      "reserva": {
+        "es": "Las entradas anticipadas y los palcos se compran en la web. Algunas noches los palcos también se venden en la sala."
+      },
+      "condiciones": {
+        "es": "En algunas noches la segunda consumición solo vale si entras antes de una hora: mírala en cada evento."
+      },
+      "telefono": "+34 881 555 255",
+      "url_reserva": "https://salapelicano.com/eventos/",
+      "fuentes": [
+        "https://salapelicano.com/eventos/",
+        "https://salapelicano.com/reservas/",
+        "https://salapelicano.com/la-sala/",
+        "https://salapelicano.com/contacto/"
+      ]
+    }
+  ]
 }

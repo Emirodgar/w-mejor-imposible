@@ -108,5 +108,202 @@
         "https://www.technoairlines.com/club/papagayo-tenerife"
       ]
     }
+  ],
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 15
+      },
+      "detalle": {
+        "es": "Los miércoles, noche Move On, más gastos. Los sábados, desde 20 €. En la puerta es más cara."
+      },
+      "fuente": "https://papagayotenerife.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_vip": {
+      "valor": {
+        "desde": 35
+      },
+      "detalle": {
+        "es": "Entrada Backstage, detrás de la cabina, con barra y baños propios. Sábado 9 de enero de 2027."
+      },
+      "fuente": "https://papagayotenerife.com/eventos/essence-sat-9th-january-2027",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": {
+        "desde": 140
+      },
+      "detalle": {
+        "es": "Los miércoles. El sábado 9 de enero de 2027, 240 € para cuatro, con entrada incluida."
+      },
+      "fuente": "https://papagayotenerife.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "De miércoles a domingo, todo el año"
+      },
+      "detalle": {
+        "es": "Cierra por obras del 27 de enero al 3 de marzo de 2027."
+      },
+      "fuente": "https://papagayotenerife.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "Desde las 22:00"
+      },
+      "fuente": "https://papagayotenerife.com/agenda",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "fuente": "https://papagayotenerife.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "DNI, NIE o pasaporte físico"
+      },
+      "detalle": {
+        "es": "No vale una foto en el móvil."
+      },
+      "fuente": "https://papagayotenerife.com/vip-tables-bottle-service",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Informal"
+      },
+      "detalle": {
+        "es": "Sin chanclas, chándal, pantalón cargo ni camisetas de fútbol."
+      },
+      "fuente": "https://papagayotenerife.com/vip-tables-bottle-service",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "no",
+      "fuente": "https://papagayotenerife.com/vip-tables-bottle-service",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reentrada": {
+      "valor": "si",
+      "detalle": {
+        "es": "Las veces que quieras, con la pulsera."
+      },
+      "fuente": "https://papagayotenerife.com/vip-tables-bottle-service",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "De pago, en la zona"
+      },
+      "fuente": "https://papagayotenerife.com/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "detalle": {
+        "es": "Tiene baños adaptados."
+      },
+      "fuente": "https://papagayotenerife.com/vip-tables-bottle-service",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Gratis hasta 48 horas antes"
+      },
+      "detalle": {
+        "es": "Hasta 24 horas si contrataste el seguro."
+      },
+      "fuente": "https://papagayotenerife.com/cancellation-and-refund-policies",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para salir junto al mar en pleno invierno y para grupos que quieren mesa sin pagar precios de Ibiza."
+      },
+      "diferencia": {
+        "es": "Combina terraza de día, el restaurante AWA y club de noche frente al mar. Las palapas VIP, en la planta de arriba, son reservados para 12 personas."
+      },
+      "no_ideal": [
+        {
+          "es": "Entre el 27 de enero y el 3 de marzo de 2027: cierra por obras."
+        },
+        {
+          "es": "Los lunes y martes: normalmente no abre."
+        },
+        {
+          "es": "Si llegas a tu mesa después de las 0:30: pueden dársela a otro."
+        }
+      ],
+      "epoca": {
+        "es": "Abre todo el año, salvo por las obras de febrero de 2027. Publica las fiestas unas cuatro semanas antes."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/ushuaia-ibiza",
+          "motivo": {
+            "es": "Al aire libre y frente a la playa, solo en verano."
+          }
+        },
+        {
+          "ref": "vida-nocturna/pelicano",
+          "motivo": {
+            "es": "También abierto todo el año, con entradas desde 10 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://papagayotenerife.com/faq",
+        "https://papagayotenerife.com/vip-tables-bottle-service",
+        "https://papagayotenerife.com/agenda",
+        "https://papagayotenerife.com/eventos/essence-sat-9th-january-2027",
+        "https://papagayotenerife.com/cancellation-and-refund-policies"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada o mesa. No hay lista de invitados. De día, los menores pueden estar en la terraza y en el restaurante."
+      },
+      "reserva": {
+        "es": "Las entradas y las mesas se compran en la web, en la página de cada fiesta. En la puerta solo hay entradas si no se han agotado por internet."
+      },
+      "condiciones": {
+        "es": "El precio de la mesa se gasta en bebidas. Puedes añadir hasta dos personas con un suplemento."
+      },
+      "telefono": "+34 922 788 916",
+      "email": "reservas@papagayotenerife.com",
+      "url_reserva": "https://papagayotenerife.com/agenda",
+      "fuentes": [
+        "https://papagayotenerife.com/faq",
+        "https://papagayotenerife.com/vip-tables-bottle-service",
+        "https://papagayotenerife.com/agenda",
+        "https://papagayotenerife.com/eventos/essence-sat-9th-january-2027",
+        "https://papagayotenerife.com/cancellation-and-refund-policies"
+      ]
+    }
   ]
 }

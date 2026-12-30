@@ -110,5 +110,144 @@
         "https://mixmag.net/read/pacha-ibiza-offers-70-discounts-of-pre-ordered-drinks-packages-news"
       ]
     }
+  ],
+  "web_oficial": "https://pacha.com/",
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 60
+      },
+      "detalle": {
+        "es": "Nochevieja de 2026 con Marco Carola, entrando antes de medianoche. Sin límite de hora, 80 €."
+      },
+      "fuente": "https://pacha.com/event/marco-carola-presents-music-on--new-years-eve-31-12-2026",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_vip": {
+      "valor": {
+        "desde": 125
+      },
+      "detalle": {
+        "es": "Balcón VIP con tres copas, entrando antes de la 1:00. Misma noche."
+      },
+      "fuente": "https://pacha.com/event/marco-carola-presents-music-on--new-years-eve-31-12-2026",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": {
+        "desde": 400
+      },
+      "detalle": {
+        "es": "Zona VIP, misma noche. El importe se gasta en bebidas."
+      },
+      "fuente": "https://pacha.com/event/marco-carola-presents-music-on--new-years-eve-31-12-2026",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "Desde las 23:00"
+      },
+      "fuente": "https://pacha.com/contact-us",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "detalle": {
+        "es": "En el restaurante no hay edad mínima antes de medianoche."
+      },
+      "fuente": "https://pacha.com/contact-us",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin bañador, chanclas ni camiseta de tirantes"
+      },
+      "fuente": "https://pacha.com/contact-us",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta_vip": {
+      "valor": {
+        "es": "Sin pantalón corto, chándal, zapatillas deportivas ni gorra"
+      },
+      "fuente": "https://pacha.com/contact-us",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para una noche completa de cena y baile en el club más clásico de Ibiza."
+      },
+      "diferencia": {
+        "es": "Abrió en 1973 y tiene restaurante propio, que da paso al club con un consumo mínimo, y un bar de cócteles, Paradiso."
+      },
+      "no_ideal": [
+        {
+          "es": "Si vas a la zona VIP en zapatillas o pantalón corto: no se admiten."
+        },
+        {
+          "es": "Si llegas después de las 5:00: ya no se entra."
+        },
+        {
+          "es": "Si necesitas ya las fechas del verano de 2027: aún no están publicadas."
+        }
+      ],
+      "epoca": {
+        "es": "Abre también en Nochevieja. En 2026 el autobús gratuito desde Sant Antoni funcionó del 28 de abril al 11 de octubre, todas las noches."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/chinois",
+          "motivo": {
+            "es": "También junto al puerto, más pequeño, con entradas desde 35 €."
+          }
+        },
+        {
+          "ref": "vida-nocturna/amnesia-ibiza",
+          "motivo": {
+            "es": "El otro club histórico de la isla, con dos salas."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://pacha.com/contact-us",
+        "https://pacha.com/events",
+        "https://pacha.com/event/marco-carola-presents-music-on--new-years-eve-31-12-2026",
+        "https://pacha.com/shuttle-information"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada. También entran los clientes del restaurante que lleguen al consumo mínimo."
+      },
+      "reserva": {
+        "es": "Las entradas y la zona VIP se compran en la web. El restaurante se reserva con un formulario."
+      },
+      "condiciones": {
+        "es": "La última entrada es a las 5:00 o una hora antes del cierre. En 2026 la entrada incluía el autobús de ida desde Sant Antoni."
+      },
+      "telefono": "+34 971 313 612",
+      "email": "tickets.pacha@fourvenues.com",
+      "url_reserva": "https://pacha.com/events",
+      "fuentes": [
+        "https://pacha.com/contact-us",
+        "https://pacha.com/events",
+        "https://pacha.com/event/marco-carola-presents-music-on--new-years-eve-31-12-2026",
+        "https://pacha.com/shuttle-information"
+      ]
+    }
   ]
 }

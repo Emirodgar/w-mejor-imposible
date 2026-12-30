@@ -1,7 +1,7 @@
 {
   "slug": "beach-clubs-y-discotecas",
   "titulo": "Cómo reservar mesa en un beach club o discoteca de lujo en España y cuánto cuesta",
-  "resumen": "Los locales que publican cifras en su web oficial muestran camas desde 120 € (Playa Padre) y 300 (Ocean Club Marbella) hasta mesas VIP con consumo mínimo de 1.000 a 24.000 € (Blue Marlin Ibiza). Ushuaïa, Hï Ibiza u Opium Barcelona gestionan las mesas por formulario o correo y no publican la tarifa.",
+  "resumen": "Los locales que publican cifras en su web oficial muestran camas desde 120 € (Playa Padre) y 300 (Ocean Club Marbella) hasta mesas VIP con consumo mínimo de 1.000 a 24.000 € (Blue Marlin Ibiza). Ushuaïa vende mesas para 2027 desde 200 € por persona. Hï Ibiza u Opium Barcelona gestionan las mesas por formulario o correo y no publican la tarifa.",
   "pasos": [
     {
       "titulo": "Elige local, fecha y tipo de espacio",
@@ -9,11 +9,11 @@
     },
     {
       "titulo": "Reserva por el canal oficial",
-      "texto": "Usa la web del local, su sistema de reservas o su correo. Blue Marlin pide completar la reserva en su web o escribir a su departamento VIP. Ocean Club vende las camas en bookings.oceanclub.es. Hï Ibiza y Ushuaïa gestionan las mesas por formulario."
+      "texto": "Usa la web del local, su sistema de reservas o su correo. Blue Marlin pide completar la reserva en su web o escribir a su departamento VIP. Ocean Club vende las camas en bookings.oceanclub.es. Hï Ibiza gestiona las mesas por formulario y Ushuaïa, por formulario o en un plano con precios."
     },
     {
       "titulo": "Pide la tarifa y el plano antes de pagar",
-      "texto": "Hï Ibiza indica que el plano de mesas y la lista de precios llegan por correo. Ushuaïa envía la tarifa tras la solicitud. Comprueba qué incluye cada importe: cama, botellas, entrada, impuestos o servicio."
+      "texto": "Hï Ibiza indica que el plano de mesas y la lista de precios llegan por correo. Ushuaïa muestra el precio de cada zona al elegir la fecha. Comprueba qué incluye cada importe: cama, botellas, entrada, impuestos o servicio."
     },
     {
       "titulo": "Paga el depósito dentro del plazo",
@@ -29,7 +29,7 @@
     }
   ],
   "precios": {
-    "nota": "Solo figuran importes escritos en documentos o páginas oficiales abiertos el 20-11-2026. Ushuaïa, Hï Ibiza, Nikki Beach (Ibiza, Marbella y Mallorca), Opium Barcelona y Teatro Kapital no publican importes de mesa en las páginas consultadas. Las tarifas corresponden a la temporada indicada y pueden cambiar. Ninguna fuente indica si los importes incluyen IVA; Playa Padre señala que el 10% de servicio no está incluido.",
+    "nota": "Solo figuran importes escritos en documentos o páginas oficiales abiertos el 20-11-2026. Ushuaïa publica ya sus mesas para 2027: desde 200 € por persona con Martin Garrix, el 1 de julio, y desde 250 € con Calvin Harris, el 8 de junio. Hï Ibiza, Nikki Beach (Ibiza, Marbella y Mallorca), Opium Barcelona y Teatro Kapital no publican importes de mesa en las páginas consultadas. Las tarifas corresponden a la temporada indicada y pueden cambiar. Ninguna fuente indica si los importes incluyen IVA; Playa Padre señala que el 10% de servicio no está incluido.",
     "filas": [
       {
         "concepto": "Blue Marlin Ibiza – tumbona individual",
@@ -350,7 +350,7 @@
     }
   ],
   "huecos": [
-    "Ushuaïa Ibiza: la web oficial no publica importes de mesa VIP ni mínimos; la tarifa se envía por correo.",
+    "Ushuaïa Ibiza: el 20-11-2026 no publicaba importes de mesa; el 30-12-2026 ya muestra precios por persona para 2027.",
     "Hï Ibiza: sin importes ni mínimos publicados; tarifa y plano por correo.",
     "Nikki Beach Ibiza, Marbella y Mallorca: las políticas oficiales no incluyen precios ni consumo mínimo; la reserva se hace en SevenRooms o por correo.",
     "Opium Barcelona: sin precios, depósito, edad ni cancelación en las páginas abiertas; la carta VIP está en un sitio externo no abierto.",

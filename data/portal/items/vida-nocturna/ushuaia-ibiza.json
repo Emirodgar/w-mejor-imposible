@@ -110,5 +110,202 @@
         "https://www.ibiza-spotlight.com/magazine/2024/08/ibiza-virgins-guide-ushuaia"
       ]
     }
+  ],
+  "web_oficial": "https://www.theushuaiaexperience.com/club/es",
+  "atributos": {
+    "precio_entrada": {
+      "valor": {
+        "desde": 85
+      },
+      "detalle": {
+        "es": "Martin Garrix, jueves de verano de 2027. Calvin Harris, desde 110 €."
+      },
+      "fuente": "https://www.clubtickets.com/clubbing/ushuaia-ibiza/martin-garrix",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_mesa": {
+      "valor": {
+        "desde": 200
+      },
+      "detalle": {
+        "es": "Por persona, Martin Garrix, 1 de julio de 2027. Con Calvin Harris, el 8 de junio, desde 250 €."
+      },
+      "fuente": "https://vip.theushuaiaexperience.com/01-07-2027?lang=es",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "abre": {
+      "valor": {
+        "es": "Del 1 de junio al 1 de octubre de 2027"
+      },
+      "detalle": {
+        "es": "Martes y viernes, Calvin Harris; jueves desde julio, Martin Garrix. Es lo publicado hasta ahora."
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/calendar",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "De 17:00 a 23:00"
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "18 años"
+      },
+      "detalle": {
+        "es": "Los menores no entran ni con sus padres."
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "documento": {
+      "valor": {
+        "es": "DNI o pasaporte original"
+      },
+      "detalle": {
+        "es": "Si no eres europeo, solo pasaporte."
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin camisetas de equipos"
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta_vip": {
+      "valor": {
+        "es": "Sin chanclas, tirantes ni bañador"
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "guardarropa": {
+      "valor": "no",
+      "detalle": {
+        "es": "No se puede entrar con mochilas ni bolsos grandes."
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reentrada": {
+      "valor": "no",
+      "detalle": {
+        "es": "Para volver a entrar hay que comprar otra entrada."
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "aparcamiento": {
+      "valor": {
+        "es": "Público, de pago"
+      },
+      "detalle": {
+        "es": "El aparcacoches va incluido con la mesa."
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "accesible": {
+      "valor": "si",
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Mesas: gratis hasta 24 horas antes"
+      },
+      "detalle": {
+        "es": "En aperturas, cierres y fiestas especiales, 72 horas."
+      },
+      "fuente": "https://www.theushuaiaexperience.com/club/es/faq",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien prefiere una fiesta de tarde al aire libre y volver a una hora razonable."
+      },
+      "diferencia": {
+        "es": "Los conciertos son junto a la piscina de un hotel, de 17:00 a 23:00, y quien se aloja en el Ushuaïa Beach Hotel entra gratis al evento del día."
+      },
+      "no_ideal": [
+        {
+          "es": "Con menores de 18 años: no entran ni acompañados."
+        },
+        {
+          "es": "Si te preocupa la lluvia: es al aire libre y el club no responde del mal tiempo."
+        },
+        {
+          "es": "Si buscas fiesta de madrugada: cierra a las 23:00."
+        }
+      ],
+      "epoca": {
+        "es": "Del 1 de junio al 1 de octubre de 2027. Los clientes con mesa deberían llegar antes de las 19:00."
+      },
+      "alternativas": [
+        {
+          "ref": "vida-nocturna/hi-ibiza",
+          "motivo": {
+            "es": "Al lado y de la misma empresa: abre a las 23:30, justo después."
+          }
+        },
+        {
+          "ref": "vida-nocturna/papagayo-tenerife",
+          "motivo": {
+            "es": "Frente al mar, abierto también en invierno, con entradas desde 15 €."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.theushuaiaexperience.com/club/es/faq",
+        "https://www.theushuaiaexperience.com/club/es/calendar",
+        "https://www.theushuaiaexperience.com/club/es/vip-tables/request",
+        "https://www.clubtickets.com/clubbing/ushuaia-ibiza/martin-garrix",
+        "https://vip.theushuaiaexperience.com/01-07-2027?lang=es"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Mayores de 18 años con entrada. Los huéspedes del Ushuaïa Beach Hotel entran gratis al evento del día."
+      },
+      "reserva": {
+        "es": "Las entradas se compran en la web. Las mesas se eligen en un plano con precios o se piden por formulario."
+      },
+      "condiciones": {
+        "es": "La mesa incluye entrada, aparcacoches y botellas hasta el valor pagado; la comida va aparte. Lo que no gastes no se guarda."
+      },
+      "telefono": "+34 971 129 417",
+      "url_reserva": "https://www.theushuaiaexperience.com/club/es/calendar",
+      "fuentes": [
+        "https://www.theushuaiaexperience.com/club/es/faq",
+        "https://www.theushuaiaexperience.com/club/es/calendar",
+        "https://www.theushuaiaexperience.com/club/es/vip-tables/request",
+        "https://www.clubtickets.com/clubbing/ushuaia-ibiza/martin-garrix",
+        "https://vip.theushuaiaexperience.com/01-07-2027?lang=es"
+      ]
+    }
   ]
 }
