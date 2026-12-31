@@ -5,7 +5,16 @@
   <link href="https://mejorimposible.es/feed.xml" rel="self"/>
   <link href="https://mejorimposible.es/"/>
   <id>https://mejorimposible.es/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <entry>
+    <title>The Superyacht Cup Palma</title>
+    <link href="https://mejorimposible.es/eventos/superyacht-cup-palma/"/>
+    <id>https://mejorimposible.es/eventos/superyacht-cup-palma/</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>The Superyacht Cup Palma es una regata de superyates que se celebra a principios de verano en la bahía de Palma, con sede en el Real Club Náutico de Palma.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
   <entry>
     <title>Cómo reservar una visita y cata en bodegas de lujo en España y cuánto cuesta</title>
     <link href="https://mejorimposible.es/guias/bodegas-visitas-y-catas/"/>
