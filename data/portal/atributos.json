@@ -30,7 +30,8 @@
   "golf": "golf",
   "bodegas": "bodega",
   "motor": "circuito",
-  "vida-nocturna": "club"
+  "vida-nocturna": "club",
+  "bares-de-cocteleria": "bar"
  },
  "grupos": {
   "alojamiento": [
@@ -131,6 +132,20 @@
    {"clave": "reentrada", "tipo": "si_no", "etiqueta": "Se puede salir y volver a entrar"},
    {"clave": "aparcamiento", "tipo": "texto", "etiqueta": "Aparcamiento"},
    {"clave": "accesible", "tipo": "si_no", "etiqueta": "Accesible en silla de ruedas"},
+   {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
+  ],
+  "bar": [
+   {"clave": "precio_coctel", "tipo": "precio", "etiqueta": "Cóctel, desde", "schema": "priceRange"},
+   {"clave": "precio_sin_alcohol", "tipo": "precio", "etiqueta": "Cóctel sin alcohol, desde"},
+   {"clave": "precio_experiencia", "tipo": "precio", "etiqueta": "Menú de cócteles con reserva, por persona"},
+   {"clave": "horario", "tipo": "texto", "etiqueta": "Horario"},
+   {"clave": "reserva", "tipo": "texto", "etiqueta": "Reserva"},
+   {"clave": "edad", "tipo": "texto", "etiqueta": "Edad mínima"},
+   {"clave": "vestimenta", "tipo": "texto", "etiqueta": "Vestimenta"},
+   {"clave": "equipaje", "tipo": "texto", "etiqueta": "Qué no se puede llevar"},
+   {"clave": "plazas", "tipo": "texto", "etiqueta": "Plazas"},
+   {"clave": "terraza", "tipo": "si_no", "etiqueta": "Terraza"},
+   {"clave": "cocina", "tipo": "texto", "etiqueta": "Para comer"},
    {"clave": "cancelacion", "tipo": "texto", "etiqueta": "Cancelación"}
   ]
  }

@@ -26,10 +26,10 @@
   "geo_fuente": "FOCO, 52, Carrer de l'Encarnació, la Vila de Gràcia, Gràcia, Barcelona, Barcelonès, Barcel",
   "contexto": [
     {
-      "es": "Foco lo dirigen los bartenders ingleses Tom Godfrey y Theo Quinn, que antes trabajaron en bares como Paradiso y Two Schmucks. Está en el barrio de Gràcia, en el carrer de l'Encarnació."
+      "es": "Foco lo dirigen los bartenders ingleses Tom Godfrey y Theo Thomas, que antes trabajaron en bares como Paradiso y Two Schmucks. Está en el barrio de Gràcia, en el carrer de l'Encarnació."
     },
     {
-      "es": "El nombre y el concepto vienen de los clubes de corresponsales extranjeros, donde los periodistas intercambiaban historias. El local es informal, de aire industrial, y la carta reúne unos doce cócteles. Son versiones actuales de clásicos: el Clover Club se hace con mermelada casera de frambuesa y limón mentolado, y el Espresso Martini usa café de infusión en frío extraído con destilado en lugar de agua."
+      "es": "El nombre y el concepto vienen de los clubes de corresponsales extranjeros, donde los periodistas intercambiaban historias. El local es informal, de aire industrial, y la carta reúne catorce cócteles. Son versiones actuales de clásicos: el Martini lleva mantequilla de aceituna gordal, y el Espresso Martini, café infusionado en frío, vainilla salada y avellana tostada."
     },
     {
       "es": "The 50 Best lo colocó en el puesto 89 de The World's 50 Best Bars 2025 y en el 90 de la edición de 2026. También es el n.º 48 de Europe's 50 Best Bars 2026."
@@ -91,6 +91,137 @@
         "https://www.the50.com/discovery/Establishments/Spain/Barcelona/Foco.html",
         "https://www.diffordsguide.com/bars/7gGoa7/foco",
         "https://barcelonaurbana.com/blog/mejores-cocteles-barcelona"
+      ]
+    }
+  ],
+  "web_oficial": "https://www.focobcn.com/",
+  "atributos": {
+    "precio_coctel": {
+      "valor": {
+        "desde": 13
+      },
+      "detalle": {
+        "es": "Los catorce cócteles de la carta cuestan lo mismo, con impuestos."
+      },
+      "fuente": "https://www.focobcn.com/menus",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_sin_alcohol": {
+      "valor": {
+        "desde": 12
+      },
+      "detalle": {
+        "es": "Hay tres en la carta."
+      },
+      "fuente": "https://www.focobcn.com/menus",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "Todos los días desde las 18:00"
+      },
+      "detalle": {
+        "es": "Cierra a la 1:00; viernes y sábados, a las 2:00."
+      },
+      "fuente": "https://www.focobcn.com/visit",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reserva": {
+      "valor": {
+        "es": "Solo para grupos de 8 o más"
+      },
+      "detalle": {
+        "es": "Con menos personas, se entra sin reservar."
+      },
+      "fuente": "https://www.focobcn.com/groups",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "plazas": {
+      "valor": {
+        "es": "37 dentro y 12 en la terraza"
+      },
+      "fuente": "https://www.focobcn.com/visit",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "terraza": {
+      "valor": "si",
+      "fuente": "https://www.focobcn.com/visit",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cocina": {
+      "valor": {
+        "es": "Para picar toda la noche; platos hasta las 23:00"
+      },
+      "detalle": {
+        "es": "De 3 a 13 €."
+      },
+      "fuente": "https://www.focobcn.com/menus",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere cócteles de primer nivel en un bar de barrio, sin tener que reservar."
+      },
+      "diferencia": {
+        "es": "Reinterpreta clásicos que ya conoces, como el Martini, el Negroni o la Michelada, y abre todos los días. Sus fundadores querían un bar donde se conociera gente."
+      },
+      "no_ideal": [
+        {
+          "es": "Si buscas puesta en escena: los cócteles son de aspecto sencillo."
+        },
+        {
+          "es": "Si vais ocho o más sin avisar: los grupos tienen que escribir antes."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bares-de-cocteleria/paradiso",
+          "motivo": {
+            "es": "Más teatral: se entra por la puerta de una nevera."
+          }
+        },
+        {
+          "ref": "bares-de-cocteleria/boadas",
+          "motivo": {
+            "es": "Los clásicos sin versionar, en un local de 1933."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://www.focobcn.com/visit",
+        "https://www.focobcn.com/menus",
+        "https://www.focobcn.com/groups"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Cualquiera, sin reserva. Te sientan en la barra, en una mesa o en la terraza."
+      },
+      "reserva": {
+        "es": "No hace falta reservar si sois menos de ocho. Los grupos de ocho o más envían la fecha, la hora y el número de personas en la web y reciben la confirmación por correo. También se alquila el bar entero."
+      },
+      "condiciones": {
+        "es": "Los platos salen hasta las 23:00; después quedan cosas para picar. La parada de metro más cercana es Joanic, de la línea 4."
+      },
+      "email": "info@focobcn.com",
+      "url_reserva": "https://www.focobcn.com/groups",
+      "fuentes": [
+        "https://www.focobcn.com/visit",
+        "https://www.focobcn.com/menus",
+        "https://www.focobcn.com/groups"
       ]
     }
   ]

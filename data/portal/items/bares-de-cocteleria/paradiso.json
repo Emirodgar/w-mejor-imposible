@@ -110,5 +110,110 @@
         "https://www.the50.com/bars/the-list/paradiso.html"
       ]
     }
+  ],
+  "atributos": {
+    "precio_coctel": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web describe los cócteles, pero no da precios."
+      },
+      "fuente": "https://paradiso.cat/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_experiencia": {
+      "valor": {
+        "desde": 120
+      },
+      "detalle": {
+        "es": "The Macallan Experience: 6 cócteles y 6 platos en la sala privada, durante 90 minutos. Es para grupos de 6 a 8 personas, jueves y viernes a las 19:00."
+      },
+      "fuente": "https://paradiso.cat/the-macallan-experience-25/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reserva": {
+      "valor": {
+        "es": "En la web, con una retención en la tarjeta"
+      },
+      "detalle": {
+        "es": "Sin reserva hay una cola virtual."
+      },
+      "fuente": "https://reservation.carbonaraapp.com/Espana/Barcelona/Paradiso",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Se cobra la retención si no vas o cancelas tarde"
+      },
+      "detalle": {
+        "es": "Si acudes, se libera a las tres horas."
+      },
+      "fuente": "https://reservation.carbonaraapp.com/Espana/Barcelona/Paradiso",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere que el cóctel sea también un espectáculo y no le importa planificar la visita."
+      },
+      "diferencia": {
+        "es": "Se entra por la puerta de una nevera, al fondo de una tienda de pastrami. En 2026 recibió además el premio Legend of the List de The World's 50 Best Bars, que reconoce su trayectoria."
+      },
+      "no_ideal": [
+        {
+          "es": "Si quieres llegar y sentarte: sin reserva hay que apuntarse a la cola."
+        },
+        {
+          "es": "Si buscas un sitio tranquilo para hablar: es uno de los bares más solicitados de la ciudad."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bares-de-cocteleria/sips",
+          "motivo": {
+            "es": "Igual de premiado, con menos teatro y más técnica."
+          }
+        },
+        {
+          "ref": "bares-de-cocteleria/foco",
+          "motivo": {
+            "es": "Sin cola virtual ni reserva, y uno de sus dueños trabajó aquí."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://paradiso.cat/",
+        "https://paradiso.cat/contacto/",
+        "https://paradiso.cat/the-macallan-experience-25/",
+        "https://reservation.carbonaraapp.com/Espana/Barcelona/Paradiso"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Cualquiera, con reserva o apuntándose a la cola virtual."
+      },
+      "reserva": {
+        "es": "La web tiene un formulario para pedir mesa. Si vas sin reserva, te apuntas a la cola con el código QR de la puerta."
+      },
+      "condiciones": {
+        "es": "Para reservar piden una tarjeta: solo cobran si no te presentas o si cancelas fuera de plazo."
+      },
+      "email": "info@paradiso.cat",
+      "url_reserva": "https://reservation.carbonaraapp.com/Espana/Barcelona/Paradiso",
+      "fuentes": [
+        "https://paradiso.cat/",
+        "https://paradiso.cat/contacto/",
+        "https://paradiso.cat/the-macallan-experience-25/",
+        "https://reservation.carbonaraapp.com/Espana/Barcelona/Paradiso"
+      ]
+    }
   ]
 }

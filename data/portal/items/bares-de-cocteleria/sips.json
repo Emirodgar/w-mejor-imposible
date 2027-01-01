@@ -43,9 +43,9 @@
     "autor": "Sips",
     "licencia": "Imagen del establecimiento",
     "origen": "propia",
-    "fuente": "https://www.sipsbarcelona.com/"
+    "fuente": "https://sips.barcelona/"
   },
-  "web_oficial": "https://www.sipsbarcelona.com/",
+  "web_oficial": "https://sips.barcelona/",
   "opiniones": [
     {
       "revisado": "2026-12-09",
@@ -108,6 +108,160 @@
         "https://wanderlog.com/place/details/2109095/sips",
         "https://www.theinfatuation.com/barcelona/guides/best-bars-barcelona",
         "https://www.the50.com/bars/the-list/sips.html"
+      ]
+    }
+  ],
+  "atributos": {
+    "precio_coctel": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web no publica la carta con precios."
+      },
+      "fuente": "https://sips.barcelona/drinkery-house/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_experiencia": {
+      "valor": {
+        "desde": 97
+      },
+      "detalle": {
+        "es": "Menú de Esencia, el bar que hay dentro de Sips. Es cerrado, sin cambios ni opción sin alcohol, y dura hasta dos horas."
+      },
+      "fuente": "https://www.covermanager.com/reservation/module_restaurant/restaurante-sips-esencia/spanish",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "De martes a sábado, de 18:30 a 2:00"
+      },
+      "detalle": {
+        "es": "Esencia, de miércoles a sábado, de 18:45 a 23:00."
+      },
+      "fuente": "https://sips.barcelona/drinkery-house/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reserva": {
+      "valor": {
+        "es": "En la web"
+      },
+      "detalle": {
+        "es": "Sin reserva se puede entrar a partir de las 0:30. Esencia, solo con reserva."
+      },
+      "fuente": "https://sips.barcelona/drinkery-house/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "16 años"
+      },
+      "fuente": "https://sips.barcelona/drinkery-house/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Informal elegante"
+      },
+      "detalle": {
+        "es": "Sin ropa ni calzado de playa o de deporte, ni prendas con ideologías políticas."
+      },
+      "fuente": "https://sips.barcelona/drinkery-house/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "equipaje": {
+      "valor": {
+        "es": "Maletas grandes, bicicletas y patinetes eléctricos"
+      },
+      "fuente": "https://sips.barcelona/drinkery-house/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "plazas": {
+      "valor": {
+        "es": "14 en Esencia"
+      },
+      "fuente": "https://www.the50.com/bars/best-in-the-world/the-list/sips.html",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cancelacion": {
+      "valor": {
+        "es": "Esencia: 75 € por persona si cancelas con menos de 12 horas"
+      },
+      "detalle": {
+        "es": "También si no vas, si llegas más de 10 minutos tarde, si faltan comensales o si no cumples la vestimenta."
+      },
+      "fuente": "https://www.covermanager.com/reservation/module_restaurant/restaurante-sips-esencia/spanish",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien disfruta viendo trabajar a los bartenders y quiere probar la coctelería con técnicas de alta cocina."
+      },
+      "diferencia": {
+        "es": "No tiene barra: el equipo trabaja en el centro de la sala, sin nada que lo separe de los clientes. Y dentro está Esencia, con un menú degustación hecho solo de sorbos."
+      },
+      "no_ideal": [
+        {
+          "es": "Los domingos y lunes: cierra."
+        },
+        {
+          "es": "Si no bebes alcohol: Esencia no tiene alternativa."
+        },
+        {
+          "es": "Si sois más de cuatro y queréis ir a Esencia: no admite grupos mayores."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bares-de-cocteleria/boadas",
+          "motivo": {
+            "es": "De los mismos dueños, dedicado a los clásicos desde 1933."
+          }
+        },
+        {
+          "ref": "bares-de-cocteleria/paradiso",
+          "motivo": {
+            "es": "También fue el mejor bar del mundo; más teatral."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://sips.barcelona/drinkery-house/",
+        "https://sips.barcelona/esencia/",
+        "https://www.covermanager.com/reservation/module_restaurant/restaurante-sips-esencia/spanish",
+        "https://www.covermanager.com/reservation/module_restaurant/restaurante-sips-barcelona/spanish"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Desde los 16 años, si se cumplen las normas de vestimenta."
+      },
+      "reserva": {
+        "es": "Las mesas se reservan en la web, tanto en Sips como en Esencia. Cada uno tiene su propio calendario."
+      },
+      "condiciones": {
+        "es": "En Esencia esperan 10 minutos de cortesía. Pasado ese tiempo, o si no se cumple la vestimenta, la reserva se cancela y se cobran 75 € por persona."
+      },
+      "email": "bookings@sips.barcelona",
+      "url_reserva": "https://www.covermanager.com/reservation/module_restaurant/restaurante-sips-barcelona/spanish",
+      "fuentes": [
+        "https://sips.barcelona/drinkery-house/",
+        "https://sips.barcelona/esencia/",
+        "https://www.covermanager.com/reservation/module_restaurant/restaurante-sips-esencia/spanish",
+        "https://www.covermanager.com/reservation/module_restaurant/restaurante-sips-barcelona/spanish"
       ]
     }
   ]

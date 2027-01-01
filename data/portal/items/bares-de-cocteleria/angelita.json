@@ -107,5 +107,129 @@
         "https://www.the50.com/discovery/Establishments/Spain/Madrid/Angelita.html"
       ]
     }
+  ],
+  "web_oficial": "https://madrid-angelita.es/",
+  "atributos": {
+    "precio_coctel": {
+      "valor": {
+        "desde": 13,
+        "hasta": 14
+      },
+      "detalle": {
+        "es": "Carta Raíces de 2026. También se sirven en tamaño pequeño, a 8 o 9 €."
+      },
+      "fuente": "https://drive.google.com/drive/folders/1O9A02BRqSCuTnxN8m1bjoyoxJ6owgf7k",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_sin_alcohol": {
+      "valor": {
+        "desde": 10
+      },
+      "detalle": {
+        "es": "Es la versión sin alcohol de cuatro cócteles de la carta."
+      },
+      "fuente": "https://drive.google.com/drive/folders/1O9A02BRqSCuTnxN8m1bjoyoxJ6owgf7k",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "De lunes a viernes, de 17:30 a 2:00"
+      },
+      "detalle": {
+        "es": "Cierra los sábados y los domingos. El bar de vinos y el restaurante cierran a las 0:30."
+      },
+      "fuente": "https://madrid-angelita.es/es/gastrococteleria/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reserva": {
+      "valor": {
+        "es": "No en la coctelería"
+      },
+      "detalle": {
+        "es": "La reserva solo da acceso al restaurante."
+      },
+      "fuente": "https://madrid-angelita.es/es/gastrococteleria/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cocina": {
+      "valor": {
+        "es": "Carta de platos y menú degustación en el restaurante"
+      },
+      "detalle": {
+        "es": "Con más de 60 vinos por copas."
+      },
+      "fuente": "https://madrid-angelita.es/es/cocina-vino/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien quiere probar cócteles muy técnicos hechos con productos de huerta y, si le apetece, cenar en el mismo edificio."
+      },
+      "diferencia": {
+        "es": "Los cócteles no llevan hielo: se pesan los ingredientes y se sirven en una cristalería propia que mantiene la temperatura. Buena parte de lo que se usa sale del huerto familiar de Zamora."
+      },
+      "no_ideal": [
+        {
+          "es": "En fin de semana: cierra sábados y domingos."
+        },
+        {
+          "es": "Si quieres asegurarte sitio en la coctelería: no admite reservas."
+        },
+        {
+          "es": "Si buscas un combinado clásico con hielo: aquí no se usa."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bares-de-cocteleria/salmon-guru",
+          "motivo": {
+            "es": "A un paseo, más festivo y abierto todos los días."
+          }
+        },
+        {
+          "ref": "bares-de-cocteleria/sips",
+          "motivo": {
+            "es": "Otra coctelería de autor muy técnica, con mesas que sí se reservan."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://madrid-angelita.es/es/gastrococteleria/",
+        "https://madrid-angelita.es/es/reservas/",
+        "https://madrid-angelita.es/es/reservado-hibiki/",
+        "https://drive.google.com/drive/folders/1O9A02BRqSCuTnxN8m1bjoyoxJ6owgf7k"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Cualquiera. La coctelería funciona por orden de llegada."
+      },
+      "reserva": {
+        "es": "No se reserva mesa en la coctelería. Para un grupo de 6 a 8 personas, el reservado Hibiki sí se puede pedir por teléfono o por correo, también solo para cócteles."
+      },
+      "condiciones": {
+        "es": "El restaurante sí va con reserva, en dos turnos desde las 18:30. La barra del bar de vinos es de paso y abre a las 17:30. Atienden el teléfono de lunes a viernes, de 17:30 a 22:00."
+      },
+      "telefono": "+34 915 216 678",
+      "email": "reservasangelitamadrid@gmail.com",
+      "url_reserva": "https://madrid-angelita.es/es/reservas/",
+      "fuentes": [
+        "https://madrid-angelita.es/es/gastrococteleria/",
+        "https://madrid-angelita.es/es/reservas/",
+        "https://madrid-angelita.es/es/reservado-hibiki/",
+        "https://drive.google.com/drive/folders/1O9A02BRqSCuTnxN8m1bjoyoxJ6owgf7k"
+      ]
+    }
   ]
 }

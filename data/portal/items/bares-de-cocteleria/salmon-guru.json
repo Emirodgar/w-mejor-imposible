@@ -109,5 +109,122 @@
         "https://www.diffordsguide.com/bars/J7OEA5/salmon-guru"
       ]
     }
+  ],
+  "atributos": {
+    "precio_coctel": {
+      "valor": {
+        "desde": 14,
+        "hasta": 18
+      },
+      "detalle": {
+        "es": "La mayoría cuesta 14 €."
+      },
+      "fuente": "https://salmonguru.es/wp-content/uploads/2026/04/Cocteles-Salmonguru.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "precio_sin_alcohol": {
+      "valor": {
+        "desde": 10,
+        "hasta": 12
+      },
+      "detalle": {
+        "es": "Hay cuatro en la carta."
+      },
+      "fuente": "https://salmonguru.es/wp-content/uploads/2026/04/Cocteles-Salmonguru.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "horario": {
+      "valor": {
+        "es": "Todos los días desde las 16:00"
+      },
+      "detalle": {
+        "es": "Cierra a las 2:00; viernes y sábados, a las 2:30. No abre el 24, 25 y 31 de diciembre ni el 1 de enero."
+      },
+      "fuente": "https://salmonguru.es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "reserva": {
+      "valor": {
+        "es": "No admite reservas"
+      },
+      "fuente": "https://salmonguru.es/",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "cocina": {
+      "valor": {
+        "es": "Carta de platos de 11 a 23 €"
+      },
+      "detalle": {
+        "es": "Postres, 8 €."
+      },
+      "fuente": "https://salmonguru.es/wp-content/uploads/2026/03/QR-CARTA-DE-COMIDA-SG-ESP.pdf",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien busca una noche animada, con neones, cómic y cócteles servidos en piezas hechas por artesanos."
+      },
+      "diferencia": {
+        "es": "Tiene tres ambientes muy distintos en el mismo local y una carta que se lee como un cómic. Algunos cócteles reposan en ánforas sumergidas en agua de mar o llevan miel de sus propias colmenas."
+      },
+      "no_ideal": [
+        {
+          "es": "Si necesitas mesa a una hora fija: no se reserva."
+        },
+        {
+          "es": "Si prefieres un bar sobrio y silencioso: aquí todo es exceso."
+        },
+        {
+          "es": "En Nochebuena, Navidad, Nochevieja y Año Nuevo: cierra."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bares-de-cocteleria/angelita",
+          "motivo": {
+            "es": "A un paseo, más técnica y serena; cierra el fin de semana."
+          }
+        },
+        {
+          "ref": "bares-de-cocteleria/paradiso",
+          "motivo": {
+            "es": "El mismo gusto por la puesta en escena, con mesas que se reservan."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://salmonguru.es/",
+        "https://salmonguru.es/wp-content/uploads/2026/04/Cocteles-Salmonguru.pdf",
+        "https://salmonguru.es/wp-content/uploads/2026/06/NOTA-DE-PRENSA_SALMON-GURU-MADRID_10-ANIVERSARIO-2026.pdf"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Cualquiera, por orden de llegada."
+      },
+      "reserva": {
+        "es": "No hay reservas: llegas y te sientan en cuanto queda sitio. Para celebrar un evento, se escribe a eventos@salmonguru.es."
+      },
+      "condiciones": {
+        "es": "Abre a las 16:00 todos los días, salvo el 24, 25 y 31 de diciembre y el 1 de enero."
+      },
+      "email": "info@salmonguru.es",
+      "fuentes": [
+        "https://salmonguru.es/",
+        "https://salmonguru.es/wp-content/uploads/2026/04/Cocteles-Salmonguru.pdf",
+        "https://salmonguru.es/wp-content/uploads/2026/06/NOTA-DE-PRENSA_SALMON-GURU-MADRID_10-ANIVERSARIO-2026.pdf"
+      ]
+    }
   ]
 }

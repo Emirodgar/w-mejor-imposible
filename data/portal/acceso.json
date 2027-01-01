@@ -42,6 +42,11 @@
    "quien": "¿Quién puede entrar en {n}?",
    "reserva": "¿Cómo se compran entradas y mesas en {n}?",
    "condiciones": "¿Qué condiciones hay que conocer antes de ir a {n}?"
+  },
+  "bar": {
+   "quien": "¿Quién puede entrar en {n}?",
+   "reserva": "¿Cómo se consigue mesa en {n}?",
+   "condiciones": "¿Qué condiciones hay que conocer antes de ir a {n}?"
   }
  }
 }

@@ -106,5 +106,107 @@
         "https://www.diffordsguide.com/bars/v9Wqwz/boadas"
       ]
     }
+  ],
+  "web_oficial": "https://boadascocktails.com/",
+  "atributos": {
+    "precio_coctel": {
+      "valor": "sin_confirmar",
+      "detalle": {
+        "es": "La web describe la carta, pero no da precios."
+      },
+      "fuente": "https://boadascocktails.com/carta.html",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "edad": {
+      "valor": {
+        "es": "16 años"
+      },
+      "fuente": "https://boadascocktails.com/reglas.html",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "vestimenta": {
+      "valor": {
+        "es": "Sin chanclas, ropa de playa, de deporte ni de equipos"
+      },
+      "detalle": {
+        "es": "Tampoco zapatos de plástico abiertos ni ropa con ideologías políticas."
+      },
+      "fuente": "https://boadascocktails.com/reglas.html",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    },
+    "equipaje": {
+      "valor": {
+        "es": "Maletas, bicicletas y patinetes"
+      },
+      "fuente": "https://boadascocktails.com/reglas.html",
+      "verificacion": "publica",
+      "fecha": "2026-12-30"
+    }
+  },
+  "editorial": [
+    {
+      "revisado": "2026-12-30",
+      "para_quien": {
+        "es": "Para quien prefiere un clásico bien hecho en un local con historia a la coctelería moderna."
+      },
+      "diferencia": {
+        "es": "Es el bar de cócteles más antiguo de la ciudad: abrió el 22 de agosto de 1933. La carta incluye recetas que Miguel Boadas trajo de La Habana y una colección de cócteles preparados con destilados y licores antiguos."
+      },
+      "no_ideal": [
+        {
+          "es": "Si buscas coctelería de vanguardia: la propia casa avisa de que no es su sitio."
+        },
+        {
+          "es": "Si llegas directo del tren o del aeropuerto: no se entra con maleta."
+        },
+        {
+          "es": "Si vienes de la playa o del gimnasio: la ropa no pasa la puerta."
+        }
+      ],
+      "alternativas": [
+        {
+          "ref": "bares-de-cocteleria/sips",
+          "motivo": {
+            "es": "De los mismos dueños, pero con cócteles de vanguardia."
+          }
+        },
+        {
+          "ref": "bares-de-cocteleria/foco",
+          "motivo": {
+            "es": "También parte de los clásicos, en versiones actuales y con terraza."
+          }
+        }
+      ],
+      "fuentes": [
+        "https://boadascocktails.com/",
+        "https://boadascocktails.com/reglas.html",
+        "https://boadascocktails.com/carta.html",
+        "https://boadascocktails.com/historia.html"
+      ]
+    }
+  ],
+  "acceso": [
+    {
+      "revisado": "2026-12-30",
+      "quien": {
+        "es": "Desde los 16 años, si se cumplen las normas de vestimenta."
+      },
+      "reserva": {
+        "es": "La web no tiene sistema de reservas. Para cualquier consulta, da un correo."
+      },
+      "condiciones": {
+        "es": "El local es pequeño y no se puede entrar con maletas, bicicletas ni patinetes."
+      },
+      "email": "boadascocktails@gmail.com",
+      "fuentes": [
+        "https://boadascocktails.com/",
+        "https://boadascocktails.com/reglas.html",
+        "https://boadascocktails.com/carta.html",
+        "https://boadascocktails.com/historia.html"
+      ]
+    }
   ]
 }
