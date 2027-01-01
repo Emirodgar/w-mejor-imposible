@@ -8,7 +8,7 @@ Uso (desde la raíz del repositorio):
 
 Variables de entorno:
     GEMINI_API_KEY         obligatoria (salvo --dry)
-    GEMINI_MODEL           por defecto gemini-flash-latest
+    GEMINI_MODEL           por defecto gemini-2.5-flash
     GOOGLE_ALERTS_FEEDS    feeds de Google Alerts, uno por línea (en local, el archivo google-alerts-feeds.txt)
     MAX_ARTICULOS          tope de artículos que se analizan por ejecución (por defecto 30)
     TRADUCIR_MAX_LOTES     tope de lotes de traducción (20 textos cada uno) por ejecución, todos los idiomas (por defecto 10)
@@ -44,7 +44,7 @@ VISTOS = V.VISTOS
 OFICIALES = V.DIR / "fuentes_oficiales.json"
 INFORMES = V.INFORMES
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 MAX_ARTICULOS = int(os.environ.get("MAX_ARTICULOS", "30"))
 HOY = dt.date.today()
 UA = "Mozilla/5.0 (compatible; mejorimposible-vigilancia/1.0; +https://mejorimposible.es)"
@@ -174,15 +174,18 @@ class CuotaAgotada(RuntimeError):
     """La API devolvió 429 de cuota: no se hacen más llamadas en esta ejecución."""
 
 
-def gemini(prompt, schema, intentos=4):
+def gemini(prompt, schema, intentos=2):
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave:
         raise SystemExit("Falta GEMINI_API_KEY")
     if gemini.cuota_agotada:
         raise CuotaAgotada("cuota de Gemini agotada en esta ejecución: no se llama")
+    config = {"temperature": 0.1, "responseMimeType": "application/json", "responseSchema": schema}
+    if "2.5-flash" in MODEL:
+        config["thinkingConfig"] = {"thinkingBudget": 0}  # clasificar y extraer no necesita razonar: evita los timeouts
     cuerpo = json.dumps({
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json", "responseSchema": schema},
+        "generationConfig": config,
     }).encode("utf-8")
     url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % urllib.parse.quote(MODEL)
     for n in range(intentos):

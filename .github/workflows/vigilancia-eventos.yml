@@ -14,6 +14,10 @@ on:
         description: 'Fichas a enriquecer en esta ejecución (por defecto 6; súbelo para completar las existentes de golpe)'
         type: string
         default: '6'
+      traducir_lotes:
+        description: 'Lotes de traducción (20 textos cada uno). 0 = no traducir, como en la ejecución diaria'
+        type: string
+        default: '0'
 
 permissions:
   contents: write
@@ -42,6 +46,8 @@ jobs:
           GOOGLE_ALERTS_FEEDS: ${{ secrets.GOOGLE_ALERTS_FEEDS }}
           MAX_ARTICULOS: '30'
           ENRIQUECER_MAX: ${{ inputs.enriquecer_max || '6' }}
+          # Las traducciones no se hacen a diario (gastaban la cuota): se lanzan a mano con traducir_lotes.
+          TRADUCIR_MAX_LOTES: ${{ inputs.traducir_lotes || '0' }}
         run: |
           if [ "${{ inputs.dry }}" = "true" ]; then
             python -X utf8 scripts/vigilancia/pipeline.py --dry
