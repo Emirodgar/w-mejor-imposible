@@ -279,6 +279,9 @@ def main():
         path = build.hc_path(c)
         build.ES_ONLY.add(path)
         pages[('es', path)] = os.path.join(ROOT, *path.strip('/').split('/'), 'index.html')
+    for lang in build.PUBLISHED:
+        for g in build.cargar_solo_idioma(lang):
+            pages[(lang, g['ruta'])] = os.path.join(ROOT, lang, *g['ruta'].strip('/').split('/'), 'index.html')
     for (lang, path), f in pages.items():
         name = f'{lang}:{path}'
         if not os.path.exists(f):
@@ -305,7 +308,8 @@ def main():
         if (build.NOINDEX or path in build.NOINDEX_PATHS) != ('noindex' in p.robots):
             problems.append(f'{name}: robots={p.robots!r} no coincide con NOINDEX={build.NOINDEX}')
         want = {c: SITE + build.prefix(c) + path for c in build.idiomas_de(path)}
-        want['x-default'] = SITE + path
+        if path not in build.SOLO_IDIOMA:
+            want['x-default'] = SITE + path
         if p.alternates != want:
             problems.append(f'{name}: hreflang distinto del esperado')
         if p.canonical != SITE + build.prefix(lang) + path:

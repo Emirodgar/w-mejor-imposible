@@ -229,6 +229,8 @@ def list_entry(n, it):
 # ---------------- Plantilla común ----------------
 def idiomas_de(path):
     """Idiomas en los que existe una página: todos los publicados, salvo las que solo están en español y las guías sin traducir."""
+    if path in SOLO_IDIOMA:
+        return [SOLO_IDIOMA[path]]
     if path in ES_ONLY:
         return ['es']
     return [c for c in PUBLISHED if c == 'es' or path not in guias_ocultas(c)]
@@ -237,7 +239,7 @@ def idiomas_de(path):
 def lang_html(path):
     # Dic-2026: las páginas en español no enlazan a las traducciones (foco de rastreo e indexación en es).
     # Las traducciones siguen publicadas, con hreflang en <head> y su selector enlazando de vuelta a es.
-    if LANG == 'es':
+    if LANG == 'es' or path in SOLO_IDIOMA:
         return ''
     out = []
     for c, n in LANGS:
@@ -252,7 +254,8 @@ def head_links(path):
     out = [f'    <link rel="canonical" href="{SITE}{prefix(LANG)}{path}">']
     for c in idiomas_de(path):
         out.append(f'    <link rel="alternate" hreflang="{c}" href="{SITE}{prefix(c)}{path}">')
-    out.append(f'    <link rel="alternate" hreflang="x-default" href="{SITE}{path}">')
+    if path not in SOLO_IDIOMA:
+        out.append(f'    <link rel="alternate" hreflang="x-default" href="{SITE}{path}">')
     return '\n'.join(out)
 
 
@@ -424,7 +427,7 @@ def secciones_home():
 
 def page(path, title, desc, lds, body):
     """path: ruta de la página en español (con barra inicial); sirve para canonical, hreflang y selector de idioma."""
-    if path not in PAGES and path not in NOINDEX_PATHS:
+    if path not in PAGES and path not in NOINDEX_PATHS and path not in SOLO_IDIOMA:
         PAGES.append(path)
     if len(title) > 65:  # los títulos largos pierden la marca para no cortarse en los resultados
         title = title.replace(' · Mejor Imposible', '')
@@ -745,6 +748,7 @@ def agencias_block(it):
     return html_, (AG['pregunta'].format(n=it['nombre']), ' '.join(resp))
 
 LISTAS = load('listas.json')
+SOLO_IDIOMA = {}  # ruta -> idioma de las páginas escritas directamente en otro idioma (data/portal/solo-<idioma>/)
 ES_ONLY = set()  # rutas que solo existen en español (sin hreflang ni sitemap en otros idiomas)
 
 
@@ -3587,6 +3591,13 @@ def textos_guia(g):
     return [x for x in out + [f[k] for f in g.get('faq', []) for k in ('p', 'r')] if x]
 
 
+def textos_lugares(g):
+    out = [g.get('lugares_titulo'), g.get('lugares_intro')]
+    for x in g.get('lugares', []):
+        out += [x.get('grupo'), x['texto']] + [v for par in x.get('datos', []) for v in par]
+    return [x for x in out if x]
+
+
 _OCULTAS = {}
 
 
@@ -3627,6 +3638,25 @@ def cargar_guias():
     return [g for g in _leer_guias() if LANG == 'es' or not (g.get('solo_es') or f'/guias/{g["slug"]}/' in guias_ocultas(LANG))]
 
 
+def cargar_solo_idioma(lang):
+    """Guías escritas directamente en un idioma (data/portal/solo-<idioma>/*.json), sin versión en español.
+    Sus textos se registran como su propia traducción: salen tal cual y no cuentan como pendientes."""
+    d = os.path.join(DATA, f'solo-{lang}')
+    if lang == 'es' or not os.path.isdir(d):
+        return []
+    gs = [json.load(open(os.path.join(d, f), encoding='utf-8')) for f in sorted(os.listdir(d)) if f.endswith('.json')]
+    gs = [g for g in gs if g.get('publicar', True)]
+    for g in gs:
+        SOLO_IDIOMA[g['ruta']] = lang
+        for x in textos_guia(g) + textos_lugares(g):
+            TEXT[lang].setdefault(x, x)
+    return gs
+
+
+def guia_url(g):
+    return u(g.get('ruta') or f'/guias/{g["slug"]}/')
+
+
 def _leer_guias():
     d = os.path.join(DATA, 'guias')
     if not os.path.isdir(d):
@@ -3642,9 +3672,11 @@ def guias_rel(cat=None, ref=None, dest=None, evento=None, limite=3):
     """Guías que declaran esta ficha, categoría, destino o evento en sus «relacionados» (enlazado inverso).
     Primero las que nombran la ficha, luego categoría/evento y por último destino; dentro, en el orden de las guías."""
     if LANG not in _GUIAS_CACHE:
-        _GUIAS_CACHE[LANG] = cargar_guias()
+        _GUIAS_CACHE[LANG] = cargar_guias() + cargar_solo_idioma(LANG)
     out = []
     for g in _GUIAS_CACHE[LANG]:
+        if ref and g.get('ruta'):  # las de un solo idioma se enlazan desde destino, ranking y evento, no desde cada ficha
+            continue
         r = g.get('relacionados', {})
         s = ((4 if ref and ref in r.get('fichas', []) else 0) + (2 if cat and cat in r.get('rankings', []) else 0)
              + (2 if evento and evento in r.get('eventos', []) else 0) + (1 if dest and dest in r.get('destinos', []) else 0))
@@ -3658,7 +3690,7 @@ def guias_block(gs, ident='guias'):
     """Sección con enlaces a guías prácticas: título de la guía como ancla y su resumen como contexto."""
     if not gs:
         return ''
-    li = ''.join(f'\n            <li><a href="{u("/guias/" + g["slug"] + "/")}">{e(tr(g["titulo"]))}</a>: {e(trim(tr(g["resumen"]), 160))}</li>' for g in gs)
+    li = ''.join(f'\n            <li><a href="{guia_url(g)}">{e(tr(g["titulo"]))}</a>: {e(trim(tr(g["resumen"]), 160))}</li>' for g in gs)
     return f'\n    <section class="wrap prose" id="{ident}">\n        <h2>{e(ui("guide.rel_h"))}</h2>\n        <ul class="guia-lista">{li}\n        </ul>\n    </section>'
 
 
@@ -3691,7 +3723,7 @@ def build_guias():
 
 def build_guia(g):
     """Guía de reserva y precios: respuesta primero, tabla de precios con fuente y fecha, pasos, condiciones por sitio, consejos y preguntas."""
-    path = f'/guias/{g["slug"]}/'
+    path = g.get('ruta') or f'/guias/{g["slug"]}/'
     if g.get('solo_es'):
         ES_ONLY.add(path)
     page_url = SITE + u(path)
@@ -3810,10 +3842,11 @@ def build_guia(g):
     fuentes_html = ''
     if srcs:
         upd_html = f'<p class="muted">{e(ui("guide.updated", d=fmt_fecha(upd)))}</p>' if upd else ''
-        fuentes_html = (f'\n    <section class="wrap prose" id="fuentes">\n        <h2>{e(ui("ev.page.sources"))}</h2>\n        <ul class="ev-sources">{srcs}</ul>\n        {upd_html}'
-                        f'\n        <p class="ev-actions"><a class="ev-btn ev-btn-solid" href="{u("/guias/")}"><span aria-hidden="true">←</span> {e(ui("guide.all"))}</a></p>\n    </section>')
+        # una guía de un solo idioma no cuelga del índice de guías, que en ese idioma puede no existir
+        volver = '' if g.get('ruta') else (f'\n        <p class="ev-actions"><a class="ev-btn ev-btn-solid" href="{u("/guias/")}"><span aria-hidden="true">←</span> {e(ui("guide.all"))}</a></p>')
+        fuentes_html = f'\n    <section class="wrap prose" id="fuentes">\n        <h2>{e(ui("ev.page.sources"))}</h2>\n        <ul class="ev-sources">{srcs}</ul>\n        {upd_html}{volver}\n    </section>'
 
-    crumb = [(ui('crumb.home'), u(HOME)), (ui('guide.h1'), u('/guias/')), (titulo, None)]
+    crumb = [(ui('crumb.home'), u(HOME))] + ([] if g.get('ruta') else [(ui('guide.h1'), u('/guias/'))]) + [(titulo, None)]
     body = f'''
 {crumbs(crumb)}
 
@@ -3889,7 +3922,7 @@ if __name__ == '__main__':
             build_redirecciones()
         if cargar_guias():
             build_guias()
-        for _g in cargar_guias():
+        for _g in cargar_guias() + cargar_solo_idioma(LANG):
             build_guia(_g)
         for _ev in load('eventos.json')['eventos']:
             if _ev.get('publicar'):

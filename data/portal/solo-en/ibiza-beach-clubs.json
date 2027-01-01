@@ -1,0 +1,330 @@
+{
+  "slug": "ibiza-beach-clubs",
+  "ruta": "/ibiza-beach-clubs/",
+  "corto": "Ibiza beach clubs",
+  "titulo": "Best beach clubs in Ibiza: 2027 prices, booking and opening dates",
+  "resumen": "Blue Marlin is the only Ibiza beach club that publishes a full 2027 price list: €110 per person for a sun lounger, €600 for a big bed for four and VIP minimum spends from €500 to €24,000. Experimental Beach lists sunbeds at €40, and Beso Beach asks for a €75 minimum spend per person. Nikki Beach, Beachouse, Tropicana and the rest book online or by phone without publishing rates.",
+  "lugares_titulo": "The beach clubs, area by area",
+  "lugares_intro": "We included every place on this list because its own website says how to book, when it opens and what its rules are. We checked each website on 19 December 2026. They are grouped by area, not ranked. Most of the island's beach clubs are on the south-west coast, between Cala Jondal and Ses Salines, about 20 minutes by car from Ibiza Town. Two places we left out: Cotton Beach Club, whose website didn't load, and Casa Jondal, whose website showed no readable information.",
+  "lugares": [
+    {
+      "id": "blue-marlin",
+      "nombre": "Blue Marlin Ibiza",
+      "zona": "Cala Jondal · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach restaurant with sun loungers, big beds and a VIP lounge, with bottle service and a dinghy service for VIP bookings. It is the only club here with a full published price list for 2027. There is no entry fee.",
+      "datos": [
+        ["2027 season", "Opening party 25 April, closing party 3 October"],
+        ["Prices", "Sun lounger €110 per person (€40 hire + €70 minimum spend); big bed for 4, €600; VIP tables €500 to €24,000 minimum spend"],
+        ["Cancellation", "Full refund only with at least 96 hours' notice; booking fees are never refunded"],
+        ["Arrival", "Sun loungers 10:30–14:00, big beds 10:30–15:00, VIP before 19:00. Arriving late means losing the booking and the payment"],
+        ["Dress code", "Smart casual; no flip-flops"]
+      ],
+      "web": "https://www.bluemarlinibiza.com/"
+    },
+    {
+      "id": "tropicana",
+      "nombre": "Tropicana Ibiza",
+      "zona": "Cala Jondal · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach restaurant with sunbeds and a beach bar on the same cove as Blue Marlin, open since May 1988. On Sundays the beach bar has Latin and Brazilian music nights.",
+      "datos": [
+        ["Season", "Closed until 2027; no opening date published yet"],
+        ["Booking", "Sunbeds online only, not by phone, Instagram or email. Availability is released in stages"],
+        ["Prices", "Not published"]
+      ],
+      "web": "https://tropicanaibiza.com/"
+    },
+    {
+      "id": "experimental-beach",
+      "nombre": "Experimental Beach Ibiza",
+      "zona": "Cap des Falcó, Ses Salines · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach club and restaurant with sunbeds and a sunset lounge, on the salt flats side of Ses Salines. The menu draws on Ibicenco cooking. It's one of the few here with published sunbed prices and an open door for children and dogs.",
+      "datos": [
+        ["Season", "Mid-April to mid-October; closed since 19 October 2026, reopening in spring 2027"],
+        ["Prices", "Sunbed €40 a day; Balibed for up to 2 guests €70 a day"],
+        ["Deposit", "€40 per person, charged only for a no-show or a cancellation within 24 hours"],
+        ["Arrival", "Sunbeds 10:00–13:00; sunset lounge 16:30–19:00"],
+        ["Getting there", "About 11 km and 20 minutes by car from Ibiza Town; private and free public parking"],
+        ["Children and dress code", "Families and dogs welcome; no particular dress code"]
+      ],
+      "web": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza"
+    },
+    {
+      "id": "beso-beach",
+      "nombre": "Beso Beach Ibiza",
+      "zona": "Ses Salines · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Basque-Mediterranean beach restaurant at Ses Salines, with two lunch shifts a day. The sunbeds in front of it are public, not Beso's: what you book is a table.",
+      "datos": [
+        ["Booking", "On its website only, with a card as guarantee; nothing is charged in advance. Reconfirmation by WhatsApp the day before"],
+        ["Minimum spend", "€75 per person (2025 booking policy)"],
+        ["Cancellation", "No-shows are charged if notice is under 12 hours"],
+        ["Shifts and age", "Two lunch shifts, 13:00–15:45 and from 16:15. Under-18s only in the first shift with an adult; no under-21s in the second"],
+        ["By boat", "Landing service on VHF channel 76"]
+      ],
+      "web": "https://besobeach.com/en/ibiza/"
+    },
+    {
+      "id": "jockey-club",
+      "nombre": "Jockey Club Ibiza",
+      "zona": "Ses Salines · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach restaurant inside the Ses Salines Natural Park, open since 1993. A simpler option than the clubs above: you book a table, and the sun loungers can't be reserved.",
+      "datos": [
+        ["Season", "Closed until 2027; open 11:00–19:00 in season"],
+        ["Booking", "Tables only, by phone +34 971 395 788"],
+        ["Prices", "Not published"]
+      ],
+      "web": "https://jockeyclubibiza.com/"
+    },
+    {
+      "id": "sa-trinxa",
+      "nombre": "Sa Trinxa",
+      "zona": "Ses Salines · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach bar founded in 1980 at the end of Ses Salines beach, inside the natural park. It's a chiringuito, not a club with beds, and it holds two Soletes from the Repsol guide.",
+      "datos": [
+        ["Hours", "10:00–21:00 every day in season"],
+        ["Booking", "Required for groups of 5 or more, by phone +34 618 96 05 00"],
+        ["Prices", "Not published"]
+      ],
+      "web": "https://satrinxa.com/"
+    },
+    {
+      "id": "el-chiringuito",
+      "nombre": "El Chiringuito Ibiza",
+      "zona": "Es Cavallet · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach restaurant on Es Cavallet, a few minutes' drive from Ibiza Town. It has a children's menu and a kids' garden.",
+      "datos": [
+        ["Season", "Back in spring 2027"],
+        ["Booking", "Tables by phone +34 971 395 355, WhatsApp or email; sunbeds by phone only, 10:00–18:00"],
+        ["Prices", "Not published"]
+      ],
+      "web": "https://elchiringuitoibiza.com/"
+    },
+    {
+      "id": "beachouse",
+      "nombre": "Beachouse Ibiza",
+      "zona": "Platja d'en Bossa · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach restaurant and bar on Platja d'en Bossa, the long beach closest to Ibiza Town. Beach yoga, plus a children's club (Little Beachouse) every day from 13:00 to 17:00.",
+      "datos": [
+        ["Season", "Closed for the season; back in 2027, no date published"],
+        ["Booking", "SevenRooms, email or phone +34 971 396 858"],
+        ["Prices and policies", "Not published"]
+      ],
+      "web": "https://beachouseibiza.com/"
+    },
+    {
+      "id": "cala-bassa",
+      "nombre": "CBbC Cala Bassa Beach Club",
+      "zona": "Cala Bassa · Sant Josep de sa Talaia",
+      "municipio": "Sant Josep de sa Talaia",
+      "region": "Balearic Islands",
+      "texto": "Beach club on the west coast with three restaurants, sun loungers under juniper trees, Balinese beds for two or three, and gazebos.",
+      "datos": [
+        ["Season", "No official date published"],
+        ["Booking", "On its website, by phone +34 971 342 661 or by email"],
+        ["Prices", "Not published"]
+      ],
+      "web": "https://cbbcgroup.com/cbbc-cala-bassa-beach-club/en/"
+    },
+    {
+      "id": "nikki-beach",
+      "nombre": "Nikki Beach Ibiza",
+      "zona": "S'Argamassa · Santa Eulària des Riu",
+      "municipio": "Santa Eulària des Riu",
+      "region": "Balearic Islands",
+      "texto": "Restaurant and beach club with a pool, on the east coast near Santa Eulària, renovated in 2024. The pool is adults-only, and its executive chef is Thierry Zaragoza.",
+      "datos": [
+        ["2027 season", "Reopens on 22 April 2027; restaurant 12:00–18:00, pool and beach 12:00–19:00"],
+        ["Booking", "SevenRooms; no prices published"],
+        ["Cancellation", "Pool and beach: written notice 48 hours ahead, for credit only, never a refund. Restaurant: 24 hours; €50 per person for no-shows"],
+        ["Age", "Pool, loungers and VIP cabanas for over-18s only; families welcome in the restaurant and on the beach"],
+        ["Dress code", "Beach chic resort wear; no swimwear when dining"]
+      ],
+      "web": "https://nikkibeach.com/ibiza/"
+    },
+    {
+      "id": "amante",
+      "nombre": "Amante Ibiza",
+      "zona": "Sol d'en Serra · Santa Eulària des Riu",
+      "municipio": "Santa Eulària des Riu",
+      "region": "Balearic Islands",
+      "texto": "Clifftop restaurant above the cove of Sol d'en Serra, where you can book a table or a beach bed. The venue itself warns that the cliffs make it less suitable for young children.",
+      "datos": [
+        ["Season", "Reopens in spring 2027"],
+        ["Booking", "Online for a table or a beach bed; groups of more than 8 by email"],
+        ["Prices", "Not published"]
+      ],
+      "web": "https://amanteibiza.com/"
+    }
+  ],
+  "precios": {
+    "nota": "Only amounts written on each venue's own website or terms are listed, checked on 19 December 2026. Nikki Beach, Beachouse, Tropicana, CBbC, Amante, Jockey Club, El Chiringuito and Sa Trinxa don't publish bed or table prices. None of the sources say whether VAT is included.",
+    "filas": [
+      {
+        "concepto": "Blue Marlin – single sun lounger",
+        "importe": "€110",
+        "unidad": "per person: €40 hire (€15 rental + €25 amenities) + €70 minimum spend, paid in advance",
+        "temporada": "2027 season",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza – terms and prices 2027"
+      },
+      {
+        "concepto": "Blue Marlin – big bed",
+        "importe": "€600",
+        "unidad": "per bed for up to 4 guests: €100 hire + €500 minimum spend",
+        "temporada": "2027 season",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza – terms and prices 2027"
+      },
+      {
+        "concepto": "Blue Marlin – big bed, low season",
+        "importe": "€400",
+        "unidad": "per bed: €100 hire + €300 minimum spend; Monday to Wednesday in April, May, September and October",
+        "temporada": "2027 season",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza – terms and prices 2027"
+      },
+      {
+        "concepto": "Blue Marlin – beach table",
+        "importe": "€500 deposit",
+        "unidad": "per table of 4 to 8 guests with bottle service; Friday to Sunday",
+        "temporada": "2027 season",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza – terms and prices 2027"
+      },
+      {
+        "concepto": "Blue Marlin – VIP lounge tables",
+        "importe": "€500 to €24,000",
+        "unidad": "minimum spend per table: from tall tables for 4 on Thursdays (June–August) to the king table for 30 on Sundays. No minimum on Mondays and Tuesdays",
+        "temporada": "2027 season",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/",
+        "fuente": "Blue Marlin Ibiza – terms and prices 2027"
+      },
+      {
+        "concepto": "Experimental Beach – sunbed",
+        "importe": "€40",
+        "unidad": "per day",
+        "temporada": "Season not stated",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza",
+        "fuente": "Experimental Beach Ibiza – FAQ"
+      },
+      {
+        "concepto": "Experimental Beach – Balibed",
+        "importe": "€70",
+        "unidad": "per day, up to 2 guests, parasol and towels included",
+        "temporada": "Season not stated",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza",
+        "fuente": "Experimental Beach Ibiza – FAQ"
+      },
+      {
+        "concepto": "Beso Beach Ibiza – table",
+        "importe": "€75 minimum spend",
+        "unidad": "per person; card as guarantee, nothing charged in advance",
+        "temporada": "2025 booking policy",
+        "fecha_dato": "checked 19 Dec 2026",
+        "fuente_url": "https://besobeach.com/wp-content/uploads/2025/02/POLITICA-DE-RESERVA-FAQS-2025_IBZ.pdf",
+        "fuente": "Beso Beach Ibiza – booking policy and FAQ"
+      }
+    ]
+  },
+  "pasos": [
+    {
+      "titulo": "Pick the type of spot, not just the club",
+      "texto": "A sun lounger, a big bed, a restaurant table and a VIP table are booked and priced separately. At Blue Marlin, restaurant and lounge bills don't count toward the beach minimum spend."
+    },
+    {
+      "titulo": "Book on the club's own channel",
+      "texto": "Blue Marlin, Experimental and Beso Beach book on their websites; Nikki Beach and Beachouse use SevenRooms. Tropicana only takes sunbed bookings online; El Chiringuito takes sunbed bookings only by phone; Jockey Club doesn't reserve loungers at all."
+    },
+    {
+      "titulo": "Pay or guarantee within the deadline",
+      "texto": "Blue Marlin charges the full amount in advance. Experimental takes a €40 per person deposit, and its payment link expires after 48 hours. Beso Beach only holds your card."
+    },
+    {
+      "titulo": "Check the cancellation window before paying",
+      "texto": "It ranges from 12 hours (Beso Beach) and 24 hours (Experimental, Nikki Beach restaurant) to 48 hours (Nikki Beach pool and beach) and 96 hours (Blue Marlin). For pool and beach bookings, Nikki Beach gives credit, never refunds."
+    },
+    {
+      "titulo": "Arrive inside your time slot",
+      "texto": "Blue Marlin cancels the booking and keeps the payment if you arrive after 14:00 for a lounger, 15:00 for a big bed or 19:00 for VIP. Experimental holds a booking for 20 minutes; Beso Beach and Blue Marlin's restaurant for 15."
+    }
+  ],
+  "consejos": [
+    "Blue Marlin's cheapest big-bed rate is Monday to Wednesday in April, May, September and October; Fridays to Sundays cost the most at its VIP tables.",
+    "Travelling with children? Experimental, Beachouse and El Chiringuito state that they welcome families. Nikki Beach's pool is adults-only, and Amante warns about its cliffs.",
+    "Arriving by boat: Beso Beach runs a landing service on VHF channel 76, Nikki Beach publishes its coordinates, and Blue Marlin and CBbC list a dinghy service.",
+    "Leave the flip-flops for the beach: Blue Marlin doesn't allow them, and Nikki Beach asks for no swimwear at the table.",
+    "Most clubs close between mid-October and late April. Check the opening date before planning a trip around one."
+  ],
+  "faq": [
+    {
+      "p": "How much does a day at an Ibiza beach club cost?",
+      "r": "At Blue Marlin in 2027, a sun lounger costs €110 per person, which includes €70 to spend on food and drink. A big bed for four costs €600, or €400 on low-season weekdays. Experimental Beach lists sunbeds at €40 a day. The other clubs don't publish prices."
+    },
+    {
+      "p": "When do Ibiza beach clubs open in 2027?",
+      "r": "Blue Marlin holds its opening party on 25 April 2027 and its closing party on 3 October. Nikki Beach reopens on 22 April 2027. Experimental, Amante and El Chiringuito say spring 2027 without a date."
+    },
+    {
+      "p": "Do I need to book an Ibiza beach club in advance?",
+      "r": "For beds and VIP tables in high season, yes. Blue Marlin and Experimental require payment or a deposit to confirm. Jockey Club is the exception: its sun loungers can't be booked."
+    },
+    {
+      "p": "Which Ibiza beach clubs are good for families?",
+      "r": "Experimental Beach, Beachouse (with a daily kids' club) and El Chiringuito (kids' menu and garden) say on their websites that they welcome children. At Nikki Beach the pool is for over-18s, and at Beso Beach under-18s can only come to the first lunch shift with an adult."
+    },
+    {
+      "p": "Is there an entry fee at Ibiza beach clubs?",
+      "r": "Blue Marlin states there is no entry fee: you pay for the lounger, bed or table and its minimum spend. None of the other clubs on this list mention an entry fee."
+    }
+  ],
+  "huecos": [
+    "Nikki Beach, Beachouse, Tropicana, CBbC, Amante, Jockey Club, El Chiringuito and Sa Trinxa don't publish bed or table prices on their websites.",
+    "Beso Beach's booking policy on its website is dated 2025; we'll update it when the 2027 version is out.",
+    "Cotton Beach Club (Cala Tarida) and Casa Jondal aren't included yet: we couldn't read their websites."
+  ],
+  "fuentes": [
+    {"url": "https://www.bluemarlinibiza.com/terms-conditions-and-prices-2027/", "nombre": "Blue Marlin Ibiza – terms and prices 2027"},
+    {"url": "https://nikkibeach.com/ibiza/reservation-door-policy/", "nombre": "Nikki Beach Ibiza – reservation and door policy"},
+    {"url": "https://nikkibeach.com/ibiza/", "nombre": "Nikki Beach Ibiza"},
+    {"url": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza/faq", "nombre": "Experimental Beach Ibiza – FAQ"},
+    {"url": "https://experimentalgroup.com/ibiza/experimental-beach-ibiza/terms-conditions", "nombre": "Experimental Beach Ibiza – terms and conditions"},
+    {"url": "https://besobeach.com/wp-content/uploads/2025/02/POLITICA-DE-RESERVA-FAQS-2025_IBZ.pdf", "nombre": "Beso Beach Ibiza – booking policy and FAQ"},
+    {"url": "https://tropicanaibiza.com/", "nombre": "Tropicana Ibiza"},
+    {"url": "https://beachouseibiza.com/", "nombre": "Beachouse Ibiza"},
+    {"url": "https://jockeyclubibiza.com/", "nombre": "Jockey Club Ibiza"},
+    {"url": "https://satrinxa.com/", "nombre": "Sa Trinxa"},
+    {"url": "https://elchiringuitoibiza.com/", "nombre": "El Chiringuito Ibiza"},
+    {"url": "https://cbbcgroup.com/cbbc-cala-bassa-beach-club/en/", "nombre": "CBbC Cala Bassa Beach Club"},
+    {"url": "https://amanteibiza.com/", "nombre": "Amante Ibiza"}
+  ],
+  "relacionados": {
+    "rankings": ["vida-nocturna"],
+    "eventos": ["ibiza-opening-parties"],
+    "destinos": ["ibiza"]
+  },
+  "publicar": true,
+  "actualizado": "2027-01-01",
+  "publicado": "2026-12-19"
+}
