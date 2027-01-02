@@ -5,7 +5,16 @@
   <link href="https://mejorimposible.es/feed.xml" rel="self"/>
   <link href="https://mejorimposible.es/"/>
   <id>https://mejorimposible.es/</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
+  <entry>
+    <title>Copa del Rey MAPFRE de vela</title>
+    <link href="https://mejorimposible.es/eventos/copa-del-rey-mapfre-vela/"/>
+    <id>https://mejorimposible.es/eventos/copa-del-rey-mapfre-vela/</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <category term="Eventos"/>
+    <summary>La Copa del Rey MAPFRE de vela es una regata de cruceros y monotipos que se celebra del 31 de julio al 7 de agosto de 2027 en la bahía de Palma.</summary>
+    <author><name>Emilio Rodríguez García</name><uri>https://emirodgar.com/emilio-rodriguez</uri></author>
+  </entry>
   <entry>
     <title>The Superyacht Cup Palma</title>
     <link href="https://mejorimposible.es/eventos/superyacht-cup-palma/"/>
